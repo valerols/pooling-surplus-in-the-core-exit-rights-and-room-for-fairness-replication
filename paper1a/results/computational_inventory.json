@@ -1,0 +1,2082 @@
+{
+ "generated_from_commit": "f16fb00d",
+ "note": "Counts are from the committed result files in this checkout. Newer outputs that exist only on another computer are not included.",
+ "exercises": {
+  "scan": {
+   "title": "Scan of random two-sided ventures",
+   "file": "results/glove_scan.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 1970,
+   "instances": 1920,
+   "completed": 1920,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 36,
+   "failed_only_keys": [],
+   "certification": {
+    "brute_diff": {
+     "count": 960,
+     "max": 9.547918011776346e-15
+    },
+    "cert_type_none": 314,
+    "seconds": {
+     "count": 1920,
+     "median": 1.836054500003229,
+     "max": 137747.03945319998,
+     "total_hours": 390.27159301058344
+    }
+   },
+   "macro_prefix": "crscan"
+  },
+  "band": {
+   "title": "Weakest-cut floor on the scan ventures",
+   "file": "results/lower_band_check.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 144,
+   "instances": 144,
+   "completed": 144,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {},
+   "macro_prefix": "crband"
+  },
+  "locate": {
+   "title": "Where the budget turns positive (core fatness)",
+   "file": "results/threshold_locate.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 1170,
+   "instances": 1170,
+   "completed": 1170,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {
+    "seconds": {
+     "count": 1170,
+     "median": 0.592,
+     "max": 75.587,
+     "total_hours": 0.7577519444444445
+    }
+   },
+   "macro_prefix": "crlocate"
+  },
+  "moments": {
+   "title": "Threshold moments",
+   "file": "results/threshold_moments.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 144,
+   "instances": 144,
+   "completed": 144,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {},
+   "macro_prefix": "crmoments"
+  },
+  "r13x": {
+   "title": "Tightness extended run (verify_tightness.py)",
+   "file": "results/verify_tightness_extended.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 121,
+   "instances": 120,
+   "completed": 120,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 1,
+   "failed_only_keys": [],
+   "certification": {
+    "brute_diff": {
+     "count": 40,
+     "max": 6.5503158452884236e-15
+    },
+    "final_check": {
+     "count": 120,
+     "passed": 120
+    },
+    "cert_type_none": 0,
+    "seconds": {
+     "count": 120,
+     "median": 55.156129715000134,
+     "max": 2223.523555125,
+     "total_hours": 5.091709922009167
+    }
+   },
+   "macro_prefix": "crrthirteenx"
+  },
+  "r13c": {
+   "title": "Tightness light, core cells",
+   "file": "results/verify_tightness_light_core.jsonl",
+   "commit": "5540d954 2026-11-17",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 480,
+   "instances": 480,
+   "completed": 480,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {
+    "final_check": {
+     "count": 480,
+     "passed": 480
+    },
+    "seconds": {
+     "count": 480,
+     "median": 5.598978299996816,
+     "max": 135360.37394740002,
+     "total_hours": 308.36590813099036
+    }
+   },
+   "macro_prefix": "crrthirteenc"
+  },
+  "r13e": {
+   "title": "Tightness light, extension cells",
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "commit": "9b1a7dcc 2026-10-29",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 360,
+   "instances": 360,
+   "completed": 360,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {
+    "final_check": {
+     "count": 360,
+     "passed": 360
+    },
+    "seconds": {
+     "count": 360,
+     "median": 53.52817599999253,
+     "max": 42787.5611397,
+     "total_hours": 126.14614432902778
+    }
+   },
+   "macro_prefix": "crrthirteene"
+  },
+  "r13p": {
+   "title": "Tightness light, pilot",
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "commit": "a5bca9e1 2026-10-27",
+   "modified_in_checkout": false,
+   "purpose": "diagnostic",
+   "records": 45,
+   "instances": 45,
+   "completed": 45,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {
+    "brute_diff": {
+     "count": 15,
+     "max": 5.218048215738236e-15
+    },
+    "final_check": {
+     "count": 45,
+     "passed": 45
+    },
+    "seconds": {
+     "count": 45,
+     "median": 2.9094797809957527,
+     "max": 29.310998021996056,
+     "total_hours": 0.07524599171666423
+    }
+   },
+   "macro_prefix": "crrthirteenp"
+  },
+  "rmenu": {
+   "title": "Alternative indices of index, random and named ventures (exact)",
+   "file": "results/index-menu/menu_values.jsonl",
+   "commit": "51f95f30 2026-11-10",
+   "modified_in_checkout": false,
+   "purpose": "authoritative",
+   "records": 1126,
+   "instances": 1126,
+   "completed": 1126,
+   "failed_only": 0,
+   "duplicate_ok_records": 0,
+   "failures_superseded": 0,
+   "failed_only_keys": [],
+   "certification": {},
+   "macro_prefix": "crrmenu"
+  }
+ },
+ "r13": {
+  "core": [
+   {
+    "n": 10,
+    "theta": 20,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 0.12272830699930637,
+    "seconds_max": 0.46101320999969175,
+    "seconds_min": 0.029006901000684593,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 10,
+    "theta": 100,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 0.4273424999846611,
+    "seconds_max": 1.0550377999898046,
+    "seconds_min": 0.1444125999987591,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 10,
+    "theta": 200,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 0.5140905999869574,
+    "seconds_max": 1.7867212000128347,
+    "seconds_min": 0.2860618999984581,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 20,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 0.5506894229993122,
+    "seconds_max": 2.360253668999576,
+    "seconds_min": 0.25655332499991346,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 100,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 6.165258599998197,
+    "seconds_max": 11.451818600005936,
+    "seconds_min": 3.0681809000088833,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 200,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 12.717654000007315,
+    "seconds_max": 22.011045599996578,
+    "seconds_min": 6.686206800019136,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 20,
+    "theta": 20,
+    "planned": 30,
+    "completed": 30,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 30,
+    "final_check_count": 30,
+    "seconds_median": 4.543067820000033,
+    "seconds_max": 7.258543101999749,
+    "seconds_min": 3.378552380999281,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 20,
+    "theta": 100,
+    "planned": 30,
+    "completed": 30,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 30,
+    "final_check_count": 30,
+    "seconds_median": 155.2147779999941,
+    "seconds_max": 192.23255190000054,
+    "seconds_min": 127.16648179999902,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 20,
+    "theta": 200,
+    "planned": 30,
+    "completed": 30,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 30,
+    "final_check_count": 30,
+    "seconds_median": 348.0682266000076,
+    "seconds_max": 435.8850600000005,
+    "seconds_min": 295.14185949999955,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 25,
+    "theta": 100,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 4140.15620540001,
+    "seconds_max": 4471.8319582999975,
+    "seconds_min": 3355.7295986999816,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 25,
+    "theta": 200,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 8477.475355299975,
+    "seconds_max": 10050.148830499995,
+    "seconds_min": 7554.487480700016,
+    "oracles": [
+     "None"
+    ]
+   },
+   {
+    "n": 30,
+    "theta": 100,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 3773.500812800001,
+    "seconds_max": 15087.8246126,
+    "seconds_min": 1470.4105036,
+    "oracles": [
+     "bb"
+    ]
+   },
+   {
+    "n": 30,
+    "theta": 200,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 13415.778846699995,
+    "seconds_max": 135360.37394740002,
+    "seconds_min": 8769.8102344,
+    "oracles": [
+     "bb"
+    ]
+   },
+   {
+    "n": 40,
+    "theta": 100,
+    "planned": 10,
+    "completed": 10,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 10,
+    "final_check_count": 10,
+    "seconds_median": 13134.444419200008,
+    "seconds_max": 81653.88288369999,
+    "seconds_min": 5767.320002699998,
+    "oracles": [
+     "bb"
+    ]
+   },
+   {
+    "n": 40,
+    "theta": 200,
+    "planned": 10,
+    "completed": 0,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "planned, none committed",
+    "final_check_passed": 0,
+    "final_check_count": 0,
+    "seconds_median": null,
+    "seconds_max": null,
+    "seconds_min": null,
+    "oracles": []
+   }
+  ],
+  "ext": [
+   {
+    "n": 10,
+    "theta": 400,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 1.2131166000035591,
+    "seconds_max": 2.705745300016133,
+    "seconds_min": 0.2943163000163622,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 10,
+    "theta": 800,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 4.796376499987673,
+    "seconds_max": 11.60698000001139,
+    "seconds_min": 1.5389505999919493,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 10,
+    "theta": 1600,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 28.094011800014414,
+    "seconds_max": 52.300065699993866,
+    "seconds_min": 11.66015999999945,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 400,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 50.09294750000117,
+    "seconds_max": 158.26926460000686,
+    "seconds_min": 22.95133869998972,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 800,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 213.44588260000455,
+    "seconds_max": 724.3978122000117,
+    "seconds_min": 94.45624610001687,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 15,
+    "theta": 1600,
+    "planned": 50,
+    "completed": 50,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 50,
+    "final_check_count": 50,
+    "seconds_median": 482.5426872000098,
+    "seconds_max": 1279.3627934999822,
+    "seconds_min": 173.77773719999823,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 20,
+    "theta": 400,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 1128.412461800006,
+    "seconds_max": 1795.2334436000092,
+    "seconds_min": 770.6647363000084,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 20,
+    "theta": 800,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 2470.2668591999973,
+    "seconds_max": 4190.28053399999,
+    "seconds_min": 1680.9408608999802,
+    "oracles": [
+     "table"
+    ]
+   },
+   {
+    "n": 25,
+    "theta": 400,
+    "planned": 20,
+    "completed": 20,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "completed",
+    "final_check_passed": 20,
+    "final_check_count": 20,
+    "seconds_median": 14521.023441000001,
+    "seconds_max": 42787.5611397,
+    "seconds_min": 5948.709763999999,
+    "oracles": [
+     "bb"
+    ]
+   },
+   {
+    "n": 30,
+    "theta": 400,
+    "planned": 20,
+    "completed": 0,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "planned, none committed",
+    "final_check_passed": 0,
+    "final_check_count": 0,
+    "seconds_median": null,
+    "seconds_max": null,
+    "seconds_min": null,
+    "oracles": []
+   },
+   {
+    "n": 40,
+    "theta": 400,
+    "planned": 10,
+    "completed": 0,
+    "failed_only": 0,
+    "duplicates": 0,
+    "status": "planned, none committed",
+    "final_check_passed": 0,
+    "final_check_count": 0,
+    "seconds_median": null,
+    "seconds_max": null,
+    "seconds_min": null,
+    "oracles": []
+   }
+  ],
+  "tightness_record": {
+   "folder": "results/tightness/",
+   "recorded_utc": "2026-11-12T15:10:18Z",
+   "hashes_match": {
+    "verify_tightness_light_pilot.jsonl": true,
+    "verify_tightness_light_core.jsonl": true,
+    "verify_tightness_light_ext.jsonl": true
+   },
+   "gaps": {
+    "10": {
+     "fitted": 0.2764123327977083,
+     "proved": 0.27208396074868235,
+     "fitted_minus_proved": 0.004328372049025975,
+     "fit_slope_b": 0.6984542323855291,
+     "ventures": 250,
+     "theta_values": 5,
+     "fitted_interval_90": [
+      0.26155824988003,
+      0.2930125879755784
+     ],
+     "proved_inside_interval": true
+    },
+    "15": {
+     "fitted": 0.1690360497812521,
+     "proved": 0.18655695484723867,
+     "fitted_minus_proved": -0.017520905065986553,
+     "fit_slope_b": 1.4308491520573496,
+     "ventures": 250,
+     "theta_values": 5,
+     "fitted_interval_90": [
+      0.1612901636883803,
+      0.17710249932786795
+     ],
+     "proved_inside_interval": false
+    },
+    "20": {
+     "fitted": 0.14602078398817347,
+     "proved": 0.14291353913083493,
+     "fitted_minus_proved": 0.0031072448573385425,
+     "fit_slope_b": 1.3039876122041312,
+     "ventures": 100,
+     "theta_values": 4,
+     "fitted_interval_90": [
+      0.13339167066042948,
+      0.15856365737865288
+     ],
+     "proved_inside_interval": true
+    },
+    "25": {
+     "fitted": 0.10380205988090176,
+     "proved": 0.11588335461316401,
+     "fitted_minus_proved": -0.012081294732262257,
+     "fit_slope_b": 1.6665692320351946,
+     "ventures": 60,
+     "theta_values": 3,
+     "fitted_interval_90": [
+      0.08080631869456038,
+      0.12621815425513458
+     ],
+     "proved_inside_interval": true
+    }
+   }
+  },
+  "coverage_points": "(10,20) [50/50] (10,100) [50/50] (10,200) [50/50] (15,20) [50/50] (15,100) [50/50] (15,200) [50/50] (20,20) [30/30] (20,100) [30/30] (20,200) [30/30] (25,100) [20/20] (25,200) [20/20] (30,100) [20/20] (30,200) [20/20] (40,100) [10/10] (40,200) [0/10] (10,400) [50/50] (10,800) [50/50] (10,1600) [50/50] (15,400) [50/50] (15,800) [50/50] (15,1600) [50/50] (20,400) [20/20] (20,800) [20/20] (25,400) [20/20] (30,400) [0/20] (40,400) [0/10]"
+ },
+ "certificate_summary": {
+  "dual_gap_max": null,
+  "dual_gap_count": 0,
+  "brute_diff_max": 9.547918011776346e-15,
+  "brute_count": 1015,
+  "final_check_passed": 1005,
+  "final_check_count": 1005
+ },
+ "held_out": {
+  "prediction_commit": "62cac47e 2026-10-28",
+  "evaluation_commit": "0f4f2c09 2026-10-29",
+  "evaluation": {
+   "instances": 20,
+   "observed_mean_1mr": 0.1859097384064844,
+   "observed_geomean_1mr": 0.18450305916311888,
+   "A": {
+    "target": "arithmetic mean of 1 - r",
+    "predicted": 0.19129853561806065,
+    "predictive_ci90": [
+     0.17033729213463325,
+     0.21154021391649358
+    ],
+    "inside_predictive_ci90": true,
+    "z": -0.42716538511664803
+   },
+   "B": {
+    "target": "geometric mean of 1 - r",
+    "predicted": 0.18536695952692028,
+    "predictive_ci90": [
+     0.166290754894349,
+     0.20573804293556566
+    ],
+    "inside_predictive_ci90": true,
+    "z": -0.07263630461397359
+   },
+   "note": "A and B are evaluated against different statistics and their predictive intervals overlap; they are not ranked. Inclusion in a 90% interval does not show that a model is correct.",
+   "counts": {
+    "planned": 20,
+    "rows": 20,
+    "successful": 20,
+    "failed": 0,
+    "incomplete": 0
+   },
+   "runtime_seconds": {
+    "min": 5948.709763999999,
+    "median": 14407.046025200001,
+    "mean": 16859.952842270002,
+    "max": 42787.5611397,
+    "sd": 11121.255255621683,
+    "slowest": {
+     "rep": 14,
+     "seconds": 42787.5611397
+    },
+    "over_600_min": {
+     "14": 42787.5611397,
+     "16": 39300.697524300005
+    }
+   },
+   "provenance": {
+    "command_line": "python checks/predict_tightness_n25_theta400.py --evaluate",
+    "script": "predict_tightness_n25_theta400.py --evaluate",
+    "script_version": "31f0d4593d313d9cc1d9c95769b119c29597aab8",
+    "code_and_data_commit": "58d0a92",
+    "prediction_saved_at_commit": "2f2c3c1",
+    "python": "3.13.16",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "timestamp_utc": "2026-10-29T05:04:51+00:00",
+    "amended_after_prediction": true,
+    "amendment": "evaluate() was amended after the prediction was saved, to add these metadata and the text report and to drop the model ranking; the prediction computation and files are unchanged"
+   }
+  },
+  "observed_se": {
+   "ventures": 20,
+   "mean_1mr_se": 0.005292858673115333,
+   "geomean_1mr_se": 0.005202818323072787,
+   "rule": "mean: sample standard deviation / sqrt(ventures); geometric mean: the geometric mean times the standard error of the mean of log(1 - r) (delta method); from the rows n = 25, theta = 400 of verify_tightness_light_ext.jsonl"
+  }
+ },
+ "scan_history": {
+  "attempts": 1970,
+  "ventures": 1920,
+  "failed_attempts": 50,
+  "ventures_with_failure": 36,
+  "failures_per_venture": {
+   "1": 22,
+   "2": 14
+  },
+  "errors": {
+   "RuntimeError('separation MIP not optimal: Time limit reached": 50
+  },
+  "groups": {
+   "('glove', 2560, 32)": 11,
+   "('smooth', 2560, 32)": 24,
+   "('smooth', 2560, 24)": 1
+  },
+  "never_completed": 0,
+  "slowest_success_hours": 38.26306651477777
+ },
+ "theory_checks": [
+  {
+   "script": "check\\_blocks.py",
+   "result": "prop:blocks",
+   "coverage": "$n = 10$, 8 values of $T$, three dependence structures",
+   "validation": "mean budgets only, no pass/fail field",
+   "missing": "replicates per point not in the output"
+  },
+  {
+   "script": "check\\_glove\\_floor.py",
+   "result": "thm:glovefloor",
+   "coverage": "3 floor curves, 12 moment cells, 12 construction cells",
+   "validation": "floor minimum 0.175, derivative check $4.4\\times 10^{-10}$",
+   "missing": "replicates per point not in the output"
+  },
+  {
+   "script": "check\\_three\\_way.py",
+   "result": "prop:threeway (floating point)",
+   "coverage": "20 path, 15 face, 158 random overlaps, 453 grid points",
+   "validation": "symmetry $5.6\\times 10^{-16}$, Hermite $1.3\\times 10^{-11}$, simulation within 2.3 s.e.",
+   "missing": "none"
+  },
+  {
+   "script": "check\\_mirror\\_het.py",
+   "result": "prop:mirrorhet (uneven noise)",
+   "coverage": "4 settings",
+   "validation": "worst gaps $-2.0\\times 10^{-9}$, $4.6\\times 10^{-11}$, $-4.6\\times 10^{-15}$, within the asserted tolerances",
+   "missing": "replicates per point not in the output"
+  },
+  {
+   "script": "check\\_mixture.py",
+   "result": "prop:mirrorhet (general form, mixed noise)",
+   "coverage": "12 settings",
+   "validation": "worst bound gaps $6.9\\times 10^{-13}$ and $1.5\\times 10^{-12}$, within the asserted tolerance",
+   "missing": "none"
+  },
+  {
+   "script": "check\\_nongauss.py",
+   "result": "prop:mirrorgen",
+   "coverage": "8 sum cells, 8 Paley--Zygmund cells, 8 expansions",
+   "validation": "validation gap $9.8\\times 10^{-15}$",
+   "missing": "none"
+  },
+  {
+   "script": "check\\_density.py",
+   "result": "prop:isolation-density",
+   "coverage": "4 shock laws, 44 points",
+   "validation": "parts (a) to (c) hold at 44 of 44 points",
+   "missing": "none"
+  },
+  {
+   "script": "check\\_pivotlimit\\_pi.py",
+   "result": "prop:pi-limit",
+   "coverage": "6 sizes, equal types, 4 noise laws, 24 rows",
+   "validation": "slope of the mean 0.96 (s.e. 0.006)",
+   "missing": "draws per size not in the output"
+  },
+  {
+   "script": "check\\_bracket.py",
+   "result": "prop:bracket (floating point)",
+   "coverage": "358 cells, 470 mirroring cells",
+   "validation": "regions A, B, C pass",
+   "missing": "none"
+  },
+  {
+   "script": "certify\\_bracket.py",
+   "result": "prop:bracket (rigorous)",
+   "coverage": "26 cells, 80-bit balls",
+   "validation": "enclosure 0.5938 to 0.5945",
+   "missing": "none"
+  },
+  {
+   "script": "certify\\_threeway\\_constant.py",
+   "result": "prop:threeway (rigorous, first-moment constant)",
+   "coverage": "80-bit balls",
+   "validation": "enclosure 0.739708795 to 0.739708796",
+   "missing": "the infimum is certified by \\fname{certify\\_threeway\\_infimum.py}"
+  },
+  {
+   "script": "certify\\_threeway\\_infimum.py",
+   "result": "app:thresh:threeway (rigorous, infimum of prop:threeway)",
+   "coverage": "4435 cells, 33153 nodes, 113671 boxes, 64-bit balls",
+   "validation": "outcome A: 0 boxes open, volume 1, (N1) ratio 1.0424, (N2) ratio 0.8221",
+   "missing": "interval for s0 = 1/sqrt(2 pi) only"
+  },
+  {
+   "script": "recheck\\_threeway\\_infimum.py",
+   "result": "app:thresh:threeway (exact recheck of the leaf decisions)",
+   "coverage": "113671 boxes, exact comparisons of balls",
+   "validation": "0 failures, (N1) and (N2) hold",
+   "missing": "none"
+  },
+  {
+   "script": "certify\\_threeway\\_ja.py",
+   "result": "prop:threeway (rigorous, second bound $1/(2s_0J_a)$)",
+   "coverage": "80-bit balls, head and tail by hand",
+   "validation": "$J_a$ in 0.647987424 to 0.647987428, bound at most 1.935",
+   "missing": "s0 = 1/sqrt(2 pi) only"
+  },
+  {
+   "script": "kway\\_independent.py",
+   "result": "first-moment count, $k$ equal parts (after prop:linear)",
+   "coverage": "15 values of $k$ from 2 to 48, deterministic integral, no seed",
+   "validation": "peak 0.823888 at $k = 7$, 0.6110 at $k = 48$, three parts inside the interval enclosure, 4 seeded Monte Carlo checks within 1.7 s.e.",
+   "missing": "not certified"
+  },
+  {
+   "script": "check\\_gn\\_closed\\_form.py",
+   "result": "lem:gn (closed form of the limiting gap)",
+   "coverage": "4 sizes by seeded Monte Carlo, linear program at $n = 3, 4, 6, 8$, 3 noise variances, 8 sizes at $\\sigma = 0.25$",
+   "validation": "linear program within $2.2\\times 10^{-16}$, factorization within $1.4\\times 10^{-52}$, $g(n)$ 0.272, 0.187, 0.143, 0.116 at 10, 15, 20, 25 members",
+   "missing": "none"
+  },
+  {
+   "script": "certify\\_linear\\_bound.py",
+   "result": "prop:linear (rigorous, an earlier weight)",
+   "coverage": "585 cells, 80-bit balls",
+   "validation": "upper bound 1.1180, cover without gaps, floating-point supremum 1.1159",
+   "missing": "none"
+  },
+  {
+   "script": "threshold\\_census.py",
+   "result": "held coalitions in games solved over all coalitions (after prop:linear)",
+   "coverage": "13{,}200 games, 6 sizes from 10 to 20, 12 values of $\\theta$",
+   "validation": "4{,}837 with a held coalition, 17 of them with a cause other than a cut or a co-partition, check run: 240 of 240 small games agree with the budget computed over all coalitions",
+   "missing": "the check run is in the record's manifest, not in the output"
+  },
+  {
+   "script": "realized\\_energy\\_total.py",
+   "result": "first-moment count at the realized margins of the census games",
+   "coverage": "13{,}200 games, 6 sizes, 41 to 626 partition shapes per size",
+   "validation": "single-shape count reproduced within $3.6\\times 10^{-15}$, two quadratures agree within $2.0\\times 10^{-5}$",
+   "missing": "not certified"
+  },
+  {
+   "script": "annealed\\_total.py",
+   "result": "first-moment count at typical margins",
+   "coverage": "20 memberships from 10 to 80",
+   "validation": "single-shape values approach the constants of the integral, within $4.7\\times 10^{-8}$ at the largest membership checked",
+   "missing": "not certified"
+  },
+  {
+   "script": "realized\\_gap.py",
+   "result": "realized against typical threshold, simulated margins",
+   "coverage": "2{,}000 simulated games per size, 6 sizes from 20 to 640",
+   "validation": "constants agree with the integral to four decimals, median gap 0.0015 at the largest size",
+   "missing": "not certified"
+  },
+  {
+   "script": "copartition\\_unequal.py",
+   "result": "first-moment constants with unequal parts",
+   "coverage": "7 numbers of parts from 2 to 8",
+   "validation": "largest gain of unequal over equal parts $5.6\\times 10^{-16}$",
+   "missing": "not certified"
+  },
+  {
+   "script": "check\\_proofs.py",
+   "result": "hardness reductions, axioms",
+   "coverage": "300, 300, 200 trials, 98 rule instances",
+   "validation": "mismatches 0, axiom violations 0",
+   "missing": "none"
+  },
+  {
+   "script": "verify\\_new\\_proofs.py",
+   "result": "reductions, axioms, battery derivative",
+   "coverage": "400 and 116 trials, 291 rule instances, 60 battery cases",
+   "validation": "agreement 400/400 and 116/116, derivative error $2.6\\times 10^{-6}$",
+   "missing": "none"
+  },
+  {
+   "script": "make\\_statics\\_tex.py",
+   "result": "prop:dispersion",
+   "coverage": "7 spreads, 6 noise levels",
+   "validation": "price-gap invariance $3.4\\times 10^{-15}$",
+   "missing": "replicates per point not in the output"
+  },
+  {
+   "script": "fig\\_regimes.py",
+   "result": "thm:G regimes",
+   "coverage": "3 regimes, 9 sizes, 144{,}720 draws",
+   "validation": "means with standard errors, no pass/fail field",
+   "missing": "none"
+  },
+  {
+   "script": "small\\_communities.py",
+   "result": "app:small, fig:zero",
+   "coverage": "12{,}408 games, 43{,}343 pairs",
+   "validation": "smallest Shapley slack $-8.9\\times 10^{-16}$",
+   "missing": "none"
+  },
+  {
+   "script": "index\\_fig\\_competitors\\_example.py",
+   "result": "fig:competitors",
+   "coverage": "one three-member example, every coordinate of the figure",
+   "validation": "55 checks pass, 0 fail",
+   "missing": "none"
+  },
+  {
+   "script": "index\\_production\\_example.py",
+   "result": "two-sided example of \\ref{rem:witnesses}, cover of the game with four members in app:r3",
+   "coverage": "432{,}675 game-target pairs in 5 search cells",
+   "validation": "cover: 4 checks pass, 0 fail, example values exact",
+   "missing": "cells with no hit rest on a floating-point screen and are not claimed"
+  },
+  {
+   "script": "index\\_coverage\\_lumpsum.py",
+   "result": "uniform coverage in a three-member game, app:r3",
+   "coverage": "a three-member game and a two-member game, lump sums of 1, 3 and 9",
+   "validation": "28 checks pass, 0 fail",
+   "missing": "none"
+  },
+  {
+   "script": "index\\_recheck\\_afar\\_n4.py",
+   "result": "lem:index-afar (property (i) fails)",
+   "coverage": "5{,}000 raised games tried",
+   "validation": "counterexample found, 5 checks pass, 0 fail",
+   "missing": "none"
+  },
+  {
+   "script": "index\\_fig\\_scatter.py",
+   "result": "fig:scatter-indices",
+   "coverage": "1{,}126 recorded games, no new run",
+   "validation": "10 checks pass, 0 fail",
+   "missing": "the spread describes one generator only"
+  }
+ ],
+ "insertion_rows": [
+  {
+   "insertion": "welfare levels",
+   "script": "welfare\\_ventures.py, welfare\\_limit\\_game.py",
+   "result": "\\ref{prop:welfare-cost}, \\ref{rem:welfare-anchor}",
+   "coverage": "108 games, 324 records, master seed 20261116, 192 small records, 110 limit-game records",
+   "completion": "completed, 324 records, none excluded",
+   "certification": "computed (HiGHS, Clarabel), not certified",
+   "purpose": "check of steps of the proofs, pre-registered",
+   "finding": "0 failed of 2{,}728 evaluations, verdict consistent",
+   "folder": "results/welfare-two-sided/",
+   "committed": true,
+   "commit": "e789c671 2026-12-01"
+  },
+  {
+   "insertion": "welfare levels",
+   "script": "recheck\\_ventures.py, recheck\\_limit\\_game.py (independent recomputation)",
+   "result": "\\ref{prop:welfare-cost}, \\ref{rem:welfare-anchor}",
+   "coverage": "60 games, 360 records, 11{,}317 limit-game evaluations, master seed 2026111638",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check of the same steps",
+   "finding": "0 failed checks",
+   "folder": "results/welfare-two-sided-recheck/",
+   "committed": true,
+   "commit": "4337abe5 2026-11-16"
+  },
+  {
+   "insertion": "welfare levels",
+   "script": "check\\_insertion.py (review)",
+   "result": "constants $c$, $C$, $C_\\gamma$ of \\ref{prop:welfare-cost}",
+   "coverage": "400 weight vectors, master seed 20261116",
+   "completion": "completed",
+   "certification": "algebra exact (SymPy), inequalities computed",
+   "purpose": "check of the inserted constants",
+   "finding": "0 failures",
+   "folder": "results/welfare-insertion-review/",
+   "committed": true,
+   "commit": "f8106b46 2026-11-16"
+  },
+  {
+   "insertion": "welfare levels",
+   "script": "levels\\_explore.py, levels\\_prereg.py, levels\\_followup.py",
+   "result": "rate of approach in \\ref{rem:welfare-anchor}",
+   "coverage": "46 exploration cells, 20 pre-registered cells, 2 follow-up cells, deterministic",
+   "completion": "completed, 20 of 20 pre-registered cells, none excluded",
+   "certification": "computed (HiGHS, cutting planes), not certified",
+   "purpose": "description of the approach, pre-registered",
+   "finding": "verdict not consistent (4 rule failures at $\\tau = 4$), 0 violations in 68 cells of the limit-game check",
+   "folder": "results/many-levels/",
+   "committed": true,
+   "commit": "e789c671 2026-12-01"
+  },
+  {
+   "insertion": "welfare levels",
+   "script": "limit\\_game\\_recheck.py (independent recomputation)",
+   "result": "the paragraph on the rate of approach after \\ref{rem:welfare-anchor}",
+   "coverage": "90 cells, 4 level vectors, sizes 30 to 3{,}840, deterministic",
+   "completion": "completed, 90 of 90 cells",
+   "certification": "computed, Kelley brackets of width at most $9.0\\times 10^{-8}$",
+   "purpose": "source of the printed numbers, not pre-registered",
+   "finding": "minimizing size equal to $|N_{\\mathrm{hi}}|$ in every cell",
+   "folder": "results/many-levels-recheck/",
+   "committed": true,
+   "commit": "cc61cf0e 2026-11-17"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "exitcost\\_small.py",
+   "result": "\\ref{app:exit:every}",
+   "coverage": "10{,}770 budgets, master seed 20261116",
+   "completion": "completed",
+   "certification": "computed (HiGHS), not certified",
+   "purpose": "check of the statements without the floor",
+   "finding": "0 failed checks",
+   "folder": "results/exit-costs/",
+   "committed": true,
+   "commit": "5ae5f5f0 2026-11-16"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "exitcost\\_limit.py",
+   "result": "\\ref{app:exit:limit}",
+   "coverage": "11{,}840 programs, 4{,}608 formula cells",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "check of the limit game without the floor",
+   "finding": "0 failures",
+   "folder": "results/exit-costs/",
+   "committed": true,
+   "commit": "5ae5f5f0 2026-11-16"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "exitcost\\_model.py, exitcost\\_analyze.py",
+   "result": "\\ref{app:exit:joint}",
+   "coverage": "7{,}888 budgets, 374 cells, 232 replications",
+   "completion": "completed, 374 of 374 cells",
+   "certification": "computed, dual gap at most $0$",
+   "purpose": "comparison with the limit, pre-registered",
+   "finding": "verdicts A supported, A2 supported, B refuted at these sizes, C supported, D supported",
+   "folder": "results/exit-costs/",
+   "committed": true,
+   "commit": "5ae5f5f0 2026-11-16"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "exitcost\\_transfer.py",
+   "result": "\\ref{app:exit:joint}, realised constants",
+   "coverage": "864 budgets, master seed 20261116",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "check of the transfer with realised constants",
+   "finding": "0 violations",
+   "folder": "results/exit-costs/",
+   "committed": true,
+   "commit": "5ae5f5f0 2026-11-16"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "recheck\\_general.py, recheck\\_limit.py, recheck\\_transfer.py (independent recomputation)",
+   "result": "\\ref{app:exit-costs}, without the floor",
+   "coverage": "1{,}704 instances, 2{,}304 limit games, 2{,}016 realised budgets, master seed 2026111620",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check",
+   "finding": "0 failed checks",
+   "folder": "results/exit-costs-recheck/",
+   "committed": true,
+   "commit": "5133e033 2026-11-16"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "costfloor\\_small.py",
+   "result": "\\ref{app:exit:floor}",
+   "coverage": "10{,}656 pairs, 720 games, master seed 20261117",
+   "completion": "completed",
+   "certification": "computed, largest certificate violation $7.7\\times 10^{-8}$",
+   "purpose": "check of the floored game",
+   "finding": "0 failed checks",
+   "folder": "results/floored-exit-costs/",
+   "committed": true,
+   "commit": "2f3ac224 2026-11-17"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "costfloor\\_limit.py",
+   "result": "\\ref{app:exit:floor}, limit game",
+   "coverage": "4{,}284 and 12{,}810 cells (Parts C and D), master seed 20261117",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "check of the floored limit game",
+   "finding": "0 failures in Part C",
+   "folder": "results/floored-exit-costs/",
+   "committed": true,
+   "commit": "2f3ac224 2026-11-17"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "costfloor\\_model.py",
+   "result": "\\ref{app:exit:floor}, comparison",
+   "coverage": "6{,}912 pairs, 324 cells, 192 replications, master seed 20261117",
+   "completion": "completed",
+   "certification": "computed, largest certificate violation $9.9\\times 10^{-8}$",
+   "purpose": "comparison with the floored limit, pre-registered",
+   "finding": "rules R1 to R4 pass",
+   "folder": "results/floored-exit-costs/",
+   "committed": true,
+   "commit": "2f3ac224 2026-11-17"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "recheck\\_small.py, recheck\\_limit.py, recheck\\_thm5.py (independent recomputation)",
+   "result": "\\ref{app:exit:floor}",
+   "coverage": "7{,}056 pairs, 11{,}232 limit games, Theorem 5 by formulas, master seed 20261117",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check of the floored game",
+   "finding": "0 failed checks of statements",
+   "folder": "results/floored-exit-costs-recheck/",
+   "committed": true,
+   "commit": "2c6a2281 2026-11-17"
+  },
+  {
+   "insertion": "exit costs",
+   "script": "make\\_exit\\_costs\\_tex.py",
+   "result": "\\ref{app:exit:numerics}",
+   "coverage": "92 macros read from the four records",
+   "completion": "completed",
+   "certification": "none (reads and formats)",
+   "purpose": "source of the printed numbers",
+   "finding": "--",
+   "folder": "results/floored-exit-costs/",
+   "committed": true,
+   "commit": "2f3ac224 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "approach\\_direct\\_test.py, arms main and tau1",
+   "result": "\\ref{thm:approach}",
+   "coverage": "108 cells, 122{,}400 games, master seed 20261116",
+   "completion": "completed, 108 cells",
+   "certification": "estimated (means with standard errors)",
+   "purpose": "direct test, pre-registered with two amendments",
+   "finding": "amended rule: consistent ($\\tau = 1/16$), consistent ($\\tau = 1$)",
+   "folder": "results/fixed-n-approach/",
+   "committed": true,
+   "commit": "36f82286 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "approach\\_direct\\_test.py, arm long (the author's computer)",
+   "result": "\\ref{thm:approach}, \\ref{tab:approach-long}",
+   "coverage": "36 cells, 14{,}400 games, master seed 20261116",
+   "completion": "completed, 36 cells",
+   "certification": "estimated (means with standard errors)",
+   "purpose": "long run, Amendment 2",
+   "finding": "amended rule: consistent",
+   "folder": "results/fixed-n-approach/",
+   "committed": true,
+   "commit": "36f82286 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "approach\\_predict.py, approach\\_structure.py, approach\\_gaps.py, approach\\_small\\_cases.py",
+   "result": "\\ref{rem:approach-sim}, \\ref{rem:approach-gaps}",
+   "coverage": "1{,}485 profiles, 210 small cases, 58 gap profiles, master seed 20261116",
+   "completion": "completed",
+   "certification": "computed (quadrature, linear programs), Monte Carlo for $s_n$",
+   "purpose": "limit-game quantities, gaps exploratory",
+   "finding": "structure checks hold",
+   "folder": "results/fixed-n-approach/",
+   "committed": true,
+   "commit": "36f82286 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "recheck\\_boundary.py (independent recomputation)",
+   "result": "\\ref{rem:approach-sim}",
+   "coverage": "$2 \\le n \\le 40$, double precision and 50 digits, deterministic",
+   "completion": "completed",
+   "certification": "computed in double precision and with 50 digits (mpmath), not certified",
+   "purpose": "margin of case (b)",
+   "finding": "smallest margin $9.2\\times 10^{-5}$",
+   "folder": "results/fixed-n-approach-recheck/",
+   "committed": true,
+   "commit": "2fc4cf40 2026-11-16"
+  },
+  {
+   "insertion": "approach",
+   "script": "jointregime\\_stored.py",
+   "result": "\\ref{prop:approach-cutcover}, \\ref{thm:approach-exact}, \\ref{thm:approach-mean}",
+   "coverage": "755 stored games regenerated from their seeds",
+   "completion": "753 computed, 2 not computed as registered",
+   "certification": "computed (exact separation, tolerance $10^{-7}V$)",
+   "purpose": "comparison P1 to P4, pre-registered, not blind",
+   "finding": "P1: 0 violations, P3: 0 failing cells",
+   "folder": "results/joint-regime/",
+   "committed": true,
+   "commit": "65a4d268 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "jointregime\\_exactness.py",
+   "result": "\\ref{lem:approach-tied}, \\ref{prop:approach-cutcover}",
+   "coverage": "14 tied games, 90 nearest collections, 852 simulated games, master seed 20261117",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "exactness checks",
+   "finding": "0 disagreements, 0 violations",
+   "folder": "results/joint-regime/",
+   "committed": true,
+   "commit": "65a4d268 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "jointregime\\_scaling.py, jointregime\\_variance.py",
+   "result": "the numerical paragraph of \\ref{app:approach:range}",
+   "coverage": "1{,}292 fresh games, 200 at $n = 10$, master seed 20261117",
+   "completion": "completed",
+   "certification": "estimated (means with standard errors)",
+   "purpose": "plateau values, post hoc",
+   "finding": "bounds of \\ref{lem:approach-cover} hold in 1{,}492 of 1{,}492 games",
+   "folder": "results/joint-regime/",
+   "committed": true,
+   "commit": "65a4d268 2026-11-17"
+  },
+  {
+   "insertion": "approach",
+   "script": "recheck\\_checks.py, Part F (independent recomputation)",
+   "result": "the caution after \\ref{prop:approach-cutcover}",
+   "coverage": "1{,}080 games, master seed 20261171",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "where the bound gives nothing",
+   "finding": "158 with a nonpositive denominator",
+   "folder": "results/joint-regime-recheck/",
+   "committed": true,
+   "commit": "23bfc6d9 2026-11-17"
+  },
+  {
+   "insertion": "measurement",
+   "script": "check\\_mirror\\_het.py, check\\_mixture.py, check\\_nongauss.py (20 draws)",
+   "result": "\\ref{tab:mirrorhet}, \\ref{tab:nongauss}",
+   "coverage": "20 draws per cell in every row, master seed 20261019",
+   "completion": "completed, every stored draw reproduced",
+   "certification": "estimated (means with standard errors)",
+   "purpose": "repetition counts",
+   "finding": "condition (*) fails in 68 of 240 mixed-noise draws",
+   "folder": "results/mixture.json",
+   "committed": true,
+   "commit": "54bbb5ad 2026-11-17"
+  },
+  {
+   "insertion": "measurement",
+   "script": "check\\_blocks.py -{}-figure-only, make\\_statics\\_tex.py",
+   "result": "\\ref{fig:dependence}, \\ref{fig:statics}",
+   "coverage": "100 and 200 games per point, master seeds 20261019",
+   "completion": "completed, the first games reproduced",
+   "certification": "computed budgets, estimated means and medians with standard errors",
+   "purpose": "repetition counts",
+   "finding": "in \\ref{fig:statics} the budget is undefined for 7 of 200 games at the largest spread",
+   "folder": "results/statics.json",
+   "committed": true,
+   "commit": "57c5dcfd 2026-11-18"
+  },
+  {
+   "insertion": "certificates",
+   "script": "usable\\_truth.py, usable\\_cut.py",
+   "result": "\\ref{prop:moved-anchor}, \\ref{fig:pivot-floor}",
+   "coverage": "378 simulated games, $n = 10, 15, 20$, $T = 2{,}000$ to $8{,}760$, $\\tau = 1/16, 1$, master seed 20261117",
+   "completion": "completed, 378 planned, 378 done, 0 failed, 0 excluded",
+   "certification": "budgets computed by a linear program over all coalitions, means estimated",
+   "purpose": "test of the proposition",
+   "finding": "construction stable in all 378, floor below the budget in all (largest difference -0.026)",
+   "folder": "results/tightness-usable-constants/",
+   "committed": true,
+   "commit": "af78b5c6 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "a\\_thm2\\_prop4.py (independent recomputation)",
+   "result": "\\ref{prop:moved-anchor}",
+   "coverage": "1{,}997 small games, 3{,}390 cases, master seed 20261117",
+   "completion": "completed",
+   "certification": "exact rational arithmetic, budgets by a linear program",
+   "purpose": "attempt to break the proposition",
+   "finding": "0 failures",
+   "folder": "results/tightness-usable-constants-recheck/",
+   "committed": true,
+   "commit": "af78b5c6 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_table.py, pivotfloor\\_rerun\\_compare.py",
+   "result": "\\ref{thm:pivot-floor} (its earlier version, whose table is no longer printed)",
+   "coverage": "36 cells, $n = 10$ to $40$, $T = 2{,}000$ to $8{,}760$, $\\tau = 1/16, 1$, no random draws",
+   "completion": "completed, 30 cells with a floor, rerun: 36 of 36 cells reproduced",
+   "certification": "computed (quadrature in double precision), not certified here, certified by the next row",
+   "purpose": "the numbers of the earlier version",
+   "finding": "failure bounds from 0.0043 to 0.029",
+   "folder": "results/tightness-pivot-certificate/",
+   "committed": true,
+   "commit": "892310b7 2026-11-23"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_sim.py, pivotfloor\\_check.py, pivotfloor\\_loss.py",
+   "result": "\\ref{lem:pivot-cert}, \\ref{thm:pivot-floor}",
+   "coverage": "1{,}200 simulated games at $n = 10$, 14 cells on a finer grid, seeds 20261117 and 8",
+   "completion": "completed",
+   "certification": "budgets computed by a linear program, means estimated, second quadrature computed",
+   "purpose": "tests and checks",
+   "finding": "event of the theorem in 1{,}200 of 1{,}200 games",
+   "folder": "results/tightness-pivot-certificate/",
+   "committed": true,
+   "commit": "892310b7 2026-11-23"
+  },
+  {
+   "insertion": "certificates",
+   "script": "my\\_quad.py, prop1\\_test.py, k\\_scan.py, lemma3\\_cov.py, lemma5\\_mc.py (independent recomputation)",
+   "result": "\\ref{lem:pivot-cert} to \\ref{thm:pivot-floor}",
+   "coverage": "20 cells by independent quadrature, 2{,}587 small games, master seeds 20261118 and 20261119",
+   "completion": "completed",
+   "certification": "computed and exact, not certified",
+   "purpose": "independent check of the table and the lemmas",
+   "finding": "every floor reproduced, no violation of the lemmas",
+   "folder": "results/tightness-pivot-certificate-recheck/",
+   "committed": true,
+   "commit": "af78b5c6 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_certify.py (version 2)",
+   "result": "\\ref{thm:pivot-floor} (the earlier version's floors), \\ref{tab:pivot-floor} (the cell marked with a dagger)",
+   "coverage": "30 cells with a floor of the earlier version, no random draws, ball arithmetic at 128 bits",
+   "completion": "completed, 30 of 30 certified, rerun: 30 of 30 identical",
+   "certification": "certified (Arb, rigorous integration, explicit tails)",
+   "purpose": "the earlier version's floors certified",
+   "finding": "failure bounds from 0.0043 to 0.029",
+   "folder": "results/tightness-pivot-certified/",
+   "committed": true,
+   "commit": "faf93331 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_sharpen.py fixed, pivotfloor\\_fast.py, pivotfloor\\_certify.py",
+   "result": "\\ref{thm:pivot-floor}, \\ref{tab:pivot-floor}",
+   "coverage": "36 cells, $k = \\lfloor n/2 \\rfloor$, $n = 10$ to $40$, $T = 2{,}000$ to $8{,}760$, $\\tau = 1/16, 1$, no random draws",
+   "completion": "completed, 32 cells with a certified floor, 4 with no $\\gamma$ on the grid, rerun: 36 of 36 identical",
+   "certification": "certified (search in floating point, failure bounds enclosed by ball arithmetic)",
+   "purpose": "the numbers of the theorem",
+   "finding": "certified totals from 0.0428 to 0.0487",
+   "folder": "results/tightness-pivot-sharpened/fixed.jsonl",
+   "committed": true,
+   "commit": "464e9a45 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_sharpen.py random",
+   "result": "\\ref{thm:pivot-random}, \\ref{tab:pivot-random}",
+   "coverage": "12 cells, weights uniform on $\\{1, 2\\}$, $T = 8{,}760$, $n = 10$ to $40$, $\\tau = 1/16, 1$, every $k$ of the central set, no random draws",
+   "completion": "completed, 12 of 12 certified, rerun: 12 of 12 identical",
+   "certification": "certified",
+   "purpose": "the numbers of the theorem, every $k$ of the central set in the record",
+   "finding": "uniform floors from 0.1904 to 0.5465",
+   "folder": "results/tightness-pivot-sharpened/random.jsonl",
+   "committed": true,
+   "commit": "464e9a45 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "pivotfloor\\_sharpen\\_sim.py",
+   "result": "\\ref{prop:pivot-caps}, \\ref{cor:pivot-caps}, \\ref{thm:pivot-floor}, \\ref{thm:pivot-random} (tests)",
+   "coverage": "1{,}200 simulated games at $n = 10$, master seed 20261122",
+   "completion": "completed, none failed or excluded",
+   "certification": "budgets computed by a linear program over all coalitions, means estimated",
+   "purpose": "tests of the certificate and the floors",
+   "finding": "no violation of the certificate, exact $r$ at least the certified floor on every game of the event",
+   "folder": "results/tightness-pivot-sharpened/sim_fixed.jsonl",
+   "committed": true,
+   "commit": "464e9a45 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "check\\_records.py, compare\\_enclosures.py, test\\_caps\\_exact.py, check\\_rule\\_cell.py, check\\_tail\\_bound.py, check\\_selfcheck\\_item5.py, recheck\\_moments.py and sim\\_moments.py (independent recomputation)",
+   "result": "\\ref{prop:pivot-caps} to \\ref{thm:pivot-random} (independent checks)",
+   "coverage": "the records of both tables, the enclosures, exact tests of the certificate",
+   "completion": "completed",
+   "certification": "computed and exact, not certified",
+   "purpose": "independent check of the results and their records",
+   "finding": "every printed number of both tables agrees with the record, every total below 1/20",
+   "folder": "results/tightness-pivot-sharpened-recheck/",
+   "committed": true,
+   "commit": "53b1ac69 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "certify\\_gn.py",
+   "result": "\\ref{lem:gn} (the values of $g(n)$)",
+   "coverage": "61 sizes, $\\tau = 1/16, 1/4, 1$, no random draws, ball arithmetic at 256 bits",
+   "completion": "completed, 0 undecided comparisons, rerun identical",
+   "certification": "certified (Arb)",
+   "purpose": "the printed values of $g(n)$ and the constants of Lemma~\\ref{lem:gn}",
+   "finding": "every printed value the correct rounding of its enclosure",
+   "folder": "results/gn_certified.json",
+   "committed": true,
+   "commit": "f8e34eba 2026-11-22"
+  },
+  {
+   "insertion": "certificates",
+   "script": "indep\\_gn.py, indep\\_quadrature.py, recompute\\_totals.py (independent recomputation)",
+   "result": "\\ref{lem:gn}, \\ref{thm:pivot-floor} (independent checks)",
+   "coverage": "g(n) and two cells by an independent quadrature, the totals recomputed",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check of the certification",
+   "finding": "every total recomputed at or below its stored bound, every value of $g(n)$ inside its enclosure",
+   "folder": "results/tightness-pivot-certified-recheck/",
+   "committed": true,
+   "commit": "4eb93eaf 2026-11-22"
+  },
+  {
+   "insertion": "approach",
+   "script": "plateau\\_constants.py, make\\_plateau\\_tex.py",
+   "result": "\\ref{prop:approach-plateau-order} (its constants)",
+   "coverage": "every constant of the proof and scans of the elementary inequalities, no random draws",
+   "completion": "completed, rerun identical (625 cases of part (b) evaluated, smallest ratio 2.06)",
+   "certification": "computed in double precision, not certified",
+   "purpose": "the constants of the proposition",
+   "finding": "no violation of any inequality scanned",
+   "folder": "results/plateau-order/constants.json",
+   "committed": true,
+   "commit": "dfbde94f 2026-11-22"
+  },
+  {
+   "insertion": "approach",
+   "script": "certify\\_constants.py (parts (a) to (d)), make\\_plateau\\_tex.py",
+   "result": "\\ref{prop:approach-plateau-order}(a) to (d) (their constants)",
+   "coverage": "40 claims on closed forms in square roots, $e$, $\\pi$ and $\\Phi(1)$, no random draws, ball arithmetic at 256 bits, every constant recomputed with a second library at 60 digits",
+   "completion": "completed",
+   "certification": "certified (Arb)",
+   "purpose": "the constants of parts~(a) to~(d) and of their proofs",
+   "finding": "every claim true",
+   "folder": "results/plateau-order/certify.json",
+   "committed": true,
+   "commit": "b9118be8 2026-12-01"
+  },
+  {
+   "insertion": "approach",
+   "script": "plateau\\_variance.py, plateau\\_bounds.py",
+   "result": "\\ref{prop:approach-plateau-order} (tests of Steps 1 to 5 and 8)",
+   "coverage": "simulated markets and exact draws of the normal vector, master seed 20261122",
+   "completion": "completed",
+   "certification": "closed forms and linear programs computed, means estimated",
+   "purpose": "tests of the second moments and the bounds",
+   "finding": "no violation",
+   "folder": "results/plateau-order/variance.json",
+   "committed": true,
+   "commit": "b8da2da5 2026-11-22"
+  },
+  {
+   "insertion": "approach",
+   "script": "plateau\\_scaling.py",
+   "result": "\\ref{prop:approach-plateau-order} (the bounds at the simulated sizes)",
+   "coverage": "the bounds for $n = 10$ to $10{,}000$, cover deficits at $\\theta = 100$ for classes of 4 to 20 members, master seed 20261122",
+   "completion": "completed",
+   "certification": "bounds computed, cover deficits estimated",
+   "purpose": "how the proved bounds compare with the simulated plateau",
+   "finding": "the simulated plateaus lie inside the evaluated bounds",
+   "folder": "results/plateau-order/scaling.json",
+   "committed": true,
+   "commit": "8a067aea 2026-11-22"
+  },
+  {
+   "insertion": "approach",
+   "script": "a1\\_constants.py to a4\\_tables.py (independent recomputation)",
+   "result": "\\ref{prop:approach-plateau-order} (independent checks)",
+   "coverage": "constants, one market and the cover deficit recomputed",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check of the constants and the bounds",
+   "finding": "no violation",
+   "folder": "results/plateau-order-recheck/",
+   "committed": true,
+   "commit": "956cddc3 2026-11-22"
+  },
+  {
+   "insertion": "approach",
+   "script": "certify\\_constants.py, make\\_plateau\\_tex.py",
+   "result": "\\ref{prop:approach-plateau-order}(e) (its constants)",
+   "coverage": "24 claims on closed forms in square roots and $\\pi$, no random draws, ball arithmetic at 256 bits",
+   "completion": "completed",
+   "certification": "certified (Arb)",
+   "purpose": "the constants of part~(e) and of its proof",
+   "finding": "every claim true",
+   "folder": "results/plateau-finite-lower/certify.json",
+   "committed": true,
+   "commit": "8563de28 2026-11-23"
+  },
+  {
+   "insertion": "approach",
+   "script": "plateaulower\\_checks.py, plateaulower\\_steps.py",
+   "result": "\\ref{prop:approach-plateau-order}(e) (tests of Steps 12 to 14)",
+   "coverage": "one market by quadrature and linear programs, single steps, 5{,}480 simulated ventures, master seed 20261123",
+   "completion": "completed, none failed or excluded",
+   "certification": "closed forms and linear programs computed, means estimated",
+   "purpose": "tests of the proof, evidence only",
+   "finding": "no violation of a proved inequality",
+   "folder": "results/plateau-finite-lower/checks.json",
+   "committed": true,
+   "commit": "f40a0f31 2026-11-23"
+  },
+  {
+   "insertion": "approach",
+   "script": "recheck\\_certify.py, recheck\\_sim.py (independent recomputation)",
+   "result": "\\ref{prop:approach-plateau-order}(e) (independent checks)",
+   "coverage": "the constants in two engines, simulations of the reduction and of the two-stage choice, master seed 20261124",
+   "completion": "completed",
+   "certification": "certified (Arb and mpmath intervals) for the constants, estimated otherwise",
+   "purpose": "independent check of the constants and the proof",
+   "finding": "every constant re-enclosed, no violation",
+   "folder": "results/plateau-finite-lower-recheck/",
+   "committed": true,
+   "commit": "202024ea 2026-11-23"
+  },
+  {
+   "insertion": "replicas",
+   "script": "replica\\_search.py, plan main",
+   "result": "\\ref{prop:replica}, \\ref{lem:replica-sets}",
+   "coverage": "1{,}800 games with 2 and 3 members, sizes 1 to 6, master seed 20261122",
+   "completion": "completed, 1{,}800 of 1{,}800 games, 0 failed, none excluded",
+   "certification": "certified (exact rational primal and dual solutions), on every coalition of the replica for 10{,}080 of 10{,}800 budgets (85{,}782{,}960 coalition checks), on profiles for all",
+   "purpose": "search for a counterexample, plan fixed before the runs: a test of Lemma~\\ref{lem:replica-sets} on every coalition of the replica and of parts (c) and (d)",
+   "finding": "0 of 27{,}000 pairs of sizes with a larger budget at the larger size, 0 budgets below $F(X^*, p)$, 0 disagreements with part (d)",
+   "folder": "results/replication/search_main.jsonl",
+   "committed": true,
+   "commit": "8e935843 2026-11-23"
+  },
+  {
+   "insertion": "replicas",
+   "script": "replica\\_search.py, plan wide",
+   "result": "\\ref{prop:replica}, \\ref{lem:replica-sets}",
+   "coverage": "4{,}750 games with 2, 3 and 4 members, sizes 1 to 8, master seed 20261122",
+   "completion": "completed, 4{,}750 of 4{,}750 games, 0 failed, none excluded",
+   "certification": "certified (exact rational primal and dual solutions) on profiles (8{,}950{,}000 profile checks)",
+   "purpose": "test of the solver and of parts (c) and (d), plan fixed before the runs",
+   "finding": "0 of 133{,}000 pairs of sizes with a larger budget at the larger size, 0 budgets below $F(X^*, p)$, 0 disagreements with part (d)",
+   "folder": "results/replication/search_wide.jsonl",
+   "committed": true,
+   "commit": "8e935843 2026-11-23"
+  },
+  {
+   "insertion": "replicas",
+   "script": "replica\\_examples.py",
+   "result": "\\ref{prop:replica} (three exact examples)",
+   "coverage": "3 games with 2 and 3 members, sizes 1 to 7, no random draws",
+   "completion": "completed",
+   "certification": "certified on every coalition of the replica (343{,}240 coalition checks)",
+   "purpose": "examples of the statement",
+   "finding": "budgets nonincreasing in every example and equal to $F(X^*, p)$ at the largest size",
+   "folder": "results/replication/examples.json",
+   "committed": true,
+   "commit": "8e935843 2026-11-23"
+  },
+  {
+   "insertion": "replicas",
+   "script": "make\\_fig\\_replica.py",
+   "result": "\\ref{fig:replica}",
+   "coverage": "one game with 3 members (Example C), sizes 1 to 6, no random draws",
+   "completion": "completed",
+   "certification": "certified on every coalition of the replica (299{,}580 coalition checks)",
+   "purpose": "source of the figure's numbers",
+   "finding": "5 checks of the script pass",
+   "folder": "results/replication/fig_replica.json",
+   "committed": true,
+   "commit": "1e28bd57 2026-11-23"
+  },
+  {
+   "insertion": "replicas",
+   "script": "recheck\\_replica.py (independent recomputation)",
+   "result": "\\ref{prop:replica}, \\ref{lem:replica-sets} (independent checks)",
+   "coverage": "the three examples, 70 games of the two searches recomputed, seed 20261123",
+   "completion": "completed",
+   "certification": "certified (exact rational arithmetic, independent simplex)",
+   "purpose": "independent check of the results and their records",
+   "finding": "0 disagreements",
+   "folder": "results/replication-recheck/",
+   "committed": true,
+   "commit": "bd0b4f39 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "thresholdproof\\_certify\\_upper.py, Part B",
+   "result": "\\ref{prop:linear} (the certificate for the weight $\\hat w$)",
+   "coverage": "832 cells, 128-bit balls, deterministic, no seed",
+   "completion": "completed, 0 cells without a bound, none excluded",
+   "certification": "certified (Arb ball arithmetic)",
+   "purpose": "computer-assisted step of the proof",
+   "finding": "$\\theta_{\\mathrm{lin}} \\le 1.0979985$, cover without gaps, floating-point supremum 1.09749",
+   "folder": "results/threshold/upper_certified.json",
+   "committed": true,
+   "commit": "63a12cfb 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "thresholdproof\\_certify\\_upper.py, Part A",
+   "result": "\\ref{prop:linear-floor} (the floor $\\theta_\\infty$)",
+   "coverage": "256-bit balls, deterministic, no seed",
+   "completion": "completed",
+   "certification": "certified (Arb ball arithmetic)",
+   "purpose": "computer-assisted step of the proof",
+   "finding": "$\\theta_\\infty$ from 1.09735 to 1.09742",
+   "folder": "results/threshold/upper_certified.json",
+   "committed": true,
+   "commit": "63a12cfb 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "thresholdproof\\_lemma\\_checks.py",
+   "result": "\\ref{lem:hazard}, \\ref{lem:hazard-tails}, \\ref{prop:linear-floor}(a), \\ref{prop:linear}",
+   "coverage": "8 checks on grids, random weights and simulated markets, master seed 20261122",
+   "completion": "completed",
+   "certification": "computed and estimated, not certified",
+   "purpose": "checks of steps of the proofs",
+   "finding": "bounds hold at every point, largest relative difference of $R_l$ 1.2e-12",
+   "folder": "results/threshold/lemma_checks.json",
+   "committed": true,
+   "commit": "bcec4968 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "thresholdproof\\_cover\\_constants.py",
+   "result": "\\ref{prop:covers}, \\ref{prop:covers-limit}, Table~\\ref{tab:covers}",
+   "coverage": "24 values of $m$ from 2 to 256, every $r < m$, Monte Carlo at 9 points of 200{,}000 draws, 200 small games, master seed 20261122",
+   "completion": "completed",
+   "certification": "constants computed (floating point), not certified, Monte Carlo estimated",
+   "purpose": "source of the table and checks of the proposition",
+   "finding": "383 pairs above $\\theta_7$, Monte Carlo $|z| \\le 1.52$, complements held in all 200 games",
+   "folder": "results/threshold/cover_constants.json",
+   "committed": true,
+   "commit": "bcec4968 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "thresholdproof\\_odd\\_checks.py",
+   "result": "\\ref{prop:odd} (an earlier proof, and the simulations printed after it)",
+   "coverage": "4{,}000 points, 300 games at $n = 9$, 12 cells of 400 games, master seed 20261122",
+   "completion": "completed",
+   "certification": "computed and estimated, not certified",
+   "purpose": "checks of steps of the proof and of the bound",
+   "finding": "no violation of Steps~2 and~3, simulated shares above the bound",
+   "folder": "results/threshold/odd_checks.json",
+   "committed": true,
+   "commit": "bcec4968 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "recheck\\_enclose.py, recheck\\_covers.py, recheck\\_odd.py (independent recomputation)",
+   "result": "\\ref{prop:linear}, \\ref{prop:linear-floor}, \\ref{prop:covers}, \\ref{prop:odd} (independent checks)",
+   "coverage": "all cells of the certificate, $\\theta_\\infty$, the table, brute force at 21 and 23 members",
+   "completion": "completed",
+   "certification": "certified (Arb) for the certificate and $\\theta_\\infty$, computed and estimated otherwise",
+   "purpose": "independent check of the results and their records",
+   "finding": "the same largest ratio of the certificate, $\\theta_\\infty$ enclosed again, the digits of the table reproduced",
+   "folder": "results/threshold-recheck/",
+   "committed": true,
+   "commit": "81f38632 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "certify\\_covers.py",
+   "result": "\\ref{prop:covers}(d) at $m = 7$, the comparison with every split into equal parts",
+   "coverage": "2{,}280 cells for $m = 7$, every $k$ from 4 to 499 and a closed-form bound beyond, deterministic, no seed",
+   "completion": "completed, no cell or $k$ failed or excluded (two earlier runs superseded, run log in the record)",
+   "certification": "certified (Arb ball arithmetic)",
+   "purpose": "certified constants and comparison",
+   "finding": "$\\theta_7$ from 0.82388 to 0.82390, $\\theta_{7,2}$ from 0.83206 to 0.83208, above every $\\theta_k$",
+   "folder": "results/thresholdproof-second-moment/covers_certified.json",
+   "committed": true,
+   "commit": "dd2e02dd 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "covers\\_checks.py",
+   "result": "\\ref{prop:odd}, \\ref{prop:threeway} (steps of the proofs for every $n$), the paragraph on more parts",
+   "coverage": "checks K1 to K9, exact identities for odd $n$ from 5 to 31, simulated noise and games, master seed 20261123",
+   "completion": "completed",
+   "certification": "exact (K1), computed and estimated otherwise, not certified",
+   "purpose": "checks of steps of the proofs",
+   "finding": "identities hold exactly, 0 simulated games with a counted cut or partition that fails",
+   "folder": "results/thresholdproof-second-moment/checks.json",
+   "committed": true,
+   "commit": "6fd7f315 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "second\\_moment\\_probe.py, $k = 4$ and $5$",
+   "result": "the paragraph on more parts in Appendix~\\ref{app:thresh:covers}",
+   "coverage": "random overlaps, a path, faces and edges, seeds derived from master seed 20261113",
+   "completion": "completed",
+   "certification": "computed, on samples, not certified",
+   "purpose": "probe of the inequality behind a second moment over $k$ parts",
+   "finding": "0 values below $\\theta_k$",
+   "folder": "results/second_moment_probe_k4.json",
+   "committed": true,
+   "commit": "dd2e02dd 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "recheck\\_enclose\\_A7.py, recheck\\_theta\\_k\\_upper.py (independent recomputation)",
+   "result": "\\ref{prop:covers}(d) at $m = 7$, the ceiling of two-level schemes (independent checks)",
+   "coverage": "$A_7$ with other code and other ends, upper bounds on $\\theta_k$ for nine values of $k$",
+   "completion": "completed",
+   "certification": "certified (Arb)",
+   "purpose": "independent check of the certified constants",
+   "finding": "$A_7$ inside the interval of the certificate, every bound below $\\theta_{7,2}$",
+   "folder": "results/thresholdproof-second-moment-recheck/",
+   "committed": true,
+   "commit": "b3243554 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "sharp\\_certify\\_constants.py",
+   "result": "Appendix~\\ref{app:thresh:sharp} (the variance carried by the cycles)",
+   "coverage": "$J_2$, and at three values of $\\theta$ the limit of the ratio of moments and the shares of the cycle lengths, $J_a$ and $\\theta_{\\mathrm{three}}$, deterministic, no seed",
+   "completion": "completed",
+   "certification": "certified (Arb)",
+   "purpose": "the printed constants of the subsection",
+   "finding": "$J_2$ from 1.0543840766 to 1.0543840771",
+   "folder": "results/sharp/constants_certified.json",
+   "committed": true,
+   "commit": "17c96653 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "sharp\\_checks.py",
+   "result": "Lemmas~\\ref{lem:hermite-frame}, \\ref{lem:cycle-graph}, \\ref{lem:cycle-moments} (tests), the mechanism",
+   "coverage": "checks K1 to K5, simulated arrays and games, 3{,}632{,}372 patterns enumerated, master seed 20261123",
+   "completion": "completed (a first run of K4 with a faulty script is kept and superseded)",
+   "certification": "estimated, and exact for the enumeration, not certified",
+   "purpose": "tests of the lemmas, evidence only",
+   "finding": "0 violations of Lemma~\\ref{lem:cycle-graph}, every check passes",
+   "folder": "results/sharp/checks.json",
+   "committed": true,
+   "commit": "3ac2e06e 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "recheck\\_certify.py, recheck\\_sim.py, recheck\\_lemmaG.py (independent recomputation)",
+   "result": "Appendix~\\ref{app:thresh:sharp} (independent checks)",
+   "coverage": "the constants with other code, simulations of Lemma~\\ref{lem:cycle-moments} and of the mechanism, master seed 922311, an enumeration of patterns",
+   "completion": "completed",
+   "certification": "certified (Arb) for the constants, estimated and exact otherwise",
+   "purpose": "independent check of the constants and the lemmas",
+   "finding": "every constant inside the enclosures of the record, no violation",
+   "folder": "results/sharp-recheck/",
+   "committed": true,
+   "commit": "9941b36d 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "fourway\\_certify.py",
+   "result": "$\\theta_4$ and the two neighbourhoods of $(C_4)$ in Appendix~\\ref{app:thresh:covers}",
+   "coverage": "1{,}144 cells for $A_4$, the constants of the two neighbourhoods, deterministic, no seed",
+   "completion": "completed",
+   "certification": "certified (Arb ball arithmetic)",
+   "purpose": "certified constants",
+   "finding": "$\\theta_4$ from 0.79388 to 0.79393",
+   "folder": "results/thresholdproof-c4/c4_certified.json",
+   "committed": true,
+   "commit": "bb71de36 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "fourway\\_checks.py, fourway\\_frames.py, fourway\\_s4\\_probe.py",
+   "result": "the paragraph on $(C_k)$ in Appendix~\\ref{app:thresh:covers} (the probe)",
+   "coverage": "60{,}673 overlaps screened by an interpolated table, of which 703 interpolated values fall below $\\theta_4$ inside the two neighbourhoods or where the table is coarse, 82 evaluated directly, scrambled Sobol points, master seed 20261123",
+   "completion": "completed, failed and superseded runs in the run log of the record",
+   "certification": "computed (quasi-Monte Carlo), not certified",
+   "purpose": "probe of the inequality, evidence only",
+   "finding": "0 of the overlaps evaluated directly below $\\theta_4$",
+   "folder": "results/thresholdproof-c4/s4_probe.json",
+   "committed": true,
+   "commit": "43afa916 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "recheck\\_certify.py, recheck\\_probe.py, recheck\\_gap.py (independent recomputation)",
+   "result": "$\\theta_4$ and the probe (independent checks)",
+   "coverage": "$\\theta_4$ with another formula for $p_4$, its own probe, the 54 overlaps flagged by the table, master seed 20261124",
+   "completion": "completed",
+   "certification": "certified (Arb) for $\\theta_4$, computed otherwise",
+   "purpose": "independent check",
+   "finding": "$\\theta_4$ inside the interval of the certificate, no overlap evaluated directly below $\\theta_4$ other than the relabellings",
+   "folder": "results/thresholdproof-c4-recheck/",
+   "committed": true,
+   "commit": "be94507e 2026-11-23"
+  },
+  {
+   "insertion": "threshold",
+   "script": "shapes\\_market\\_checks.py",
+   "result": "Lemma~\\ref{lem:univ-transfer} (test)",
+   "coverage": "96 cells, with three noise laws, 4 sizes up to 256 members, two noise sums and four windows, deterministic, no seed",
+   "completion": "completed",
+   "certification": "computed (floating point), not certified",
+   "purpose": "test of the lemma, evidence only",
+   "finding": "at 256 members the term of order $1/n$ differs from the lemma by at most 0.006",
+   "folder": "results/anyshape/market_checks.json",
+   "committed": true,
+   "commit": "c72c6ced 2026-11-29"
+  },
+  {
+   "insertion": "threshold",
+   "script": "shapes\\_small\\_games.py",
+   "result": "Lemma~\\ref{lem:univ-tools}(c), Proposition~\\ref{prop:universal}(b) and~(d) (tests)",
+   "coverage": "18 cells of the tilted probability, 30 cells of 4{,}000 games with all halvings enumerated, five noise laws, master seed 20261130",
+   "completion": "completed",
+   "certification": "estimated, not certified",
+   "purpose": "tests of the lemmas and of the mechanism, evidence only",
+   "finding": "the shares of the four laws with a density differ from the normal ones by at most 0.052 at 16 members and 0.034 at 20, the two-point law gives about half of them at $\\theta = 0.2$",
+   "folder": "results/anyshape/",
+   "committed": true,
+   "commit": "a1e4c680 2026-11-29"
+  },
+  {
+   "insertion": "threshold",
+   "script": "recheck\\_shapes\\_dirichlet.py, recheck\\_shapes\\_moments.py, recheck\\_shapes\\_lattice.py (independent recomputation)",
+   "result": "Appendix~\\ref{app:thresh:universal} (independent checks)",
+   "coverage": "Lemmas~\\ref{lem:univ-frames} and~\\ref{lem:univ-transfer} with exact Beta and Dirichlet integrals for gamma noise, Lemma~\\ref{lem:univ-row} in rational arithmetic, part~(d) by enumeration of 41{,}184 configurations, no seed",
+   "completion": "completed",
+   "certification": "computed, and exact for the rational arithmetic and the enumeration",
+   "purpose": "independent check of the lemmas",
+   "finding": "0 violations of part~(d), the limits of the lemmas approached as the size grows",
+   "folder": "results/anyshape-recheck/",
+   "committed": true,
+   "commit": "3eea4443 2026-11-29"
+  },
+  {
+   "insertion": "beyond normal",
+   "script": "g5\\_limit\\_game.py",
+   "result": "Table~\\ref{tab:beyond}, \\ref{lem:convex-ref} (the limit game, six shock laws, normal noise)",
+   "coverage": "144 cells, $n$ from 10 to 320, deterministic, no seed",
+   "completion": "completed, no cell failed or excluded",
+   "certification": "computed (quadrature, HiGHS), not certified",
+   "purpose": "source of the table and check of steps of the proof",
+   "finding": "checks C1 to C5 fail in 0 cells",
+   "folder": "results/gauss-universality/g5_limit_game.json",
+   "committed": true,
+   "commit": "9f56e902 2026-11-23"
+  },
+  {
+   "insertion": "beyond normal",
+   "script": "g7\\_limit\\_game.py",
+   "result": "Table~\\ref{tab:beyond}, \\ref{lem:convex-ref}, \\ref{prop:iso-anyshape}(e) (three shock laws, six noise laws)",
+   "coverage": "360 cells, $n$ from 10 to 160, deterministic, no seed",
+   "completion": "completed, no cell failed or excluded",
+   "certification": "computed (quadrature, HiGHS), not certified",
+   "purpose": "source of the table and check of steps of the proof",
+   "finding": "checks C1 to C5 and C7 fail in 0 cells, limit game not convex in 178",
+   "folder": "results/gauss-universality/g7_limit_game.json",
+   "committed": true,
+   "commit": "41c0c885 2026-11-23"
+  },
+  {
+   "insertion": "beyond normal",
+   "script": "recheck\\_limit\\_game.py (independent recomputation)",
+   "result": "Table~\\ref{tab:beyond}, \\ref{thm:beyond} (independent checks)",
+   "coverage": "the table by another formula for $\\bar v$, 324 limit-game cells",
+   "completion": "completed",
+   "certification": "computed, not certified",
+   "purpose": "independent check of the results and their records",
+   "finding": "every value of the table reproduced, 0 failed cells",
+   "folder": "results/gauss-recheck-g5g7/",
+   "committed": true,
+   "commit": "6d24b79d 2026-11-23"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "check\\_general.py, part identities",
+   "result": "\\ref{lem:gen-form} to \\ref{lem:gen-sandwich}",
+   "coverage": "3{,}000 integer games with 2 to 4 price systems and 3 to 7 members, master seed 20261123",
+   "completion": "completed, 2{,}679 games on 131{,}618 coalitions, 321 skipped for a tie in the grand coalition",
+   "certification": "exact (integer arithmetic)",
+   "purpose": "check of the lemmas",
+   "finding": "0 failures",
+   "folder": "results/general/general_identities.json",
+   "committed": true,
+   "commit": "8f1f05b7 2026-11-23"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "check\\_general.py, part pilimit",
+   "result": "\\ref{prop:gen-pi-limit}",
+   "coverage": "30 cells of 2{,}000{,}000 markets, five settings, $n$ from 5 to 160, master seed 20261123",
+   "completion": "completed, no cell failed or excluded",
+   "certification": "estimated (Monte Carlo, with standard errors)",
+   "purpose": "check of the limit",
+   "finding": "$\\E\\Pi_t/c_\\Pi$ from 0.975 to 1.015 for $n \\ge 40$",
+   "folder": "results/general/general_pilimit.json",
+   "committed": true,
+   "commit": "8f1f05b7 2026-11-23"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "check\\_general.py, part slack",
+   "result": "\\ref{lem:gen-slack}",
+   "coverage": "30 cells of 1{,}000{,}000 markets, $n = 16$ and $64$, two laws, master seed 20261123",
+   "completion": "completed, no cell failed or excluded",
+   "certification": "estimated (Monte Carlo, with standard errors)",
+   "purpose": "check of the lemma",
+   "finding": "$\\E\\iota_t(S)/(c_0q)$ from 0.891 to 1.000",
+   "folder": "results/general/general_slack.json",
+   "committed": true,
+   "commit": "8f1f05b7 2026-11-23"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "check\\_general.py, part budget",
+   "result": "\\ref{thm:gen-floor}, \\ref{thm:gen-exact}",
+   "coverage": "432 games, $n$ from 6 to 12, $\\theta$ from 25 to 400, three settings, master seed 20261123",
+   "completion": "completed, 432 of 432 solved, none excluded",
+   "certification": "computed (HiGHS through SciPy, tolerance $10^{-10}$), not certified",
+   "purpose": "check of the direction and the level",
+   "finding": "0 games violate $FL \\le 2\\Pi$ or $F \\ge \\bar\\alpha(x^*)$",
+   "folder": "results/general/general_budget.json",
+   "committed": true,
+   "commit": "8f1f05b7 2026-11-23"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "recheck\\_exact\\_lemmas.py, recheck\\_sim\\_pilimit.py (independent recomputation)",
+   "result": "\\ref{lem:gen-form} to \\ref{lem:gen-sandwich}, \\ref{prop:gen-pi-limit} (independent checks)",
+   "coverage": "6{,}000 integer games with 2 to 5 systems, 1{,}531 of them with ties, and a model the note did not use, master seeds 7700123 and 7700124",
+   "completion": "completed",
+   "certification": "exact, and estimated",
+   "purpose": "independent check of the lemmas and of the limit",
+   "finding": "0 failures of the lemmas",
+   "folder": "results/general-recheck/",
+   "committed": true,
+   "commit": "7b631119 2026-11-24"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "fullcheck\\_identities.py, fullcheck\\_budgets.py, fullcheck\\_step3.py, fullcheck\\_pilimit.py, fullcheck\\_partB.py (fuller independent check)",
+   "result": "\\ref{lem:gen-form} to \\ref{lem:gen-sandwich}, \\ref{thm:gen-floor}, \\ref{cor:gen-rate}, \\ref{prop:gen-pi-limit} (independent checks)",
+   "coverage": "8{,}100 integer games, 1{,}667 of them with ties, 576 budgets by linear program with $n$ from 4 to 8, Monte Carlo of Steps~2 and~3 and of the limit with shifted types, master seed 20261201",
+   "completion": "completed, 1 game with $V = 0$, 0 solver failures",
+   "certification": "exact, computed (HiGHS through SciPy), and estimated",
+   "purpose": "independent check of the lemmas and of the steps of the proofs",
+   "finding": "0 failures of the lemmas, 0 games against Step~1, \\ref{thm:band} or \\ref{thm:pivot} (tolerance $10^{-9}$)",
+   "folder": "results/general-full-recheck/",
+   "committed": true,
+   "commit": "5f11f993 2026-12-01"
+  },
+  {
+   "insertion": "beyond two sides",
+   "script": "fullcheck\\_thresholds\\_A.py, fullcheck\\_thresholds\\_D.py (fuller independent check)",
+   "result": "\\ref{thm:gen-floor}, \\ref{thm:gen-exact} (thresholds)",
+   "coverage": "the constants of the proofs at 7 parameter sets for Theorem~\\ref{thm:gen-floor} and 3 for Theorem~\\ref{thm:gen-exact}, $\\omega = 2$, no random draw",
+   "completion": "completed",
+   "certification": "computed (floating point, $w$ of \\ref{cond:S2}(c) a grid maximum), not certified",
+   "purpose": "the number of markets the bounds need",
+   "finding": "least $T$ of Theorem~\\ref{thm:gen-floor} at $n = 10$ from $1.3\\times 10^{6}$ to $6.0\\times 10^{30}$, and $\\theta_0n_0^{3/2}$ of Theorem~\\ref{thm:gen-exact} from $7.2\\times 10^{17}$ to $9.4\\times 10^{21}$",
+   "folder": "results/general-full-recheck/",
+   "committed": true,
+   "commit": "5f11f993 2026-12-01"
+  }
+ ]
+}

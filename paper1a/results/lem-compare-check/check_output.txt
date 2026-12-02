@@ -1,0 +1,1 @@
+{'tested': 3578, 'skipped': 422, 'fail_claim': 0, 'fail_witness': 0, 'min_margin': np.float64(-8.770761894538737e-15)}

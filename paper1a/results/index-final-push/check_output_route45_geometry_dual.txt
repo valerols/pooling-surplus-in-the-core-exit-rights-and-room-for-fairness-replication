@@ -1,0 +1,11 @@
+PASS (a) F depends on v only through its core: F(v) = F(v-hat) on all instances with n <= 4
+PASS (b) reverse-gauge identity F/(1-F) = max t on 303 instances (21 with F = 1 and t unbounded)
+PASS (c) homothety minimum 1 - F = min beta on 303 instances
+  (46.5s)
+PASS (d1) point core: F = 1 at p = c and F = 0, 0 at p = c + (e, -e), e = 1e-3, 1e-6: not continuous
+PASS (d2) segment core, three members: F = 5/7 with p on the core's line and F = 0 with p moved 1e-3 off it: not continuous off the core
+3 {'unique': 313, 'several': 38, 'F_is_1': 49}
+4 {'unique': 206, 'several': 81, 'F_is_1': 13}
+PASS (e) a unique binding collection is the typical case but ties occur with positive frequency on the rational grid
+RESULT {"instances": 303, "genericity": {"3": {"unique": 313, "several": 38, "F_is_1": 49}, "4": {"unique": 206, "several": 81, "F_is_1": 13}}, "fails": []}
+all checks passed

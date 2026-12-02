@@ -1,0 +1,66 @@
+certify_constants.py; python-flint 0.9.0, Python 3.13.18, precision 256 bits.
+iota0(1/2) = (sqrt(3/2) - sqrt(1/2))/sqrt(pi) = [0.292046018541 +/- 2.39e-13]
+iota2(1/2) = [0.152544133839 +/- 2.33e-14]
+kappa2 = iota2(1/2)/iota0(1/2) = [0.522329099369 +/- 2.61e-13]
+  claim 0.2920 < iota0(1/2) < 0.2921: True
+  claim 0.5223 < kappa2 < 0.5224: True
+  claim 3 (1 + kappa2) - 4 > 0: True
+rho_min = 1 - (4/9) kappa2  (tau <= 4, n >= 5) = [0.767853733614 +/- 3.38e-13]
+  claim rho_min > 0.7678: True
+1 - kappa2  (every tau > 0) = [0.477670900631 +/- 2.61e-13]
+(1/2) pi^(-3/4) 2^(-5/4) = [0.0890881837944 +/- 2.63e-14]
+c_inf at rho = 1: (1/2) pi^(-3/4) 2^(-5/4) sqrt(iota0(1/2)) = [0.0481443968408 +/- 1.76e-14]
+c_inf = (1/2) pi^(-3/4) 2^(-5/4) sqrt(iota0(1/2) rho_min) = [0.0421876175561 +/- 1.67e-14]
+  claim c_inf > 0.0421: True
+  claim c_inf at rho = 1 > 0.0481: True
+slope = 2 sqrt(2/pi) iota0(1/2) rho_min  (mu_lo/m2 >= slope T/T_D) = [0.357849032493 +/- 2.89e-13]
+  claim slope > 0.3577: True
+r^2 at T = 11.6 T_D = [4.15104877692 +/- 4.55e-12]
+bracket at m2 = 1, T = 11.6 T_D: 1 - 1/(2r) - 1/(2 r^2) = [0.634139173268 +/- 1.03e-13]
+bracket as m2 -> infinity, T = 11.6 T_D: 1 - 1/(pi r) = [0.843767562342 +/- 4.26e-14]
+c_4 = c_inf * bracket, T >= 11.6 T_D, q divisible by four = [0.0267528209192 +/- 4.31e-14]
+c_all = c_4 (4/7)^(5/4), T >= 11.6 T_D, every q >= 4 = [0.0132914395851 +/- 1.84e-15]
+  claim r^2 > 4.150: True
+  claim bracket > 0.6340: True
+  claim c_4 > 0.0267: True
+  claim c_all > 0.0132: True
+r^2 at T = 47 T_D = [16.8189045272 +/- 4.26e-11]
+bracket at m2 = 1, T = 47 T_D: 1 - 1/(2r) - 1/(2 r^2) = [0.848352615180 +/- 4.67e-13]
+bracket as m2 -> infinity, T = 47 T_D: 1 - 1/(pi r) = [0.922383996895 +/- 3.40e-13]
+c_4 = c_inf * bracket, T >= 47 T_D, q divisible by four = [0.0357899756819 +/- 2.68e-15]
+c_all = c_4 (4/7)^(5/4), T >= 47 T_D, every q >= 4 = [0.0177813136404 +/- 2.93e-14]
+  claim r^2 > 16.81: True
+  claim bracket > 0.8483: True
+  claim c_4 > 0.0357: True
+  claim c_all > 0.0177: True
+(4/7)^(5/4) = [0.496823853651 +/- 4.19e-13]
+e1 = 1/(2 sqrt(slope)) = [0.835834091007 +/- 1.22e-13]
+e2 = 1/(2 slope) = [1.39723725538 +/- 1.42e-12]
+  claim e1 < 0.8361 and e2 < 1.398: True
+1 - 0.8361 rho^(-1/2) - 1.398/rho at rho = 2.8 = [0.00104896558204 +/- 2.46e-15]
+1 - 0.8361 rho^(-1/2) - 1.398/rho at rho = 2.79 = [-0.00163524556583 +/- 4.06e-15]
+  claim the bracket of Corollary G(a) is positive at rho = 2.8 and negative at rho = 2.79: True
+large classes in halves, n/u = rho = 1: T/T_D at which 1 - (1/pi) sqrt(m2/(T mu_1)) vanishes, 1/(pi^2 2 sqrt(2/pi) iota0(1/2)) = [0.217409695401 +/- 3.96e-13]
+  claim 0.21 < that ratio < 0.22: True
+c_inf (4/7)^(5/4) = [0.0209598147306 +/- 1.45e-14]
+  claim c_inf (4/7)^(5/4) > 0.0209: True
+0.0132 sqrt(2 pi) = [0.0330874932251 +/- 2.93e-14]
+  claim 0.0132 sqrt(2 pi) > 0.0330: True
+C_G(1/16) = 0.0330/(1/2 + 1/128) = [0.0649846153846 +/- 1.54e-14]
+C_G(1/16) 2^(-9/4)  (k = n/2) = [0.0136613325309 +/- 8.89e-15]
+C_G(1/16) 2^(-9/4) tau^(-1/4) at tau = 1/16  (floor of the envelope over n^(3/4), k = n/2) = [0.0273226650618 +/- 1.78e-14]
+(1/2) C_G(1/16) 2^(-9/4) tau^(-1/4) at tau = 1/16  (floor of m(T) over n^(3/4), k = n/2) = [0.0136613325309 +/- 8.89e-15]
+  claim floor of the envelope > 0.0273 and half of it > 0.0136: True
+C_D(1/16) tau^(-1/4) = 6.23/(1/2 - 1/64) * 2  (ceiling of m(T) over n^(3/4), order note) = [25.7238709677 +/- 4.20e-11]
+T_2/n^(7/2) at tau = 1/16, k = n/2 = [0.0448383395663 +/- 3.01e-14]
+theta_0 = 11.6 (1 + tau/n)^(1/2) tau^(-1/2) at tau = 1/16, n = 3 (largest) = [46.8808418582 +/- 2.39e-12]
+n above which T_2 > theta_0 n^(3/2) at tau = 1/16, k = n/2: sqrt(theta_0/(T_2/n^(7/2))) = [32.3350055728 +/- 3.74e-11]
+n above which T_2 > 100 n^(3/2) at tau = 1/16, k = n/2: sqrt(100/(T_2/n^(7/2))) = [47.2253558622 +/- 4.41e-11]
+  claim 0.0448 < T_2/n^(7/2) < 0.0449 at tau = 1/16, k = n/2: True
+  claim 32 < sqrt(theta_0/(T_2/n^(7/2))) < 33 and 47 < sqrt(100/(T_2/n^(7/2))) < 48: True
+Proposition F at T = 11.6 T_D over the unit, upper bound for tau <= 4, n >= 5 = [0.00635521699173 +/- 3.47e-15]
+  claim Proposition F at 11.6 T_D < 0.0064 < 0.0132: True
+Proposition F as T -> infinity over the unit, times q^(1/4): 0.352/(4 sqrt 3) = [0.0508068236887 +/- 1.30e-14]
+q below which 0.352/(4 sqrt 3) q^(-1/4) > 0.0209 = [34.9223157520 +/- 4.06e-11]
+(0.0209/0.015)^2 = [1.94137777778 +/- 2.23e-12]
+All claims certified: True.

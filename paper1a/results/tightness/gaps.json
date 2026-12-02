@@ -1,0 +1,71 @@
+{
+ "what": "Limiting gap g(n) = lim over theta of 1 - r, r = F L / (2 Pi), at four sizes. fitted: intercept of 1 - r = g + b theta^(-1/2) over the saved ventures with theta >= 100 (analyze_tightness_sim.py, variant (ii)). proved: the closed form of Lemma 77 (lem:gn) with noise variance 1/16 and needs weights uniform on {1, 2} (check_gn_closed_form.py).",
+ "gaps": {
+  "10": {
+   "fitted": 0.2764123327977083,
+   "proved": 0.27208396074868235,
+   "fitted_minus_proved": 0.004328372049025975,
+   "fit_slope_b": 0.6984542323855291,
+   "ventures": 250,
+   "theta_values": 5,
+   "fitted_interval_90": [
+    0.26155824988003,
+    0.2930125879755784
+   ],
+   "proved_inside_interval": true
+  },
+  "15": {
+   "fitted": 0.1690360497812521,
+   "proved": 0.18655695484723867,
+   "fitted_minus_proved": -0.017520905065986553,
+   "fit_slope_b": 1.4308491520573496,
+   "ventures": 250,
+   "theta_values": 5,
+   "fitted_interval_90": [
+    0.1612901636883803,
+    0.17710249932786795
+   ],
+   "proved_inside_interval": false
+  },
+  "20": {
+   "fitted": 0.14602078398817347,
+   "proved": 0.14291353913083493,
+   "fitted_minus_proved": 0.0031072448573385425,
+   "fit_slope_b": 1.3039876122041312,
+   "ventures": 100,
+   "theta_values": 4,
+   "fitted_interval_90": [
+    0.13339167066042948,
+    0.15856365737865288
+   ],
+   "proved_inside_interval": true
+  },
+  "25": {
+   "fitted": 0.10380205988090176,
+   "proved": 0.11588335461316401,
+   "fitted_minus_proved": -0.012081294732262257,
+   "fit_slope_b": 1.6665692320351946,
+   "ventures": 60,
+   "theta_values": 3,
+   "fitted_interval_90": [
+    0.08080631869456038,
+    0.12621815425513458
+   ],
+   "proved_inside_interval": true
+  }
+ },
+ "paper_macros": {
+  "fitted": {
+   "10": "0.276",
+   "15": "0.169",
+   "20": "0.146",
+   "25": "0.104"
+  },
+  "proved": {
+   "10": "0.272",
+   "15": "0.187",
+   "20": "0.143",
+   "25": "0.116"
+  }
+ }
+}

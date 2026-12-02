@@ -1,0 +1,53 @@
+\input{index-fig-scatter-data}
+\pgfplotsset{r3scatter/.style={thesis, width=0.72\textwidth, height=0.71\textwidth, xmin=0, xmax=1.04, ymin=0,
+    ymax=1.04, xtick={0,0.5,1}, ytick={0,0.5,1}, xlabel={the budget $F$ of each game},
+    every axis x label/.style={at={(rel axis cs:0.5,0)}, anchor=north, yshift=-14pt, font=\small},
+    every axis y label/.style={at={(rel axis cs:0,0.5)}, anchor=south, rotate=90, yshift=22pt, font=\small}}}
+\providecommand{\rthreescatter}[7]{%
+\begin{subfigure}[b]{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[r3scatter, ylabel={\MakeLowercase{#1}}]
+  \addplot[black, thin, domain=0:1, samples=2] {x};
+  #7
+  \addplot[only marks, thin, mark=*, mark size=0.9pt, tgray, opacity=0.6] coordinates {#2};
+  \addplot[only marks, thin, mark=square*, mark size=0.9pt, tblue, opacity=0.6] coordinates {#3};
+  \addplot[only marks, thin, mark=triangle*, mark size=1.4pt, tred, opacity=0.8] coordinates {#4};
+  \addplot[only marks, thin, mark=diamond*, mark size=3pt, black] coordinates {#5};
+  \addplot[only marks, thin, mark=pentagon*, mark size=2.6pt, black, mark options={fill=white}] coordinates {#6};
+\end{axis}
+\end{tikzpicture}
+\caption{#1}
+\end{subfigure}}
+\begin{figure}[!htbp]
+\centering
+\rthreescatter{Uniform coverage}{\sclamthree}{\sclamfour}{\sclamfive}{\sclamstreet}{\sclamfourmember}{%
+  \node[lbl, anchor=west] (eq) at (axis cs:0.62,0.30) {equal to $F$};
+  \draw[leader] (eq.west) -- (axis cs:0.45,0.45);}\hfill
+\rthreescatter{The distance ratio}{\scdistthree}{\scdistfour}{\scdistfive}{\scdiststreet}{\scdistfourmember}{}
+
+\medskip
+\rthreescatter{The farthest-anchor index}{\scfarthree}{\scfarfour}{\scfarfive}{\scfarstreet}{\scfarfourmember}{}\hfill
+\rthreescatter{The single-coalition bounds}{\sctightthree}{\sctightfour}{\sctightfive}{\sctightstreet}{\sctightfourmember}{%
+  \addplot[only marks, mark=o, mark size=1.4pt, tgreen!75, thin] coordinates {\scsingle};}
+
+\smallskip
+{\footnotesize
+\tikz\draw[tgray] plot[mark=*, mark size=1.4pt] coordinates {(0,0)};~three members \quad
+\tikz\draw[tblue] plot[mark=square*, mark size=1.4pt] coordinates {(0,0)};~four members \quad
+\tikz\draw[tred] plot[mark=triangle*, mark size=1.8pt] coordinates {(0,0)};~five members \quad
+\tikz\draw[black] plot[mark=diamond*, mark size=2.6pt] coordinates {(0,0)};~a three-member game \\[1pt]
+\tikz\draw[black] plot[mark=pentagon*, mark size=2.4pt, mark options={fill=white}] coordinates {(0,0)};~the game with four members \quad
+\tikz\draw[tgreen!75, thin] plot[mark=o, mark size=1.4pt] coordinates {(0,0)};~in panel~(d) only: the single-coalition bound $U$
+of the same games}
+\caption[Four alternative indices against the budget in random games]{Four alternative indices against the
+budget in random games. Each mark is one game. Its horizontal position is the budget $F$ and its height is an
+alternative index for the same game. On the line the two agree, above it the alternative reports more room, below
+it less. Panels~(a), (b) and~(d): uniform coverage, the distance ratio and the tight single-coalition bound are never
+below the budget. Panel~(c): the farthest-anchor index is never above it, and it is zero in \scfarthreezero{},
+\scfarfourzero{} and \scfarfivezero{} of the games with three, four and five members. Panel~(d) also shows, as
+hollow circles, the single-coalition bound $U$ of~\eqref{eq:U}. These are random games, not the paper's production
+games, so panel~(d) says nothing about observed communities. The sides of the line are proved (Lemmas~\ref{lem:index-afar}
+to~\ref{lem:index-tight}), and the spread is evidence. \emph{Source:} author's computation on random games, no data. \pkgsource{fig-scatter-indices}}
+\label{fig:scatter-indices}
+\end{figure}

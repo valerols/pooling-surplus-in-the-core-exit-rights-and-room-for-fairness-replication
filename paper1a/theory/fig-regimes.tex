@@ -1,0 +1,23 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{loglogaxis}[thesis, width=\dimexpr\textwidth-8pt\relax, height=6.4cm, xmin=4, xmax=2500, ymin=1e-5, ymax=0.6,
+  xlabel={members $n$ (log scale)}, ylabel={$\E[\Pi/V]$ (log scale)},
+  legend style={at={(0.5,-0.27)}, anchor=north, font=\scriptsize, draw=none, legend columns=2,
+    /tikz/every even column/.append style={column sep=1.2em}}, legend cell align=left]
+  \addplot[only marks, mark=*, mark size=1.8pt, tred] coordinates {\figregmkt};
+  \addlegendentry{many markets, imbalances spread}
+  \addplot[tred, thin, domain=4:2500, samples=40] {\figregmktc/x};
+  \addlegendentry{slope $-1$}
+  \addplot[only marks, mark=square*, mark size=1.6pt, tblue] coordinates {\figregdeg};
+  \addlegendentry{one market, balanced on average}
+  \addplot[tblue, thin, domain=4:2500, samples=40] {\figregdegc/sqrt(x)};
+  \addlegendentry{slope $-1/2$}
+  \addplot[only marks, mark=triangle*, mark size=2.2pt, tviolet] coordinates {\figregnondeg};
+  \addlegendentry{one market, unbalanced on average}
+  \node[lbl, tviolet, align=left, anchor=west] at (axis cs:30,2.5e-5) {no room in any draw\\from $n = \figregnondegzero$ on};
+\end{loglogaxis}
+\end{tikzpicture}
+\caption[The three regimes of Theorem~\ref{thm:G} in simulated production games]{The three regimes of Theorem~\ref{thm:G} in simulated production games: the mean pivotal surplus as a share of the surplus, which bounds the budget (Theorem~\ref{thm:pivot}). When an internal market is unbalanced on average, it vanishes exponentially fast (triangles). When it is balanced on average, it falls like $n^{-1/2}$ (squares). When there are many markets whose average imbalances are spread around zero, as an energy community runs the hours of a year, it falls like $1/n$ (circles). Means over simulated draws, \figregdraws{} per point for the squares and triangles and \figregmktdraws{} for the circles, with Monte Carlo standard errors below \figregdegserel{} percent of the mean for the squares and below \figregmktserel{} percent for the circles. The thin lines are $c/\sqrt n$ and $c/n$ fitted to the squares and the circles, with $c = \figregdegc$ (standard error \figregdegcse) and $c = \figregmktc$ (\figregmktcse). The figure reports simulations, which illustrate the proved rates. \emph{Source:} author's simulation, no data. \pkgsource{fig-regimes}}
+\label{fig:regimes}
+\end{figure}

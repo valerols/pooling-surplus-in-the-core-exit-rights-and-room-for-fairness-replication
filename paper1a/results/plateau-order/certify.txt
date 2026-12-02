@@ -1,0 +1,71 @@
+certify_constants.py (parts (a) to (d)); python-flint 0.9.0, mpmath 1.3.0, Python 3.13.18, precision 256 bits.
+gamma0 = [1.2130613194253 +/- 3.32e-14]
+s2 = [0.46065886596178 +/- 6.40e-16]
+mu_A = [0.96256368057473 +/- 3.16e-15]
+K_A = [3.2534308100480 +/- 3.55e-14]
+two_sqrt_gamma0 = [2.2027812596127 +/- 3.50e-14]
+A_limit = [1.0147307170151 +/- 3.48e-14]
+c0 = [0.60021087743807 +/- 7.14e-16]
+g_third = [0.26321885631831 +/- 2.62e-15]
+pair = [0.094286170918033 +/- 4.47e-16]
+pair_over_sqrt34 = [0.016169944910947 +/- 3.47e-16]
+g_band = [0.15537680137927 +/- 3.15e-15]
+ratio_36 = [0.017855811488212 +/- 2.54e-16]
+code_words_36 = [45.008565650261 +/- 9.33e-14]
+lemma_N40 = [0.42826408182978 +/- 3.23e-15]
+ratio_36_odd = [0.017254626511324 +/- 9.68e-17]
+B_asym_at_0.360 = [0.064246793368907 +/- 9.46e-17]
+R_1 = [1.7912418171913 +/- 3.23e-14]
+c_R = [5.4679874660652 +/- 2.73e-14]
+mu_D = [0.98244481048158 +/- 2.41e-15]
+K_D = [5.3797460333996 +/- 7.96e-15]
+threshold_D = [11.551850558249 +/- 3.03e-13]
+sqrt_4_3 = [1.1547005383793 +/- 4.85e-14]
+sqrt_2pi = [2.5066282746310 +/- 5.04e-16]
+  claim every mpmath value (60 digits) lies within 1e-40 of the midpoint of its Arb ball: True
+Part (a).
+  claim |c_e = 2/sqrt(e) - 1.2131| < half a unit of the last digit  (\plGammaZero): True
+  claim mu = 2.95^2/4 - c_e > 0.9625  (\plMuA): True
+  claim |B(2, 2.95, 2) - 3.2534| < half a unit of the last digit  (\plKAval): True
+  claim B(2, 2.95, 2) < 3.26  (\plKA): True
+  claim 3.26 sqrt(2/(3 pi)) < 1.51  (\plA): True
+  claim 2 sqrt(c_e) < 2.203  (\plTwoSqrtGamma): True
+  claim 2 sqrt(c_e) sqrt(2/(3 pi)) < 1.015  (\plAlim): True
+  claim mu > 0 at lambda_0 = 2.95, c = 2: True
+Part (b).
+  claim |c_0 = 8/(3 pi sqrt 2) - 0.60021| < half a unit of the last digit  (\plCzero): True
+  claim |varpi(1/3) - 0.26322| < half a unit of the last digit  (\plGthird): True
+  claim sqrt(c_0 varpi(1/3)) 2^(-3/4)/sqrt(2 pi) > 0.09428  (\plPair): True
+  claim the pair constant / sqrt(34) > 0.01616  (\plBeven): True
+  claim varpi(1/2 - 8^(-1/2)) > 0.15537  (\plGband): True
+  claim N L/(1 + L)^2 >= 2 pi at N = 40, L = ln 40 (Step 6(ii)): True
+  claim e^(36/8)/2 > 45, so the code has at least 46 words at q = 36: True
+  claim the code bound / q^(5/4) at q = 36 > 0.01785  (\plBlarge): True
+  claim at q = 36 the code bound exceeds the pair bound: True
+  claim the same times (36/37)^(5/4) > 0.01725  (\plBoddlarge): True
+smallest explicit bound / q^(5/4) over 4 <= q <= 2000 (at q = 35) = [0.015594524290577 +/- 1.75e-16]
+  claim the smallest explicit bound / q^(5/4), 4 <= q <= 2000 > 0.01559  (\plBoddsmall): True
+  claim explicit bound / q^(5/4) > 0.01559 for every 4 <= q <= 2000 (each ball): True
+  claim explicit bound / q^(5/4) > 0.015 for every 4 <= q <= 2000 (each ball)  (\plB): True
+  claim check: the code bound / q^(5/4) increases along even q, 36 <= q <= 2000: True
+  claim varsigma sqrt(c_0 2^(-3/2) varpi(1/2 - varsigma)) at varsigma = 0.360 > 0.064  (\plBasym): True
+Part (c).
+  claim 3.26 sqrt(4/3) < 3.77  (\plCup): True
+  claim 0.015 sqrt(2 pi) > 0.0375  (\plClo): True
+  claim C_up(1/16) 16^(1/4) < 15.6  (\plCupSixteen): True
+  claim C_lo(1/16) 16^(1/4) 2^(-9/4), with 0.015 sqrt(2 pi) in the numerator > 0.031  (\plCloSixteen): True
+Part (d).
+  claim |R(1) - 1.7912| < half a unit of the last digit  (\plRone): True
+  claim |c_R = (1 + sqrt R(1))^2 - 5.468| < half a unit of the last digit  (\plcR): True
+  claim mu = 4.9^2/(2 c_R) - c_e > 0.982  (\plMuD): True
+  claim |4.9^2 (3 pi/2)/(R(1) c_R) - 11.552| < half a unit of the last digit  (\plDthrVal): True
+  claim 4.9^2 (3 pi/2)/(R(1) c_R) < 11.6  (\plDthr): True
+  claim |B(c_R, 4.9, 2) - 5.3797| < half a unit of the last digit  (\plKDval): True
+  claim B(c_R, 4.9, 2) < 5.39  (\plKD): True
+  claim 5.39 sqrt(2/(3 pi)) < 2.49  (\plD): True
+  claim 5.39 sqrt(4/3) < 6.23  (\plCD): True
+  claim C_D(1/16) 16^(1/4) < 25.8  (\plCDSixteen): True
+theta_0 at tau = 1/16, n = 3: 11.6 * 4 * sqrt(1 + 1/48) = [46.880841858198 +/- 3.88e-13]
+  claim 11.6 * 4 * sqrt(1 + 1/48) < 47  (\plThetaZero): True
+  claim |11.6 * 4 - 46.4| < half a unit of the last digit  (\plThetaZeroVal): True
+All 40 claims hold: True.

@@ -1,0 +1,1167 @@
+{
+ "script": "paper1a/results/replication-recheck/recheck_replica.py",
+ "arithmetic": "exact rationals",
+ "examples": {
+  "A": {
+   "V": "4",
+   "p": [
+    "7/2",
+    "1/2"
+   ],
+   "F_profiles": [
+    "1",
+    "6/7",
+    "4/7",
+    "2/7",
+    "0",
+    "0",
+    "0"
+   ],
+   "F_literal": {
+    "1": "1",
+    "2": "6/7",
+    "3": "4/7",
+    "4": "2/7",
+    "5": "0"
+   },
+   "D_generators": [
+    [
+     0,
+     4
+    ]
+   ],
+   "F_D": "0",
+   "matches_note": true,
+   "nonincreasing": true
+  },
+  "B": {
+   "V": "3",
+   "p": [
+    "5/2",
+    "1/2"
+   ],
+   "F_profiles": [
+    "1",
+    "4/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "4/5",
+    "4/5"
+   ],
+   "F_literal": {
+    "1": "1",
+    "2": "4/5",
+    "3": "4/5",
+    "4": "4/5",
+    "5": "4/5"
+   },
+   "D_generators": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "F_D": "4/5",
+   "matches_note": true,
+   "nonincreasing": true
+  },
+  "C": {
+   "V": "15",
+   "p": [
+    "450/31",
+    "15/62",
+    "15/62"
+   ],
+   "F_profiles": [
+    "62/75",
+    "186/295",
+    "62/145",
+    "62/285",
+    "124/793",
+    "124/793"
+   ],
+   "F_literal": {
+    "1": "62/75",
+    "2": "186/295",
+    "3": "62/145"
+   },
+   "D_generators": [
+    [
+     1,
+     14,
+     0
+    ],
+    [
+     3,
+     12,
+     0
+    ],
+    [
+     10,
+     2,
+     3
+    ],
+    [
+     12,
+     0,
+     3
+    ]
+   ],
+   "F_D": "124/793",
+   "matches_note": true,
+   "nonincreasing": true,
+   "F_D_from_facets": "124/793"
+  }
+ },
+ "record_counts": {
+  "main": {
+   "games": 1800,
+   "budgets": 10800,
+   "pairs": 27000,
+   "pairs_up": 0,
+   "below_FD": 0,
+   "criterion_fail": 0,
+   "nonconstant": 700,
+   "strict_nondividing": 318,
+   "strict_consecutive": {
+    "2->3": 265,
+    "3->4": 143,
+    "4->5": 74,
+    "5->6": 37
+   },
+   "FD_strictly_between": 274,
+   "FK_ne_FD": 55,
+   "zero_entry_targets": 31,
+   "aff_asked": 160,
+   "failed_games": 0,
+   "coalition_checks": 85782960,
+   "profile_checks": 808200,
+   "literal_budgets": 10080
+  },
+  "wide": {
+   "games": 4750,
+   "budgets": 38000,
+   "pairs": 133000,
+   "pairs_up": 0,
+   "below_FD": 0,
+   "criterion_fail": 0,
+   "nonconstant": 1863,
+   "strict_nondividing": 886,
+   "strict_consecutive": {
+    "3->4": 392,
+    "2->3": 713,
+    "4->5": 204,
+    "7->8": 62,
+    "5->6": 94,
+    "6->7": 98
+   },
+   "FD_strictly_between": 781,
+   "FK_ne_FD": 57,
+   "zero_entry_targets": 101,
+   "aff_asked": 438,
+   "failed_games": 0,
+   "coalition_checks": 0,
+   "profile_checks": 8950000,
+   "literal_budgets": 0
+  }
+ },
+ "sample_recheck": {
+  "main": {
+   "checked_games": 40,
+   "disagreements": 0,
+   "games": [
+    {
+     "seed": [
+      20261122,
+      4,
+      2,
+      2,
+      45
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      2,
+      2,
+      39
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      21
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      2,
+      51
+     ],
+     "family": "tsw",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      3,
+      27
+     ],
+     "family": "ts",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      3,
+      55
+     ],
+     "family": "ts",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      1,
+      44
+     ],
+     "family": "lpt",
+     "target": "needs",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      2,
+      2,
+      7
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      1,
+      1
+     ],
+     "family": "ts",
+     "target": "needs",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      2,
+      1,
+      24
+     ],
+     "family": "lp",
+     "target": "needs",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      3,
+      7
+     ],
+     "family": "lpt",
+     "target": "aff",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      1,
+      52
+     ],
+     "family": "tsw",
+     "target": "needs",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      2,
+      15
+     ],
+     "family": "tsw",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      2,
+      2,
+      7
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      2,
+      1,
+      20
+     ],
+     "family": "tsb",
+     "target": "needs",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      0
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      20
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      3,
+      31
+     ],
+     "family": "ts",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      1,
+      26
+     ],
+     "family": "ts",
+     "target": "needs",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      3,
+      29
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      5
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      2,
+      2
+     ],
+     "family": "tsb",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      3,
+      29
+     ],
+     "family": "ts",
+     "target": "aff",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      47
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      12
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      2,
+      15
+     ],
+     "family": "tsb",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      3,
+      38
+     ],
+     "family": "tsb",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      3,
+      13
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      16
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      3,
+      12
+     ],
+     "family": "tsb",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      2
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      22
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      9
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      3,
+      19
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      3,
+      30
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      1,
+      10
+     ],
+     "family": "tsb",
+     "target": "needs",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      3,
+      27
+     ],
+     "family": "ts",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      3,
+      25
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      2,
+      3,
+      4
+     ],
+     "family": "lp",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      3,
+      32
+     ],
+     "family": "ts",
+     "target": "aff",
+     "n": 2,
+     "sizes": 6,
+     "agrees": true
+    }
+   ]
+  },
+  "wide": {
+   "checked_games": 30,
+   "disagreements": 0,
+   "games": [
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      3,
+      1085
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      1056
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      1012
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      1048
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      2,
+      3,
+      1029
+     ],
+     "family": "lp",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      1133
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      1,
+      1073
+     ],
+     "family": "lp",
+     "target": "needs",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      3,
+      1089
+     ],
+     "family": "ts",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      3,
+      1052
+     ],
+     "family": "lpt",
+     "target": "aff",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      1,
+      1146
+     ],
+     "family": "lpt",
+     "target": "needs",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      1044
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      3,
+      1058
+     ],
+     "family": "tsw",
+     "target": "needs(fallback)",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      2,
+      1131
+     ],
+     "family": "tsw",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      2,
+      1049
+     ],
+     "family": "tsw",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      2,
+      1,
+      1138
+     ],
+     "family": "tsb",
+     "target": "needs",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      2,
+      1016
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      1,
+      1086
+     ],
+     "family": "tsb",
+     "target": "needs",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      1,
+      1095
+     ],
+     "family": "tsw",
+     "target": "needs",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      2,
+      1105
+     ],
+     "family": "tsb",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      1,
+      1087
+     ],
+     "family": "tsw",
+     "target": "needs",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      1,
+      1076
+     ],
+     "family": "tsw",
+     "target": "needs",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      3,
+      3,
+      2,
+      1124
+     ],
+     "family": "lp",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      3,
+      2,
+      1079
+     ],
+     "family": "tsw",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      3,
+      2,
+      1112
+     ],
+     "family": "ts",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      2,
+      2,
+      1012
+     ],
+     "family": "tsb",
+     "target": "skew",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      1,
+      2,
+      1,
+      1043
+     ],
+     "family": "ts",
+     "target": "needs",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      2,
+      2,
+      1040
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      2,
+      3,
+      3,
+      1038
+     ],
+     "family": "tsb",
+     "target": "needs(fallback)",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      4,
+      3,
+      2,
+      1105
+     ],
+     "family": "lpt",
+     "target": "skew",
+     "n": 3,
+     "sizes": 8,
+     "agrees": true
+    },
+    {
+     "seed": [
+      20261122,
+      5,
+      2,
+      1,
+      1029
+     ],
+     "family": "tsw",
+     "target": "needs",
+     "n": 2,
+     "sizes": 8,
+     "agrees": true
+    }
+   ]
+  }
+ }
+}

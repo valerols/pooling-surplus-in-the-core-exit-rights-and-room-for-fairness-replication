@@ -1,0 +1,23 @@
+identities: {'planned_games': 3000, 'games': 2679, 'skipped_ties': 321, 'coalitions': 131618, 'excess_cases': 9300} failures: 0
+pilimit: cells 30, settings 5, markets [2000000]; ratio n>=40 min 0.9750 max 1.0147 max se 0.0134
+   all-pairs count (K=3 uniform, n>=40): min 0.4875 max 0.5073 max se 0.0056
+   Var Pi_t/n over all cells: 0.0039 to 0.0139
+   all ratios by n: n=5: 0.922-1.008; n=10: 0.947-0.985; n=20: 0.965-0.986; n=40: 0.977-0.991; n=80: 0.975-0.997; n=160: 0.984-1.015
+slack: cells 30, markets [1000000]; s >= n/2: min 0.9501 max 1.0004 max se 0.0199; all cells 0.891 to 1.000
+budget: games 432, status 0: 432, violations: 0
+   cells 36, reps [12], settings [('beta', 3), ('uniform', 2), ('uniform', 3)]
+   theta=25: FL/2Pi cell means 0.820 to 0.869 (max se 0.0245); nF MAD/(2c0/vbar) 0.738 to 0.879 (max se 0.0553)
+   theta=100: FL/2Pi cell means 0.882 to 0.936 (max se 0.0148); nF MAD/(2c0/vbar) 0.834 to 0.901 (max se 0.0254)
+   theta=400: FL/2Pi cell means 0.931 to 0.957 (max se 0.0075); nF MAD/(2c0/vbar) 0.886 to 0.932 (max se 0.0130)
+   ('beta', 3, 6, 400): FL/2Pi 0.952, const 0.914
+   ('beta', 3, 8, 400): FL/2Pi 0.952, const 0.904
+   ('beta', 3, 10, 400): FL/2Pi 0.955, const 0.921
+   ('beta', 3, 12, 400): FL/2Pi 0.945, const 0.932
+   ('uniform', 2, 6, 400): FL/2Pi 0.957, const 0.886
+   ('uniform', 2, 8, 400): FL/2Pi 0.949, const 0.891
+   ('uniform', 2, 10, 400): FL/2Pi 0.931, const 0.901
+   ('uniform', 2, 12, 400): FL/2Pi 0.946, const 0.893
+   ('uniform', 3, 6, 400): FL/2Pi 0.953, const 0.892
+   ('uniform', 3, 8, 400): FL/2Pi 0.953, const 0.895
+   ('uniform', 3, 10, 400): FL/2Pi 0.944, const 0.912
+   ('uniform', 3, 12, 400): FL/2Pi 0.942, const 0.923

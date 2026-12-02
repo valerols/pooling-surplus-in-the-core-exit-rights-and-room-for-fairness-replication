@@ -1,0 +1,11 @@
+R1 occurrences of old text: 1
+R2 occurrences of old text: 1
+Index occurrences of old text: 1
+R4 occurrences of old text: 1
+R5 occurrences of old text: 1
+R6 occurrences of old text: 1
+Berry-Esseen occurrences of old text: 1
+R8a occurrences of old text: 1
+R8b occurrences of old text: 1
+Replica occurrences of old text: 1
+all repairs apply in sequence to the note at a1ff857 (checked on a copy in memory; the note is unchanged)

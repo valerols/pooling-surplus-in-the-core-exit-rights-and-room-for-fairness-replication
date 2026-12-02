@@ -1,0 +1,39 @@
+{
+ "commit": "69b9d7c870d9edfe846066d6c0e5d19a4402794b",
+ "inputs": {
+  "paper1a/results/verify_tightness_light_core.jsonl": {
+   "sha256": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "bytes": 518302,
+   "rows": 340,
+   "blob": "d11e0d905e4f24447f5a401f3459b314d7988404"
+  },
+  "paper1a/results/verify_tightness_light_ext.jsonl": {
+   "sha256": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634",
+   "bytes": 504879,
+   "rows": 360,
+   "blob": "6432214a13a012c418e2765cc4d3b627d1f3acda"
+  }
+ },
+ "generator": "paper1a/code/sims/verify_tightness_light.py (draw), paper1a/code/nbcore.py (Game)",
+ "generator_sha256": {
+  "paper1a/code/sims/verify_tightness_light.py": "e26fc6cc099bd1ef15993f7144d6dcad4baea65de5b0e4eca0b2c909991472ed",
+  "paper1a/code/nbcore.py": "774fa8e99134f692a6b190fc6006324344b8c489e6bf43e1cfc328d1c62b84af"
+ },
+ "selection": {
+  "n": [
+   10,
+   15,
+   20
+  ],
+  "theta": [
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "status": "ok and completed",
+  "excluded": "theta = 10, 20, 50 (five records per cell)"
+ },
+ "validation": "each venture regenerated and checked against stored V, Pi, L, x*, p: max relative error 8.12e-16"
+}

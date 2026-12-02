@@ -1,0 +1,41 @@
+{
+ "n": 20,
+ "shape_set": "S2",
+ "shapes": 436,
+ "annealed": 0.7691111918579394,
+ "grid": [
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0,
+  1.1,
+  1.2
+ ],
+ "reps_per_theta": 100,
+ "census_design": {
+  "root_of_quadratic_fit": 0.8537117923094062,
+  "se": 0.017904457424570017,
+  "ci95": [
+   0.8181067458112945,
+   0.8901711069942767
+  ],
+  "ventures": 800
+ },
+ "main_run_ventures": {
+  "markets": 69,
+  "root_of_quadratic_fit": 0.8663706010750243,
+  "se": 0.009572541295834189,
+  "ci95": [
+   0.8476539628346698,
+   0.885008617613305
+  ],
+  "median_of_roots": 0.8240408496628624,
+  "mean_of_roots": 1.0549601623525537,
+  "ventures": 2000
+ },
+ "seconds": 23.01721692085266,
+ "cpus": 2,
+ "note": "The census theta_zero is the root of a fitted mean of ln E_tot across ventures, not a median of per-venture roots."
+}

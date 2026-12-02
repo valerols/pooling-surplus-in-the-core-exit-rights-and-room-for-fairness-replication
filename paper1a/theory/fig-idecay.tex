@@ -1,0 +1,35 @@
+\input{idecay-data}
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.72\textwidth, height=6.4cm, xmode=log, ymode=log, xmin=80, xmax=2000, ymin=0.005, ymax=0.1,
+  xtick={100,200,400,800,1600}, xticklabels={100,200,400,800,1600},
+  ytick={0.005,0.01,0.02,0.05,0.1}, yticklabels={0.005,0.01,0.02,0.05,0.1},
+  xlabel={$\theta = T/n^{3/2}$}, ylabel={median of $|I^-|/\Pi$}, legend to name=idecaylegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, error bars/.cd, y dir=both, y explicit] coordinates {\idecayTen};
+  \addplot[only marks, mark=square*, mark size=1.7pt, tred, error bars/.cd, y dir=both, y explicit] coordinates {\idecayFifteen};
+  \addplot[only marks, mark=triangle*, mark size=2.2pt, tgreen, error bars/.cd, y dir=both, y explicit] coordinates {\idecayTwenty};
+  \addlegendimage{tgray, densely dashed, thin}
+  \legend{$n = 10$, $n = 15$, $n = 20$, {reference slope $-1/2$, not a fit}}
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {\idecayref};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{idecaylegend} %
+\caption[Double counting inside the disfavoured side]{The double counting inside the disfavoured side, $|I^-|$ (defined in the notes below), as a share of the pivotal surplus $\Pi$, falls with the number of markets per $n^{3/2}$, $\theta = T/n^{3/2}$. Median over the games of each cell with a 90\% bootstrap interval,
+on logarithmic scales. The dashed line has slope $-1/2$ and passes through the median at $n = 20$, $\theta = 100$. It is
+a reference for the rate, not a fit, and the theory does not predict the level at these $\theta$. The proved bound of
+Proposition~\ref{prop:anchor-slack} is of order $\theta^{-1/2} + 1/t$, with $t = |N^+|$ of the order of $n$, so where the
+term $1/t$ dominates the bound would let the curves flatten. In these cells they have not. Diagnostic evidence, not a
+proof of the mechanism. \emph{Source:} author's simulation, no data, script \fname{checks/make\_idecay.py} on the games of \fname{sims/verify\_tightness\_light.py} (master seed 20261012), bootstrap seeds derived from 20261105, record \fname{results/idecay/}. \pkgsource{fig-idecay}}
+\label{fig:idecay}
+\end{figure}
+\begingroup\small\noindent\emph{Notes to Figure~\ref{fig:idecay}.} Here $I^- = \sum_{i \in N^-}M_i - M(N^-)$, with $N^+$
+the members whom the needs target pays more than the market split, as in Proposition~\ref{prop:room}. $I^-$ takes both
+signs, negative in about half of the games, so the figure shows $|I^-|$. The cells are those of this section with
+$\theta$ from 100 to 1{,}600 (to 800 for $n = 20$), \idecaymincell{} to \idecaymaxcell{} games each, \idecayrecords{}
+in all. The cells $\theta = 10$, 20 and 50 hold five games each and are left out. Fitted slopes of $\log$ median in
+$\log\theta$: $n = 10$, \idecayslopeTen, $n = 15$, \idecayslopeFifteen, and $n = 20$, \idecayslopeTwenty. The markers of the three sizes are shifted slightly sideways at each $\theta$ so that they do not overlap. Each game is
+regenerated from its seed and checked against the stored $V$, $\Pi$ and $L$. Script \fname{checks/make\_idecay.py},
+bootstrap seed 20261105, record folder \fname{results/idecay/}.\par\endgroup\medskip

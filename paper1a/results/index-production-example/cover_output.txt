@@ -1,0 +1,13 @@
+Index's four-member witness: v{12} = 3/5, v{13} = 3/5, v{14} = 3/5, v{234} = 1/2, V = 1, p = (11/20, 11/50, 11/50, 1/100)
+superadditive cover changes: v{123} from 0 to 3/5, v{124} from 0 to 3/5, v{134} from 0 to 3/5
+PASS the cover is totally balanced: every subgame has a nonempty core
+PASS the cover is the minimum of 5 additive games, a production game with 5 resources and one product that uses one unit of each; member i owns the i-th entry of each vector (scaled by 10):
+     (6, 0, 0, 10)
+     (6, 0, 10, 0)
+     (6, 10, 0, 0)
+     (5, 3, 1, 1)
+     (0, 10, 10, 10)
+PASS same core: True
+original: F = 10/17, tight bound = 2/3, U = 10/11
+cover:    F = 10/17, tight bound = 2/3, U = 10/11
+PASS the cover keeps F, the tight bound and U; it is a production venture with the tight bound above F

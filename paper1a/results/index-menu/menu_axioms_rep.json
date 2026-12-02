@@ -1,0 +1,950 @@
+{
+"F": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"U1": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 5,
+"example": {
+"base": {
+"n": 3,
+"V": "3",
+"v": {
+"0": "81/80",
+"1": "57/100",
+"2": "9/200",
+"0,1": "741/400",
+"0,2": "42/25",
+"1,2": "9/40"
+},
+"p": [
+"3/10",
+"6/5",
+"3/2"
+]
+},
+"k": 2,
+"I": "47/66",
+"I_replica": "183/278"
+}
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"U": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 7,
+"example": {
+"base": {
+"n": 3,
+"V": "1",
+"v": {
+"0,1": "3/5",
+"0,2": "3/5",
+"1,2": "3/5"
+},
+"p": [
+"3/5",
+"1/5",
+"1/5"
+]
+},
+"k": 2,
+"I": "2/3",
+"I_replica": "1/2"
+}
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Upart": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 2,
+"example": {
+"base": {
+"n": 3,
+"V": "1",
+"v": {
+"0,1": "3/5",
+"0,2": "3/5",
+"1,2": "3/5"
+},
+"p": [
+"3/5",
+"1/5",
+"1/5"
+]
+},
+"k": 2,
+"I": "2/3",
+"I_replica": "1/2"
+}
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Utilde": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 1,
+"example": {
+"base": {
+"n": 4,
+"V": "1",
+"v": {
+"0,1": "3/5",
+"0,2": "3/5",
+"0,3": "3/5",
+"1,2,3": "1/2"
+},
+"p": [
+"11/20",
+"11/50",
+"11/50",
+"1/100"
+]
+},
+"k": 2,
+"I": "2/3",
+"I_replica": "10/17"
+}
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Anuc": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Acen": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Aworst": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Afar": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"D1": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Dinf": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Cov": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+},
+"Lam": {
+"N0": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N3": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"SE": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N4": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N5": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N6": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"N7": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"REP": {
+"tests": 40,
+"violations": 0,
+"example": null
+},
+"T1i": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T1ii": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QC": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"T2": {
+"tests": 0,
+"violations": 0,
+"example": null
+},
+"QSA": {
+"tests": 0,
+"violations": 0,
+"example": null
+}
+}
+}

@@ -1,0 +1,5 @@
+Saved prediction for tightness, n = 25, theta = 400 (before the run; data at commit 2f2c3c1).
+From n = 25, theta = 100 and 200 only: mean 1 - r = 0.2696 (20 instances) and 0.2237 (20 instances).
+Model A (1 - r = g + b theta^-1/2): g = 0.1130, b = 1.566. Predicted mean 1 - r at theta 400: 0.1913; parameter 90% interval [0.1723, 0.2098]; predictive 90% interval for a 20-instance mean [0.1703, 0.2115].
+Model B (power law to 0): s = -0.263. Predicted geometric mean 1 - r: 0.1854; parameter 90% interval [0.1678, 0.2042]; predictive 90% interval [0.1663, 0.2057].
+Evaluate with --evaluate once the cell exists. The evaluation does not refit.

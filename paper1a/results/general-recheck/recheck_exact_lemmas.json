@@ -1,0 +1,112 @@
+{
+ "master_seed": 7700123,
+ "games": 6000,
+ "games_with_tie": 1531,
+ "coalitions": 263664,
+ "splits_checked": 6744,
+ "lemma1_fail": 0,
+ "lemma2_fail": 0,
+ "lemma2_checks_tie_games": 140590,
+ "lemma3_low_fail": 0,
+ "lemma3_up_fail": 0,
+ "lemma3_sq_fail": 0,
+ "lemma4_cases": 10682,
+ "lemma4_fail": 0,
+ "lemma5_fail": 0,
+ "k2_equality_fail_distinct": 0,
+ "k2_equality_fail_tie": 4042,
+ "k2_tie_cases": 9708,
+ "counterexample_no_G4": {
+  "q": [
+   [
+    5,
+    5,
+    1
+   ],
+   [
+    3,
+    7,
+    2
+   ],
+   [
+    7,
+    3,
+    1
+   ],
+   [
+    4,
+    6,
+    3
+   ]
+  ],
+  "qN": [
+   19,
+   21,
+   7
+  ],
+  "kstar": 2,
+  "Pi": 0,
+  "pair12_tie_in_N": false,
+  "additive": true
+ },
+ "contrast_grand_coalition_only": {
+  "q": [
+   [
+    0,
+    10,
+    4
+   ],
+   [
+    10,
+    0,
+    4
+   ],
+   [
+    5,
+    5,
+    4
+   ],
+   [
+    5,
+    5,
+    4
+   ]
+  ],
+  "qN": [
+   20,
+   20,
+   16
+  ],
+  "kstar": 2,
+  "Pi": 4,
+  "additive": false
+ },
+ "examples": {
+  "k2_tie": {
+   "q": [
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "S": [
+    2
+   ],
+   "kstar": 0,
+   "iota": 4,
+   "rhs": 0
+  }
+ }
+}

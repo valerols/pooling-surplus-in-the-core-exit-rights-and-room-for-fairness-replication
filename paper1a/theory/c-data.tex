@@ -1,0 +1,70 @@
+\section{Sources and reproduction of the figures and tables}\label{app:sources}
+
+This appendix records the sources of the figures (Appendix~\ref{app:figsrc}) and of the tables
+(Appendix~\ref{app:tabsrc}). Part~I of this README and the files it names give, for every table, the scripts, the
+commands and the records. The
+household data of the energy application, and the sources of its figures and tables, are in \citet{suteu2026energy}.
+
+\subsection{Sources and computation of the figures}\label{app:figsrc}
+Entries are copied verbatim from the original captions. Where the computation of a figure is described elsewhere (for instance in Appendix~\ref{app:scan}), this section records only the figure-specific scripts and seeds. Each entry gives what was removed from the caption of a figure in the main text. The entries cover the figures of the main text and the figures that stood in the main text earlier, in the order of the paper, except Figure~\ref{fig:intro-room}. Its panel~(a) is a construction and its panel~(b) is copied from another paper (Part~I, Section~2.3), and the sentences moved from its caption are in Appendix~\ref{app:capmoved}. Each entry names the printed number, the script by file name and the record. The other figures give their source in their caption, and Part~I, Section~7, gives the script, seeds and records behind each.
+
+\paragraph*{Figure~\ref{fig:intro-example}.} Nothing was moved out of the caption. Every number and point of the figure is certified in exact rational arithmetic: the values of the coalitions from~\eqref{eq:value}, the vertices of the core, the market split, the secession thresholds, the budget $F = \tmxF$ (by the exact linear program, by the duality formula over every minimal balanced collection and by the formula for three members of Theorem~\ref{thm:duality}(c), which agree), the unique best anchor, $\Pi = \tmxPi$ and $L = \tmxL$. Panel~(b) enlarges the rectangle of panel~(a). \emph{Source:} author's construction, a stylized example with no data. \emph{Script and record.} \fname{make\_intro\_example.py}, which writes the record \fname{paper1a/results/intro-example/intro\_example.json} and \fname{intro-example-data.tex}, no random draw.
+
+\paragraph*{Figure~\ref{fig:competitors}.} Exact values of a three-member example: $1/5$, $1/3$, $1/2$ and $2/3$, with every coordinate of the figure checked by a script. The notes are in Appendix~\ref{app:r3}. \emph{Source:} author's construction, a stylized example with no data, script \fname{index\_fig\_competitors\_example.py} (record \fname{paper1a/results/index-fig-competitors/}). \pkgsource{fig-competitors}
+
+\paragraph*{Figure~\ref{fig:triangle}.} With the members' own noise fixed, the net positions rise linearly with the market's common shock. The trade is the slack at the market split. Weighting the triangle by the density of the shock gives the coalition's expected slack in the market. The members' noise keeps $\Delta$ away from zero. \emph{Source:} author's construction, a schematic illustration with no data. \emph{Script and record.} None. The figure is drawn in TikZ in \fname{fig-triangle.tex}, with no computation.
+
+\paragraph*{Figure~\ref{fig:mirror}.} Nothing was moved out of the caption. \emph{Source:} author's construction, a schematic illustration with no data. \emph{Script and record.} None. The figure is drawn in TikZ in \fname{fig-mirror.tex}, with no computation.
+
+\paragraph*{Figure~\ref{fig:threshold}.} Each size that reaches the transition gives one marker there, and these markers fall as $\theta = T/n^{3/2}$ rises across sizes, as they would on one curve. With one marker per size inside the transition, the sample cannot show more. The figure shows smooth positions. The two lines are the certified constants of two propositions proved for the benchmark with standard normal shocks and noise and all types zero. Below \thrcothree{} the budget is zero with a probability that tends to one, for every membership (Proposition~\ref{prop:threeway}, and below \thrlow{} Propositions~\ref{prop:bracket} and~\ref{prop:odd}). Above \thrlin{} it is positive for every target with a probability that tends to one (Proposition~\ref{prop:linear}). Both hold as $n$ grows. Data cover \thrnlist{} members and \thrTlist{} markets, \thrcellmin{} to \thrcellmax{} games per point. \emph{Source:} author's computation on random games, no data, the scan of Appendix~\ref{app:scan} (script \fname{glove\_scan.py}, master seed 20261012), lines and bands from \fname{make\_threshold\_tex.py}. \emph{Record.} \fname{glove\_scan.jsonl} in \fname{paper1a/results/}, with \fname{glove\_scan\_summary.txt} beside it.
+
+\paragraph*{Figure~\ref{fig:coreshape}.} Panel~(a): every member adds $M_i = 5$ and $\Pi = 6$, and the cube has half-width $\Pi/n = 2$ around $r = (3, 3, 3)$. Panel~(b): $v(\{1, 2\}) = 6 = V$, and a target $p'$ on the edge gives member 3 nothing. Panel~(b) in full: member 3 adds nothing, $v(\{1, 2\}) = 6 = V$: a member whose demand falls only in markets without supply, such as, in an energy community, a household that uses power only after dark. Every stable split gives member 3 zero, the pair $\{1, 2\}$ and member 3 are held, and the core is the edge $x_3 = 0$ from member 1 to member 2. \emph{Source:} author's construction, a stylized example with no data. \emph{Script and record.} None. The figure is drawn in TikZ in \fname{fig-coreshape.tex}, with no computation.
+
+\paragraph*{Figure~\ref{fig:scatter-indices}.} The \scplotted{} random games with a budget strictly between 0 and 1, from the recorded values of record \fname{paper1a/results/index-menu/} (master seed 20261108), with no new run. The notes are in Appendix~\ref{app:r3}. \emph{Source:} author's computation on random games, no data, script \fname{index\_fig\_scatter.py} (record \fname{paper1a/results/index-fig-scatter/}).
+
+\paragraph*{Figure~\ref{fig:band}.} Triangles at one hit the cap, since $F$ is a share. The games are the \bandcount{} of \bandtotal{} with a positive budget among random games of \bandnlist{} members with glove markets or smooth positions and equal needs. Games from the scan of Appendix~\ref{app:scan}. Budgets are computed by brute force, with every coalition's constraint written out and solved in floating point. \emph{Source:} author's computation on random games, no data, script \fname{lower\_band\_check.py} on the games of the scan of Appendix~\ref{app:scan} (\fname{glove\_scan.py}, master seed 20261012). \emph{Record.} \fname{lower\_band\_check.jsonl} and \fname{lower\_band\_check.txt} in \fname{paper1a/results/}.
+
+\paragraph*{Figure~\ref{fig:regimes}.} When an internal market is unbalanced on average, the pivotal surplus vanishes exponentially fast, and with it all room for fairness unless needs-based sharing is itself the dual-price split. Three resources and three products for the single-market games, \figregT{} two-sided markets for the last. Means over \figregdraws{} draws per point, \figregmktdraws{} for the last. \emph{Source:} author's simulation, no data, script \fname{fig\_regimes.py}, seeds derived from master seed 20261012 and recorded in \fname{results/fig\_regimes.json}.
+
+\paragraph*{Figure~\ref{fig:phase}.} In panel~(a) the lines are the two certified constants of Figure~\ref{fig:threshold}: below $c = \thrcothree$ the budget is zero with a probability that tends to one, for every membership, and above $c = \thrlin$ it is positive for every target with a probability that tends to one. Both statements hold as $n$ grows. In panel~(b) no line is proved. Far above the lines the core is fat. Below them, in the benchmark with standard normal shocks and noise and all types zero, it is flat for every number of members, and the budget is zero, with a probability tending to one (Propositions~\ref{prop:bracket}, \ref{prop:odd} and~\ref{prop:threeway}). \emph{Source:} author's computation on random games, no data, the scan of Appendix~\ref{app:scan} (script \fname{glove\_scan.py}, master seed 20261012), drawn by \fname{make\_threshold\_tex.py}. \emph{Record.} \fname{glove\_scan.jsonl} in \fname{paper1a/results/}.
+
+\paragraph*{Figure~\ref{fig:threshold-glove}.} Both series of the scan of Figure~\ref{fig:threshold}, smooth positions and glove markets, with the two certified constants for smooth positions. No line is proved for glove markets. \emph{Source:} author's computation on random games, no data, the scan of Appendix~\ref{app:scan} (script \fname{glove\_scan.py}, master seed 20261012), bands and lines from \fname{make\_threshold\_tex.py}. \emph{Record.} \fname{glove\_scan.jsonl} in \fname{paper1a/results/}.
+
+\paragraph*{Figure~\ref{fig:zero}.} A dispensable member is a household that adds nothing to the others. \emph{Source:} author's computation on small model games with integer positions, no data, script \fname{small\_communities.py} (enumeration, and random profiles from master seed 20261018). \emph{Record.} \fname{small\_communities.json} in \fname{paper1a/results/}.
+
+\subsection{Sentences moved from the captions of the paper}\label{app:capmoved}
+The captions of the paper say what is shown, how to read it and what kind of evidence it is. The sentences below
+stood in those captions in an earlier version and give further detail: sampling errors, how a band or a bound was
+obtained, and facts about the proofs. They are printed as they stood, each under the number of its figure or table,
+so a sentence that starts with "It" speaks of that figure or table. Figure and table numbers are those of the paper,
+or of this part where they start with R.
+
+\paragraph*{Figure~\ref{fig:intro-room}.} It is $n$ times the mean pivotal bound $\min\{1, 2\Pi/L\}$ of Theorem~\ref{thm:pivot}, computed, from the lowest to the highest across the four data sets, with $\Pi$ the pivotal surplus and $L$ the distance from the needs-based to the shadow-price division.
+
+\paragraph*{Figure~\ref{fig:threshold}.} Each marker is a share of \thrcellmin{} to \thrcellmax{} games, so its binomial standard error is at most \thrsharesemax, and the widest 95\% Wilson interval of a marker has half-width \thrwilsonhalfmax. Below \thrlow{} a mirroring cut alone does (Propositions~\ref{prop:bracket} and~\ref{prop:odd}).
+
+\paragraph*{Figure~\ref{fig:scatter-indices}.} It is computed from the values of the coalitions, and the tight bound from what each coalition can get in the core. The marks are the \scplotted{} random games whose budget lies strictly between 0 and 1.
+
+\paragraph*{Figure~\ref{fig:replica}.} This keeps straight lines and the ratios of lengths along them. Every budget is certified by an exact primal and an exact dual solution of Program~\ref{prog:budget}, checked against all \figrepCoal{} coalitions of the replicas of sizes 1 to \figrepK.
+
+\paragraph*{Figure~\ref{fig:regimes}.} The last triangle rests on one draw with a positive value, so its standard error is as large as its mean.
+
+\paragraph*{Figure~\ref{fig:floor}.} Its smallest value is \floormin{} in (a), where for large games it approaches $\varphi(0)/2$, with $\varphi$ the standard normal density, $\approx \floorlimit$ (dashed), and \glovefloormin{} in (b).
+
+\paragraph*{Figure~\ref{fig:phase}.} Far above the lines the budget is of order $1/n$ (Theorem~\ref{thm:floor}).
+
+\paragraph*{Figure~\ref{fig:moments}.} The probability itself tends to one there, by a conditioning that the bound does not use (Appendix~\ref{app:thresh:sharp}).
+
+\paragraph*{Table~\ref{tab:census}.} In \censearchcut{} of them, \censearchcuteighteen{} at $n = 18$ and \censearchcuttwenty{} at $n = 20$, the search was cut off at \censearchcap{} nodes before it finished, so a co-partition is not excluded there. The largest co-partition found has \cenmaxpartsfound{} parts.
+
+\paragraph*{Figure~\ref{fig:threshold-glove}.} The markers of smooth positions fall as $\theta$ rises across sizes, as they would on one curve. Those of glove markets fall too, except for two neighbouring pairs whose order is reversed by less than the sampling noise of cells of this size. With one marker per size inside each transition, the sample cannot show one curve for either kind. These ranges are read from the markers, each a share with a binomial standard error of at most \thrsharesemax, and have no standard error of their own.
+
+\paragraph*{Figure~\ref{fig:threeway}.} On the path through partitions that share one part, away from its end at a relabelling, the computed values are at least \twfacemin, and over \twrandcount{} random overlaps they are at least \twrandmin.
+
+\paragraph*{Figure~\ref{fig:tightsim}.} In this range the simulated budgets agree, in almost all games with $\theta \ge 100$, with a closed form that is proved to hold near the limit game, and the estimated mean of its shortfall term agrees, within the sampling error, with the estimated mean shortfall of $r$ from its proved limit. At a fixed number of members that term is proved to stay below a positive level and to vanish as the number of markets grows, so the fitted form is a fit to this range and is not the expansion in the number of markets (Appendix~\ref{app:approach}).
+
+\paragraph*{Table~\ref{tab:pivot-floor}.} $^\dagger$: the rule fixed before the run gives \pvSKeptRuleFloor{} here ($\gamma = \pvSKeptRuleGamma$, $\vartheta = \pvSKeptRuleTheta$). The table prints the higher floor that Theorem~\ref{thm:pivot-floor} gives with the certified parameters of its earlier version, whose failure bound also covers an event the theorem does not need.
+
+\paragraph*{Figure~\ref{fig:pivot-floor}.} The smaller floor of Theorem~\ref{thm:pivot-random} for weights drawn at random is in Table~\ref{tab:pivot-random} and is not drawn. Simulated games exist at 10, 15 and 20 members for $\tau = 1/16$ and at 10 and 15 members for $\tau = 1$.
+
+\input{../replication/from-the-paper/table-sources}

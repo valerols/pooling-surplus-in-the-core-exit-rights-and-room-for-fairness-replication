@@ -1,0 +1,10 @@
+Rerun of the certified records printed by Paper 1A, each script
+run from a scratch copy of paper1a/code at this branch's head with an empty record folder, then compared field by
+field with the committed record (every field except the run time "seconds").
+
+pivotfloor_certify.py --procs 2 (version 2): results/tightness-pivot-certified/enclosures.jsonl: 30 of 30 cells identical; summary.txt identical
+pivotfloor_sharpen.py fixed --procs 2: results/tightness-pivot-sharpened/fixed.jsonl: 36 of 36 cells identical; fixed_summary.txt identical
+pivotfloor_sharpen.py random --procs 2: results/tightness-pivot-sharpened/random.jsonl: 12 of 12 cells identical; random_summary.txt identical
+certify_gn.py: results/gn_certified.json identical except the run metadata; gn_certified.txt identical
+plateau_constants.py: results/plateau-order/constants.json identical except the run metadata; constants.txt identical except the time stamp and run time
+Differences: none.

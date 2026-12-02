@@ -1,0 +1,138 @@
+{
+ "glove_scan|enumeration": {
+  "source": "glove_scan",
+  "method": "enumeration",
+  "checked": 960,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 0.0,
+  "max_stored_minus_new": 0.0,
+  "sizes": [
+   4,
+   6,
+   8
+  ]
+ },
+ "townsend|cross-check": {
+  "source": "townsend",
+  "method": "cross-check",
+  "checked": 8,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 8.326672684688674e-17,
+  "max_stored_minus_new": -1.3877787807814457e-17,
+  "sizes": [
+   22,
+   24,
+   30
+  ],
+  "worst_violation_over_V": 1.2605421315930223e-15
+ },
+ "townsend|enumeration": {
+  "source": "townsend",
+  "method": "enumeration",
+  "checked": 32,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 8.326672684688674e-17,
+  "max_stored_minus_new": 0.0,
+  "sizes": [
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20
+  ]
+ },
+ "calib_sets|cross-check": {
+  "source": "calib_sets",
+  "method": "cross-check",
+  "checked": 70,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 0.0,
+  "max_stored_minus_new": 0.0,
+  "sizes": [
+   30,
+   50
+  ],
+  "worst_violation_over_V": 1.8279690981586757e-13
+ },
+ "calib_sets|enumeration": {
+  "source": "calib_sets",
+  "method": "enumeration",
+  "checked": 180,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 0.0,
+  "max_stored_minus_new": 0.0,
+  "sizes": [
+   5,
+   10,
+   20
+  ]
+ },
+ "ideal|cross-check": {
+  "source": "ideal",
+  "method": "cross-check",
+  "checked": 201,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 9.43689570931383e-15,
+  "max_stored_minus_new": 9.43689570931383e-15,
+  "sizes": [
+   21,
+   25,
+   30,
+   31,
+   50
+  ],
+  "worst_violation_over_V": 2.0483875942165806e-10
+ },
+ "ideal|enumeration": {
+  "source": "ideal",
+  "method": "enumeration",
+  "checked": 520,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 1.0247358517290195e-13,
+  "max_stored_minus_new": 1.0247358517290195e-13,
+  "sizes": [
+   5,
+   10,
+   11,
+   15,
+   20
+  ]
+ },
+ "app_risk|enumeration (cell mean of 20 villages)": {
+  "source": "app_risk",
+  "method": "enumeration (cell mean of 20 villages)",
+  "checked": 10,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 6.550749526157418e-16,
+  "max_stored_minus_new": 2.7755575615628914e-16,
+  "sizes": [
+   15,
+   20
+  ]
+ },
+ "threshold_locate|enumeration": {
+  "source": "threshold_locate",
+  "method": "enumeration",
+  "checked": 1170,
+  "failed_runs": 0,
+  "changed": 0,
+  "max_abs_diff": 3.1032030189948044e-08,
+  "max_stored_minus_new": 2.6302769486262283e-14,
+  "sizes": [
+   12,
+   16,
+   20
+  ],
+  "flat_flag_changed": 1
+ }
+}

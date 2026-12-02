@@ -1,0 +1,508 @@
+{
+ "script": "fullcheck_identities.py",
+ "master": 20261201,
+ "cells": [
+  {
+   "K": 2,
+   "n": 2,
+   "R": 3,
+   "games": 150,
+   "distinct": 126,
+   "failures": 0,
+   "tie_sandwich_violations": 14
+  },
+  {
+   "K": 2,
+   "n": 2,
+   "R": 6,
+   "games": 150,
+   "distinct": 138,
+   "failures": 0,
+   "tie_sandwich_violations": 8
+  },
+  {
+   "K": 2,
+   "n": 2,
+   "R": 20,
+   "games": 150,
+   "distinct": 141,
+   "failures": 0,
+   "tie_sandwich_violations": 8
+  },
+  {
+   "K": 2,
+   "n": 3,
+   "R": 3,
+   "games": 150,
+   "distinct": 128,
+   "failures": 0,
+   "tie_sandwich_violations": 51
+  },
+  {
+   "K": 2,
+   "n": 3,
+   "R": 6,
+   "games": 150,
+   "distinct": 140,
+   "failures": 0,
+   "tie_sandwich_violations": 27
+  },
+  {
+   "K": 2,
+   "n": 3,
+   "R": 20,
+   "games": 150,
+   "distinct": 147,
+   "failures": 0,
+   "tie_sandwich_violations": 9
+  },
+  {
+   "K": 2,
+   "n": 4,
+   "R": 3,
+   "games": 150,
+   "distinct": 133,
+   "failures": 0,
+   "tie_sandwich_violations": 89
+  },
+  {
+   "K": 2,
+   "n": 4,
+   "R": 6,
+   "games": 150,
+   "distinct": 143,
+   "failures": 0,
+   "tie_sandwich_violations": 43
+  },
+  {
+   "K": 2,
+   "n": 4,
+   "R": 20,
+   "games": 150,
+   "distinct": 144,
+   "failures": 0,
+   "tie_sandwich_violations": 40
+  },
+  {
+   "K": 2,
+   "n": 5,
+   "R": 3,
+   "games": 150,
+   "distinct": 132,
+   "failures": 0,
+   "tie_sandwich_violations": 219
+  },
+  {
+   "K": 2,
+   "n": 5,
+   "R": 6,
+   "games": 150,
+   "distinct": 142,
+   "failures": 0,
+   "tie_sandwich_violations": 107
+  },
+  {
+   "K": 2,
+   "n": 5,
+   "R": 20,
+   "games": 150,
+   "distinct": 149,
+   "failures": 0,
+   "tie_sandwich_violations": 15
+  },
+  {
+   "K": 2,
+   "n": 6,
+   "R": 3,
+   "games": 150,
+   "distinct": 140,
+   "failures": 0,
+   "tie_sandwich_violations": 233
+  },
+  {
+   "K": 2,
+   "n": 6,
+   "R": 6,
+   "games": 150,
+   "distinct": 139,
+   "failures": 0,
+   "tie_sandwich_violations": 305
+  },
+  {
+   "K": 2,
+   "n": 6,
+   "R": 20,
+   "games": 150,
+   "distinct": 146,
+   "failures": 0,
+   "tie_sandwich_violations": 118
+  },
+  {
+   "K": 2,
+   "n": 7,
+   "R": 3,
+   "games": 150,
+   "distinct": 130,
+   "failures": 0,
+   "tie_sandwich_violations": 998
+  },
+  {
+   "K": 2,
+   "n": 7,
+   "R": 6,
+   "games": 150,
+   "distinct": 143,
+   "failures": 0,
+   "tie_sandwich_violations": 389
+  },
+  {
+   "K": 2,
+   "n": 7,
+   "R": 20,
+   "games": 150,
+   "distinct": 143,
+   "failures": 0,
+   "tie_sandwich_violations": 427
+  },
+  {
+   "K": 3,
+   "n": 2,
+   "R": 3,
+   "games": 150,
+   "distinct": 89,
+   "failures": 0,
+   "tie_sandwich_violations": 23
+  },
+  {
+   "K": 3,
+   "n": 2,
+   "R": 6,
+   "games": 150,
+   "distinct": 109,
+   "failures": 0,
+   "tie_sandwich_violations": 14
+  },
+  {
+   "K": 3,
+   "n": 2,
+   "R": 20,
+   "games": 150,
+   "distinct": 134,
+   "failures": 0,
+   "tie_sandwich_violations": 9
+  },
+  {
+   "K": 3,
+   "n": 3,
+   "R": 3,
+   "games": 150,
+   "distinct": 85,
+   "failures": 0,
+   "tie_sandwich_violations": 74
+  },
+  {
+   "K": 3,
+   "n": 3,
+   "R": 6,
+   "games": 150,
+   "distinct": 112,
+   "failures": 0,
+   "tie_sandwich_violations": 42
+  },
+  {
+   "K": 3,
+   "n": 3,
+   "R": 20,
+   "games": 150,
+   "distinct": 137,
+   "failures": 0,
+   "tie_sandwich_violations": 8
+  },
+  {
+   "K": 3,
+   "n": 4,
+   "R": 3,
+   "games": 150,
+   "distinct": 98,
+   "failures": 0,
+   "tie_sandwich_violations": 141
+  },
+  {
+   "K": 3,
+   "n": 4,
+   "R": 6,
+   "games": 150,
+   "distinct": 121,
+   "failures": 0,
+   "tie_sandwich_violations": 91
+  },
+  {
+   "K": 3,
+   "n": 4,
+   "R": 20,
+   "games": 150,
+   "distinct": 140,
+   "failures": 0,
+   "tie_sandwich_violations": 21
+  },
+  {
+   "K": 3,
+   "n": 5,
+   "R": 3,
+   "games": 150,
+   "distinct": 106,
+   "failures": 0,
+   "tie_sandwich_violations": 258
+  },
+  {
+   "K": 3,
+   "n": 5,
+   "R": 6,
+   "games": 150,
+   "distinct": 128,
+   "failures": 0,
+   "tie_sandwich_violations": 59
+  },
+  {
+   "K": 3,
+   "n": 5,
+   "R": 20,
+   "games": 150,
+   "distinct": 142,
+   "failures": 0,
+   "tie_sandwich_violations": 35
+  },
+  {
+   "K": 3,
+   "n": 6,
+   "R": 3,
+   "games": 150,
+   "distinct": 116,
+   "failures": 0,
+   "tie_sandwich_violations": 342
+  },
+  {
+   "K": 3,
+   "n": 6,
+   "R": 6,
+   "games": 150,
+   "distinct": 121,
+   "failures": 0,
+   "tie_sandwich_violations": 352
+  },
+  {
+   "K": 3,
+   "n": 6,
+   "R": 20,
+   "games": 150,
+   "distinct": 147,
+   "failures": 0,
+   "tie_sandwich_violations": 23
+  },
+  {
+   "K": 3,
+   "n": 7,
+   "R": 3,
+   "games": 150,
+   "distinct": 103,
+   "failures": 0,
+   "tie_sandwich_violations": 1177
+  },
+  {
+   "K": 3,
+   "n": 7,
+   "R": 6,
+   "games": 150,
+   "distinct": 123,
+   "failures": 0,
+   "tie_sandwich_violations": 467
+  },
+  {
+   "K": 3,
+   "n": 7,
+   "R": 20,
+   "games": 150,
+   "distinct": 146,
+   "failures": 0,
+   "tie_sandwich_violations": 51
+  },
+  {
+   "K": 4,
+   "n": 2,
+   "R": 3,
+   "games": 150,
+   "distinct": 41,
+   "failures": 0,
+   "tie_sandwich_violations": 25
+  },
+  {
+   "K": 4,
+   "n": 2,
+   "R": 6,
+   "games": 150,
+   "distinct": 83,
+   "failures": 0,
+   "tie_sandwich_violations": 16
+  },
+  {
+   "K": 4,
+   "n": 2,
+   "R": 20,
+   "games": 150,
+   "distinct": 126,
+   "failures": 0,
+   "tie_sandwich_violations": 6
+  },
+  {
+   "K": 4,
+   "n": 3,
+   "R": 3,
+   "games": 150,
+   "distinct": 56,
+   "failures": 0,
+   "tie_sandwich_violations": 61
+  },
+  {
+   "K": 4,
+   "n": 3,
+   "R": 6,
+   "games": 150,
+   "distinct": 83,
+   "failures": 0,
+   "tie_sandwich_violations": 58
+  },
+  {
+   "K": 4,
+   "n": 3,
+   "R": 20,
+   "games": 150,
+   "distinct": 132,
+   "failures": 0,
+   "tie_sandwich_violations": 15
+  },
+  {
+   "K": 4,
+   "n": 4,
+   "R": 3,
+   "games": 150,
+   "distinct": 65,
+   "failures": 0,
+   "tie_sandwich_violations": 154
+  },
+  {
+   "K": 4,
+   "n": 4,
+   "R": 6,
+   "games": 150,
+   "distinct": 107,
+   "failures": 0,
+   "tie_sandwich_violations": 45
+  },
+  {
+   "K": 4,
+   "n": 4,
+   "R": 20,
+   "games": 150,
+   "distinct": 124,
+   "failures": 0,
+   "tie_sandwich_violations": 24
+  },
+  {
+   "K": 4,
+   "n": 5,
+   "R": 3,
+   "games": 150,
+   "distinct": 70,
+   "failures": 0,
+   "tie_sandwich_violations": 216
+  },
+  {
+   "K": 4,
+   "n": 5,
+   "R": 6,
+   "games": 150,
+   "distinct": 105,
+   "failures": 0,
+   "tie_sandwich_violations": 107
+  },
+  {
+   "K": 4,
+   "n": 5,
+   "R": 20,
+   "games": 150,
+   "distinct": 137,
+   "failures": 0,
+   "tie_sandwich_violations": 14
+  },
+  {
+   "K": 4,
+   "n": 6,
+   "R": 3,
+   "games": 150,
+   "distinct": 82,
+   "failures": 0,
+   "tie_sandwich_violations": 560
+  },
+  {
+   "K": 4,
+   "n": 6,
+   "R": 6,
+   "games": 150,
+   "distinct": 107,
+   "failures": 0,
+   "tie_sandwich_violations": 143
+  },
+  {
+   "K": 4,
+   "n": 6,
+   "R": 20,
+   "games": 150,
+   "distinct": 132,
+   "failures": 0,
+   "tie_sandwich_violations": 157
+  },
+  {
+   "K": 4,
+   "n": 7,
+   "R": 3,
+   "games": 150,
+   "distinct": 80,
+   "failures": 0,
+   "tie_sandwich_violations": 662
+  },
+  {
+   "K": 4,
+   "n": 7,
+   "R": 6,
+   "games": 150,
+   "distinct": 105,
+   "failures": 0,
+   "tie_sandwich_violations": 635
+  },
+  {
+   "K": 4,
+   "n": 7,
+   "R": 20,
+   "games": 150,
+   "distinct": 137,
+   "failures": 0,
+   "tie_sandwich_violations": 334
+  }
+ ],
+ "totals": {
+  "games": 8100,
+  "coalitions": 324000,
+  "fail_form": 0,
+  "fail_pi": 0,
+  "fail_vertex": 0,
+  "fail_pair": 0,
+  "pair_checks": 641062,
+  "distinct_games": 6433,
+  "fail_sandwich": 0,
+  "fail_sandwich_b": 0,
+  "tie_games": 1667,
+  "tie_sandwich_violations": 9519
+ },
+ "seconds": 7.2,
+ "seed_rule": "default_rng([MASTER, 3, K, n, R, g]) for game g of cell (K, n, R)"
+}

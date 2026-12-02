@@ -1,0 +1,441 @@
+\section{Numerical checks of proofs, moved from the proof appendices of the paper}\label{app:numchecks}
+
+Each subsection below is a passage of a proof appendix of the paper, printed as it stood there. The paper keeps, in
+the same place, a sentence that says what was checked and refers here. The checks test proved statements. No proof
+rests on them.
+
+\subsection{The floor with a moved anchor (Proposition~\ref{prop:moved-anchor}, Appendix~\ref{app:band})}\label{num:band}
+
+The proposition was checked numerically twice, at the market split $r = x^*$ with $b = \varrho_1(x^*)$. In the
+\maVentures{} simulated two-sided games of Appendix~\ref{app:pivot-floor} (\fname{checks/usable\_cut.py}), the anchor and
+the mix of the proof were built and checked against every coalition. Their least slack is \maWorstSlack{} of the largest
+isolation cost, which is rounding, and the floor $F_b$ lies below the budget computed by a linear program over all
+coalitions in every game, by at least \maLargestGap{} in absolute value. An independent recomputation, with code
+written separately from that of the simulations, tried to break it on \maRecheckGames{} small games (\maRecheckGeneral{}
+general games with a stable split and random slacks, and \maRecheckMarket{} small two-sided games), in
+\maRecheckCases{} cases with $b = \varrho_1$, $\varrho_1/2$ and $\varrho_1/10$. The anchor and the mix, rebuilt in exact
+rational arithmetic, were stable in every case, the budget from the linear program was never below $F_b$ by more than
+\maRecheckLeast, and equality was attained, so the floor is tight. A sign error in the displacements or a wrong slack
+formula would have shown as a coalition with negative slack in exact arithmetic. These are tests, not a proof.
+
+\subsection{The welfare cost (Proposition~\ref{prop:welfare-cost} and Remark~\ref{rem:welfare-anchor}, Appendix~\ref{app:welfare-cost})}\label{num:welfare}
+
+\emph{A numerical check of the proof.} The proposition and Remark~\ref{rem:welfare-anchor} are proved, and the
+computations described here check steps of their proofs, not their conclusions. They were run before the limit for
+finitely many levels was added: Lemmas~\ref{lem:wa-pin} and~\ref{lem:wa-abel}, Proposition~\ref{prop:anchor-welfare}
+and the proof of the limit in Remark~\ref{rem:welfare-anchor} were not evaluated in drawn games. We drew \wlPreVentures{}
+games of the model of
+Proposition~\ref{prop:tight}, with \wlPreSizes{} members, $\theta_n$ equal to \wlPreThetas, $\tau$ equal to
+\wlPreTaus, and \wlPreReps{} games for each combination, and gave each game \wlPreProfiles{} needs profiles with \wlPreLevels{} levels
+(\wlPreRecords{} records, every coalition enumerated). With the grand coalition's own realised $\delta$ and $\eta$ in place of the bounds of
+the event, we evaluated~\eqref{eq:wc-gap}, the slack at the divide and the lower bounds on every payment of
+items~(1) and~(4) of the proof of Remark~\ref{rem:welfare-anchor} at the extreme best anchors, and the pivotal bound
+in every record, \eqref{eq:wc-upper} in the \wlPreRecordsUpper{} records with $\eta \le \bar v$, and~\eqref{eq:wc-lower} with
+$b = |N_{\mathrm{lo}}|$, together with the stability of the split of Step~3, in the \wlPreRecordsLower{} records in which this $b$ is
+at least $4c_0/\bar v$, $\eta \le \bar v$ and the realised $\delta$ is at most one. None of these checks failed. The
+design and the rule for reading it were fixed before the run.
+A second computation, written separately, repeated the checks on \wlAudVentures{} games with \wlAudNmin{} to \wlAudNmax{} members and \wlAudProfiles{} needs
+profiles each (\wlAudRecords{} records), with~\eqref{eq:wc-lower} for every admissible $b$ in \wlAudLower{} of them, and a third checked the
+algebra of the constants $c$, $C$ and $C_\gamma$ and evaluated the inequalities of Steps~2 to~4 on \wlReviewVectors{} weight vectors
+in the limit game. Neither found a failure. A wrong sign in the summation by parts, a missing
+factor in~\eqref{eq:wc-first}, or a split of Step~3 that is not stable would have shown up as a violated inequality
+in the cells where the realised $\delta$ is large. These sizes are far below the thresholds $n_2$ and $\theta_2$, so
+the computations test the steps of the proofs and not the order $1/n$, which rests on the proofs alone. The scripts,
+the seeds and the records are listed in \xref{Appendix}{app:comp}.
+
+\subsection{Beyond two-sided markets (Appendix~\ref{app:general})}\label{num:general}
+
+\paragraph*{Numerical checks.} The script \fname{checks/check\_general.py} (master seed 20261123, every record with
+its seed, record \fname{results/general/}) tests the four results in a model with $K$ price systems and
+$y_{ik} = A_k + e_{ik}$, where the levels $A_k$ are independent with a density on an interval (uniform or a rescaled beta
+law) and the members' parts $e_{ik}$ are independent and uniform, so that $f_{jk}$ follows from Lemma~\ref{lem:gen-state} by
+quadrature. These numbers are estimated or computed, not certified, and no proof rests on them.
+In exact integer arithmetic, \rsixteenIdGames{} random games with two to four price systems and three to seven members,
+\rsixteenIdCoalitions{} proper coalitions in all, gave \rsixteenIdFailures{} failures of the identities and inequalities of
+Lemmas~\ref{lem:gen-form} to~\ref{lem:gen-sandwich} (of \rsixteenIdPlanned{} games drawn, \rsixteenIdSkipped{} had a tie in the grand coalition,
+which Lemma~\ref{lem:gen-sandwich} excludes, and were skipped for all three lemmas). For Proposition~\ref{prop:gen-pi-limit}, in \rsixteenPiSettings{} settings with
+two to four systems, with and without types, and \rsixteenPiMarkets{} simulated markets per cell, the estimated ratio
+$\E\Pi_t/c_\Pi$ lies between \rsixteenPiLo{} and \rsixteenPiHi{} for $n$ from 40 to 160 (Monte Carlo standard errors at
+most \rsixteenPiSe), and at $n$ from 5 to 20 it lies between \rsixteenPiSmallLo{} and \rsixteenPiSmallHi{}. Against the count over all pairs, in the setting with three uniform levels of the example above,
+the same estimate is between \rsixteenAllLo{} and \rsixteenAllHi{} of it (standard errors at most \rsixteenAllSe), as the
+factor of one half there predicts. For Lemma~\ref{lem:gen-slack}, the estimated $\E\iota_t(S)/(c_0q)$ lies between
+\rsixteenSlackLo{} and \rsixteenSlackHi{} for coalitions with at least half the members, and between \rsixteenSlackAllLo{} and \rsixteenSlackHi{} over all
+\rsixteenSlackCells{} cells, the smallest for single members (\rsixteenSlackMarkets{} markets
+per cell, standard errors at most \rsixteenSlackSe). Budgets computed by linear program over all coalitions in
+\rsixteenBudGames{} games with 6 to 12 members and $\theta$ from 25 to 400 (all solved) satisfy $FL \le 2\Pi$ and
+$F \ge \bar\alpha(x^*)$ in every game. The cell means of $FL/(2\Pi)$, over \rsixteenBudReps{} games per cell, rise from
+\rsixteenRatioTwentyFiveLo{} to \rsixteenRatioTwentyFiveHi{} at $\theta = 25$ (standard errors at most
+\rsixteenRatioTwentyFiveSe) to \rsixteenRatioFourHundredLo{} to \rsixteenRatioFourHundredHi{} at $\theta = 400$ (at most
+\rsixteenRatioFourHundredSe), and those of $nF\,\mathrm{MAD}_n$ divided by $2c_0/\bar v$ from \rsixteenConstTwentyFiveLo{} to
+\rsixteenConstTwentyFiveHi{} to \rsixteenConstFourHundredLo{} to \rsixteenConstFourHundredHi{} (at most
+\rsixteenConstFourHundredSe), with three price systems behaving like the setting with two price systems. These sizes are far below
+the thresholds of Theorem~\ref{thm:gen-exact}, so they test the direction and the level, not the theorem's range.
+\xref{Appendix}{app:comp:theory} gives the details.
+
+\subsection{The pivot floor at fewer markets (Appendix~\ref{app:pivot-floor})}\label{num:pivot-sim}
+
+We simulated \pvSimGames{} more games of ten members at
+$8{,}760$, $4{,}000$ and $2{,}000$ markets (\fname{checks/pivotfloor\_sharpen\_sim.py}, master seed 20261122, the budget by a linear
+program over all coalitions). In every one of them the certificate of Corollary~\ref{cor:pivot-caps}(b) with the realized
+$\gamma$ lies below the exact $r$, its closed form agrees with a bisection on Proposition~\ref{prop:pivot-caps} to
+\pvSimTtwo, and the bound of part~(c) with the fixed set lies below the closed form. With $k = 5$ fixed, the event of
+Theorem~\ref{thm:pivot-floor} at the certified parameters holds in \pvSimFixedEvent{} of \pvSimFixedGames{} games, which is
+consistent with its certified probability of at least $0.95$, and the exact $r$ is at least the certified floor in all
+\pvSimFixedAbove. With the weights drawn for each game, $k$ falls in $\mathcal K$ in \pvSimRandIn{} of \pvSimRandGames{} games,
+the event of Theorem~\ref{thm:pivot-random} holds in all \pvSimRandEvent{} of them, and the exact $r$ is at least $f(k)$ in
+all \pvSimRandAbove. The mean of the realized certificate lies \pvSimCapGapLo{} to \pvSimCapGapHi{} below the mean of the
+exact $r$. These are tests at ten members, not proofs: a wrong direction in Proposition~\ref{prop:pivot-caps} or
+Corollary~\ref{cor:pivot-caps} would have shown a certificate above the exact budget, and a floor that fails more often
+than its bound would have shown games on the event with $r$ below the floor.
+
+\paragraph*{The floor beside the simulated ratio.} Figure~\ref{fig:pivot-floor} sets the floor beside the simulated ratio at $8{,}760$ markets. It uses the \maVentures{}
+simulated games used to test Proposition~\ref{prop:moved-anchor}, with the same weights (seeds
+$[20261117, 10, n, T, \tau\text{ index}, \text{draw}]$, all coalitions listed, the budget by a linear program, \fname{checks/usable\_truth.py}),
+of which \pvSimRepsATen, \pvSimRepsAFifteen{} and \pvSimRepsATwenty{} lie at $8{,}760$ markets with 10, 15 and 20 members
+at $\tau = 1/16$, and \pvSimRepsBTen{} and \pvSimRepsBFifteen{} with 10 and 15 members at $\tau = 1$. The estimated mean
+of $r$ is \pvSimRATen, \pvSimRAFifteen{} and \pvSimRATwenty{} at $\tau = 1/16$ (standard errors \pvSimRseATen,
+\pvSimRseAFifteen{} and \pvSimRseATwenty) and \pvSimRBTen{} and \pvSimRBFifteen{} at $\tau = 1$ (standard errors
+\pvSimRseBTen{} and \pvSimRseBFifteen). The figure also shows the mean over these games of the floor of
+Proposition~\ref{prop:moved-anchor} at the market split with $b = \varrho_1(x^*)$, which needs the whole game, and the limit
+$r_\infty$ of Lemma~\ref{lem:gn} as markets are added. The simulated games give weight two to the same $\lfloor n/2 \rfloor$
+members in every game, so the floor drawn is that of Theorem~\ref{thm:pivot-floor}, not the smaller one of
+Theorem~\ref{thm:pivot-random}. Three things stand out. Every simulated ratio lies well above the
+pivot floor. The floor falls with the number of members at $\tau = 1/16$, while the limit rises and the simulated means do not fall, so
+the share of the ratio that the floor captures shrinks as members are added. And at the data's numbers of members the
+floor is not near one at either noise level, so it is a floor and not exactness.
+
+\input{fig-pivot-floor}
+\FloatBarrier
+
+\subsection{Exit costs (Appendix~\ref{app:exit:numerics})}\label{num:exit-costs}
+
+
+The results of this part of the appendix are proved above. The computations reported here are checks of the proved statements, made
+with code written separately for each result and for each of two independent recomputations of it, and they are not part
+of any proof. Every budget below that was computed by a program is the value of the linear program over all coalitions (HiGHS, in floating point),
+with two certificates checked for each: a stable anchor and mix, checked against every coalition, and the balanced
+collection read from the multipliers, whose ratio $E/D$ was recomputed from the coalition values. Seeds derive from the
+master seeds \ecEsmallSeed{} (the game without the floor), \ecErecheckSeed{} (its independent recomputation) and \ecFsmallSeed{}
+(the floored game and its independent recomputation) and are written into
+every output line. The records, scripts and run logs are in \fname{results/exit-costs/},
+\fname{results/floored-exit-costs/} and the two independent check folders next to them.
+
+\paragraph*{Every game.} For the game without the floor, \ecEsmallBudgets{} budgets of games with three to eight
+members (random two-sided games and draws of the one-type Gaussian model), three cost forms and ten cost levels were
+computed. Monotonicity in the cost and the cap (Lemma~\ref{lem:ec-core}(a) and (b)), the bond identity of
+Lemma~\ref{lem:ec-core}(d), the cut bound of Proposition~\ref{prop:ec-cut} and the bound of
+Corollary~\ref{cor:exit-uniform} were checked on every budget, with \ecEsmallFailures{} failures. The independent recomputation added
+\ecErecheckInstances{} instances, with two and three members in exact rational arithmetic and four and five members by the
+program, including games with negative values and targets with a negative coordinate, with \ecErecheckFailures{} failed
+checks. For the floored game, \ecFsmallPairs{} pairs of a floored and an unfloored budget of \ecFsmallVentures{}
+games with three to eight members were computed. The identity of Proposition~\ref{prop:ec-floor}(c), solved as two
+separate programs, the order and the cap of Proposition~\ref{prop:ec-floor}(d) and (e), the nonnegative floored anchor
+of Proposition~\ref{prop:ec-floor}(a) and the bound of Proposition~\ref{prop:ec-spare} gave \ecFsmallFailures{} failures.
+The inequality $F^{\mathrm{fl}} \ge F/(2 - F)$ of Theorem~\ref{thm:ec-floor-gap}(a) held in every pair, with equality to
+$10^{-6}$ in \ecFsmallHalfEq{} of them, and the largest gap was \ecFsmallMaxGap. In the \ecFrecheckPairs{} pairs of the independent recomputation the
+largest gap under a cost per coalition was \ecFrecheckMaxGap, which lies within $\ecFrecheckDist$ of $3 - 2\sqrt2$, as
+Theorem~\ref{thm:ec-floor-gap} allows. Under a fee per member the same inequality failed in \ecFrecheckFeeFails{} of the
+recheck's pairs, which is consistent with Proposition~\ref{prop:ec-fee-floor}, and for the example of that proposition the
+program gave both bounds of its proof as the budgets in all \ecFfeeCases{} computed cases, to $\ecFfeeMaxErr$. A wrong sign
+of a cost in $E$ or $D$, a wrong identity in Proposition~\ref{prop:ec-floor} or a wrong numerator in
+Proposition~\ref{prop:ec-spare} would have shown as a violation of a bound that is attained in many of these instances.
+
+\paragraph*{The limit game.} The formula of Theorem~\ref{thm:ec-limit}(a) was compared with the program in
+\ecElimitGames{} limit cost games with \ecElimitNmin{} to \ecElimitNmax{} members, four noise variances and four weight
+profiles, for a cost per coalition, a fee per member and the concave schedule $\bar k\sqrt s$. The largest difference was
+$\ecElimitMaxDiff$ in the stored digits. In \ecEfloored{} floored games of a cost per coalition the budget equalled the
+single-coalition bound in \ecEflooredEqU{}, as the convexity of Theorem~\ref{thm:ec-floor-limit}(a) implies. For a cost on the
+coalitions $N \setminus \{i\}$ alone, which is not a concave schedule, the budget lay strictly below the minimum over cuts in
+\ecEformPbelow{} of \ecEformP{} games, by up to \ecEformPmaxGap, so Theorem~\ref{thm:ec-limit}(a) does not extend to it. The
+two-sided bounds and thresholds of Theorem~\ref{thm:ec-closed}(a), (b) and (d) held in all \ecElimitCellsB{} evaluations of
+the formula with up to \ecElimitBnmax{} members. For the floored game, \ecFlimitCellsA{} cells with three to ten members
+were computed by the program and \ecFlimitCellsB{} cells with up to \ecFlimitBnmax{} members by the formula. The identity
+$\bar F^{\mathrm{fl}} = \min\{\bar F, \bar Z\}$, the binding cut and the cap of Theorem~\ref{thm:ec-floor-limit}, the
+bounds of Theorem~\ref{thm:ec-floor-gap}(b) and the sufficient conditions of Theorem~\ref{thm:ec-coincide}(a) and (b) gave
+\ecFlimitFailures{} failures, while the floor was binding in \ecFlimitBindsA{} and \ecFlimitBindsB{} of these cells, so the
+checks were not vacuous. For one member of weight eight, a profile outside the admissible weights, the floor of a fee per
+member was binding at every size computed, up to \ecFoneEightNmax{} members. The largest difference between the program and the formula was $\ecFlimitMaxDiff$. On the family of
+Theorem~\ref{thm:ec-floor-gap}(c), at $n = \ecFsharpN$, the two limit budgets were computed at \ecFsharpUnfl{} and
+\ecFsharpFl, a gap of \ecFsharpGap, against the limit $3 - 2\sqrt2 \approx \ecFsharpLimit$ of the theorem. These
+computations would have detected a wrong binding size or admissibility condition in Theorem~\ref{thm:ec-limit}, a closed
+form with a wrong denominator, or a wrong class of binding cuts in Theorem~\ref{thm:ec-floor-limit}.
+
+\paragraph*{Realised games.} Theorems~\ref{thm:ec-compare} and~\ref{thm:ec-floor-compare} cannot be tested as stated at
+sizes that can be enumerated, because the constants of the event of Proposition~\ref{prop:tight} are not small there. Their
+proofs use only properties (I) and (II) of Lemma~\ref{lem:ec-event}. In \ecEtransferBudgets{} budgets of simulated
+games with six to ten members, the smallest $\delta$ and $\eta$ for which (I) and (II) hold were computed by
+enumeration, and the three parts of Theorem~\ref{thm:ec-compare} were checked with them, with \ecEtransferFailures{}
+violations. Two comparisons were pre-registered before their runs, with fixed decision rules. Without the floor, in
+\ecEpreBudgets{} budgets of the benchmark in \ecEpreCells{} cells with \ecEpreNmin{} to \ecEpreNmax{} members and
+$\theta$ from 25 to 400, the ratio of the realised budget to the limit budget of Theorem~\ref{thm:ec-limit} was
+estimated in each cell as a mean over \ecEpreRepsMin{} to \ecEpreRepsMax{} replications. In the \ecEpreAcells{} cells of the
+main rule (cells with $\theta \ge 100$, a limit budget of at most $0.95$, and a cost per coalition of at least $c_0T/4$ or a fee
+per member of at least $c_0T/(4n)$) the means lay between \ecEpreAmin{} (standard error \ecEpreAminSE) and \ecEpreAmax{} (\ecEpreAmaxValSE), with
+Monte Carlo standard errors of at most \ecEpreAmaxSE{} in every cell. The ratio of the budget to the bound of
+Corollary~\ref{cor:exit-uniform}, capped at one, lay between \ecEpreBmin{} (standard error \ecEpreBminSE) and \ecEpreBmax{} (\ecEpreBmaxSE) in the \ecEpreBcells{} cells
+of its rule and fell from 12 to 20 members in every comparison, and the cut along the needs divide was within the factor
+\ecEpreCmin{} (standard error \ecEpreCminSE) of the budget. This is consistent with Corollary~\ref{cor:ec-large} and Proposition~\ref{prop:ec-conjecture}.
+For the floored game, \ecFprePairs{} pairs of budgets from \ecFpreReps{} replications in \ecFpreCells{} cells with
+\ecFpreNmin{} to \ecFpreNmax{} members were computed. In all \ecFpreDisc{} cells at $\theta = 400$ where the two limit
+budgets differ by at least $0.02$, the realised floored budget was closer on average to the floored limit budget than to the
+unfloored one (\ecFpreAwins{} of \ecFpreDisc), with mean ratios to the floored limit budget between \ecFpreRhoMin{} (standard error \ecFpreRhoMinSE) and
+\ecFpreRhoMax{} (\ecFpreRhoMaxSE) over \ecFpreRepsMin{} to \ecFpreRepsMax{} replications and standard errors of at most \ecFpreMaxSE. The
+median error of that ratio over the cells with a limit budget of at most $0.95$, at the largest size, fell from
+\ecFpreMedA{} to \ecFpreMedB{} and \ecFpreMedC{} as $\theta$
+rose from 25 to 100 and 400 (medians over cells, for which the record keeps no standard error), and none of the \ecFprePairs{} pairs violated a statement that holds in every game
+(\ecFpreViolations{} violations). This is consistent with Corollary~\ref{cor:ec-floor-large}. At these sizes nothing is
+large, so the runs test the statements where all coalitions can be enumerated and say nothing about the limits.
+
+\paragraph*{What is not claimed.} The identity $F^{\mathrm{fl}} = \min\{F, Z\}$ holds in the limit game
+(Theorem~\ref{thm:ec-floor-limit}(b)) but not in every game: it failed in \ecFsmallMinformFails{} of the
+\ecFsmallPairs{} small pairs above, by up to \ecFsmallMinformErr, and in \ecFrecheckIdentityFails{} of the
+\ecFrecheckPairs{} pairs of the independent recomputation. In large games of the benchmark it holds up to a term that vanishes
+(Corollary~\ref{cor:ec-floor-large}(d)).
+
+\subsection{The law of approach: the simulations are not in the first-order regime (Appendix~\ref{app:approach})}\label{num:approach-level}
+
+The simulations of Figure~\ref{fig:tightsim} are not in the first-order regime of Theorem~\ref{thm:approach}. A pre-registered comparison of the \apStoredVentures{} stored simulated games with their own limits found $r$ below $r_\infty$ in \apStoredBelowLo{} to \apStoredBelowHi{} percent of the games of every cell. The estimated mean of $\sqrt T(r_\infty - r)$ stays near a positive level at each size, about \apStoredLevela{} (standard error \apStoredLevelSea), \apStoredLevelb{} (\apStoredLevelSeb), \apStoredLevelc{} (\apStoredLevelSec), \apStoredLeveld{} (\apStoredLevelSed), \apStoredLevele{} (\apStoredLevelSee) and \apStoredLevelf{} (\apStoredLevelSef) at \apRangeSizesWords{} members, from \apStoredCellMin{} to \apStoredCellMax{} games per cell. In the first-order regime this level would be near zero.
+
+\subsection{The law of approach: the registered direct test of Theorem~\ref{thm:approach}}\label{num:approach-direct}
+
+\paragraph*{Simulations of Theorem~\ref{thm:approach}.} A pre-registered direct test simulated games of the
+model with $n = \apDirSizes$ members, needs weight two for $k$ members and one for the others, for every $k$, at
+$T = \apDirTa$, $\apDirTb$ and $\apDirTc$ markets (\apDirRepsa, \apDirRepsb{} and \apDirRepsc{} games per cell), once with the noise variance of the
+simulations of Figure~\ref{fig:tightsim}, $\tau = 1/16$, and once with $\tau = 1$. Each budget was computed by the linear
+program over all coalitions. The test compared the mean and the standard deviation of $\sqrt T(F - F_\infty)$ and
+$\sqrt T(r - r_\infty)$ with those of $\Phi'(G)$ and $\mathcal R'(G)$, evaluated on a large seeded sample of markets. A cell
+counts as separated when the gap between the binding constraint of the limit game and its nearest competitor is at least
+\apDirKappa{} standard deviations of the noise at $T$ markets. With $\tau = 1$ all \apDirTauOneCells{} cells were consistent with the theorem at
+$T = \apDirTc$, \apDirTauOneSep{} of them separated. With $\tau = 1/16$ the \apDirMainSep{} separated cells were consistent with the normal law. In the \apDirMainOther{} others the estimated means
+of $F$ and $r$ lay below their limits or within sampling error of them, as Proposition~\ref{prop:approach-floor} allows, and all
+\apDirMainOther{} passed the one-sided check, which fails only if $F$ or $r$ lies above its limit. \apDirMainInconsistent{} of them failed the first
+registered rule, which compares every cell with the normal law, and that rule classed a fifth as not yet in the regime of the theorem, with its bias in the predicted direction. Of the \apDirSepAll{} separated cells, \apDirSepFbelow{} have $F_\infty < 1$, all
+with $\tau = 1$, and test the normal law of $F$. The others test the law of $r$ at $F_\infty = 1$. A long run on the author's
+computer continued the cells with $\tau = 1/16$ to $T = \apLongTa$ and $\apLongTb$ markets, with \apLongReps{} games per cell. At $T = \apLongTb$ all
+\apLongCells{} cells were consistent with the theorem: \apLongSep{} were separated and consistent with the normal law, and the \apLongOther{} others
+passed the one-sided check. Table~\ref{tab:approach-long} compares the estimated mean of
+$1 - r$ under weights drawn uniformly from $\{1, 2\}$ with $g(n) + b_\infty T^{-1/2}$, where $g(n)$ is the limit of
+Lemma~\ref{lem:fixedn}(c) and $b_\infty$ the negative coefficient of Remark~\ref{rem:approach-sim}. The estimated means lie within
+two standard errors of the prediction in \apLongWithinTwo{} of the \apLongRowsN{} rows and within \apLongWorstSE{} in the sixth. At these numbers of
+markets the term $b_\infty T^{-1/2}$ lies between $\apLongBtLo$ and $\apLongBtHi$ in absolute value, so the table is consistent with the level $g(n)$ to that precision
+and with the sign of $b_\infty$. The pre-registration was amended twice, each time before the runs that the
+amendment governs. The first amendment added the separation index and the one-sided check for cells that are not
+separated, and it kept the first rule, whose verdicts are reported beside the new ones. The second registered the long
+run. Neither amendment removed or changed a rule already registered. The record holds the commits of the
+pre-registration and of the amendments, and it does not time the first executions of the runs. Scripts
+\fname{checks/approach\_direct\_test.py} and \fname{checks/approach\_common.py}, master seed 20261116, record
+\fname{results/fixed-n-approach/}.
+
+\begin{table}[!htbp]
+\centering
+\small
+\begin{tabular}{@{}rrcccc@{}}
+\toprule
+$n$ & $T$ & Mean of $1 - r$ (s.e.) & $g(n) + b_\infty T^{-1/2}$ & $\sqrt T(\text{mean} - g(n))$ (s.e.) & $b_\infty$ \\
+\midrule
+\apLongRows
+\bottomrule
+\end{tabular}
+\caption[The long direct test of the first-order law]{The long direct test of Theorem~\ref{thm:approach}. The estimated mean of
+$1 - r$ in the model with needs weights drawn uniformly from one and two and noise variance $1/16$, averaged over the
+weight profiles with their binomial probabilities, against the expansion $g(n) + b_\infty T^{-1/2}$ of
+Theorem~\ref{thm:approach}(e), with $g(n)$ from Lemma~\ref{lem:fixedn}(c) and the negative coefficient $b_\infty$ of
+Remark~\ref{rem:approach-sim}. \apLongReps{} games per profile and cell. The last two columns compare the scaled deviation from the limit with the coefficient
+of Remark~\ref{rem:approach-sim}. The table reports simulations of the model.
+\emph{Source:} the author's simulation. \pkgsource{tab-approach-long}}
+\label{tab:approach-long}
+\end{table}
+
+\subsection{The law of approach: the registered comparison on the stored games}\label{num:approach-range}
+
+\paragraph*{Simulations on the range of Figure~\ref{fig:tightsim}.} A pre-registered comparison, committed before any stored game was
+recomputed, tested the results of this part on the \apStoredVentures{} stored games behind Figure~\ref{fig:tightsim}. Every game was
+regenerated from its stored seed and reproduced its stored weights, $V$, $\Pi$ and $L$ to a relative $10^{-9}$. \apStoredSkipped{} games at
+40 members, with a class of \apStoredSkipClassA{} or \apStoredSkipClassB{} members, were not computed, as registered. The stored budgets were computed by the exact
+separation program, with a tolerance of $10^{-7}V$. Three findings. First, the bound $F \le \hat F$ of
+Proposition~\ref{prop:approach-cutcover} held in all \apStoredComputed{} games computed, with $\hat F - F$ never below $\apStoredMinE$.
+Second, in the profiles with $1 \le k \le n - 3$, for which (S) holds, and with $\theta \ge 100$, the closed form, computed by
+two linear programs per game, agreed with the computed budget to within $10^{-5}$ in \apStoredExact{} of the \apStoredCentral{} games (\apStoredExactTen{} of \apStoredCentralTen{} at
+10 members, \apStoredExactFifteen{} of \apStoredCentralFifteen{} at 15, and all \apStoredCentralRest{} at 20 to 40), and in those to within $\apStoredExactMax$. At $\theta = 10$ \apStoredTenExact{} game
+agreed and at $\theta = 20$ \apStoredTwentyExact{} of \apStoredTwentyAll{} did: Theorem~\ref{thm:approach-exact} is local, and with \apStoredTmin{} to \apStoredTmax{} markets the
+game lies outside its ball. Third, the estimated mean of the main term of Theorem~\ref{thm:approach-mean}(a) agrees with the
+estimated mean of $\sqrt T(r_\infty - r)$ within the sampling error at every size: pooled over $\theta \ge 100$ their ratio is
+\apPooledRatioa{} (standard error \apPooledRatioSea), \apPooledRatiob{} (\apPooledRatioSeb), \apPooledRatioc{} (\apPooledRatioSec), \apPooledRatiod{} (\apPooledRatioSed), \apPooledRatioe{} (\apPooledRatioSee) and \apPooledRatiof{} (\apPooledRatioSef) at \apRangeSizesWords{} members, and the registered rule passed in all \apStoredPthreeCells{} cells
+with $\theta \ge 100$. This comparison was not blind, because the stored means of $\sqrt T(r_\infty - r)$ had been seen before it
+was registered. Given the agreement of the closed form with the budget, it tests that the cut term
+$r_\infty - r_{\mathrm{cut}}$ has a mean near zero. Game by game the main term does not predict the shortfall: their
+estimated correlation is between $\apCorrHi$ and $\apCorrLo$ (from \apCorrVentMin{} to \apCorrVentMax{} games per size, the 90\% Fisher interval of a correlation reaches \apCorrHalf{} on either side at the size with the fewest games), because the noise of the cut term dominates a single game. In fresh
+simulated games the estimated mean of the main term at $\theta = 100$ is \apFreshMaina{} (\apFreshMainSea), \apFreshMainb{} (\apFreshMainSeb), \apFreshMainc{} (\apFreshMainSec), \apFreshMaind{} (\apFreshMainSed), \apFreshMaine{} (\apFreshMainSee) and \apFreshMainf{} (\apFreshMainSef) at the
+same six sizes, from \apFreshVenta, \apFreshVentb, \apFreshVentc, \apFreshVentd, \apFreshVente{} and \apFreshVentf{} games, standard errors in parentheses, and the estimates at
+$\theta = 400$, at \apFreshFourNmin{} to \apFreshFourNmax{} members, differ from these by less than their combined standard errors, while the mean of the curvature
+term is between \apFreshDriftLo{} and \apFreshDriftHi. The record keeps only these means of a term computed in each game, not its spread, so they have no standard error. At 10 members with
+five of large need the estimated coefficient is \apTenA, \apTenB{} and \apTenC{} at $10^4$, $10^5$ and $10^6$ markets (standard errors \apTenSeA, \apTenSeB{} and \apTenSeC) and \apTenD{} at $10^7$ (standard error \apTenSeD), with \apTenVent{} games at these four numbers of markets, inside the bounds of Lemma~\ref{lem:approach-cover}(b) in every game, which checks the code. These estimated means
+grow faster than $n^{3/4}$: the ratio of the estimate at 40 members to the estimate at
+10 is \apRatioFortyTen, with a standard error of \apRatioSE, against $4^{3/4} \approx \apFourPow$ for a plateau of order $n^{3/4}$. Since the mean shortfall at equal
+$\theta$ is $\theta^{-1/2}n^{-3/4}$ times the plateau, the estimates are consistent with an index $\theta = T/n^{3/2}$ that does not
+line up the mean approach across sizes in this range. A power fit over the six sizes gives an exponent of \apFitExponent{} (90\% interval \apFitExponentLo{} to \apFitExponentHi, from a parametric bootstrap of the six means with their standard errors). It is a fit
+to the simulated range, and no order in $n$ is claimed for it. Scripts \fname{checks/jointregime\_stored.py}, \fname{checks/jointregime\_scaling.py} and
+\fname{checks/jointregime\_exactness.py}, master seed 20261117, with the stored games regenerated from their own seeds, record
+\fname{results/joint-regime/}.
+
+\subsection{How tight the pivotal bound becomes in simulation (Appendix~\ref{app:exact:more})}\label{num:tightness}
+
+We
+estimate $r = FL/(2\Pi)$
+ in simulated two-sided games with equal types, standard normal shocks and noise of
+standard deviation $\rsimnoisesd$, with $F$, $\Pi$ and $L$ computed as in \xref{Appendix}{app:comp:r13}, for 10 to 25 members and $\theta$ from 100 to
+1{,}600 (100 to 400 at 25 members). At every size, the simulated mean of $1 - r$ is fitted well by a decay like
+$\theta^{-1/2}$ toward a positive value $g(n)$. That $1 - r$ converges as $\theta \to \infty$ with the number of
+members fixed is Lemma~\ref{lem:fixedn}. In this model, with needs weights one and
+two, Lemma~\ref{lem:gn}(c) shows that the limit is positive. That it is approached like $\theta^{-1/2}$ is a
+fit to the simulated range of $\theta$, not a proved result. What is proved about the approach is in
+Appendix~\ref{app:approach}. With the number of members fixed, the first term of the expansion of the mean of $1 - r$ in
+the number of markets is proved (Theorem~\ref{thm:approach}), and in this model, for 2 to 40 members, its coefficient is
+computed to be negative and to carry the factor $2^{1-n}$ (Remark~\ref{rem:approach-sim}), so the fitted term is not that first term. In
+the simulated range the computed budgets agree, in almost all games with $\theta \ge 100$, with a closed form that is
+proved to hold near the limit game (Theorem~\ref{thm:approach-exact}), and the estimated mean of its shortfall term agrees, within the sampling error,
+with the estimated mean shortfall of $r$ from its proved limit. The fits
+suggest that, with the number of members fixed, adding markets does not make the bound exact
+(Figure~\ref{fig:tightsim}). The fitted value $g(n)$ falls as members are added. It is \rsimgTen, \rsimgFifteen, \rsimgTwenty{}
+and \rsimgTwentyFive{} at 10, 15, 20 and 25 members, with 90 percent bootstrap intervals from \rsimgloTen{} to \rsimghiTen, \rsimgloFifteen{} to \rsimghiFifteen, \rsimgloTwenty{} to \rsimghiTwenty{} and \rsimgloTwentyFive{} to \rsimghiTwentyFive{} (\rsimgventuresTen, \rsimgventuresFifteen, \rsimgventuresTwenty{} and \rsimgventuresTwentyFive{} simulated games). The product $n\,g(n)$ lies between \rsimnglow{} at \rsimnglown{} members (90 percent interval \rsimnglowlo{} to \rsimnglowhi) and \rsimnghigh{} at \rsimnghighn{} members (\rsimnghighlo{} to \rsimnghighhi), and the
+slope of $\log g$ in $\log n$ is \rsimslope, with a 90 percent bootstrap interval from \rsimslopelo{} to
+\rsimslopehi{} (Figure~\ref{fig:tightsim-g}). The fitted values are therefore consistent with $g(n)$ of order $1/n$. For this model,
+with needs weights one and two, Lemma~\ref{lem:gn}(e) proves that order in the iterated limit, in which
+$\theta$ grows first and then $n$. As a comparison within this model only, the closed form of
+Lemma~\ref{lem:gn} gives \gnClosedTen, \gnClosedFifteen, \gnClosedTwenty{} and \gnClosedTwentyFive{} at 10,
+15, 20 and 25 members. These lie inside the fitted intervals of Figure~\ref{fig:tightsim-g} at 10, 20 and 25 members
+and slightly above the interval at 15 members. The comparison sets a fitted value from simulations beside a value certified from a proved closed form, two numbers for the same iterated-limit quantity. It does not test the $\theta^{-1/2}$ form of the fits, which concerns a finite number of markets, and it
+does not support the $\theta$-extrapolation in general or say anything about other models.
+
+\input{fig-tightsim}
+\FloatBarrier
+
+\subsection{The two counts behind Proposition~\ref{prop:mirror} (Appendix~\ref{app:mirror})}\label{num:moments}
+
+Figure~\ref{fig:moments} checks the two counts of this proof in simulated games. The left panel shows that the
+expected number of mirroring halvings per member is positive on a log scale below about $T/n^{3/2} = \thrmirror$ and
+negative above, as the first-moment count of the proof predicts. The right panel shows the lower bound $1/Q$, with $Q$
+the ratio of the second moment to the squared first moment. At $T/n^{3/2} = 0.2$ and $0.4$, $Q$ is at most
+\momQlow{} in every draw, far below the bound $5$ of Step~5, so a mirroring cut exists with probability at least
+\momPZlow. Below \thrlow{} the simulated bound matches the limit $\sqrt{1 - 2\theta s_0J_2}$ of the Paley--Zygmund bound in the
+proof of Proposition~\ref{prop:bracket}(a). The probability itself tends to one there (Appendix~\ref{app:thresh:sharp}).
+
+\input{fig-moments}
+
+The agreement between the first- and second-moment diagnostics and their analytical bounds supports the overlap calculation used to locate the lower side of the threshold.
+\FloatBarrier
+
+\subsection{The Paley--Zygmund bound with uneven, equal and mixed noise (Propositions~\ref{prop:mirrorhet} and~\ref{prop:mirrorgen})}\label{num:mirrorhet}
+
+Table~\ref{tab:mirrorhet} compares the Paley--Zygmund probability bound across heterogeneous variances and several noise distributions at market counts below the pair threshold. The comparison probes whether the second-moment argument remains informative when the Gaussian equal-variance benchmark is relaxed.
+
+\begin{table}[!htbp]
+\centering
+\caption[The Paley--Zygmund bound with uneven, equal and mixed noise]{The Paley--Zygmund lower bound $1/Q$ on the probability that a cut splitting every pair mirrors the grand coalition,
+given the shocks, the variances and the grand coalition's noise, with uneven, equal and mixed noise. Each entry is the mean
+over \hetpzdraws{} seeded draws of the markets, with its Monte Carlo standard error in parentheses. Settings in Appendix~\ref{app:tabsrc}. The table reports simulations consistent with
+Propositions~\ref{prop:mirrorhet} and~\ref{prop:mirrorgen}. \emph{Source:} author's simulation, no data. \pkgsource{tab-mirrorhet}}\label{tab:mirrorhet}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\rowcolors{3}{gray!12}{white}%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{$n = 100$} & \multicolumn{2}{c}{$n = 200$} \\
+ & $T = 0.1\,n^{3/2}$ & $T = 0.2\,n^{3/2}$ & $T = 0.1\,n^{3/2}$ & $T = 0.2\,n^{3/2}$ \\
+\midrule
+uneven noise, Monte Carlo over pairs & \hetpzalow{} (\hetpzalowse) & \hetpzahigh{} (\hetpzahighse) & \hetpzblow{} (\hetpzblowse) & \hetpzbhigh{} (\hetpzbhighse) \\
+equal noise, the same Monte Carlo & \mcpzalow{} (\mcpzalowse) & \mcpzahigh{} (\mcpzahighse) & \mcpzblow{} (\mcpzblowse) & \mcpzbhigh{} (\mcpzbhighse) \\
+equal noise, exact over overlaps & \eqpzalow{} (\eqpzalowse) & \eqpzahigh{} (\eqpzahighse) & \eqpzblow{} (\eqpzblowse) & \eqpzbhigh{} (\eqpzbhighse) \\
+\midrule
+Laplace noise & \mixlapalow{} (\mixlapalowse) & \mixlapahigh{} (\mixlapahighse) & \mixlapblow{} (\mixlapblowse) & \mixlapbhigh{} (\mixlapbhighse) \\
+Student $t$ noise, 8 degrees of freedom & \mixtalow{} (\mixtalowse) & \mixtahigh{} (\mixtahighse) & \mixtblow{} (\mixtblowse) & \mixtbhigh{} (\mixtbhighse) \\
+contaminated normal noise & \mixcnalow{} (\mixcnalowse) & \mixcnahigh{} (\mixcnahighse) & \mixcnblow{} (\mixcnblowse) & \mixcnbhigh{} (\mixcnbhighse) \\
+\midrule
+uniform noise & \ngunifalow{} (\ngunifalowse) & \ngunifahigh{} (\ngunifahighse) & \ngunifblow{} (\ngunifblowse) & \ngunifbhigh{} (\ngunifbhighse) \\
+centred exponential noise & \ngexpalow{} (\ngexpalowse) & \ngexpahigh{} (\ngexpahighse) & \ngexpblow{} (\ngexpblowse) & \ngexpbhigh{} (\ngexpbhighse) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across these variants the table reports a common diagnostic, $1/Q$, so the reader can compare the strength of the existence bound under different noise specifications. The calculations support the robustness checks. The general proposition rests on the stated analytic assumptions rather than on these finite simulations.
+\FloatBarrier
+
+\subsection{The normal approximation given the pair sums (proof of Proposition~\ref{prop:mirrorgen})}\label{num:nongauss}
+
+Table~\ref{tab:nongauss} reports simulations of the approximation used in the proof: the summed one-cut and two-cut log errors as the number of members grows. The key comparison is whether those aggregate errors remain controlled as the number of near-balanced markets increases.
+
+\begin{table}[!htbp]
+\centering
+\caption[The normal approximation given the pair sums]{The normal approximation given the pair sums, summed over all markets, for $T = 0.2\,n^{3/2}$ and equal types.
+The error in one cut is $\sum_t(\ln\pi_t - \ln P(\kappa_t))$, summed over markets, the error in two cuts the average over 40 random pairs of
+cuts of $\sum_t(\ln\pi_{2,t} - 2\ln\pi_t - \psi(\kappa_t, \rho_t))$. The number of markets near balance grows in
+proportion to $n$, while the simulated summed errors stay of order one, which is consistent with the proof of Proposition~\ref{prop:mirrorgen}.
+Each entry is the mean over \ngsumdraws{} seeded draws, with its Monte Carlo standard error in parentheses. The table
+reports simulations. \emph{Source:} author's simulation, no data. \pkgsource{tab-nongauss}}\label{tab:nongauss}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\rowcolors{3}{gray!12}{white}%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & $n = 50$ & $n = 100$ & $n = 200$ & $n = 400$ \\
+\midrule
+\multicolumn{5}{l}{\emph{uniform noise}} \\
+markets, $\kappa_t \le 8$ & \ngusedunifa{} (\ngusedunifase) & \ngusedunifb{} (\ngusedunifbse) & \ngusedunifc{} (\ngusedunifcse) & \ngusedunifd{} (\ngusedunifdse) \\
+error, one cut & \ngoneunifa{} (\ngoneunifase) & \ngoneunifb{} (\ngoneunifbse) & \ngoneunifc{} (\ngoneunifcse) & \ngoneunifd{} (\ngoneunifdse) \\
+error, two cuts & \ngtwounifa{} (\ngtwounifase) & \ngtwounifb{} (\ngtwounifbse) & \ngtwounifc{} (\ngtwounifcse) & \ngtwounifd{} (\ngtwounifdse) \\
+\midrule
+\rowcolor{white}\multicolumn{5}{l}{\emph{centred exponential noise}} \\
+markets, $\kappa_t \le 8$ & \ngusedexpa{} (\ngusedexpase) & \ngusedexpb{} (\ngusedexpbse) & \ngusedexpc{} (\ngusedexpcse) & \ngusedexpd{} (\ngusedexpdse) \\
+error, one cut & \ngoneexpa{} (\ngoneexpase) & \ngoneexpb{} (\ngoneexpbse) & \ngoneexpc{} (\ngoneexpcse) & \ngoneexpd{} (\ngoneexpdse) \\
+error, two cuts & \ngtwoexpa{} (\ngtwoexpase) & \ngtwoexpb{} (\ngtwoexpbse) & \ngtwoexpc{} (\ngtwoexpcse) & \ngtwoexpd{} (\ngtwoexpdse) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the table the summed errors stay of order one across the reported sizes even as near-balanced markets grow in number. This is consistent with the expansion in the proof of Proposition~\ref{prop:mirrorgen}, and it motivates carrying that approximation into the sharp threshold bounds below.
+\FloatBarrier
+
+\subsection{Where the budget turns positive in solved games: a census}\label{num:census}
+
+\paragraph*{A census of solved games.}\label{app:threshold:census} The bracket of
+Propositions~\ref{prop:threeway} and~\ref{prop:linear} runs from \thrcothree{} to \thrlin. Where inside it does the budget
+switch from zero to positive, and how sharp is the switch? Two kinds of evidence bear on this question, and we keep
+them apart. The first is a census of small games that are solved over all coalitions. The model has standard normal shocks and
+noise and zero types, and membership is even. For each game we list all proper coalitions with zero slack at the market
+split, and a linear program decides whether a balanced collection of such coalitions exists. This is the event that some
+coalition is held (script \fname{checks/threshold\_census.py}, master seed 20261106, record
+\fname{results/threshold-census/}).
+
+In \cenventall{} games with 10 to 20 members solved over all coalitions, the share with a held coalition falls through one half, by a fit, at
+$\theta = \cenhalften$ when $n = 10$ (95 percent bootstrap interval \cenhalftenlo{} to \cenhalftenhi, \cenventten{} games) and at $\theta = \cenhalftwenty$ when $n = 20$ (\cenhalftwentylo{} to \cenhalftwentyhi, \cenventtwenty{} games).
+Each interval comes from \cenhalfboot{} resamples of the games of its size. The record holds these intervals and no standard errors. By Proposition~\ref{prop:aff}, a game with a held coalition has a zero budget
+for every target outside a hyperplane. The needs-based target lies outside it almost surely. The transition narrows as $n$
+grows. The range of $\theta$ over which the share falls from nine tenths to one tenth shrinks from \cenwidthten{} at
+$n = 10$ (95 percent bootstrap interval \cenwidthtenlo{} to \cenwidthtenhi) to \cenwidthtwenty{} at $n = 20$ (\cenwidthtwentylo{} to \cenwidthtwentyhi). A mirroring cut or a co-partition is behind at least \cencopartshare{} percent of
+the \cenzeroall{} games with a held coalition.
+
+Table~\ref{tab:census} counts, for each membership, the games solved, the games with a held coalition, and the cause
+of each held coalition. The cause is classified in a fixed order: a mirroring cut if one exists, otherwise the
+co-partition with the fewest parts, from 3 to \censearchparts, and otherwise another balanced collection. The
+table matters because it shows which structures hold the budget at zero at these sizes. The reader should take two things
+from it. Cuts and co-partitions account for almost all held coalitions at these sizes. The few other causes appear only as
+membership grows.
+
+\input{tab-census}
+
+The second kind of evidence is a first-moment constant and counts from simulated margins. With standard normal shocks
+and noise and zero types, the largest first-moment constant of a co-partition is \cenpeak, reached with
+\cenpeakpartsword{} equal parts. Simulated margins for up to \cengapnmax{} members suggest that the excess of the realized
+threshold over the typical one is a finite-size effect. The median gap falls from \cengaptwenty{} at $n = 20$ to
+\cengaplargestfine{} at $n = \cengapnmax$, with a standard error of \cengaplargestse. This does not locate the
+threshold. Regular covers, balanced collections that are not partitions, have larger first-moment constants, from
+\smthetaseventwoshort{} with seven sets (certified, above the constant of every split into equal parts) up to a limit $\theta_\infty$ between \thrinflo{} and
+\thrinfhi{} (proved, Appendix~\ref{app:thresh:covers}). So the first-moment evidence is consistent with any location
+from the proved lower ends up to $\theta_\infty$, and we state no conjecture on the location.
+
+Two limits apply. At \cengapnmax{} members the typical value is \centypicallargest, still below
+\cenpeak. And the games with a held coalition whose cause is neither a cut nor a co-partition are more frequent at the larger
+sizes: \cenothertenword{} of \cenzeroten{} at $n = 10$, and \cenothertwenty{} of \cenzerotwenty{} at $n = 20$, of
+which \censearchcuttwenty{} had an unfinished search. The evidence is for
+standard normal shocks and noise with zero types, and the solved games have even membership from 10 to 20. It does
+not prove where the threshold lies, and it does not show that co-partitions remain the cause at larger sizes.
+\FloatBarrier
+

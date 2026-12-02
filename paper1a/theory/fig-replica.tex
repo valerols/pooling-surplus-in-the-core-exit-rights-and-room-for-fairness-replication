@@ -1,0 +1,60 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, name=sets, width=0.6\textwidth, height=6.2cm, xmin=-0.6, xmax=15.6, ymin=-0.25, ymax=3.45,
+  xlabel={payment $y_1$ to member 1}, ylabel={payment $y_3$ to member 3},
+  xtick={0,3,6,9,12}, ytick={0,1,2,3}, clip=false,
+  legend to name=replicalegend, legend columns=3, legend cell align=left,
+  legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tgray, thick, fill=tblue, fill opacity=0.07] coordinates {\figrepCa} -- cycle;
+  \addlegendentry{$C_1$, the core: $F_1 = \figrepFa$}
+  \addplot[tcyan, thick, fill=tblue, fill opacity=0.07] coordinates {\figrepCb} -- cycle;
+  \addlegendentry{$C_2$: $F_2 = \figrepFb$}
+  \addplot[tviolet, thick, fill=tblue, fill opacity=0.07] coordinates {\figrepCc} -- cycle;
+  \addlegendentry{$C_3$: $F_3 = \figrepFc$}
+  \addplot[tred, thick, fill=tblue, fill opacity=0.07] coordinates {\figrepCd} -- cycle;
+  \addlegendentry{$C_4$: $F_4 = \figrepFd$}
+  \addplot[tblue, very thick, fill=tblue, fill opacity=0.30] coordinates {\figrepD} -- cycle;
+  \addlegendentry{$X^* = C_{\figrepKD} = C_{\figrepK}$: $F_\infty = \figrepFD$}
+  \addlegendimage{black, thin, -{Stealth[length=1.6mm]}}
+  \addlegendentry{from a best anchor $r_k$ to its mix $x_k$}
+  \addplot[tgray, densely dotted, forget plot] coordinates {\figrepXa \figrepP};
+  \addplot[tcyan, densely dotted, forget plot] coordinates {\figrepXb \figrepP};
+  \addplot[tviolet, densely dotted, forget plot] coordinates {\figrepXc \figrepP};
+  \addplot[tred, densely dotted, forget plot] coordinates {\figrepXd \figrepP};
+  \addplot[tblue, densely dotted, forget plot] coordinates {\figrepXe \figrepP};
+  \addplot[tgray, thick, -{Stealth[length=1.8mm]}, forget plot] coordinates {\figrepRa \figrepXa};
+  \addplot[tcyan, thick, -{Stealth[length=1.8mm]}, forget plot] coordinates {\figrepRb \figrepXb};
+  \addplot[tviolet, thick, -{Stealth[length=1.8mm]}, forget plot] coordinates {\figrepRc \figrepXc};
+  \addplot[tred, thick, -{Stealth[length=1.8mm]}, forget plot] coordinates {\figrepRd \figrepXd};
+  \addplot[tblue, thick, -{Stealth[length=1.8mm]}, forget plot] coordinates {\figrepRe \figrepXe};
+  \addplot[only marks, mark=*, mark size=1.4pt, black, forget plot] coordinates {\figrepRa \figrepRb \figrepRc \figrepRd \figrepRe};
+  \addplot[only marks, mark=*, mark size=2.2pt, mark options={fill=white, draw=black}, forget plot] coordinates {\figrepP};
+  \node[lbl, anchor=south] at (axis cs:14.5161,0.40) {target $p$};
+  \node[lbl, tblue] at (axis cs:9.4,2.35) {$X^*$};
+  \node[lbl, anchor=north east] at (axis cs:15.6,3.45) {(a)};
+\end{axis}
+\begin{axis}[thesis, at={($(sets.east)+(1.6cm,0)$)}, anchor=west, width=0.3\textwidth, height=6.2cm,
+  xmin=0.5, xmax=6.5, ymin=0, ymax=1, xtick={1,2,3,4,5,6}, ytick={0,0.25,0.5,0.75,1},
+  xlabel={replica size $k$}, ylabel={budget $F_k$}, clip=false]
+  \addplot[tblue, densely dashed, thin, domain=0.5:6.5, samples=2] {\figrepFD};
+  \node[lbl, tblue, anchor=north west] at (axis cs:0.6,\figrepFD) {$F_\infty = F(X^*, p)$};
+  \node[lbl, anchor=north east] at (axis cs:6.5,1) {(b)};
+  \addplot[black, thick, mark=*, mark size=1.6pt] coordinates {\figrepFk};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{replicalegend} %
+\caption[The sets of the replicas shrink to the dual-price splits, and the budget falls with them]{The sets of the
+replicas shrink to the dual-price splits, and the budget falls with them, in one production game with three members
+(the game described in the text, with $V = \figrepV$ and the target $p = \figrepPex$). (a) Each split
+$y$ with $y(N) = V$ is drawn at its payments to members 1 and 3, so the payment to member 2 is $V - y_1 - y_3$. The set $C_k$ holds the splits that are stable in the
+$k$-fold replica when every copy of a member is paid alike. $C_1$ is the core, each $C_k$ lies inside the one before,
+and $C_{\figrepKD}$ and $C_{\figrepK}$ are the set $X^*$ of dual-price splits (dark). For each size an arrow runs from a best
+anchor $r_k$ to its mix $x_k = (1 - F_k)r_k + F_k p$, the farthest point of $C_k$ toward $p$ (dotted). The budget
+$F_k$ of the replica is the length of the arrow over the distance from $r_k$ to $p$. (b) The budgets: exactly
+$\figrepFaex$, $\figrepFbex$, $\figrepFcex$, $\figrepFdex$, then $\figrepFeex = F(X^*, p)$ at $k = \figrepKD$ and $k = \figrepK$, the smallest budget of any replica, since $X^*$ lies in every $C_k$. The figure illustrates
+Proposition~\ref{prop:replica} in one game. It is not evidence that the budget falls in other games. \emph{Source:} author's computation (exact rational arithmetic, no random draws). \pkgsource{fig-replica}}
+\label{fig:replica}
+\end{figure}

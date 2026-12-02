@@ -1,0 +1,12 @@
+Recheck of stored exact budgets for the HiGHS cut bug. diff = stored - recomputed (positive: stored too high). Exact for n <= 20 (enumeration oracle); cross-check above.
+
+glove_scan        enumeration                                checked   576  failed   0  changed    0  max |diff| 3.1e-14  max (stored - new) +2.3e-14  n [12, 16]
+townsend          cross-check                                checked     8  failed   0  changed    0  max |diff| 8.3e-17  max (stored - new) -1.4e-17  n [22, 24, 30]  worst violation/V 1.3e-15
+townsend          enumeration                                checked    32  failed   0  changed    0  max |diff| 8.3e-17  max (stored - new) +0.0e+00  n [13, 14, 15, 16, 18, 19, 20]
+calib_sets        cross-check                                checked    70  failed   0  changed    0  max |diff| 0.0e+00  max (stored - new) +0.0e+00  n [30, 50]  worst violation/V 1.8e-13
+calib_sets        enumeration                                checked   180  failed   0  changed    0  max |diff| 0.0e+00  max (stored - new) +0.0e+00  n [5, 10, 20]
+ideal             cross-check                                checked   201  failed   0  changed    0  max |diff| 9.4e-15  max (stored - new) +9.4e-15  n [21, 25, 30, 31, 50]  worst violation/V 2.0e-10
+ideal             enumeration                                checked   520  failed   0  changed    0  max |diff| 1.0e-13  max (stored - new) +1.0e-13  n [5, 10, 11, 15, 20]
+app_risk          enumeration (cell mean of 20 villages)     checked    10  failed   0  changed    0  max |diff| 6.6e-16  max (stored - new) +2.8e-16  n [15, 20]
+glove_scan        enumeration                                checked   960  failed   0  changed    0  max |diff| 0.0e+00  max (stored - new) +0.0e+00  n [4, 6, 8]
+threshold_locate  enumeration                                checked  1170  failed   0  changed    0  max |diff| 3.1e-08  max (stored - new) +2.6e-14  n [12, 16, 20]  flat flag changed 1

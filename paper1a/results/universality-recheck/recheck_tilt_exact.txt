@@ -1,0 +1,28 @@
+Recheckor's check E2: e_n(kappa) = E[E | |W_u| <= sqrt(n) kappa], exact quadrature
+  centred exponential, mu_3 = 2; recheckor's limit e_inf = -mu_3 kappa phi(kappa)/P(kappa)
+    kappa=0.01  n=50,200,800,3200:  -1.0000   -1.0000   -1.0000   -1.0000   e_inf  -1.0000
+    kappa=0.10  n=50,200,800,3200:  -0.9965   -0.9966   -0.9967   -0.9967   e_inf  -0.9967
+    kappa=0.50  n=50,200,800,3200:  -0.9147   -0.9183   -0.9191   -0.9193   e_inf  -0.9194
+    kappa=1.00  n=50,200,800,3200:  -0.6965   -0.7058   -0.7081   -0.7087   e_inf  -0.7089
+    kappa=2.00  n=50,200,800,3200:  -0.2213   -0.2249   -0.2259   -0.2262   e_inf  -0.2263
+    kappa=3.00  n=50,200,800,3200:  -0.0304   -0.0276   -0.0269   -0.0267   e_inf  -0.0267
+  Gamma(4) standardized, mu_3 = 1; recheckor's limit e_inf = -mu_3 kappa phi(kappa)/P(kappa)
+    kappa=0.01  n=50,200,800,3200:  -0.5000   -0.5000   -0.5000   -0.5000   e_inf  -0.5000
+    kappa=0.10  n=50,200,800,3200:  -0.4983   -0.4983   -0.4983   -0.4983   e_inf  -0.4983
+    kappa=0.50  n=50,200,800,3200:  -0.4591   -0.4596   -0.4597   -0.4597   e_inf  -0.4597
+    kappa=1.00  n=50,200,800,3200:  -0.3529   -0.3541   -0.3543   -0.3544   e_inf  -0.3544
+    kappa=2.00  n=50,200,800,3200:  -0.1125   -0.1130   -0.1131   -0.1131   e_inf  -0.1131
+    kappa=3.00  n=50,200,800,3200:  -0.0138   -0.0135   -0.0134   -0.0133   e_inf  -0.0133
+Recheckor's check B1: Theorem B step (i), |E phi_{a,b}(V) - Q| <= 2 d_K e^(ab), V a standardized Gamma sum
+    N=   10 a=0.0 b=1.0: E phi = 0.235171, Q = 0.261578, |diff| = 2.64e-02, bound 2 d_K e^ab = 8.42e-02, holds: True
+    N=   10 a=0.5 b=2.0: E phi = 0.507076, Q = 0.493642, |diff| = 1.34e-02, bound 2 d_K e^ab = 2.29e-01, holds: True
+    N=   10 a=2.0 b=0.5: E phi = 1.106308, Q = 1.057446, |diff| = 4.89e-02, bound 2 d_K e^ab = 2.29e-01, holds: True
+    N=   10 a=3.0 b=3.0: E phi = 16.698080, Q = 45.008566, |diff| = 2.83e+01, bound 2 d_K e^ab = 6.83e+02, holds: True
+    N=  100 a=0.0 b=1.0: E phi = 0.252987, Q = 0.261578, |diff| = 8.59e-03, bound 2 d_K e^ab = 2.66e-02, holds: True
+    N=  100 a=0.5 b=2.0: E phi = 0.497677, Q = 0.493642, |diff| = 4.03e-03, bound 2 d_K e^ab = 7.23e-02, holds: True
+    N=  100 a=2.0 b=0.5: E phi = 1.073974, Q = 1.057446, |diff| = 1.65e-02, bound 2 d_K e^ab = 7.23e-02, holds: True
+    N=  100 a=3.0 b=3.0: E phi = 35.110327, Q = 45.008566, |diff| = 9.90e+00, bound 2 d_K e^ab = 2.16e+02, holds: True
+    N= 1000 a=0.0 b=1.0: E phi = 0.258834, Q = 0.261578, |diff| = 2.74e-03, bound 2 d_K e^ab = 8.41e-03, holds: True
+    N= 1000 a=0.5 b=2.0: E phi = 0.494897, Q = 0.493642, |diff| = 1.26e-03, bound 2 d_K e^ab = 2.29e-02, holds: True
+    N= 1000 a=2.0 b=0.5: E phi = 1.062649, Q = 1.057446, |diff| = 5.20e-03, bound 2 d_K e^ab = 2.29e-02, holds: True
+    N= 1000 a=3.0 b=3.0: E phi = 41.978102, Q = 45.008566, |diff| = 3.03e+00, bound 2 d_K e^ab = 6.82e+01, holds: True

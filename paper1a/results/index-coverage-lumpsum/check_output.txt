@@ -1,0 +1,45 @@
+
+street: V = 9, p = (9/4, 9/4, 9/2): F = 2/3, Lam = 2/3
+PASS street: F <= Lam before the lump sum (Lemma G (G2))
+  lump sum 1 to Ana: target (13/4, 9/4, 9/2), V = 10: F = 2/3, Lam = 2/3
+PASS street, Ana, a = 1: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Ana, a = 1: F <= Lam after
+  lump sum 3 to Ana: target (21/4, 9/4, 9/2), V = 12: F = 2/3, Lam = 2/3
+PASS street, Ana, a = 3: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Ana, a = 3: F <= Lam after
+  lump sum 9 to Ana: target (45/4, 9/4, 9/2), V = 18: F = 2/3, Lam = 2/3
+PASS street, Ana, a = 9: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Ana, a = 9: F <= Lam after
+  lump sum 1 to Bogdan: target (9/4, 13/4, 9/2), V = 10: F = 2/3, Lam = 2/3
+PASS street, Bogdan, a = 1: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Bogdan, a = 1: F <= Lam after
+  lump sum 3 to Bogdan: target (9/4, 21/4, 9/2), V = 12: F = 2/3, Lam = 2/3
+PASS street, Bogdan, a = 3: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Bogdan, a = 3: F <= Lam after
+  lump sum 9 to Bogdan: target (9/4, 45/4, 9/2), V = 18: F = 2/3, Lam = 2/3
+PASS street, Bogdan, a = 9: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Bogdan, a = 9: F <= Lam after
+  lump sum 1 to Carmen: target (9/4, 9/4, 11/2), V = 10: F = 2/3, Lam = 8/11   <- Lam moved
+PASS street, Carmen, a = 1: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Carmen, a = 1: F <= Lam after
+  lump sum 3 to Carmen: target (9/4, 9/4, 15/2), V = 12: F = 2/3, Lam = 4/5   <- Lam moved
+PASS street, Carmen, a = 3: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Carmen, a = 3: F <= Lam after
+  lump sum 9 to Carmen: target (9/4, 9/4, 27/2), V = 18: F = 2/3, Lam = 8/9   <- Lam moved
+PASS street, Carmen, a = 9: F unchanged (Proposition 12 (prop:invariance))
+PASS street, Carmen, a = 9: F <= Lam after
+PASS street: F = Lam = 2/3 (record index-menu, menu_values.jsonl line 1)
+PASS street: Lam moves under 3 of 9 lump sums, F under none
+
+two members (Lemma G (G6)): V = 1, p = (3/4, 1/4): F = 1/2, Lam = 2/3
+PASS two members (Lemma G (G6)): F <= Lam before the lump sum (Lemma G (G2))
+  lump sum 1 to member 1: target (7/4, 1/4), V = 2: F = 1/2, Lam = 6/7   <- Lam moved
+PASS two members (Lemma G (G6)), member 1, a = 1: F unchanged (Proposition 12 (prop:invariance))
+PASS two members (Lemma G (G6)), member 1, a = 1: F <= Lam after
+  lump sum 1 to member 2: target (3/4, 5/4), V = 2: F = 1/2, Lam = 2/3
+PASS two members (Lemma G (G6)), member 2, a = 1: F unchanged (Proposition 12 (prop:invariance))
+PASS two members (Lemma G (G6)), member 2, a = 1: F <= Lam after
+PASS two members: F = 1/2, Lam = 2/3
+PASS two members, a = (1, 0): Lam = 6/7 as in Lemma G (G6)
+
+28 PASS, 0 FAIL; all checks passed

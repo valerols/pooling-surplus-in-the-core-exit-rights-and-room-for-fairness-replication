@@ -1,0 +1,14 @@
+tau = 1/16: g(n) enclosed for 61 sizes; largest radius 2.8e-69; g(10) in [0.27208396074916273817573, 0.27208396074916273817573]
+tau = 1/4: g(n) enclosed for 61 sizes; largest radius 7.2e-70; g(10) in [0.28299834831700687147447, 0.28299834831700687147447]
+tau = 1: g(n) enclosed for 61 sizes; largest radius 1.9e-70; g(10) in [0.31610079540629737387726, 0.31610079540629737387726]
+\gnClosedTen = 0.272: enclosure [0.272083960748, 0.272083960750], correct rounding: True
+\gnClosedFifteen = 0.187: enclosure [0.186556954846, 0.186556954848], correct rounding: True
+\gnClosedTwenty = 0.143: enclosure [0.142913539130, 0.142913539132], correct rounding: True
+\gnClosedTwentyFive = 0.116: enclosure [0.115883354611, 0.115883354613], correct rounding: True
+\gnClosedThirty = 0.097: enclosure [0.0974515392550, 0.0974515392552], correct rounding: True
+\gnConst = 3.06: enclosure [3.06178960960, 3.06178960962], correct rounding: True
+\gnCstar = 6.09: enclosure [6.09232921920, 6.09232921922], correct rounding: True
+\gnNgThousand = 3.06: enclosure [3.05749407286, 3.05749407288], correct rounding: True
+record gn_closed_form.json (60-digit mpmath, stored as doubles): largest |difference| 0.0e+00
+undecided comparisons in the minimum with one: 0
+every printed value is the correct rounding of its enclosure

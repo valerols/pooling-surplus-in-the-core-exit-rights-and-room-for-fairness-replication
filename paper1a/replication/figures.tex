@@ -1,0 +1,128 @@
+\documentclass[a4paper,10pt]{article}
+\PassOptionsToPackage{table}{xcolor}
+\usepackage{research-style}
+\usepackage[section]{placeins}
+\usepackage{longtable}
+\usepackage{etoolbox}
+\usepgfplotslibrary{groupplots}
+\input{checks-data}
+\input{../cited/energy-keyfig-data}
+\input{fig-regimes-data}
+\input{threshold-data}
+\input{bracket-data}
+\input{bracket-cert-data}
+\input{three-way-data}
+\input{statics-data}
+\input{glove-floor-data}
+\input{mirror-het-data}
+\input{mixture-data}
+\input{nongauss-data}
+\input{locate-data}
+\input{census-data}
+\input{small-data}
+\input{dependence-data}
+\input{phasemap-data}
+\input{tightsim-data}
+\input{gn-data}
+\input{comp-record-data}
+\input{exit-costs-data}
+\input{welfare-levels-data}
+\input{approach-data}
+\input{scan-data}
+\input{pivotlimit-data}
+\input{certificates-data}
+\input{plateau-data}
+\input{fig-replica-data}
+\input{thresholdproof-data}
+\input{intro-example-data}
+\input{general-data}
+\input{general-thresholds-data}
+\input{anyshape-data}
+\input{package-data}
+\input{shared-macros}
+\expandafter\gdef\csname r@B-prog:cost-storage\endcsname{{3}{31}{}{}{}}
+\expandafter\gdef\csname r@J-fig:key\endcsname{{4}{14}{}{}{}}
+\expandafter\gdef\csname r@app:alg:cg\endcsname{{R1.1}{3}{}{}{}}
+\expandafter\gdef\csname r@app:approach\endcsname{{E.9}{378}{}{}{}}
+\expandafter\gdef\csname r@app:mirror\endcsname{{D.3}{204}{}{}{}}
+\expandafter\gdef\csname r@app:r3\endcsname{{B.4}{67}{}{}{}}
+\expandafter\gdef\csname r@app:scan\endcsname{{index}{38}{}{}{}}
+\expandafter\gdef\csname r@app:small\endcsname{{R3.1}{40}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:covers\endcsname{{D.4.4}{297}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:threeway\endcsname{{D.4.1}{254}{}{}{}}
+\expandafter\gdef\csname r@ass:markets\endcsname{{2}{37}{}{}{}}
+\expandafter\gdef\csname r@eq:U\endcsname{{3}{15}{}{}{}}
+\expandafter\gdef\csname r@lem:covers-am\endcsname{{75}{300}{}{}{}}
+\expandafter\gdef\csname r@lem:gloveslack\endcsname{{47}{240}{}{}{}}
+\expandafter\gdef\csname r@lem:gn\endcsname{{77}{303}{}{}{}}
+\expandafter\gdef\csname r@lem:index-afar\endcsname{{19}{74}{}{}{}}
+\expandafter\gdef\csname r@lem:index-tight\endcsname{{22}{75}{}{}{}}
+\expandafter\gdef\csname r@lem:shock\endcsname{{4}{37}{}{}{}}
+\expandafter\gdef\csname r@lem:value\endcsname{{1}{18}{}{}{}}
+\expandafter\gdef\csname r@prog:budget\endcsname{{1}{115}{}{}{}}
+\expandafter\gdef\csname r@prog:cost\endcsname{{2}{437}{}{}{}}
+\expandafter\gdef\csname r@prop:aff\endcsname{{13}{113}{}{}{}}
+\expandafter\gdef\csname r@prop:anchor-slack\endcsname{{45}{311}{}{}{}}
+\expandafter\gdef\csname r@prop:blocks\endcsname{{23}{166}{}{}{}}
+\expandafter\gdef\csname r@prop:bracket\endcsname{{27}{180}{}{}{}}
+\expandafter\gdef\csname r@prop:covers\endcsname{{40}{297}{}{}{}}
+\expandafter\gdef\csname r@prop:covers-limit\endcsname{{41}{300}{}{}{}}
+\expandafter\gdef\csname r@prop:linear\endcsname{{29}{182}{}{}{}}
+\expandafter\gdef\csname r@prop:mirror\endcsname{{4}{41}{}{}{}}
+\expandafter\gdef\csname r@prop:mixing\endcsname{{24}{167}{}{}{}}
+\expandafter\gdef\csname r@prop:moved-anchor\endcsname{{3}{30}{}{}{}}
+\expandafter\gdef\csname r@prop:odd\endcsname{{28}{181}{}{}{}}
+\expandafter\gdef\csname r@prop:pi-limit\endcsname{{21}{162}{}{}{}}
+\expandafter\gdef\csname r@prop:properties\endcsname{{2}{25}{}{}{}}
+\expandafter\gdef\csname r@prop:replica\endcsname{{10}{100}{}{}{}}
+\expandafter\gdef\csname r@prop:room\endcsname{{44}{310}{}{}{}}
+\expandafter\gdef\csname r@prop:threeway\endcsname{{36}{242}{}{}{}}
+\expandafter\gdef\csname r@sec:large:threshold\endcsname{{5}{41}{}{}{}}
+\expandafter\gdef\csname r@tab:pivot-floor\endcsname{{4}{428}{}{}{}}
+\expandafter\gdef\csname r@thm:G\endcsname{{10}{120}{}{}{}}
+\expandafter\gdef\csname r@thm:band\endcsname{{5}{29}{}{}{}}
+\expandafter\gdef\csname r@thm:duality\endcsname{{2}{22}{}{}{}}
+\expandafter\gdef\csname r@thm:floor\endcsname{{7}{38}{}{}{}}
+\expandafter\gdef\csname r@thm:glovefloor\endcsname{{13}{236}{}{}{}}
+\expandafter\gdef\csname r@thm:law\endcsname{{6}{34}{}{}{}}
+\expandafter\gdef\csname r@thm:pivot\endcsname{{4}{27}{}{}{}}
+\expandafter\gdef\csname r@thm:pivot-floor\endcsname{{25}{422}{}{}{}}
+\expandafter\gdef\csname r@thm:shape\endcsname{{8}{43}{}{}{}}
+\expandafter\gdef\csname r@thm:trade\endcsname{{3}{24}{}{}{}}
+\makeatletter
+\bibcite{suteu2026choosing}{{68}{2026b}{{Șuteu}}{{Șuteu}}}
+\bibcite{suteu2026energy}{{72}{2026f}{{Șuteu}}{{Șuteu}}}
+\makeatother
+\emergencystretch=3em
+\newcommand{\pkgnumber}[3]{\setcounter{#1}{\numexpr#3-1\relax}\expandafter\renewcommand\csname the#1\endcsname{#2\arabic{#1}}}
+\begin{document}
+\pkgnumber{figure}{}{1}\input{fig-intro-room}\clearpage
+\pkgnumber{figure}{}{2}\input{fig-intro-example}\clearpage
+\pkgnumber{figure}{}{3}\input{fig-competitors}\clearpage
+\pkgnumber{figure}{}{4}\input{fig-triangle}\clearpage
+\pkgnumber{figure}{}{5}\input{fig-mirror}\clearpage
+\pkgnumber{figure}{}{6}\input{fig-threshold}\clearpage
+\pkgnumber{figure}{}{7}\input{fig-coreshape}\clearpage
+\pkgnumber{figure}{}{8}\input{fig-scatter-indices}\clearpage
+\pkgnumber{figure}{}{9}\input{fig-band}\clearpage
+\pkgnumber{figure}{}{10}\input{fig-replica}\clearpage
+\pkgnumber{figure}{}{11}\input{fig-regimes}\clearpage
+\pkgnumber{figure}{}{12}\input{fig-floor}\clearpage
+\pkgnumber{figure}{}{13}\input{fig-phase}\clearpage
+\pkgnumber{figure}{}{14}\input{fig-threshold-glove}\clearpage
+\pkgnumber{figure}{}{15}\input{fig-threeway}\clearpage
+\pkgnumber{table}{}{2}\input{tab-covers}\clearpage
+\pkgnumber{figure}{R}{1}\input{fig-locate}\clearpage
+\pkgnumber{figure}{R}{2}\input{fig-comp-pipeline}\clearpage
+\pkgnumber{figure}{R}{3}\input{fig-statics}\clearpage
+\pkgnumber{figure}{R}{4}\input{fig-dependence}\clearpage
+\pkgnumber{figure}{R}{5}\input{fig-phasemap}\clearpage
+\pkgnumber{figure}{R}{7}\input{fig-idecay}\clearpage
+\pkgnumber{figure}{R}{8}\input{fig-bracket}\clearpage
+\pkgnumber{figure}{R}{9}\input{fig-theta-theory}\clearpage
+\pkgnumber{figure}{R}{10}\input{fig-zero}\clearpage
+\pkgnumber{figure}{R}{11}\input{fig-pivot-floor}\clearpage
+\pkgnumber{figure}{R}{12}\input{fig-tightsim}\clearpage
+\pkgnumber{figure}{R}{15}\input{fig-moments}\clearpage
+\pkgnumber{table}{R}{9}\input{tab-census}\clearpage
+\end{document}

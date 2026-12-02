@@ -1,0 +1,44 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=4.25cm,y=1cm]
+\fill[tblue!7] (0,0.52) rectangle (\thrcothree,3.45);
+\fill[tgray!8] (\thrcothree,0.52) rectangle (\thrlin,3.45);
+\fill[tgreen!7] (\thrlin,0.52) rectangle (3.4,3.45);
+
+\node[font=\footnotesize\bfseries,align=center,anchor=south] at ({\thrcothree/2},3.6) {Obstruction};
+\node[font=\footnotesize\bfseries,align=center,anchor=south] at ({(\thrcothree+\thrlin)/2},3.6) {Transition\\unresolved};
+\node[font=\footnotesize\bfseries,align=center,anchor=south,text width=2.5cm] at ({(\thrlin+3.4)/2},3.6) {All-target\\guarantee};
+
+\draw[tred!80!black,densely dashed] (\thrlow,0.52) -- (\thrlow,3.45);
+\draw[tblue!80!black,densely dashed] (\thrcothree,0.52) -- (\thrcothree,3.45);
+\draw[tgreen!70!black,densely dashed] (\thrlin,0.52) -- (\thrlin,3.45);
+
+\draw[tred,line width=2.2pt] (0.025,2.55) -- (\thrlow,2.55);
+\fill[tred] (\thrlow,2.55) circle (1.6pt);
+
+\draw[tblue,line width=2.2pt] (0.025,1.65) -- (\thrcothree,1.65);
+\fill[tblue] (\thrcothree,1.65) circle (1.6pt);
+
+\draw[tgreen!70!black,line width=2.2pt,-{Stealth[length=2mm]}] (\thrlin,0.78) -- (3.36,0.78);
+
+\draw[->,thick] (0,0.52) -- (3.47,0.52);
+\foreach \x/\lab in {0/0,0.5/0.5,1/1,1.5/1.5,2/2,2.5/2.5,3/3} {
+  \draw (\x,0.52) -- (\x,0.44);
+  \node[below=2pt,font=\scriptsize] at (\x,0.44) {\lab};
+}
+\node[font=\small,anchor=north] at (1.735,-0.02)
+  {Normalized market intensity $\theta=T/n^{3/2}$};
+\draw[tred,line width=2.2pt] (0.66,-0.95) -- (0.78,-0.95);
+\node[font=\scriptsize,anchor=west] at (0.80,-0.95)
+  {\textbf{Mirroring cuts.} Persist through $\theta_{\mathrm{low}}$, disappear above $\theta_{\mathrm{mir}}$.};
+\draw[tblue,line width=2.2pt] (0.66,-1.35) -- (0.78,-1.35);
+\node[font=\scriptsize,anchor=west] at (0.80,-1.35)
+  {\textbf{Three-way partitions.} Obstruction through $\theta_{\mathrm{three}}$.};
+\draw[tgreen!70!black,line width=2.2pt] (0.66,-1.75) -- (0.78,-1.75);
+\node[font=\scriptsize,anchor=west] at (0.80,-1.75)
+  {\textbf{All-target guarantee.} Every target has $F>0$ above $\theta_{\mathrm{lin}}$.};
+\end{tikzpicture}
+\caption[Theoretical bounds in normalized market intensity $\theta$]{Bounds for the smooth model with standard normal shocks and noise and all types zero, in $\theta = T/n^{3/2}$, the number of markets per $n^{3/2}$. For every $n$, mirroring cuts persist with probability tending to one below $\theta_{\mathrm{low}}=\thrlow$ (Propositions~\ref{prop:bracket} and~\ref{prop:odd}) and disappear above $\theta_{\mathrm{mir}}\in[\certmirlo,\certmirhi]$. For every $n$, three-way partitions preserve a zero-budget obstruction, with probability tending to one, below
+$\theta_{\mathrm{three}}$, which is \thrcothree{} rounded down to three decimals. Above $\theta_{\mathrm{lin}}=\thrlin$, every target has a positive budget with probability tending to one. The interval between $\theta_{\mathrm{three}}$ and $\theta_{\mathrm{lin}}$ remains unresolved. Shading marks these three regions. The figure is a schematic placement of the proved bounds of Section~\ref{sec:large:threshold} and Proposition~\ref{prop:linear}. See the notes below. \emph{Source:} author's construction, a schematic placement of the proved bounds of Section~\ref{sec:large:threshold}, no data. \pkgsource{fig-theta-theory}}
+\label{fig:theta-theory}
+\end{figure}

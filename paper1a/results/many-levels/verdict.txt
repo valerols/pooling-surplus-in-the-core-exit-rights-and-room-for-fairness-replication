@@ -1,0 +1,29 @@
+A3 tau=0.25  n= 60 t= 30 |N_hi|= 30 a_min=  8.83921 a_max<=  8.84023 width=1.16e-04 formula=  9.39310 ratio=0.9410 | market  4.3962 (lim  4.4203) nF  4.6487 (lim  4.7656)
+A3 tau=0.25  n=120 t= 60 |N_hi|= 60 a_min=  9.11066 a_max<=  9.11118 width=5.66e-05 formula=  9.39310 ratio=0.9699 | market  4.4085 (lim  4.4203) nF  4.7064 (lim  4.7656)
+A3 tau=0.25  n=240 t=120 |N_hi|=120 a_min=  9.25047 a_max<=  9.25073 width=2.79e-05 formula=  9.39310 ratio=0.9848 | market  4.4144 (lim  4.4203) nF  4.7358 (lim  4.7656)
+B3 tau=0.25  n= 60 t= 12 |N_hi|= 12 a_min=  7.79834 a_max<=  7.79923 width=1.14e-04 formula=  8.30339 ratio=0.9392 | market  1.8100 (lim  1.8267) nF  3.0970 (lim  3.1906)
+B3 tau=0.25  n=120 t= 24 |N_hi|= 24 a_min=  8.04481 a_max<=  8.04532 width=6.29e-05 formula=  8.30339 ratio=0.9689 | market  1.8186 (lim  1.8267) nF  3.1430 (lim  3.1906)
+B3 tau=0.25  n=240 t= 48 |N_hi|= 48 a_min=  8.17254 a_max<=  8.17281 width=3.30e-05 formula=  8.30339 ratio=0.9842 | market  1.8227 (lim  1.8267) nF  3.1666 (lim  3.1906)
+C4 tau=0.25  n= 48 t= 24 |N_hi|= 24 a_min=  9.68372 a_max<=  9.68596 width=2.31e-04 formula= 10.55863 ratio=0.9171 | market  5.0650 (lim  5.1565) nF  4.9450 (lim  5.1186)
+C4 tau=0.25  n= 96 t= 48 |N_hi|= 48 a_min= 10.11041 a_max<= 10.11161 width=1.19e-04 formula= 10.55863 ratio=0.9575 | market  5.1122 (lim  5.1565) nF  5.0302 (lim  5.1186)
+D5 tau=0.25  n= 30 t= 12 |N_hi|= 12 a_min=  9.48685 a_max<=  9.49190 width=5.33e-04 formula= 10.81444 ratio=0.8772 | market  5.7179 (lim  5.8988) nF  4.9168 (lim  5.2951)
+D5 tau=0.25  n= 60 t= 24 |N_hi|= 24 a_min= 10.13423 a_max<= 10.13745 width=3.18e-04 formula= 10.81444 ratio=0.9371 | market  5.8151 (lim  5.8988) nF  5.0986 (lim  5.2951)
+A3 tau=4.0   n= 60 t= 30 |N_hi|= 30 a_min= 12.58962 a_max<= 12.61176 width=1.76e-03 formula= 14.35137 ratio=0.8772 | market  6.4303 (lim  6.7536) nF  6.7322 (lim  7.2812)
+A3 tau=4.0   n=120 t= 60 |N_hi|= 60 a_min= 13.41605 a_max<= 13.42786 width=8.80e-04 formula= 14.35137 ratio=0.9348 | market  6.5858 (lim  6.7536) nF  6.9924 (lim  7.2812)
+A3 tau=4.0   n=240 t=120 |N_hi|=120 a_min= 13.86877 a_max<= 13.87488 width=4.40e-04 formula= 14.35137 ratio=0.9664 | market  6.6680 (lim  6.7536) nF  7.1329 (lim  7.2812)
+B3 tau=4.0   n= 60 t= 12 |N_hi|= 12 a_min= 10.82629 a_max<= 10.84232 width=1.48e-03 formula= 12.68645 ratio=0.8534 | market  2.6609 (lim  2.7910) nF  4.3625 (lim  4.8748)
+B3 tau=4.0   n=120 t= 24 |N_hi|= 24 a_min= 11.66990 a_max<= 11.68038 width=8.97e-04 formula= 12.68645 ratio=0.9199 | market  2.7238 (lim  2.7910) nF  4.5963 (lim  4.8748)
+B3 tau=4.0   n=240 t= 48 |N_hi|= 48 a_min= 12.15300 a_max<= 12.15905 width=4.98e-04 formula= 12.68645 ratio=0.9580 | market  2.7569 (lim  2.7910) nF  4.7291 (lim  4.8748)
+C4 tau=4.0   n= 48 t= 24 |N_hi|= 24 a_min= 13.48683 a_max<= 13.53098 width=3.27e-03 formula= 16.13215 ratio=0.8360 | market  7.2744 (lim  7.8785) nF  7.0652 (lim  7.8205)
+C4 tau=4.0   n= 96 t= 48 |N_hi|= 48 a_min= 14.70339 a_max<= 14.72959 width=1.78e-03 formula= 16.13215 ratio=0.9114 | market  7.5618 (lim  7.8785) nF  7.4180 (lim  7.8205)
+D5 tau=4.0   n= 30 t= 12 |N_hi|= 12 a_min= 12.47849 a_max<= 12.55825 width=6.39e-03 formula= 16.52299 ratio=0.7552 | market  7.7969 (lim  9.0125) nF  6.7274 (lim  8.0902)
+D5 tau=4.0   n= 60 t= 24 |N_hi|= 24 a_min= 14.23909 a_max<= 14.30079 width=4.33e-03 formula= 16.52299 ratio=0.8618 | market  8.3449 (lim  9.0125) nF  7.3292 (lim  8.0902)
+pair A3 tau=0.25 : errors ['0.0590', '0.0301', '0.0152'] P1=True; extrapolated 9.39028 / formula = 0.9997 P2=True; / w_max candidate = 0.8497; / upper-mean candidate = 1.0622; P3 trend=True
+pair A3 tau=4.0  : errors ['0.1228', '0.0652', '0.0336'] P1=True; extrapolated 14.32149 / formula = 0.9979 P2=True; / w_max candidate = 0.8482; / upper-mean candidate = 1.0603; P3 trend=True
+pair B3 tau=0.25 : errors ['0.0608', '0.0311', '0.0158'] P1=True; extrapolated 8.30027 / formula = 0.9996 P2=True; / w_max candidate = 0.9996; / upper-mean candidate = 0.9996; P3 trend=True
+pair B3 tau=4.0  : errors ['0.1466', '0.0801', '0.0420'] P1=True; extrapolated 12.63611 / formula = 0.9960 P2=True; / w_max candidate = 0.9960; / upper-mean candidate = 0.9960; P3 trend=True
+pair C4 tau=0.25 : errors ['0.0829', '0.0425'] P1=True; extrapolated 10.53709 / formula = 0.9980 P2=True; / w_max candidate = 0.9536; / upper-mean candidate = 1.1003; P3 trend=True
+pair C4 tau=4.0  : errors ['0.1640', '0.0886'] P1=True; extrapolated 15.91995 / formula = 0.9868 P2=True; / w_max candidate = 0.9430; / upper-mean candidate = 1.0881; P3 trend=True
+pair D5 tau=0.25 : errors ['0.1228', '0.0629'] P1=True; extrapolated 10.78161 / formula = 0.9970 P2=True; / w_max candidate = 0.9139; / upper-mean candidate = 1.0444; P3 trend=True
+pair D5 tau=4.0  : errors ['0.2448', '0.1382'] P1=True; extrapolated 15.99968 / formula = 0.9683 P2=False; / w_max candidate = 0.8876; / upper-mean candidate = 1.0144; P3 trend=True
+cells: 20 of 20. Verdict: NOT CONSISTENT. Failing: P3 width: ('C4', 4.0) n=48: 3.273e-03; P3 width: ('D5', 4.0) n=30: 6.392e-03; P3 width: ('D5', 4.0) n=60: 4.333e-03; P2: ('D5', 4.0)

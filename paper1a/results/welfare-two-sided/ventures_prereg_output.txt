@@ -1,0 +1,59 @@
+tau=0.0625 three     n= 8 theta=  25 nF= 2.930 (lim  5.203) n*share(x*)= 3.324 ratio=0.630 n*share(r*)=5.236 ratio=0.72 min r*/avg: min= 0.415 med= 0.524 delta= 0.91 eta=0.009 conv=0 F1=0
+tau=0.0625 three     n= 8 theta= 100 nF= 5.050 (lim  5.203) n*share(x*)= 5.320 ratio=1.008 n*share(r*)=7.219 ratio=0.993 min r*/avg: min= 0.054 med= 0.402 delta= 0.53 eta=0.003 conv=0 F1=0
+tau=0.0625 three     n= 8 theta= 400 nF= 5.099 (lim  5.203) n*share(x*)= 5.295 ratio=1.003 n*share(r*)=7.204 ratio=0.991 min r*/avg: min= 0.393 med= 0.510 delta= 0.25 eta=0.002 conv=0 F1=0
+tau=0.0625 three     n=12 theta=  25 nF= 5.169 (lim  6.404) n*share(x*)= 6.102 ratio=0.825 n*share(r*)=8.721 ratio=0.889 min r*/avg: min= 0.474 med= 0.652 delta= 1.18 eta=0.005 conv=0 F1=0
+tau=0.0625 three     n=12 theta= 100 nF= 5.865 (lim  6.404) n*share(x*)= 6.349 ratio=0.858 n*share(r*)=9.123 ratio=0.93 min r*/avg: min= 0.660 med= 0.724 delta= 0.50 eta=0.004 conv=0 F1=0
+tau=0.0625 three     n=12 theta= 400 nF= 5.950 (lim  6.404) n*share(x*)= 6.896 ratio=0.932 n*share(r*)=9.356 ratio=0.954 min r*/avg: min= 0.684 med= 0.747 delta= 0.28 eta=0.002 conv=0 F1=0
+tau=0.0625 three     n=14 theta=  25 nF= 4.381 (lim  6.417) n*share(x*)= 4.900 ratio=0.753 n*share(r*)=7.892 ratio=0.772 min r*/avg: min= 0.551 med= 0.647 delta= 0.91 eta=0.006 conv=0 F1=0
+tau=0.0625 three     n=14 theta= 100 nF= 5.660 (lim  6.417) n*share(x*)= 6.172 ratio=0.949 n*share(r*)=9.466 ratio=0.926 min r*/avg: min= 0.616 med= 0.720 delta= 0.54 eta=0.003 conv=0 F1=0
+tau=0.0625 three     n=14 theta= 400 nF= 5.796 (lim  6.417) n*share(x*)= 5.950 ratio=0.915 n*share(r*)=9.527 ratio=0.932 min r*/avg: min= 0.707 med= 0.794 delta= 0.28 eta=0.001 conv=0 F1=0
+tau=0.0625 two-equal n= 8 theta=  25 nF= 2.802 (lim  4.838) n*share(x*)= 3.364 ratio=0.627 n*share(r*)=4.902 ratio=0.731 min r*/avg: min= 0.501 med= 0.601 delta= 0.91 eta=0.009 conv=0 F1=0
+tau=0.0625 two-equal n= 8 theta= 100 nF= 4.904 (lim  4.838) n*share(x*)= 5.549 ratio=1.035 n*share(r*)=6.873 ratio=1.025 min r*/avg: min= 0.383 med= 0.564 delta= 0.53 eta=0.003 conv=0 F1=0
+tau=0.0625 two-equal n= 8 theta= 400 nF= 4.703 (lim  4.838) n*share(x*)= 5.268 ratio=0.983 n*share(r*)=6.619 ratio=0.987 min r*/avg: min= 0.619 med= 0.715 delta= 0.25 eta=0.002 conv=0 F1=0
+tau=0.0625 two-equal n=12 theta=  25 nF= 3.955 (lim  5.194) n*share(x*)= 4.628 ratio=0.824 n*share(r*)=6.781 ratio=0.842 min r*/avg: min= 0.630 med= 0.712 delta= 1.18 eta=0.005 conv=0 F1=0
+tau=0.0625 two-equal n=12 theta= 100 nF= 4.715 (lim  5.194) n*share(x*)= 4.780 ratio=0.851 n*share(r*)=7.581 ratio=0.941 min r*/avg: min= 0.733 med= 0.816 delta= 0.50 eta=0.004 conv=0 F1=0
+tau=0.0625 two-equal n=12 theta= 400 nF= 4.789 (lim  5.194) n*share(x*)= 5.112 ratio=0.910 n*share(r*)=7.645 ratio=0.949 min r*/avg: min= 0.788 med= 0.838 delta= 0.28 eta=0.002 conv=0 F1=0
+tau=0.0625 two-equal n=14 theta=  25 nF= 3.706 (lim  5.306) n*share(x*)= 4.369 ratio=0.769 n*share(r*)=6.707 ratio=0.789 min r*/avg: min= 0.668 med= 0.700 delta= 0.91 eta=0.006 conv=0 F1=0
+tau=0.0625 two-equal n=14 theta= 100 nF= 4.960 (lim  5.306) n*share(x*)= 5.329 ratio=0.938 n*share(r*)=8.204 ratio=0.965 min r*/avg: min= 0.708 med= 0.773 delta= 0.54 eta=0.003 conv=0 F1=0
+tau=0.0625 two-equal n=14 theta= 400 nF= 4.818 (lim  5.306) n*share(x*)= 5.177 ratio=0.911 n*share(r*)=7.912 ratio=0.93 min r*/avg: min= 0.815 med= 0.859 delta= 0.28 eta=0.001 conv=0 F1=0
+tau=0.0625 two-skew  n= 8 theta=  25 nF= 2.010 (lim  3.221) n*share(x*)= 1.865 ratio=0.783 n*share(r*)=4.148 ratio=0.721 min r*/avg: min= 0.448 med= 0.585 delta= 0.91 eta=0.010 conv=0 F1=0
+tau=0.0625 two-skew  n= 8 theta= 100 nF= 3.108 (lim  3.221) n*share(x*)= 2.704 ratio=1.135 n*share(r*)=5.671 ratio=0.986 min r*/avg: min= 0.227 med= 0.470 delta= 0.53 eta=0.003 conv=0 F1=0
+tau=0.0625 two-skew  n= 8 theta= 400 nF= 3.125 (lim  3.221) n*share(x*)= 2.415 ratio=1.014 n*share(r*)=5.619 ratio=0.977 min r*/avg: min= 0.462 med= 0.543 delta= 0.25 eta=0.002 conv=0 F1=0
+tau=0.0625 two-skew  n=12 theta=  25 nF= 2.670 (lim  3.459) n*share(x*)= 2.235 ratio=0.941 n*share(r*)=5.527 ratio=0.825 min r*/avg: min= 0.617 med= 0.662 delta= 1.18 eta=0.005 conv=0 F1=0
+tau=0.0625 two-skew  n=12 theta= 100 nF= 3.047 (lim  3.459) n*share(x*)= 2.198 ratio=0.925 n*share(r*)=6.04 ratio=0.902 min r*/avg: min= 0.663 med= 0.706 delta= 0.50 eta=0.004 conv=0 F1=0
+tau=0.0625 two-skew  n=12 theta= 400 nF= 3.209 (lim  3.459) n*share(x*)= 2.263 ratio=0.953 n*share(r*)=6.313 ratio=0.943 min r*/avg: min= 0.664 med= 0.698 delta= 0.28 eta=0.002 conv=0 F1=0
+tau=0.0625 two-skew  n=14 theta=  25 nF= 2.615 (lim  3.669) n*share(x*)= 2.249 ratio=1.007 n*share(r*)=5.776 ratio=0.775 min r*/avg: min= 0.547 med= 0.640 delta= 0.91 eta=0.006 conv=0 F1=0
+tau=0.0625 two-skew  n=14 theta= 100 nF= 3.303 (lim  3.669) n*share(x*)= 2.252 ratio=1.008 n*share(r*)=6.914 ratio=0.928 min r*/avg: min= 0.618 med= 0.722 delta= 0.54 eta=0.003 conv=0 F1=0
+tau=0.0625 two-skew  n=14 theta= 400 nF= 3.374 (lim  3.669) n*share(x*)= 2.174 ratio=0.973 n*share(r*)=6.965 ratio=0.935 min r*/avg: min= 0.675 med= 0.721 delta= 0.28 eta=0.001 conv=0 F1=0
+tau=1.0000 three     n= 8 theta=  25 nF= 4.674 (lim  5.480) n*share(x*)= 5.042 ratio=0.883 n*share(r*)=6.972 ratio=0.937 min r*/avg: min= 0.299 med= 0.421 delta= 0.52 eta=0.055 conv=0 F1=0
+tau=1.0000 three     n= 8 theta= 100 nF= 5.591 (lim  5.480) n*share(x*)= 5.793 ratio=1.015 n*share(r*)=7.476 ratio=1.005 min r*/avg: min= 0.440 med= 0.513 delta= 0.26 eta=0.023 conv=0 F1=0
+tau=1.0000 three     n= 8 theta= 400 nF= 5.449 (lim  5.480) n*share(x*)= 5.692 ratio=0.997 n*share(r*)=7.423 ratio=0.998 min r*/avg: min= 0.488 med= 0.496 delta= 0.11 eta=0.011 conv=0 F1=0
+tau=1.0000 three     n=12 theta=  25 nF= 6.454 (lim  6.954) n*share(x*)= 7.758 ratio=0.964 n*share(r*)=9.644 ratio=0.94 min r*/avg: min= 0.558 med= 0.670 delta= 0.55 eta=0.049 conv=0 F1=0
+tau=1.0000 three     n=12 theta= 100 nF= 6.709 (lim  6.954) n*share(x*)= 7.763 ratio=0.965 n*share(r*)=10.066 ratio=0.981 min r*/avg: min= 0.700 med= 0.739 delta= 0.26 eta=0.025 conv=0 F1=0
+tau=1.0000 three     n=12 theta= 400 nF= 6.919 (lim  6.954) n*share(x*)= 8.085 ratio=1.004 n*share(r*)=10.233 ratio=0.997 min r*/avg: min= 0.664 med= 0.745 delta= 0.14 eta=0.014 conv=0 F1=0
+tau=1.0000 three     n=14 theta=  25 nF= 5.887 (lim  6.995) n*share(x*)= 5.950 ratio=0.819 n*share(r*)=9.737 ratio=0.895 min r*/avg: min= 0.710 med= 0.744 delta= 0.55 eta=0.041 conv=0 F1=0
+tau=1.0000 three     n=14 theta= 100 nF= 6.577 (lim  6.995) n*share(x*)= 6.737 ratio=0.927 n*share(r*)=10.454 ratio=0.961 min r*/avg: min= 0.649 med= 0.714 delta= 0.29 eta=0.020 conv=0 F1=0
+tau=1.0000 three     n=14 theta= 400 nF= 6.910 (lim  6.995) n*share(x*)= 7.271 ratio=1.000 n*share(r*)=10.751 ratio=0.989 min r*/avg: min= 0.732 med= 0.766 delta= 0.15 eta=0.010 conv=0 F1=0
+tau=1.0000 two-equal n= 8 theta=  25 nF= 4.518 (lim  5.239) n*share(x*)= 5.135 ratio=0.882 n*share(r*)=6.65 ratio=0.949 min r*/avg: min= 0.450 med= 0.600 delta= 0.52 eta=0.055 conv=0 F1=0
+tau=1.0000 two-equal n= 8 theta= 100 nF= 5.235 (lim  5.239) n*share(x*)= 5.780 ratio=0.992 n*share(r*)=7.032 ratio=1.003 min r*/avg: min= 0.642 med= 0.726 delta= 0.26 eta=0.023 conv=0 F1=0
+tau=1.0000 two-equal n= 8 theta= 400 nF= 5.225 (lim  5.239) n*share(x*)= 5.806 ratio=0.997 n*share(r*)=7.003 ratio=0.999 min r*/avg: min= 0.749 med= 0.786 delta= 0.11 eta=0.011 conv=0 F1=0
+tau=1.0000 two-equal n=12 theta=  25 nF= 5.283 (lim  5.759) n*share(x*)= 5.955 ratio=0.948 n*share(r*)=8.318 ratio=0.959 min r*/avg: min= 0.623 med= 0.696 delta= 0.55 eta=0.049 conv=0 F1=0
+tau=1.0000 two-equal n=12 theta= 100 nF= 5.452 (lim  5.759) n*share(x*)= 5.840 ratio=0.930 n*share(r*)=8.373 ratio=0.965 min r*/avg: min= 0.796 med= 0.823 delta= 0.26 eta=0.025 conv=0 F1=0
+tau=1.0000 two-equal n=12 theta= 400 nF= 5.717 (lim  5.759) n*share(x*)= 6.267 ratio=0.998 n*share(r*)=8.638 ratio=0.996 min r*/avg: min= 0.780 med= 0.845 delta= 0.14 eta=0.014 conv=0 F1=0
+tau=1.0000 two-equal n=14 theta=  25 nF= 5.198 (lim  5.929) n*share(x*)= 5.284 ratio=0.825 n*share(r*)=8.447 ratio=0.913 min r*/avg: min= 0.709 med= 0.809 delta= 0.55 eta=0.041 conv=0 F1=0
+tau=1.0000 two-equal n=14 theta= 100 nF= 5.641 (lim  5.929) n*share(x*)= 6.141 ratio=0.959 n*share(r*)=8.936 ratio=0.966 min r*/avg: min= 0.789 med= 0.821 delta= 0.29 eta=0.020 conv=0 F1=0
+tau=1.0000 two-equal n=14 theta= 400 nF= 5.806 (lim  5.929) n*share(x*)= 6.397 ratio=0.999 n*share(r*)=9.114 ratio=0.985 min r*/avg: min= 0.862 med= 0.867 delta= 0.15 eta=0.010 conv=0 F1=0
+tau=1.0000 two-skew  n= 8 theta=  25 nF= 3.009 (lim  3.438) n*share(x*)= 2.444 ratio=0.913 n*share(r*)=5.607 ratio=0.934 min r*/avg: min= 0.357 med= 0.470 delta= 0.52 eta=0.055 conv=0 F1=0
+tau=1.0000 two-skew  n= 8 theta= 100 nF= 3.449 (lim  3.438) n*share(x*)= 2.670 ratio=0.998 n*share(r*)=5.944 ratio=0.99 min r*/avg: min= 0.487 med= 0.543 delta= 0.26 eta=0.023 conv=0 F1=0
+tau=1.0000 two-skew  n= 8 theta= 400 nF= 3.414 (lim  3.438) n*share(x*)= 2.653 ratio=0.991 n*share(r*)=5.979 ratio=0.996 min r*/avg: min= 0.511 med= 0.521 delta= 0.11 eta=0.011 conv=0 F1=0
+tau=1.0000 two-skew  n=12 theta=  25 nF= 3.431 (lim  3.784) n*share(x*)= 2.924 ratio=1.077 n*share(r*)=6.646 ratio=0.925 min r*/avg: min= 0.530 med= 0.668 delta= 0.55 eta=0.049 conv=0 F1=0
+tau=1.0000 two-skew  n=12 theta= 100 nF= 3.607 (lim  3.784) n*share(x*)= 2.548 ratio=0.939 n*share(r*)=6.898 ratio=0.96 min r*/avg: min= 0.658 med= 0.675 delta= 0.26 eta=0.025 conv=0 F1=0
+tau=1.0000 two-skew  n=12 theta= 400 nF= 3.738 (lim  3.784) n*share(x*)= 2.721 ratio=1.002 n*share(r*)=7.129 ratio=0.992 min r*/avg: min= 0.617 med= 0.670 delta= 0.14 eta=0.014 conv=0 F1=0
+tau=1.0000 two-skew  n=14 theta=  25 nF= 3.325 (lim  4.016) n*share(x*)= 2.082 ratio=0.811 n*share(r*)=6.982 ratio=0.871 min r*/avg: min= 0.660 med= 0.675 delta= 0.55 eta=0.041 conv=0 F1=0
+tau=1.0000 two-skew  n=14 theta= 100 nF= 3.830 (lim  4.016) n*share(x*)= 2.630 ratio=1.024 n*share(r*)=7.725 ratio=0.964 min r*/avg: min= 0.639 med= 0.662 delta= 0.29 eta=0.020 conv=0 F1=0
+tau=1.0000 two-skew  n=14 theta= 400 nF= 3.976 (lim  4.016) n*share(x*)= 2.578 ratio=1.003 n*share(r*)=7.936 ratio=0.991 min r*/avg: min= 0.651 med= 0.674 delta= 0.15 eta=0.012 conv=0 F1=0
+324 records, 0 failed checks, 155.9 s
+
+real	2m36.808s
+user	7m21.842s
+sys	0m23.331s

@@ -1,0 +1,462 @@
+# manifest.toml: the items of the replication package of Paper 1A.
+#
+# The only hand-kept list of the package. One item for each script that writes a generated file the paper reads.
+# The trace tables, the README tables, the run list of run_all.py and theory/package-data.tex are generated from it
+# (make_trace.py), and check_package.py checks it against the files: every generated file the masters read must be
+# listed, every path must exist, and the files a script opens in a run must be the ones listed here.
+#
+# Fields of an item:
+#   id         permanent identifier, never reused (num-... a group of printed numbers, by generated file)
+#   script     the script, from the package root; it is run from paper1a/code as "python <command>"
+#   command    the command of the quick mode. It must rewrite every file under "generated" byte for byte.
+#   full       the command of the full mode where it differs (the computation is redone from its seeds)
+#   generated  the files it writes that the paper reads
+#   records    the records the script itself rewrites (compared up to run times, time stamps and versions)
+#   reads      the records it reads and does not write (written by the independent check, checked at each run)
+#   seeds      the master seeds the script itself draws from ("none": it is deterministic or only formats records,
+#              whose own seeds are in the records and in the scripts that wrote them)
+#   seconds    wall-clock seconds of the quick command, from the run on 4 cores (a cloud
+#              container; runs/quick-2026-12-01-linux-exported-package.json)
+#   tier       "smoke": under 5 seconds, a formatter of records. "quick": recomputes, under 15 minutes.
+#   known_differences   (optional) a record that is known to differ from a rerun, with the reason; run_all.py
+#              reports it as "differs as the manifest documents" and does not fail
+#   kind       what the numbers are, in the words of the paper (Appendix A): certified, computed, estimated, fitted
+#
+# The order of the items is the run order. computational_inventory.py runs first, because it counts the records as
+# committed and the later items rewrite some of them with new run times.
+
+# Figures whose pointer \pkgsource{...} stands in the figure's entry of Appendix R4.1 (app:figsrc) and not in its caption.
+# Figure 3 (fig:competitors) fills its page in the journal class: one more caption line makes the float too large for the page
+# (10 pt, build), so its caption is left as it was.
+pointer_in_sources = ["fig:competitors"]
+
+[[item]]
+id = "num-comp-record"
+script = "paper1a/code/checks/computational_inventory.py"
+command = "checks/computational_inventory.py"
+generated = ["paper1a/theory/comp-record-data.tex"]
+records = ["paper1a/results/computational_inventory.json"]
+reads = ["paper1a/results/annealed_total.json", "paper1a/results/bracket_certified.json", "paper1a/results/bracket_check.json", "paper1a/results/check_proofs.json", "paper1a/results/copartition_unequal.json", "paper1a/results/dependence.json", "paper1a/results/fig_regimes.json", "paper1a/results/gauss-recheck-g5g7/", "paper1a/results/gauss-universality/", "paper1a/results/glove_floor.json", "paper1a/results/glove_scan.jsonl", "paper1a/results/gn_certified.json", "paper1a/results/gn_closed_form.json", "paper1a/results/kway_independent.json", "paper1a/results/linear_bound_certified.json", "paper1a/results/lower_band_check.jsonl", "paper1a/results/mirror_het.json", "paper1a/results/mixture.json", "paper1a/results/nongauss.json", "paper1a/results/density.json", "paper1a/results/tightness-light-n40-theta100/", "paper1a/results/tightness-pivot-certificate-recheck/", "paper1a/results/tightness-pivot-certificate/", "paper1a/results/tightness-pivot-certified/", "paper1a/results/tightness-pivot-sharpened/", "paper1a/results/tightness/", "paper1a/results/tightness-usable-constants-recheck/", "paper1a/results/tightness-usable-constants/", "paper1a/results/tightness_n25_theta400_evaluation.json", "paper1a/results/tightness_n25_theta400_prediction.json", "paper1a/results/general-full-recheck/", "paper1a/results/general-recheck/", "paper1a/results/general/", "paper1a/results/fixed-n-approach-recheck/", "paper1a/results/fixed-n-approach/", "paper1a/results/joint-regime-recheck/", "paper1a/results/joint-regime/", "paper1a/results/plateau-finite-lower/", "paper1a/results/plateau-order/", "paper1a/results/exit-costs-recheck/", "paper1a/results/exit-costs/", "paper1a/results/floored-exit-costs-recheck/", "paper1a/results/floored-exit-costs/", "paper1a/results/pivotlimit_pi_over_t.json", "paper1a/results/sharp/", "paper1a/results/thresholdproof-c4/", "paper1a/results/thresholdproof-second-moment/", "paper1a/results/threshold/", "paper1a/results/anyshape-recheck/", "paper1a/results/anyshape/", "paper1a/results/index-recheck-afar-n4/", "paper1a/results/index-coverage-lumpsum/", "paper1a/results/index-fig-competitors/", "paper1a/results/index-fig-scatter/", "paper1a/results/index-menu/", "paper1a/results/index-production-example/", "paper1a/results/many-levels-recheck/", "paper1a/results/many-levels/", "paper1a/results/welfare-two-sided-recheck/", "paper1a/results/welfare-two-sided/", "paper1a/results/replication-recheck/", "paper1a/results/replication/", "paper1a/results/realized_energy_total.json.gz", "paper1a/results/realized_gap.json", "paper1a/results/second_moment_probe_k4.json", "paper1a/results/second_moment_probe_k5.json", "paper1a/results/small_communities.json", "paper1a/results/statics.json", "paper1a/results/three_way.json", "paper1a/results/threeway-infimum-certificate/", "paper1a/results/threeway_constant_certified.json", "paper1a/results/threeway_infimum_certified.json", "paper1a/results/threeway_ja_certified.json", "paper1a/results/threshold-census/", "paper1a/results/threshold_census.jsonl", "paper1a/results/threshold_locate.jsonl", "paper1a/results/threshold_moments.jsonl", "paper1a/results/verify_new_proofs.json", "paper1a/results/verify_tightness_extended.jsonl", "paper1a/results/verify_tightness_light_core.jsonl", "paper1a/results/verify_tightness_light_ext.jsonl", "paper1a/results/verify_tightness_light_pilot.jsonl", "paper1a/results/welfare-insertion-review/", "paper1a/theory/exit-costs-data.tex"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "counts and statistics read from the records (no new computation)"
+
+[[item]]
+id = "num-checks"
+script = "paper1a/code/make_checks_tex.py"
+command = "make_checks_tex.py"
+generated = ["paper1a/theory/checks-data.tex"]
+records = []
+reads = ["paper1a/results/check_proofs.json", "paper1a/results/gauss-universality/", "paper1a/results/verify_new_proofs.json"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed (numerical checks of proofs, read from their records)"
+
+[[item]]
+id = "num-intro-example"
+script = "paper1a/code/make_intro_example.py"
+command = "make_intro_example.py"
+generated = ["paper1a/theory/intro-example-data.tex"]
+records = ["paper1a/results/intro-example/intro_example.json"]
+reads = []
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "certified (exact rational arithmetic)"
+
+[[item]]
+id = "num-index-fig-scatter"
+script = "paper1a/code/checks/index_fig_scatter.py"
+command = "checks/index_fig_scatter.py"
+generated = ["paper1a/theory/index-fig-scatter-data.tex"]
+records = ["paper1a/results/index-fig-scatter/scatter_summary.json"]
+reads = ["paper1a/results/index-menu/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed (exact rational arithmetic on recorded random games)"
+
+[[item]]
+id = "num-small"
+script = "paper1a/code/small_communities.py"
+command = "small_communities.py"
+generated = ["paper1a/theory/small-data.tex"]
+records = ["paper1a/results/small_communities.json"]
+reads = []
+seeds = ["20261018"]
+seconds = 66
+tier = "quick"
+kind = "computed (linear programs on enumerated and seeded small games)"
+
+[[item]]
+id = "num-statics"
+script = "paper1a/code/make_statics_tex.py"
+command = "make_statics_tex.py"
+generated = ["paper1a/theory/statics-data.tex"]
+records = ["paper1a/results/statics.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 27
+tier = "quick"
+kind = "estimated (means of computed budgets over seeded random games)"
+
+[[item]]
+id = "num-phasemap"
+script = "paper1a/code/make_phase_map.py"
+command = "make_phase_map.py"
+generated = ["paper1a/theory/phasemap-data.tex"]
+records = ["paper1a/results/phasemap.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 17
+tier = "quick"
+kind = "estimated (means of computed budgets over seeded random games)"
+
+[[item]]
+id = "num-fig-regimes"
+script = "paper1a/code/fig_regimes.py"
+command = "fig_regimes.py"
+generated = ["paper1a/theory/fig-regimes-data.tex"]
+records = ["paper1a/results/fig_regimes.json"]
+reads = []
+seeds = ["20261012"]
+seconds = 12
+tier = "quick"
+kind = "estimated (Monte Carlo means)"
+
+[[item]]
+id = "num-threshold"
+script = "paper1a/code/make_threshold_tex.py"
+command = "make_threshold_tex.py"
+generated = ["paper1a/theory/generated/bracket-bounds.tex", "paper1a/theory/threshold-data.tex"]
+records = ["paper1a/results/threshold_estimates.json"]
+reads = ["paper1a/results/bracket_certified.json", "paper1a/results/glove_scan.jsonl", "paper1a/results/lower_band_check.jsonl", "paper1a/results/threshold-recheck/", "paper1a/results/threshold/", "paper1a/results/threeway_constant_certified.json", "paper1a/results/threeway_infimum_certified.json", "paper1a/results/threeway_ja_certified.json", "paper1a/results/threshold_moments.jsonl"]
+seeds = ["20261018"]
+seconds = 5
+tier = "quick"
+kind = "computed on seeded random games; the two constants drawn as lines are certified elsewhere (num-bracket-cert, num-thresholdproof) and copied"
+
+[[item]]
+id = "num-scan"
+script = "paper1a/code/scan_appendix_table.py"
+command = "scan_appendix_table.py"
+generated = ["paper1a/theory/scan-data.tex", "paper1a/theory/scan-table.tex"]
+records = ["paper1a/results/glove_scan_cells.json"]
+reads = ["paper1a/results/glove_scan.jsonl"]
+seeds = ["20261117"]
+seconds = 1
+tier = "smoke"
+kind = "estimated (shares and medians over seeded random games, with bootstrap standard errors)"
+
+[[item]]
+id = "num-locate"
+script = "paper1a/code/make_locate_tex.py"
+command = "make_locate_tex.py"
+generated = ["paper1a/theory/locate-data.tex"]
+records = []
+reads = ["paper1a/results/threshold_locate.jsonl"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "fitted (a logistic fit to computed shares) and computed shares"
+
+[[item]]
+id = "num-census"
+script = "paper1a/code/make_census_tex.py"
+command = "make_census_tex.py"
+generated = ["paper1a/theory/census-data.tex"]
+records = []
+reads = ["paper1a/results/kway_independent.json", "paper1a/results/realized_energy_total.json.gz", "paper1a/results/realized_gap.json", "paper1a/results/threshold_census.jsonl", "paper1a/results/threshold_locate.jsonl"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed (counts over solved games)"
+
+[[item]]
+id = "num-bracket"
+script = "paper1a/code/checks/check_bracket.py"
+command = "checks/check_bracket.py"
+generated = ["paper1a/theory/bracket-data.tex"]
+records = ["paper1a/results/bracket_check.json"]
+reads = ["paper1a/results/threshold_moments.jsonl"]
+seeds = ["none"]
+seconds = 3
+tier = "smoke"
+kind = "computed (quadrature, floating point)"
+
+[[item]]
+id = "num-bracket-cert"
+script = "paper1a/code/checks/certify_bracket.py"
+command = "checks/certify_bracket.py"
+generated = ["paper1a/theory/bracket-cert-data.tex"]
+records = ["paper1a/results/bracket_certified.json"]
+reads = []
+seeds = ["none"]
+seconds = 14
+tier = "quick"
+kind = "certified (ball arithmetic, python-flint)"
+
+[[item]]
+id = "num-three-way"
+script = "paper1a/code/checks/check_three_way.py"
+command = "checks/check_three_way.py --tex-only"
+full = "checks/check_three_way.py"
+generated = ["paper1a/theory/three-way-data.tex"]
+records = ["paper1a/results/three_way.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 1
+full_seconds = 2040
+tier = "smoke"
+kind = "computed (quadrature) with an estimated cross-check (Monte Carlo)"
+
+[[item]]
+id = "num-thresholdproof"
+script = "paper1a/code/make_thresholdproof_tex.py"
+command = "make_thresholdproof_tex.py"
+generated = ["paper1a/theory/thresholdproof-data.tex"]
+records = []
+reads = ["paper1a/results/bracket_certified.json", "paper1a/results/sharp/", "paper1a/results/thresholdproof-c4-recheck/", "paper1a/results/thresholdproof-c4/", "paper1a/results/thresholdproof-second-moment-recheck/", "paper1a/results/thresholdproof-second-moment/", "paper1a/results/threshold-recheck/", "paper1a/results/threshold/", "paper1a/results/threeway_constant_certified.json", "paper1a/results/threeway_ja_certified.json"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "certified constants (ball arithmetic) and computed checks, read from their records"
+
+[[item]]
+id = "num-anyshape"
+script = "paper1a/code/make_anyshape_tex.py"
+command = "make_anyshape_tex.py"
+generated = ["paper1a/theory/anyshape-data.tex"]
+records = []
+reads = ["paper1a/results/anyshape-recheck/", "paper1a/results/anyshape/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed and estimated checks, read from their records"
+
+[[item]]
+id = "num-mirror-het"
+script = "paper1a/code/checks/check_mirror_het.py"
+command = "checks/check_mirror_het.py --tex-only"
+full = "checks/check_mirror_het.py"
+generated = ["paper1a/theory/mirror-het-data.tex"]
+records = ["paper1a/results/mirror_het.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 1
+full_seconds = 837
+tier = "smoke"
+kind = "estimated (Monte Carlo, with standard errors)"
+
+[[item]]
+id = "num-mixture"
+script = "paper1a/code/checks/check_mixture.py"
+command = "checks/check_mixture.py --tex-only"
+full = "checks/check_mixture.py"
+generated = ["paper1a/theory/mixture-data.tex"]
+records = ["paper1a/results/mixture.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 1
+full_seconds = 782
+tier = "smoke"
+kind = "estimated (Monte Carlo, with standard errors) and computed (quadrature)"
+
+[[item]]
+id = "num-nongauss"
+script = "paper1a/code/checks/check_nongauss.py"
+command = "checks/check_nongauss.py --tex-only"
+full = "checks/check_nongauss.py"
+generated = ["paper1a/theory/nongauss-data.tex"]
+records = ["paper1a/results/nongauss.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 1
+full_seconds = 800
+tier = "smoke"
+kind = "estimated (Monte Carlo, with standard errors)"
+
+[[item]]
+id = "num-dependence"
+script = "paper1a/code/checks/check_blocks.py"
+command = "checks/check_blocks.py"
+generated = ["paper1a/theory/dependence-data.tex"]
+records = ["paper1a/results/dependence.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 25
+tier = "quick"
+kind = "estimated (Monte Carlo)"
+
+[[item]]
+id = "num-glove-floor"
+script = "paper1a/code/checks/check_glove_floor.py"
+command = "checks/check_glove_floor.py"
+generated = ["paper1a/theory/glove-floor-data.tex"]
+records = ["paper1a/results/glove_floor.json"]
+reads = []
+seeds = ["20261019"]
+seconds = 95
+tier = "quick"
+kind = "estimated (Monte Carlo)"
+
+[[item]]
+id = "num-gn"
+script = "paper1a/code/checks/check_gn_closed_form.py"
+command = "checks/check_gn_closed_form.py"
+generated = ["paper1a/theory/gn-data.tex"]
+records = ["paper1a/results/gn_closed_form.json", "paper1a/results/gn_closed_form.txt"]
+reads = []
+seeds = ["20261102"]
+seconds = 12
+tier = "quick"
+kind = "computed (closed form in high precision, mpmath, and linear programs)"
+
+[[item]]
+id = "num-tightsim"
+script = "paper1a/code/checks/analyze_tightness_sim.py"
+command = "checks/analyze_tightness_sim.py"
+generated = ["paper1a/theory/tightsim-data.tex"]
+records = ["paper1a/results/tightness_sim_se.json", "paper1a/results/tightness_sim_test.json", "paper1a/results/tightness_sim_test.png", "paper1a/results/tightness_sim_test.txt"]
+reads = ["paper1a/results/verify_tightness_light_core.jsonl", "paper1a/results/verify_tightness_light_ext.jsonl", "paper1a/results/verify_tightness_light_pilot.jsonl"]
+seeds = ["20261029"]
+seconds = 11
+tier = "quick"
+kind = "estimated (means over simulated games) and fitted (models of the tightness ratio)"
+
+[[item]]
+id = "num-idecay"
+script = "paper1a/code/checks/make_idecay.py"
+command = "checks/make_idecay.py"
+generated = ["paper1a/theory/idecay-data.tex"]
+records = ["paper1a/results/idecay/data_provenance.json", "paper1a/results/idecay/environment.json", "paper1a/results/idecay/idecay.jsonl", "paper1a/results/idecay/run_log.md", "paper1a/results/idecay/run_manifest.json", "paper1a/results/idecay/summary.json"]
+reads = ["paper1a/results/verify_tightness_light_core.jsonl", "paper1a/results/verify_tightness_light_ext.jsonl"]
+seeds = ["20261105"]
+seconds = 10
+tier = "quick"
+kind = "computed on recorded simulated games, with bootstrap intervals"
+# The committed record was written from the input files as they stood at commit 69b9d7c. Since then
+# results/verify_tightness_light_core.jsonl grew from 340 to 480 rows (later cells of the simulation). The rows the figure
+# uses are the same: a rerun gives idecay.jsonl and summary.json equal to rounding and idecay-data.tex byte for byte.
+# Only the hashes and the row count of that input in data_provenance.json differ. Rerunning the script in the
+# repository and committing its records removes this entry.
+[item.known_differences]
+"paper1a/results/idecay/data_provenance.json" = "the record names the input as of commit 69b9d7c (340 rows of verify_tightness_light_core.jsonl); the file has 480 rows now, and the rows used are unchanged"
+
+[[item]]
+id = "num-pivotlimit"
+script = "paper1a/code/checks/make_pivotlimit_tex.py"
+command = "checks/make_pivotlimit_tex.py"
+generated = ["paper1a/theory/pivotlimit-data.tex"]
+records = []
+reads = ["paper1a/results/pivotlimit_pi_over_t.json"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "estimated (Monte Carlo), read from its record"
+
+[[item]]
+id = "num-general"
+script = "paper1a/code/make_general_tex.py"
+command = "make_general_tex.py"
+generated = ["paper1a/theory/general-data.tex"]
+records = []
+reads = ["paper1a/results/general/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "estimated and computed checks, read from their records"
+
+[[item]]
+id = "num-general-thresholds"
+script = "paper1a/code/checks/make_general_thresholds_tex.py"
+command = "checks/make_general_thresholds_tex.py"
+generated = ["paper1a/theory/general-thresholds-data.tex"]
+records = []
+reads = ["paper1a/results/general-full-recheck/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed (floating point, no seed)"
+
+[[item]]
+id = "num-exit-costs"
+script = "paper1a/code/checks/make_exit_costs_tex.py"
+command = "checks/make_exit_costs_tex.py"
+generated = ["paper1a/theory/exit-costs-data.tex"]
+records = []
+reads = ["paper1a/results/exit-costs-recheck/", "paper1a/results/exit-costs/", "paper1a/results/floored-exit-costs-recheck/", "paper1a/results/floored-exit-costs/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed and estimated checks, read from their records"
+
+[[item]]
+id = "num-welfare-levels"
+script = "paper1a/code/make_welfare_levels_tex.py"
+command = "make_welfare_levels_tex.py"
+generated = ["paper1a/theory/welfare-levels-data.tex"]
+records = []
+reads = ["paper1a/results/many-levels-recheck/", "paper1a/results/many-levels/", "paper1a/results/welfare-two-sided-recheck/", "paper1a/results/welfare-two-sided/", "paper1a/results/welfare-insertion-review/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed and estimated, read from the records of a pre-registered comparison"
+
+[[item]]
+id = "num-approach"
+script = "paper1a/code/make_approach_tex.py"
+command = "make_approach_tex.py"
+generated = ["paper1a/theory/approach-data.tex"]
+records = []
+reads = ["paper1a/results/approach-review/", "paper1a/results/fixed-n-approach-recheck/", "paper1a/results/fixed-n-approach/", "paper1a/results/joint-regime-recheck/", "paper1a/results/joint-regime/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed and estimated, read from the records of pre-registered comparisons"
+
+[[item]]
+id = "num-certificates"
+script = "paper1a/code/make_certificates_tex.py"
+command = "make_certificates_tex.py"
+generated = ["paper1a/theory/certificates-data.tex"]
+records = ["paper1a/results/tightness-pivot-certificate/certificates_tex.run.json"]
+reads = ["paper1a/results/tightness-pivot-certificate-recheck/", "paper1a/results/tightness-pivot-certificate/", "paper1a/results/tightness-pivot-certified/", "paper1a/results/tightness-pivot-sharpened/", "paper1a/results/tightness-usable-constants-recheck/", "paper1a/results/tightness-usable-constants/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "certified (ball arithmetic) and estimated checks, read from their records"
+
+[[item]]
+id = "num-plateau"
+script = "paper1a/code/make_plateau_tex.py"
+command = "make_plateau_tex.py"
+generated = ["paper1a/theory/plateau-data.tex"]
+records = ["paper1a/results/plateau-order/plateau_tex.run.json"]
+reads = ["paper1a/results/plateau-finite-lower/", "paper1a/results/plateau-order/"]
+seeds = ["none"]
+seconds = 1
+tier = "smoke"
+kind = "computed (double precision) and certified (ball arithmetic), read from their records"
+
+[[item]]
+id = "num-fig-replica"
+script = "paper1a/code/make_fig_replica.py"
+command = "make_fig_replica.py"
+generated = ["paper1a/theory/fig-replica-data.tex"]
+records = ["paper1a/results/replication/fig_replica.json"]
+reads = ["paper1a/results/replication/"]
+seeds = ["none"]
+seconds = 14
+tier = "quick"
+kind = "certified (exact rational arithmetic)"
+
+# Numbers that 1A prints from another paper. Not rerun here: copied, with the source in paper1a/cited/CITED.md.
+[[cited]]
+id = "cited-energy-keyfig"
+file = "paper1a/cited/energy-keyfig-data.tex"
+source = "copied from the working paper \"Room for Fairness in Energy Communities\" (Șuteu 2026), not recomputed in this package"
+seeds = ["none"]
+kind = "observed (household data of another paper), copied"

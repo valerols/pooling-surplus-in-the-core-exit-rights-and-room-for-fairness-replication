@@ -1,0 +1,18 @@
+Pointwise tail inequality of Section 6 at 15 two-sided moments with theta < 1 (400,000 points each); largest log ratio -1.754e-01 (must be <= 0)
+  fixed n 10 T 2000 tau 1/16 k 5 theta 0: max log(left/right) = -3.901e-01
+  fixed n 10 T 4000 tau 1/16 k 5 theta 1/2: max log(left/right) = -3.045e-01
+  fixed n 15 T 2000 tau 1/16 k 7 theta 0: max log(left/right) = -5.854e-01
+  fixed n 20 T 2000 tau 1/16 k 10 theta 0: max log(left/right) = -7.261e-01
+  random n 10 T 8760 tau 1/16 k 7 theta 0: max log(left/right) = -2.877e-01
+  random n 10 T 8760 tau 1/16 k 8 theta 0: max log(left/right) = -3.424e-01
+  random n 15 T 8760 tau 1/16 k 10 theta 1/2: max log(left/right) = -3.307e-01
+  random n 15 T 8760 tau 1/16 k 11 theta 0: max log(left/right) = -3.563e-01
+  random n 15 T 8760 tau 1/16 k 12 theta 0: max log(left/right) = -3.726e-01
+  random n 20 T 8760 tau 1/16 k 14 theta 1/4: max log(left/right) = -4.003e-01
+  random n 20 T 8760 tau 1/16 k 15 theta 0: max log(left/right) = -3.987e-01
+  random n 25 T 8760 tau 1/16 k 18 theta 1/4: max log(left/right) = -4.655e-01
+  random n 10 T 8760 tau 1 k 7 theta 3/4: max log(left/right) = -1.754e-01
+  random n 10 T 8760 tau 1 k 8 theta 1/4: max log(left/right) = -3.452e-01
+  random n 15 T 8760 tau 1 k 12 theta 1/2: max log(left/right) = -3.041e-01
+  fixed n 10 T 2000 tau 1/16 k 5 theta 0, box X = 1.003, R = 0.395: closed-form tail 3.2256 >= estimated E[integrand; outside] 0.5336 (SE 0.0004)
+  fixed n 10 T 2000 tau 1/16 k 5 theta 0, box X = 2.006, R = 0.791: closed-form tail 0.4920 >= estimated E[integrand; outside] 0.0892 (SE 0.0002)

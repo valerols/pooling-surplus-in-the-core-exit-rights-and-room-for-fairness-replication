@@ -1,0 +1,4 @@
+n = 2: 1 minimal balanced collections, 1 with support in two chains, 1 partitions into two groups, counterexamples to Lemma C: 0
+n = 3: 5 minimal balanced collections, 3 with support in two chains, 3 partitions into two groups, counterexamples to Lemma C: 0
+n = 4: 41 minimal balanced collections, 7 with support in two chains, 7 partitions into two groups, counterexamples to Lemma C: 0
+n = 5: 1291 minimal balanced collections, 15 with support in two chains, 15 partitions into two groups, counterexamples to Lemma C: 0

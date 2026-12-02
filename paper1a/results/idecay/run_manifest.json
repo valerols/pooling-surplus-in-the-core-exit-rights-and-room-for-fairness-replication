@@ -1,0 +1,182 @@
+[
+ {
+  "run_id": "20261105T095704Z",
+  "start_utc": "2026-11-05T09:57:04Z",
+  "end_utc": "2026-11-05T09:57:26Z",
+  "duration_seconds": 21.98,
+  "command": "python checks/make_idecay.py",
+  "exit_status": 0,
+  "rows_before": 0,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "2defce8c29b75e1ca14c7f1e494bbb6e573217e51f60d6bbd4bc05ad94eeed2d"
+  },
+  "script_sha256": "ba7a5fb7d06218786214411ea9a42b175b6cb2b548b040a04f49261b63a5a3ee",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ },
+ {
+  "run_id": "20261105T095805Z",
+  "start_utc": "2026-11-05T09:58:05Z",
+  "end_utc": "2026-11-05T09:58:29Z",
+  "duration_seconds": 23.81,
+  "command": "python checks/make_idecay.py --commit 69b9d7c870d9edfe846066d6c0e5d19a4402794b",
+  "exit_status": 0,
+  "rows_before": 600,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "2defce8c29b75e1ca14c7f1e494bbb6e573217e51f60d6bbd4bc05ad94eeed2d"
+  },
+  "script_sha256": "ba7a5fb7d06218786214411ea9a42b175b6cb2b548b040a04f49261b63a5a3ee",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ },
+ {
+  "run_id": "20261105T100345Z",
+  "start_utc": "2026-11-05T10:03:45Z",
+  "end_utc": "2026-11-05T10:04:09Z",
+  "duration_seconds": 24.57,
+  "command": "python checks/make_idecay.py",
+  "exit_status": 0,
+  "rows_before": 600,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "18a982371b99ee77325556b6e57062f17ca04780211a25cab183938337470382"
+  },
+  "script_sha256": "584c7aa64d957604ed54d35a150acd05538a379b6d372ee96d17cbd1cbef2e18",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ },
+ {
+  "run_id": "20261105T100411Z",
+  "start_utc": "2026-11-05T10:04:11Z",
+  "end_utc": "2026-11-05T10:04:33Z",
+  "duration_seconds": 22.75,
+  "command": "python checks/make_idecay.py --commit 69b9d7c870d9edfe846066d6c0e5d19a4402794b",
+  "exit_status": 0,
+  "rows_before": 600,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "18a982371b99ee77325556b6e57062f17ca04780211a25cab183938337470382"
+  },
+  "script_sha256": "584c7aa64d957604ed54d35a150acd05538a379b6d372ee96d17cbd1cbef2e18",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ },
+ {
+  "run_id": "20261105T100550Z",
+  "start_utc": "2026-11-05T10:05:50Z",
+  "end_utc": "2026-11-05T10:06:13Z",
+  "duration_seconds": 22.63,
+  "command": "python checks/make_idecay.py",
+  "exit_status": 0,
+  "rows_before": 600,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "ef9bbb6ba7f695112539b045fc433c490f7609a47cfb693538742d04c9b4efc6"
+  },
+  "script_sha256": "4a3e9cc77efb43f7bcb3e0fd1b8c6dcf6e766a35a65bf30f472cc72b86e52a73",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ },
+ {
+  "run_id": "20261105T100614Z",
+  "start_utc": "2026-11-05T10:06:14Z",
+  "end_utc": "2026-11-05T10:06:36Z",
+  "duration_seconds": 21.71,
+  "command": "python checks/make_idecay.py --commit 69b9d7c870d9edfe846066d6c0e5d19a4402794b",
+  "exit_status": 0,
+  "rows_before": 600,
+  "rows_after": 600,
+  "inputs_sha256": {
+   "paper1a/results/verify_tightness_light_core.jsonl": "b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6222a",
+   "paper1a/results/verify_tightness_light_ext.jsonl": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634"
+  },
+  "outputs_sha256": {
+   "paper1a/results/idecay/idecay.jsonl": "ac6796f49f3ee82fd351cbd32718ab0ceeb3d87bf647f679d1d3b73fd96d241c",
+   "paper1a/results/idecay/summary.json": "ed7c18b2e5cd98f43088994ec731561cc74af6425d00484110edb08fee66fd37",
+   "paper1a/theory/idecay-data.tex": "ef9bbb6ba7f695112539b045fc433c490f7609a47cfb693538742d04c9b4efc6"
+  },
+  "script_sha256": "4a3e9cc77efb43f7bcb3e0fd1b8c6dcf6e766a35a65bf30f472cc72b86e52a73",
+  "solver": null,
+  "threads": 1,
+  "seed": null,
+  "bootstrap_seed": [
+   20261105,
+   "n",
+   "theta"
+  ],
+  "deterministic": true,
+  "resumable": false
+ }
+]

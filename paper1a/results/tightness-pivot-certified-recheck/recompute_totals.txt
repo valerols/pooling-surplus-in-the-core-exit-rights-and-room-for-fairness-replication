@@ -1,0 +1,36 @@
+Recomputed failure bounds from the stored enclosures (interval arithmetic, 60 digits; upper ends widened by
+1e-29). Columns: cell, recomputed upper bound, stored total_upper, (recomputed - stored)/stored, <= 0.05,
+six-decimal value printed in the note's table >= recomputed bound.
+
+tau=1/16 n=10 T=4000: 0.016332515832589036342  stored 0.01633251583258909280  rel -3.5e-15  <=0.05 True  printed 0.016333 >= bound True
+tau=1/16 n=10 T=8760: 0.014151948239645343504  stored 0.01415194823964545630  rel -8.0e-15  <=0.05 True  printed 0.014152 >= bound True
+tau=1/16 n=15 T=2000: 0.028731191583895968936  stored 0.02873119158389596894  rel -3.7e-19  <=0.05 True  printed 0.028732 >= bound True
+tau=1/16 n=15 T=4000: 0.011481803852937653131  stored 0.01148180385293768136  rel -2.5e-15  <=0.05 True  printed 0.011482 >= bound True
+tau=1/16 n=15 T=8760: 0.012816468452628312391  stored 0.01281646845262836916  rel -4.4e-15  <=0.05 True  printed 0.012817 >= bound True
+tau=1/16 n=20 T=4000: 0.0093813028305573518885  stored 0.00938130283055746468  rel -1.2e-14  <=0.05 True  printed 0.009382 >= bound True
+tau=1/16 n=20 T=8760: 0.010724679251263710691  stored 0.01072467925126393497  rel -2.1e-14  <=0.05 True  printed 0.010725 >= bound True
+tau=1/16 n=25 T=4000: 0.007450971939444950068  stored 0.00745097193944506376  rel -1.5e-14  <=0.05 True  printed 0.007451 >= bound True
+tau=1/16 n=25 T=8760: 0.010386761758343802122  stored 0.01038676175834402932  rel -2.2e-14  <=0.05 True  printed 0.010387 >= bound True
+tau=1/16 n=30 T=4000: 0.0050680365959647521972  stored 0.00506803659596475220  rel -2.0e-18  <=0.05 True  printed 0.005069 >= bound True
+tau=1/16 n=30 T=8760: 0.0088327333189724523969  stored 0.00883273331897250908  rel -6.4e-15  <=0.05 True  printed 0.008833 >= bound True
+tau=1/16 n=40 T=8760: 0.0079940880491622296933  stored 0.00799408804916234250  rel -1.4e-14  <=0.05 True  printed 0.007995 >= bound True
+tau=   1 n=10 T=2000: 0.012903206379751928263  stored 0.01290320637975192826  rel -2.7e-20  <=0.05 True  printed 0.012904 >= bound True
+tau=   1 n=10 T=4000: 0.0063407487758372425397  stored 0.00634074877583724254  rel -1.1e-19  <=0.05 True  printed 0.006341 >= bound True
+tau=   1 n=10 T=8760: 0.005533318741436029784  stored 0.00553331874143602978  rel -2.3e-19  <=0.05 True  printed 0.005534 >= bound True
+tau=   1 n=15 T=2000: 0.012860254880225039609  stored 0.01286025488022503960  rel -6.0e-20  <=0.05 True  printed 0.012861 >= bound True
+tau=   1 n=15 T=4000: 0.011359154871418209134  stored 0.01135915487141820913  rel -1.5e-19  <=0.05 True  printed 0.011360 >= bound True
+tau=   1 n=15 T=8760: 0.0042990627332479288494  stored 0.00429906273324792885  rel -6.2e-19  <=0.05 True  printed 0.004300 >= bound True
+tau=   1 n=20 T=2000: 0.010587176125691408584  stored 0.01058717612569140859  rel -8.6e-19  <=0.05 True  printed 0.010588 >= bound True
+tau=   1 n=20 T=4000: 0.012425319799573449795  stored 0.01242531979957347787  rel -2.3e-15  <=0.05 True  printed 0.012426 >= bound True
+tau=   1 n=20 T=8760: 0.0046148480436982631654  stored 0.00461484804369837391  rel -2.4e-14  <=0.05 True  printed 0.004615 >= bound True
+tau=   1 n=25 T=2000: 0.0095215073752502309635  stored 0.00952150737525023096  rel -3.1e-19  <=0.05 True  printed 0.009522 >= bound True
+tau=   1 n=25 T=4000: 0.010319002024499232137  stored 0.01031900202449923214  rel -6.0e-19  <=0.05 True  printed 0.010320 >= bound True
+tau=   1 n=25 T=8760: 0.010681963339353612894  stored 0.01068196333935361290  rel -1.1e-18  <=0.05 True  printed 0.010682 >= bound True
+tau=   1 n=30 T=2000: 0.0090991896610159335773  stored 0.00909918966101593358  rel -4.0e-19  <=0.05 True  printed 0.009100 >= bound True
+tau=   1 n=30 T=4000: 0.0096722289632340852883  stored 0.00967222896323408529  rel -6.6e-19  <=0.05 True  printed 0.009673 >= bound True
+tau=   1 n=30 T=8760: 0.0092481794691091825932  stored 0.00924817946910918260  rel -1.4e-18  <=0.05 True  printed 0.009249 >= bound True
+tau=   1 n=40 T=2000: 0.007953777546819611915  stored 0.00795377754681961192  rel -1.4e-18  <=0.05 True  printed 0.007954 >= bound True
+tau=   1 n=40 T=4000: 0.0082013082997640056933  stored 0.00820130829976411935  rel -1.4e-14  <=0.05 True  printed 0.008202 >= bound True
+tau=   1 n=40 T=8760: 0.0084894960249326027798  stored 0.00848949602493282595  rel -2.6e-14  <=0.05 True  printed 0.008490 >= bound True
+
+largest |relative difference| 2.6e-14; failures (recomputed above stored, above 0.05, or above the printed value): 0

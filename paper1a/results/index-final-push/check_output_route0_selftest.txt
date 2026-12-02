@@ -1,0 +1,18 @@
+minimal balanced collections, n=3: 5 (0.0s)
+minimal balanced collections, n=4: 41 (0.0s)
+minimal balanced collections, n=5: 1291 (0.0s)
+PASS counts of minimal balanced collections are 5, 41, 1291
+PASS three-member example: F_dual = 1/2
+PASS three-member example: F_lp = 1/2
+PASS four-member venture: F_dual = 10/17
+PASS four-member venture: F_lp = 10/17 with the unique anchor (3/7, 6/35, 6/35, 8/35)
+PASS four-member venture: U~ = 2/3
+PASS three-member example: U~ = 1/2 = F
+PASS one-dimensional example: F = 5/7
+PASS four-member venture has 4 core vertices
+PASS duality formula and exact simplex agree on 145 random ventures (n = 3, 4, 5), anchors verified
+  (11.7s)
+PASS n = 6: certified HiGHS value equals the exact simplex value on 6 random ventures, anchors verified
+  (17.4s)
+RESULT {'fails': []}
+all checks passed

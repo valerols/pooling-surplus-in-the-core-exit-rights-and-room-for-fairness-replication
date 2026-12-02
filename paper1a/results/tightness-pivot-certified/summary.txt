@@ -1,0 +1,38 @@
+Certified failure bounds of the pivot floor (Theorem 8 of a working note), k = floor(n/2),
+level 0.05. Per cell: tau, n, T, gamma, rho, the floor gamma/(1 + gamma rho) truncated to four decimals,
+certified upper bounds of the failure probability (groups, rho, members, total; the total rounded up),
+the record's computed total, the largest width of a moment enclosure, and the largest
+|T log M (certified upper end) - T log M (record)| over the group sizes.
+
+ 1/16  10  4000  gamma 0.505  rho 0.603646  floor 0.3870  groups 1.207e-02  rho 1.985e-03  members 2.278e-03  total <= 0.016333  (record 0.016347)  certified True  width 6.8e-13  dTlogM 4.3e-05
+ 1/16  10  8760  gamma 0.644  rho 0.500701  floor 0.4869  groups 1.217e-02  rho 1.983e-03  members 1.518e-06  total <= 0.014152  (record 0.014169)  certified True  width 6.6e-13  dTlogM 5.0e-05
+ 1/16  15  2000  gamma 0.126  rho 0.495842  floor 0.1185  groups 4.986e-03  rho 1.997e-03  members 2.175e-02  total <= 0.028732  (record 0.028734)  certified True  width 2.6e-13  dTlogM 1.6e-05
+ 1/16  15  4000  gamma 0.362  rho 0.399120  floor 0.3163  groups 9.409e-03  rho 1.985e-03  members 8.712e-05  total <= 0.011482  (record 0.011496)  certified True  width 2.5e-13  dTlogM 4.7e-05
+ 1/16  15  8760  gamma 0.540  rho 0.335249  floor 0.4572  groups 1.082e-02  rho 1.996e-03  members 7.129e-10  total <= 0.012817  (record 0.012821)  certified True  width 2.4e-13  dTlogM 5.1e-05
+ 1/16  20  4000  gamma 0.239  rho 0.288313  floor 0.2235  groups 7.066e-03  rho 1.983e-03  members 3.324e-04  total <= 0.009382  (record 0.009398)  certified True  width 1.5e-12  dTlogM 4.6e-05
+ 1/16  20  8760  gamma 0.450  rho 0.241264  floor 0.4059  groups 8.753e-03  rho 1.972e-03  members 6.448e-09  total <= 0.010725  (record 0.010753)  certified True  width 1.3e-12  dTlogM 8.1e-05
+ 1/16  25  4000  gamma 0.133  rho 0.238925  floor 0.1289  groups 5.365e-03  rho 1.999e-03  members 8.706e-05  total <= 0.007451  (record 0.007452)  certified True  width 1.1e-12  dTlogM 2.2e-05
+ 1/16  25  8760  gamma 0.373  rho 0.199396  floor 0.3471  groups 8.390e-03  rho 1.997e-03  members 2.104e-10  total <= 0.010387  (record 0.010390)  certified True  width 1.1e-12  dTlogM 7.1e-05
+ 1/16  30  4000  gamma 0.041  rho 0.198329  floor 0.0406  groups 2.828e-03  rho 1.997e-03  members 2.429e-04  total <= 0.005069  (record 0.005071)  certified True  width 2.2e-13  dTlogM 2.7e-06
+ 1/16  30  8760  gamma 0.302  rho 0.164420  floor 0.2877  groups 6.839e-03  rho 1.993e-03  members 1.428e-09  total <= 0.008833  (record 0.008839)  certified True  width 2.2e-13  dTlogM 7.5e-05
+ 1/16  40  8760  gamma 0.183  rho 0.127253  floor 0.1788  groups 6.011e-03  rho 1.983e-03  members 8.110e-10  total <= 0.007995  (record 0.008011)  certified True  width 4.9e-13  dTlogM 3.1e-05
+    1  10  2000  gamma 0.602  rho 0.604593  floor 0.4413  groups 1.082e-02  rho 1.976e-03  members 1.084e-04  total <= 0.012904  (record 0.012927)  certified True  width 8.3e-15  dTlogM 5.8e-05
+    1  10  4000  gamma 0.665  rho 0.531962  floor 0.4912  groups 4.348e-03  rho 1.993e-03  members 9.300e-09  total <= 0.006341  (record 0.006348)  certified True  width 7.7e-15  dTlogM 6.7e-05
+    1  10  8760  gamma 0.719  rho 0.481634  floor 0.5340  groups 3.583e-03  rho 1.950e-03  members 4.819e-18  total <= 0.005534  (record 0.005583)  certified True  width 7.1e-15  dTlogM 9.3e-05
+    1  15  2000  gamma 0.512  rho 0.404177  floor 0.4242  groups 1.087e-02  rho 1.993e-03  members 3.243e-07  total <= 0.012861  (record 0.012868)  certified True  width 1.9e-14  dTlogM 5.0e-05
+    1  15  4000  gamma 0.626  rho 0.358843  floor 0.5111  groups 9.376e-03  rho 1.983e-03  members 1.089e-13  total <= 0.011360  (record 0.011376)  certified True  width 1.8e-14  dTlogM 5.6e-05
+    1  15  8760  gamma 0.688  rho 0.326351  floor 0.5618  groups 2.346e-03  rho 1.953e-03  members 4.336e-29  total <= 0.004300  (record 0.004346)  certified True  width 1.7e-14  dTlogM 9.5e-05
+    1  20  2000  gamma 0.422  rho 0.291080  floor 0.3758  groups 8.598e-03  rho 1.988e-03  members 1.469e-06  total <= 0.010588  (record 0.010599)  certified True  width 3.3e-13  dTlogM 7.7e-05
+    1  20  4000  gamma 0.563  rho 0.257658  floor 0.4916  groups 1.045e-02  rho 1.974e-03  members 1.210e-12  total <= 0.012426  (record 0.012451)  certified True  width 3.2e-13  dTlogM 8.8e-05
+    1  20  8760  gamma 0.665  rho 0.233451  floor 0.5756  groups 2.668e-03  rho 1.947e-03  members 8.263e-27  total <= 0.004615  (record 0.004668)  certified True  width 7.8e-13  dTlogM 1.0e-04
+    1  25  2000  gamma 0.343  rho 0.240694  floor 0.3168  groups 7.528e-03  rho 1.993e-03  members 1.007e-07  total <= 0.009522  (record 0.009529)  certified True  width 7.4e-14  dTlogM 6.6e-05
+    1  25  4000  gamma 0.500  rho 0.212633  floor 0.4519  groups 8.343e-03  rho 1.976e-03  members 4.224e-15  total <= 0.010320  (record 0.010343)  certified True  width 7.2e-14  dTlogM 8.4e-05
+    1  25  8760  gamma 0.634  rho 0.192092  floor 0.5651  groups 8.695e-03  rho 1.987e-03  members 3.862e-32  total <= 0.010682  (record 0.010695)  certified True  width 7.1e-14  dTlogM 9.0e-05
+    1  30  2000  gamma 0.273  rho 0.198726  floor 0.2589  groups 7.123e-03  rho 1.976e-03  members 4.161e-07  total <= 0.009100  (record 0.009124)  certified True  width 9.4e-14  dTlogM 6.5e-05
+    1  30  4000  gamma 0.444  rho 0.174636  floor 0.4120  groups 7.695e-03  rho 1.977e-03  members 4.619e-14  total <= 0.009673  (record 0.009695)  certified True  width 9.0e-14  dTlogM 1.0e-04
+    1  30  8760  gamma 0.590  rho 0.157067  floor 0.5399  groups 7.296e-03  rho 1.952e-03  members 3.676e-30  total <= 0.009249  (record 0.009296)  certified True  width 8.8e-14  dTlogM 1.2e-04
+    1  40  2000  gamma 0.152  rho 0.153943  floor 0.1485  groups 5.957e-03  rho 1.996e-03  members 2.606e-07  total <= 0.007954  (record 0.007958)  certified True  width 4.0e-13  dTlogM 2.3e-05
+    1  40  4000  gamma 0.345  rho 0.134163  floor 0.3297  groups 6.203e-03  rho 1.998e-03  members 1.069e-14  total <= 0.008202  (record 0.008203)  certified True  width 1.1e-12  dTlogM 8.2e-05
+    1  40  8760  gamma 0.512  rho 0.119716  floor 0.4824  groups 6.528e-03  rho 1.962e-03  members 7.062e-32  total <= 0.008490  (record 0.008528)  certified True  width 1.1e-12  dTlogM 1.1e-04
+
+30 of 30 cells certified; largest certified total 0.028732; largest enclosure width 1.5e-12

@@ -1,0 +1,1 @@
+n=10 tau=1 a=9, 16000000 markets: E f^2 Lemma 1 1.51401e-01, simulated 1.51402e-01 (1.4e-04), z=0.01; phi 1.45775e-01, simulated 1.45798e-01 (9.0e-05), z=0.25

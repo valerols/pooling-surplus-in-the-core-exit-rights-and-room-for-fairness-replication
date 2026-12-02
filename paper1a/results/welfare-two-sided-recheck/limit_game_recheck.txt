@@ -1,0 +1,27 @@
+Fact S instance tau=1/16 n=4 w=(3,1,1,1): F_lp=0.668352 F_closed=0.668352 argmin t=[1] rmin=[0.0, 0.01218498, 0.01218498, 0.01218498] rmax=[0.0, 0.01226207, 0.01226207, 0.01226207]
+least payoff of a best anchor is zero vs the minimizing cut isolates one member: {'t1_and_zero': 80, 't1_not_zero': 0, 'not_t1_zero': 1, 'not_t1_pos': 158}
+L5 limit tau=0.0625 rho=0.5 wH=2 wL=1: n*share(n=1e6)=5.97642 limit=5.97642 K=0.05663 MAD(1-wL/wbar)/(2K)=0.9810
+L5 limit tau=0.0625 rho=0.25 wH=3 wL=1: n*share(n=1e6)=2.35303 limit=2.35303 K=0.14384 MAD(1-wL/wbar)/(2K)=0.5793
+L5 limit tau=0.0625 rho=0.5 wH=1.05 wL=0.95: n*share(n=1e6)=40.59822 limit=40.59860 K=0.00125 MAD(1-wL/wbar)/(2K)=0.9996
+L5 limit tau=1 rho=0.5 wH=2 wL=1: n*share(n=1e6)=7.10484 limit=7.10485 K=0.05663 MAD(1-wL/wbar)/(2K)=0.9810
+L5 limit tau=1 rho=0.25 wH=3 wL=1: n*share(n=1e6)=2.79732 limit=2.79732 K=0.14384 MAD(1-wL/wbar)/(2K)=0.5793
+L5 limit tau=1 rho=0.5 wH=1.05 wL=0.95: n*share(n=1e6)=48.26358 limit=48.26414 K=0.00125 MAD(1-wL/wbar)/(2K)=0.9996
+
+check name: evaluated, failed
+  FactS_limit_t1_pays_zero         80    0
+  L1_xB_in_core                  4680    0
+  L2_budget_LP_vs_closed          323    0
+  L3_member_bounds                239    0
+  L4_gap_is_theil                  70    0
+  L4_lower                        350    0
+  L4_upper                         70    0
+  L5_limit                          6    0
+  L5_share_closed_form             26    0
+  L5_xhat_closed_form              26    0
+  h1                             4680    0
+  h2                              223    0
+  h_closed_form_vs_mc               6    0
+  h_convex                        234    0
+  phi_identity                    234    0
+  xhat_certificate                 70    0
+runtime 11.7 s

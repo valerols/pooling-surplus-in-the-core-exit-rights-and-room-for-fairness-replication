@@ -1,0 +1,18 @@
+self-test: bound M_{j,j1} against the simulated moment (the bound must not be below it; the product
+step is lossy when lam * gam * sqrt(tau) is of order one, as in the first four and the last case)
+n=10 tau=1.0000 j=2 j1=2 lam=2.0 gam=0.7: M-1 bound 1.529001e-02 (finer grid 1.529052e-02), simulated 8.034203e-03 (se 7.3e-05)
+n=10 tau=1.0000 j=5 j1=5 lam=2.0 gam=0.7: M-1 bound 5.765236e-01 (finer grid 5.765374e-01), simulated 1.757299e-01 (se 5.2e-04)
+n=20 tau=0.0625 j=6 j1=6 lam=8.0 gam=0.6: M-1 bound 5.582860e-02 (finer grid 5.583011e-02), simulated 1.951293e-02 (se 1.7e-04)
+n=20 tau=0.0625 j=10 j1=10 lam=8.0 gam=0.6: M-1 bound 8.995639e-01 (finer grid 8.997192e-01), simulated 1.379804e-01 (se 1.6e-03)
+n=20 tau=0.0625 j=8 j1=3 lam=8.0 gam=0.6: M-1 bound 3.087569e-03 (finer grid 3.087569e-03), simulated 4.804716e-04 (se 8.8e-05)
+n=10 tau=1.0000 j=9 j1=9 lam=1.0 gam=0.7: M-1 bound 2.904841e-01 (finer grid 2.904843e-01), simulated 1.560853e-01 (se 3.1e-04)
+self-test: single-member moments against simulation
+n=10 tau=1.0000 pivot lam=3.0: M-1 1.565804e+00, simulated 1.478912e+00 (se 6.5e-02)
+n=20 tau=0.0625 pivot lam=-5.0: M-1 -1.847750e-03, simulated -1.848037e-03 (se 1.7e-05)
+n=20 tau=0.0625 own lam=4.0: M-1 8.930506e-02, simulated 8.921503e-02 (se 2.9e-04)
+n=10 tau=1.0000 own lam=-2.0: M-1 -1.372150e-01, simulated -1.369762e-01 (se 1.4e-04)
+self-test: member and two-sided moments against simulation (bounds, so not below)
+member lam=0.5 cself=0.867 coth=-0.133 kpiv=1.5: bound M-1 1.026688e-02 (finer 1.026688e-02), simulated 8.816321e-03 (se 1.2e-04)
+member lam=0.5 cself=-0.933 coth=0.067 kpiv=1.5: bound M-1 1.377373e-02 (finer 1.377373e-02), simulated 1.349455e-02 (se 1.4e-04)
+two-sided lam=0.5 cK=0.100 cKc=-0.200 kpiv=1.0: bound M-1 6.689758e-02 (finer 6.689758e-02), simulated 4.211613e-02 (se 2.0e-04)
+two-sided lam=0.5 cK=-0.333 cKc=0.667 kpiv=0.0: bound M-1 2.249653e-01 (finer 2.249653e-01), simulated 1.882635e-01 (se 2.2e-04)

@@ -1,0 +1,15 @@
+('general', 'Fg>=1') 2725
+('general', 'conditions fail') 1966
+('general', 'ok') 2027
+('twosided', 'Fg>=1') 514
+('twosided', 'conditions fail') 1705
+('twosided', 'ok') 560
+smallest F_LP - F_gamma among instances where (A) and (M) hold: {'general': -1.1102230246251565e-15, 'twosided': -1.3877787807814457e-14}
+('general', 'Fg>=1', None, None) 2725
+('general', 'conditions fail', False, None) 1966
+('general', 'ok', False, True) 1503
+('general', 'ok', True, True) 524
+('twosided', 'Fg>=1', None, None) 514
+('twosided', 'conditions fail', False, None) 1705
+('twosided', 'ok', False, True) 452
+('twosided', 'ok', True, True) 108

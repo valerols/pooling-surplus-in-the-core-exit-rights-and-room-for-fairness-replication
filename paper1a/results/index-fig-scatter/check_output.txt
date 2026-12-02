@@ -1,0 +1,32 @@
+menu_values.jsonl: 1126 ventures, 6 named examples: street, branch three-member, branch four-member, branch one-dimensional, Remark 10 (rem:distance) A, Remark 10 (rem:distance) B
+  3 members: 600 random ventures; F = 0 in 106, F = 1 in 52, 0 < F < 1 in 442
+  4 members: 400 random ventures; F = 0 in 131, F = 1 in 16, 0 < F < 1 in 253
+  5 members: 120 random ventures; F = 0 in 67, F = 1 in 0, 0 < F < 1 in 53
+PASS 748 random ventures with 0 < F < 1 are plotted
+PASS Lam >= F on all 1126 ventures of the record (the proved side of the line)
+  Lam, 3 members: 442 ventures, 416 distinct points, equal to F in 76, mean |I - F| = 0.123, largest 4505/5544
+  Lam, 4 members: 253 ventures, 242 distinct points, equal to F in 31, mean |I - F| = 0.151, largest 4921/8460
+  Lam, 5 members: 53 ventures, 53 distinct points, equal to F in 3, mean |I - F| = 0.131, largest 79/120
+PASS D1 >= F on all 1126 ventures of the record (the proved side of the line)
+  D1, 3 members: 442 ventures, 371 distinct points, equal to F in 273, mean |I - F| = 0.043, largest 62/105
+  D1, 4 members: 253 ventures, 234 distinct points, equal to F in 86, mean |I - F| = 0.075, largest 10/19
+  D1, 5 members: 53 ventures, 53 distinct points, equal to F in 12, mean |I - F| = 0.094, largest 62/135
+PASS Afar <= F on all 1126 ventures of the record (the proved side of the line)
+  Afar, 3 members: 442 ventures, 322 distinct points, equal to F in 383, mean |I - F| = 0.032, largest 81/110
+  Afar, 4 members: 253 ventures, 206 distinct points, equal to F in 171, mean |I - F| = 0.059, largest 5/6
+  Afar, 5 members: 53 ventures, 52 distinct points, equal to F in 26, mean |I - F| = 0.073, largest 647/1232
+PASS Utilde >= F on all 1126 ventures of the record (the proved side of the line)
+  Utilde, 3 members: 442 ventures, 306 distinct points, equal to F in 442, mean |I - F| = 0.000, largest 0
+  Utilde, 4 members: 253 ventures, 184 distinct points, equal to F in 247, mean |I - F| = 0.000, largest 1/22
+  Utilde, 5 members: 53 ventures, 50 distinct points, equal to F in 50, mean |I - F| = 0.001, largest 37/1102
+PASS U >= U-tilde >= F on all 1126 ventures of the record (the chain of the group bounds)
+  U, 3 members: 442 ventures, equal to F in 335, mean U - F = 0.024
+  U, 4 members: 253 ventures, equal to F in 151, mean U - F = 0.042
+  U, 5 members: 53 ventures, equal to F in 22, mean U - F = 0.074
+PASS A_far = 0 in 37 of 442, 48 of 253 and 13 of 53 plotted ventures with three, four and five members
+PASS three members: U-tilde = F in every plotted venture
+PASS street: F = 2/3, Lam = 2/3, D1 = 7/9, A_far = 2/3, U-tilde = 2/3
+PASS four-member example: F = 10/17, Lam = 10/11, D1 = 20/29, A_far = 0, U-tilde = 2/3
+wrote 46 lines to a working note and results/index-fig-scatter/scatter_summary.json
+
+10 PASS, 0 FAIL; all checks passed

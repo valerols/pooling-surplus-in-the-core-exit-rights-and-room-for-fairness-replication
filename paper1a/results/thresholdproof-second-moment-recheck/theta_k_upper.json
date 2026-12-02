@@ -1,0 +1,63 @@
+{
+ "4": {
+  "A_lower": 6.563580337699141,
+  "theta_upper": 0.7941377564739543,
+  "cells": 101,
+  "seconds": 10.6
+ },
+ "5": {
+  "A_lower": 8.843841827119682,
+  "theta_upper": 0.8160150793170781,
+  "cells": 108,
+  "seconds": 10.7
+ },
+ "6": {
+  "A_lower": 11.131055649239363,
+  "theta_upper": 0.8236214860727915,
+  "cells": 114,
+  "seconds": 10.1
+ },
+ "8": {
+  "A_lower": 15.715795233151649,
+  "theta_upper": 0.8208302155642607,
+  "cells": 123,
+  "seconds": 12.1
+ },
+ "12": {
+  "A_lower": 24.90226527096864,
+  "theta_upper": 0.7942609656790156,
+  "cells": 135,
+  "seconds": 16.2
+ },
+ "20": {
+  "A_lower": 43.29523878780039,
+  "theta_upper": 0.7368708833843959,
+  "cells": 149,
+  "seconds": 20.2
+ },
+ "39": {
+  "A_lower": 87.00037302487439,
+  "theta_upper": 0.6422788429136403,
+  "cells": 169,
+  "seconds": 32.7
+ },
+ "40": {
+  "A_lower": 89.30075170473003,
+  "theta_upper": 0.6385044000188855,
+  "cells": 170,
+  "seconds": 33.5
+ },
+ "100": {
+  "A_lower": 227.34135923807082,
+  "theta_upper": 0.5026808732915701,
+  "cells": 194,
+  "seconds": 90.4
+ },
+ "b500": {
+  "value": "[0.784762947184 +/- 4.70e-13]",
+  "G3": "[0.477153052010478 +/- 2.63e-17]",
+  "q1": "[0.682689492137086 +/- 1.03e-16]",
+  "note": "recomputed after correcting the sign of q1 (the first run printed nan)"
+ },
+ "_note": "Arb (python-flint), lower bounds on A_k by midpoint cells (convexity) and the simplex bound on [0, 1/(4k)]; theta_upper certified"
+}

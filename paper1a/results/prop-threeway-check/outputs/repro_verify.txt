@@ -1,0 +1,97 @@
+ok  paper1a/results/threeway_constant_certified.json
+ok  paper1a/results/threeway-infimum-certificate/run/check.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_000.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_001.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_002.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_003.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_004.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_005.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_006.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_007.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_008.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_009.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_010.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_011.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_012.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_013.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_014.json
+ok  paper1a/results/threeway-infimum-certificate/run/cover/block_015.json
+ok  paper1a/results/threeway-infimum-certificate/run/local.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_000.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_001.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_002.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_003.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_004.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_005.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_006.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_007.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_008.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_009.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_010.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_011.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_012.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_013.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_014.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_015.json
+ok  paper1a/results/threeway-infimum-certificate/run/nodes/block_016.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_000.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_001.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_002.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_003.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_004.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_005.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_006.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_007.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_008.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_009.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_010.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_011.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_012.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_013.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_014.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_015.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_016.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_017.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_018.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_019.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_020.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_021.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_022.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_023.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_024.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_025.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_026.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_027.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_028.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_029.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_030.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_031.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_032.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_033.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_034.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_035.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_036.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_037.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_038.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_039.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_040.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_041.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_042.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_043.json
+ok  paper1a/results/threeway-infimum-certificate/run/tables/block_044.json
+ok  paper1a/results/threeway-infimum-certificate/console.txt
+ok  paper1a/results/threeway_infimum_certified.json
+ok  paper1a/results/threeway-infimum-certificate/recheck.json
+ok  paper1a/code/checks/certify_threeway_infimum.py
+ok  paper1a/code/checks/threeway_cert_lib.py
+ok  paper1a/code/checks/threeway_infimum_lib.py
+ok  paper1a/code/checks/threeway_infimum_simulate.py
+ok  paper1a/code/checks/recheck_threeway_infimum.py
+ok  top boxes
+ok  volume exactly 1
+ok  counts as in the summary
+ok  smallest C ratio as in the summary
+ok  smallest C ratio >= lower end of ln3/(s0 J31)
+ok  outcome A as in the summary
+leaves {'E': 15510, 'S': 11442, 'R': 90, 'U': 1095, 'C': 85534, 'stuck': 0}, volume 1, outcome A
+exit 0, 0 s

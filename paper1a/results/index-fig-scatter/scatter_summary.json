@@ -1,0 +1,189 @@
+{
+ "source": "paper1a/results/index-menu/menu_values.jsonl",
+ "lines": 1126,
+ "by_n": {
+  "3": {
+   "random": 600,
+   "F_zero": 106,
+   "F_one": 52,
+   "F_interior": 442,
+   "named": 5
+  },
+  "4": {
+   "random": 400,
+   "F_zero": 131,
+   "F_one": 16,
+   "F_interior": 253,
+   "named": 1
+  },
+  "5": {
+   "random": 120,
+   "F_zero": 67,
+   "F_one": 0,
+   "F_interior": 53,
+   "named": 0
+  }
+ },
+ "panels": {
+  "Lam": {
+   "side": ">=",
+   "by_n": {
+    "3": {
+     "plotted": 442,
+     "distinct_points": 416,
+     "equal_F": 76,
+     "mean_abs_gap": 0.12336232858746642,
+     "largest_gap": "4505/5544"
+    },
+    "4": {
+     "plotted": 253,
+     "distinct_points": 242,
+     "equal_F": 31,
+     "mean_abs_gap": 0.15061960655056048,
+     "largest_gap": "4921/8460"
+    },
+    "5": {
+     "plotted": 53,
+     "distinct_points": 53,
+     "equal_F": 3,
+     "mean_abs_gap": 0.13074264268353372,
+     "largest_gap": "79/120"
+    }
+   },
+   "street": {
+    "F": "2/3",
+    "value": "2/3"
+   },
+   "fourmember": {
+    "F": "10/17",
+    "value": "10/11"
+   }
+  },
+  "D1": {
+   "side": ">=",
+   "by_n": {
+    "3": {
+     "plotted": 442,
+     "distinct_points": 371,
+     "equal_F": 273,
+     "mean_abs_gap": 0.04304597213360686,
+     "largest_gap": "62/105"
+    },
+    "4": {
+     "plotted": 253,
+     "distinct_points": 234,
+     "equal_F": 86,
+     "mean_abs_gap": 0.07505809205678927,
+     "largest_gap": "10/19"
+    },
+    "5": {
+     "plotted": 53,
+     "distinct_points": 53,
+     "equal_F": 12,
+     "mean_abs_gap": 0.0944531862933407,
+     "largest_gap": "62/135"
+    }
+   },
+   "street": {
+    "F": "2/3",
+    "value": "7/9"
+   },
+   "fourmember": {
+    "F": "10/17",
+    "value": "20/29"
+   }
+  },
+  "Afar": {
+   "side": "<=",
+   "by_n": {
+    "3": {
+     "plotted": 442,
+     "distinct_points": 322,
+     "equal_F": 383,
+     "mean_abs_gap": 0.032039913527725346,
+     "largest_gap": "81/110",
+     "zero": 37
+    },
+    "4": {
+     "plotted": 253,
+     "distinct_points": 206,
+     "equal_F": 171,
+     "mean_abs_gap": 0.05923630327093068,
+     "largest_gap": "5/6",
+     "zero": 48
+    },
+    "5": {
+     "plotted": 53,
+     "distinct_points": 52,
+     "equal_F": 26,
+     "mean_abs_gap": 0.07268326117254782,
+     "largest_gap": "647/1232",
+     "zero": 13
+    }
+   },
+   "street": {
+    "F": "2/3",
+    "value": "2/3"
+   },
+   "fourmember": {
+    "F": "10/17",
+    "value": "0"
+   }
+  },
+  "Utilde": {
+   "side": ">=",
+   "by_n": {
+    "3": {
+     "plotted": 442,
+     "distinct_points": 306,
+     "equal_F": 442,
+     "mean_abs_gap": 0.0,
+     "largest_gap": "0"
+    },
+    "4": {
+     "plotted": 253,
+     "distinct_points": 184,
+     "equal_F": 247,
+     "mean_abs_gap": 0.0004711708383394124,
+     "largest_gap": "1/22"
+    },
+    "5": {
+     "plotted": 53,
+     "distinct_points": 50,
+     "equal_F": 50,
+     "mean_abs_gap": 0.0009712576489999596,
+     "largest_gap": "37/1102"
+    }
+   },
+   "street": {
+    "F": "2/3",
+    "value": "2/3"
+   },
+   "fourmember": {
+    "F": "10/17",
+    "value": "2/3"
+   }
+  },
+  "U": {
+   "side": ">=",
+   "note": "the single-group bound U of eq:U, from the values of the groups; second series of panel (d)",
+   "by_n": {
+    "3": {
+     "plotted": 442,
+     "equal_F": 335,
+     "mean_abs_gap": 0.023648993336316877
+    },
+    "4": {
+     "plotted": 253,
+     "equal_F": 151,
+     "mean_abs_gap": 0.04211673836133369
+    },
+    "5": {
+     "plotted": 53,
+     "equal_F": 22,
+     "mean_abs_gap": 0.0743146487798238
+    }
+   }
+  }
+ }
+}

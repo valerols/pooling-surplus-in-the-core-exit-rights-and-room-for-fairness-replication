@@ -1,0 +1,38 @@
+Proposition S1 and Corollary S2 in exact rationals; master seed 20261122; 400 instances per family and n = 3..6.
+Columns: claim, instances where it holds (exactly), violated (exactly), undecided, holds with equality.
+
+  (budget exact: yes in col 1, no in col 2)     holds   4076  violated   0  undecided   0  equality     0
+  D=N+E                                         holds   2554  violated   0  undecided   0  equality     0
+  S1 (Sigma >= 0 on [0,1), so F = 1)            holds    396  violated   0  undecided   0  equality   396
+  S1 at the largest F0                          holds   1126  violated   0  undecided   0  equality   114
+  S1 market, other caps                         holds    884  violated   0  undecided   0  equality   622
+  S2a/market, needs-based                       holds    623  violated   0  undecided   0  equality   293
+  S2a/market, target from positions             holds    331  violated   0  undecided   0  equality   147
+  S2a/pivot case 0                              holds    320  violated   0  undecided   0  equality   141
+  S2a/pivot case 1                              holds    320  violated   0  undecided   0  equality   235
+  S2a/pivot case 2                              holds    320  violated   0  undecided   0  equality   314
+  S2a/pivot case 3                              holds    320  violated   0  undecided   0  equality   144
+  S2a/pivot case 4                              holds    320  violated   0  undecided   0  equality   320
+  S2b/market, needs-based                       holds    403  violated   0  undecided   0  equality    73
+  S2b/market, target from positions             holds    211  violated   0  undecided   0  equality    27
+  S2b/pivot case 0                              holds    319  violated   0  undecided   0  equality   140
+  S2b/pivot case 1                              holds    320  violated   0  undecided   0  equality   235
+  S2b/pivot case 2                              holds    320  violated   0  undecided   0  equality   314
+  S2b/pivot case 3                              holds    320  violated   0  undecided   0  equality   144
+  S2c/market, needs-based                       holds   3901  violated   0  undecided   0  equality    89
+  S2c/market, target from positions             holds   1949  violated   0  undecided   0  equality    28
+  S2c/pivot case 0                              holds   4476  violated   0  undecided   0  equality   144
+  S2c/pivot case 1                              holds   4420  violated   0  undecided   0  equality   281
+  S2c/pivot case 2                              holds   4410  violated   0  undecided   0  equality   381
+  S2c/pivot case 3                              holds   4480  violated   0  undecided   0  equality   151
+  S2rem(ii)/market, needs-based                 holds   9119  violated   0  undecided   0  equality    61
+  S2rem(ii)/market, target from positions       holds   4824  violated   0  undecided   0  equality    26
+  S2rem(ii)/pivot case 0                        holds   8001  violated   0  undecided   0  equality    68
+  S2rem(ii)/pivot case 1                        holds   9474  violated   0  undecided   0  equality   141
+  S2rem(ii)/pivot case 2                        holds   6136  violated   0  undecided   0  equality    27
+  S2rem(ii)/pivot case 3                        holds   9728  violated   0  undecided   0  equality   137
+
+  skipped: S1: Sigma(0) < 0, claim empty: 78
+  skipped: market S1 other caps: Sigma(0) < 0: 1024
+  skipped: market: realised gamma = 0, Corollary S2 not applicable: 646
+  violations recorded: 0

@@ -1,0 +1,21 @@
+Reproduction of instances of results/seam_sim_copure.jsonl from their seeds, exact (all 2^n - 2 coalitions;
+positions are the float64 draws, taken as exact dyadic rationals). Budgets certified as in --example.
+
+n = 10, theta = 100, rep = 0, T = 3162: rebuilt V and x* vs stored: rel. diff 1.6e-16, 6.2e-17; balanced markets 0; sides +5 / -5
+  F         = 0.427873820070610  certified True  stored 0.427873820070611  rel. diff 2.5e-15  (family 1022, 1.0 s)
+  F_pure    = 0.501623925175020  certified True  stored 0.501623925175021  rel. diff 8.9e-16  (family 62, 0.0 s)
+  F_copure  = 0.427873820070610  certified True  stored 0.427873820070611  rel. diff 1.7e-15  (family 62, 0.1 s)
+  sign-pure gap F_pure/F - 1 = 0.172364; co-pure gap F_copure/F - 1 = 0.000e+00
+  Pi = 35.827276, L = 113.125095, 2 Pi / L = 0.633410, F L / (2 Pi) = 0.675509; leave-one-out E/D = 0.470913 (co-pure); divide {A, N \ A} E/D = 0.501624 (sign-pure), E(divide) / Pi = 1.079687; leave-one-out identities hold: True
+  binding collection of F (certificate): {1,2,3,5,6,8,9} x 0.2500 (pure False, co-pure True); {3,4,5,6,7,8,10} x 0.2500 (pure False, co-pure True); {1,2,4,5,6,7,9,10} x 0.2500 (pure False, co-pure True); {1,2,3,4,5,7,8,9,10} x 0.2500 (pure False, co-pure True); {1,2,3,4,6,7,8,9,10} x 0.2500 (pure False, co-pure True)
+  share of its weight on sign-pure coalitions: 0.0000
+
+n = 10, theta = 100, rep = 12, T = 3162: rebuilt V and x* vs stored: rel. diff 1.6e-16, 5.9e-17; balanced markets 0; sides +7 / -3
+  F         = 0.740432386080844  certified True  stored 0.740432386080847  rel. diff 4.2e-15  (family 1022, 1.4 s)
+  F_pure    = 0.991838303139113  certified True  stored 0.991838303139113  rel. diff 3.4e-16  (family 134, 0.1 s)
+  F_copure  = 0.753130959239341  certified True  stored 0.753130959239341  rel. diff 2.9e-16  (family 134, 0.1 s)
+  sign-pure gap F_pure/F - 1 = 0.339539; co-pure gap F_copure/F - 1 = 1.715e-02
+  Pi = 41.948060, L = 51.463289, 2 Pi / L = 1.630213, F L / (2 Pi) = 0.454194; leave-one-out E/D = 0.808350 (co-pure); divide {A, N \ A} E/D = 0.991838 (sign-pure), E(divide) / Pi = 0.852415; leave-one-out identities hold: True
+  binding collection of F (certificate): {1,2,3,4,5,6,8,9} x 0.3333 (pure False, co-pure True); {3,4,5,7,10} x 0.3333 (pure True, co-pure False); {1,2,3,4,6,7,8,9,10} x 0.3333 (pure False, co-pure True); {1,2,5,6,7,8,9,10} x 0.3333 (pure False, co-pure True)
+  share of its weight on sign-pure coalitions: 0.2500
+

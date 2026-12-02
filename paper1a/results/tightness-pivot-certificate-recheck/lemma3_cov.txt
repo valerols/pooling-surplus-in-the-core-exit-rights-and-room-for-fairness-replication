@@ -1,0 +1,1 @@
+Lemma 3 covariances: all identities hold exactly for 55 pairs (n, j), 3 <= n <= 12, 2 <= j <= n - 1.

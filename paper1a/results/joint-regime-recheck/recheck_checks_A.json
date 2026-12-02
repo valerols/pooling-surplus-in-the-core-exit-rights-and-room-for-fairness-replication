@@ -1,0 +1,62 @@
+{
+ "A": {
+  "cases": 800,
+  "pairs": 10320,
+  "max_violation": 1.5824296543161105e-15,
+  "bad_denominator_pairs": 4102,
+  "bad_denominator_F_above_ratio": 2260,
+  "example_bad_denominator": {
+   "kind": "random_core",
+   "n": 3,
+   "seed": [
+    20261171,
+    1,
+    0,
+    3,
+    0
+   ],
+   "Q": [
+    0,
+    1
+   ],
+   "F": 0.6584818649153912,
+   "d(Q)": -1.9703181251811932,
+   "M_Q": 0.0,
+   "M_Q'": 1.2974187535459094,
+   "formula": -1.928102192149348
+  },
+  "by_kind": {
+   "random_core": {
+    "cases": 240,
+    "max_violation": 5.324597488117132e-16,
+    "Fhat_min_equals_F": 199,
+    "bad_den_F_above_formula": 1041
+   },
+   "thin_core": {
+    "cases": 240,
+    "max_violation": 1.5824296543161105e-15,
+    "Fhat_min_equals_F": 240,
+    "bad_den_F_above_formula": 0
+   },
+   "x_outside_core": {
+    "cases": 240,
+    "max_violation": 5.998023014607053e-16,
+    "Fhat_min_equals_F": 213,
+    "bad_den_F_above_formula": 1063
+   },
+   "model_market_split": {
+    "cases": 80,
+    "max_violation": 6.169316648449058e-16,
+    "Fhat_min_equals_F": 80,
+    "bad_den_F_above_formula": 156
+   }
+  }
+ },
+ "runtime_s": 22.11765718460083,
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1"
+ },
+ "master_seed": 20261171
+}

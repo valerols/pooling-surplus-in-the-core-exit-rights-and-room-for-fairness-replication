@@ -1,0 +1,12 @@
+Th = 0.0566330122651  1/(18 Th) = 0.980974758953  ratio from formulas = 0.980974758953
+MAD check: 1/3 nF limit 3 tau/beta: 3*tau/beta
+C = 8*tau*(omega - 1)/(MAD**2*beta)  equals 8 tau (omega-1)/(beta MAD^2): True
+c = MAD*tau/(16*beta*log(omega))  equals tau MAD/(16 beta ln omega): True
+C_gamma = 32*omega**2*tau/(MAD**2*beta)  equals 32 tau omega^2/(beta MAD^2): True
+bracket: MAD/4 = MAD/4
+upper error term at eta bound / (1-1/omega): 1/3 = 1/3
+second-order term per wbar: MAD/32 = MAD/32
+delta at theta = 48/c_star: 1/4
+b/n from Step 3 count = MAD/(2(1-1/omega)); e_0 = MAD/(2(omega-1)); ratio = omega (>= 1 iff omega >= 1); MAD/2 >= e_0 iff omega >= 2
+limit-game checks: 400 weight vectors, failures 0
+omega = 1.5 example: n MAD/2 = 0.3999999999999999  e_0 n = 0.7999999999999998  actual n - t = 2

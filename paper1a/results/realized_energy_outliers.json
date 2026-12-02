@@ -1,0 +1,217 @@
+[
+ {
+  "n": 10,
+  "theta": 0.6,
+  "rep": 96,
+  "rho_min_equal": 1.3895011454502006,
+  "rho_equal": {
+   "2": 1.4069193653657588,
+   "3": 1.3895011454502006,
+   "4": 1.4900473706872297,
+   "5": 1.6123715157007232,
+   "6": 1.7340809017891015,
+   "7": 1.8629927592928055,
+   "8": 1.9980011212720687
+  },
+  "witness": "cut",
+  "k": 2,
+  "blocks": [
+   402,
+   621
+  ],
+  "shares": [
+   0.4,
+   0.6
+  ],
+  "rho_at_witness_shares": 1.4591185073658184,
+  "rho_min_over_shares": 1.4031964337369884,
+  "shares_min": [
+   0.5059032213131386,
+   0.4940967786868613
+  ],
+  "witness_groups": [
+   621,
+   402
+  ],
+  "min_zero_slack_margin": 0.011818638964576703,
+  "census_tolerance": 1e-12,
+  "cone_lp_feasible": true,
+  "cone_lp_residual": 0.0,
+  "F_needs_budget": 0.0,
+  "needs_budget_tolerance": 1e-07,
+  "expected_log_count_at_shares": -3.0899211199707106,
+  "class": "co-partition, rare tail event"
+ },
+ {
+  "n": 10,
+  "theta": 0.6,
+  "rep": 182,
+  "rho_min_equal": 1.295298527225751,
+  "rho_equal": {
+   "2": 1.327787163259521,
+   "3": 1.295298527225751,
+   "4": 1.3653299057698431,
+   "5": 1.4671389088569067,
+   "6": 1.5705726448686401,
+   "7": 1.683596710121958,
+   "8": 1.8042734520392572
+  },
+  "witness": "cut",
+  "k": 2,
+  "blocks": [
+   450,
+   573
+  ],
+  "shares": [
+   0.4,
+   0.6
+  ],
+  "rho_at_witness_shares": 1.3683380306503725,
+  "rho_min_over_shares": 1.3223326174998686,
+  "shares_min": [
+   0.5020146540082315,
+   0.4979853459917685
+  ],
+  "witness_groups": [
+   573,
+   450
+  ],
+  "min_zero_slack_margin": 0.013531674103666735,
+  "census_tolerance": 1e-12,
+  "cone_lp_feasible": true,
+  "cone_lp_residual": 3.552713678800501e-15,
+  "F_needs_budget": 0.0,
+  "needs_budget_tolerance": 1e-07,
+  "expected_log_count_at_shares": -2.478957920309138,
+  "class": "co-partition, rare tail event"
+ },
+ {
+  "n": 14,
+  "theta": 0.6,
+  "rep": 155,
+  "rho_min_equal": 1.2046980186927057,
+  "rho_equal": {
+   "2": 1.2504927561801495,
+   "3": 1.2046980186927057,
+   "4": 1.2381849238570488,
+   "5": 1.2866876805282192,
+   "6": 1.3387946940945938,
+   "7": 1.3959018301675188,
+   "8": 1.4834406454172524
+  },
+  "witness": "cut",
+  "k": 2,
+  "blocks": [
+   6570,
+   9813
+  ],
+  "shares": [
+   0.5,
+   0.5
+  ],
+  "rho_at_witness_shares": 1.2455026302092773,
+  "rho_min_over_shares": 1.2452908469608241,
+  "shares_min": [
+   0.49873980237296645,
+   0.5012601976270336
+  ],
+  "witness_groups": [
+   9813,
+   6570
+  ],
+  "min_zero_slack_margin": 0.0023913876426727085,
+  "census_tolerance": 1e-12,
+  "cone_lp_feasible": true,
+  "cone_lp_residual": 6.106226635438361e-15,
+  "F_needs_budget": 0.0,
+  "needs_budget_tolerance": 1e-07,
+  "expected_log_count_at_shares": -2.38237238329456,
+  "class": "co-partition, rare tail event"
+ },
+ {
+  "n": 14,
+  "theta": 0.7,
+  "rep": 76,
+  "rho_min_equal": 1.243273446769001,
+  "rho_equal": {
+   "2": 1.3623670783562163,
+   "3": 1.243273446769001,
+   "4": 1.2459679955994978,
+   "5": 1.2774085070898202,
+   "6": 1.313665260948037,
+   "7": 1.3570653000918083,
+   "8": 1.404905013370517
+  },
+  "witness": "cut",
+  "k": 2,
+  "blocks": [
+   4947,
+   11436
+  ],
+  "shares": [
+   0.5,
+   0.5
+  ],
+  "rho_at_witness_shares": 1.3580016602458802,
+  "rho_min_over_shares": 1.3573585150617984,
+  "shares_min": [
+   0.5023966361726507,
+   0.4976033638273492
+  ],
+  "witness_groups": [
+   11436,
+   4947
+  ],
+  "min_zero_slack_margin": 0.00011600886748652783,
+  "census_tolerance": 1e-12,
+  "cone_lp_feasible": true,
+  "cone_lp_residual": 7.105427357601002e-15,
+  "F_needs_budget": 1.4432899320127035e-15,
+  "needs_budget_tolerance": 1e-07,
+  "expected_log_count_at_shares": -3.4740697800929583,
+  "class": "co-partition, rare tail event"
+ },
+ {
+  "n": 14,
+  "theta": 0.9,
+  "rep": 3,
+  "rho_min_equal": 1.4508035057971407,
+  "rho_equal": {
+   "2": 1.7181948464978942,
+   "3": 1.524339132679782,
+   "4": 1.4716077166581634,
+   "5": 1.4611445585835707,
+   "6": 1.4508035057971407,
+   "7": 1.4800474168805136,
+   "8": 1.5280009862594646
+  },
+  "witness": "cut",
+  "k": 2,
+  "blocks": [
+   4716,
+   11667
+  ],
+  "shares": [
+   0.42857142857142855,
+   0.5714285714285714
+  ],
+  "rho_at_witness_shares": 1.7369757932862036,
+  "rho_min_over_shares": 1.7109698155789315,
+  "shares_min": [
+   0.4999364665990918,
+   0.5000635334009083
+  ],
+  "witness_groups": [
+   11667,
+   4716
+  ],
+  "min_zero_slack_margin": 0.03546711998550389,
+  "census_tolerance": 1e-12,
+  "cone_lp_feasible": true,
+  "cone_lp_residual": 1.1102230246251565e-14,
+  "F_needs_budget": 5.329070518200751e-15,
+  "needs_budget_tolerance": 1e-07,
+  "expected_log_count_at_shares": -7.046014390844911,
+  "class": "co-partition, rare tail event"
+ }
+]

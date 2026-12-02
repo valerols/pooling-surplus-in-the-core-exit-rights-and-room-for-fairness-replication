@@ -1,0 +1,58 @@
+gauss(tau=1.0): f(a*) = 0.3989, f1 = 0.3989, kappa' = 0.7409, f1/f(a*) = 1.0000  (n = 400, sigma = 0.25)
+     s  mu/(c0 q)       se   eps(s) |.-1|<=eps in [k', f1/f]  closed form
+     1    0.98257  0.00216   0.4559       True          True  0.98481 (ok)
+     2    0.99428  0.00220   0.2827       True          True  0.99227 (ok)
+     3    0.99545  0.00221   0.2093       True          True  0.99481 (ok)
+     5    0.99751  0.00222   0.1408       True          True  0.99686 (ok)
+    10    0.99874  0.00223   0.0805       True          True  0.99840 (ok)
+    20    0.99732  0.00223   0.0450       True          True  0.99918 (ok)
+    50    0.99896  0.00224   0.0205       True          True  0.99965 (ok)
+   100    1.00001  0.00224   0.0111       True          True  0.99980 (ok)
+   200    0.99865  0.00223   0.0060       True          True  0.99988 (ok)
+   300    0.99921  0.00223   0.0042       True          True  0.99991 (ok)
+   399    1.00131  0.00224   0.0032       True          True  0.99992 (ok)
+
+laplace(scale=0.8, loc=0.3): f(a*) = 0.4296, f1 = 0.6250, kappa' = 0.4073, f1/f(a*) = 1.4550  (n = 400, sigma = 0.25)
+     s  mu/(c0 q)       se   eps(s) |.-1|<=eps in [k', f1/f]
+     1    1.00650  0.00228   0.7868       True          True
+     2    1.00634  0.00229   0.6617       True          True
+     3    1.00833  0.00229   0.5877       True          True
+     5    1.00284  0.00227   0.4987       True          True
+    10    1.00185  0.00225   0.4555       True          True
+    20    1.00194  0.00225   0.4000       True          True
+    50    1.00325  0.00224   0.2510       True          True
+   100    1.00213  0.00224   0.1779       True          True
+   200    1.00237  0.00225   0.1267       True          True
+   300    0.99973  0.00223   0.1041       True          True
+   399    0.99919  0.00223   0.0906       True          True
+
+triangle(kink at a*): f(a*) = 1.0000, f1 = 1.0000, kappa' = 0.3575, f1/f(a*) = 1.0000  (n = 400, sigma = 0.25)
+     s  mu/(c0 q)       se   eps(s) |.-1|<=eps in [k', f1/f]
+     1    0.86358  0.00179   1.0000       True          True
+     2    0.90767  0.00193   0.7657       True          True
+     3    0.92544  0.00199   0.6402       True          True
+     5    0.94176  0.00204   0.5103       True          True
+    10    0.95567  0.00209   0.3739       True          True
+    20    0.97315  0.00214   0.2733       True          True
+    50    0.98134  0.00217   0.1800       True          True
+   100    0.98122  0.00219   0.1310       True          True
+   200    0.99095  0.00221   0.0951       True          True
+   300    0.99187  0.00221   0.0788       True          True
+   399    0.98950  0.00220   0.0690       True          True
+
+uniform[-0.3, 1.0]: f(a*) = 0.7692, f1 = 0.7692, kappa' = 0.2325, f1/f(a*) = 1.0000  (n = 400, sigma = 0.25)
+     s  mu/(c0 q)       se   eps(s) |.-1|<=eps in [k', f1/f]
+     1    0.95251  0.00201   1.0000       True          True
+     2    0.98781  0.00215   1.0000       True          True
+     3    0.99783  0.00220   1.0000       True          True
+     5    1.00099  0.00223   0.5831       True          True
+    10    1.00616  0.00225   0.0982       True          True
+    20    0.99771  0.00223   0.0028       True          True
+    50    0.99985  0.00224   0.0000       True          True
+   100    1.00051  0.00224   0.0000       True          True
+   200    1.00095  0.00223   0.0000       True          True
+   300    1.00182  0.00224   0.0000       True          True
+   399    1.00008  0.00223   0.0000       True          True
+
+Gaussian c_star at r = 1/16: m1 = 1.5958, C1 = 13.4908, c_B = 0.1112, c_star = 0.002609, 3/c_star = 1149.8
+seed 20261028; 400000 noise draws per cell. ALL CLAIMS CONSISTENT. A simulation: evidence, not proof.

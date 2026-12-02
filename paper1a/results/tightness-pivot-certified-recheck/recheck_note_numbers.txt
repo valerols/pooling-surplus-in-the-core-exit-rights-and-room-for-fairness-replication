@@ -1,0 +1,8 @@
+rows in the note's table: 30
+issues: none
+smallest/largest certified total (rounded up to 6 decimals): 0.004300 0.028732
+largest width of a moment enclosure: 1.527e-12
+largest |T log M upper - record|: groups 1.205e-4, members 3.648e-12, two-sided 5.690e-9
+largest tail bound: auxiliary moments 5.1027e-32, group moments 1.2284e-43
+cells certified: 30 of 30
+cells in the stored table: 36 with a floor: 30

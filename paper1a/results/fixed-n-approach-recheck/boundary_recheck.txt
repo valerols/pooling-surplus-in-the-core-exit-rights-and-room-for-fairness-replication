@@ -1,0 +1,33 @@
+tau=1/16 n=2: smallest |d|/h(n) = 3.333e-01 at k = 1 (n-k = 1)
+tau=1/16 n=3: smallest |d|/h(n) = 6.282e-04 at k = 1 (n-k = 2)
+tau=1/16 n=4: smallest |d|/h(n) = 6.290e-04 at k = 2 (n-k = 2)
+tau=1/16 n=5: smallest |d|/h(n) = 5.665e-04 at k = 3 (n-k = 2)
+tau=1/16 n=6: smallest |d|/h(n) = 5.038e-04 at k = 4 (n-k = 2)
+tau=1/16 n=10: smallest |d|/h(n) = 3.362e-04 at k = 8 (n-k = 2)
+tau=1/16 n=15: smallest |d|/h(n) = 2.343e-04 at k = 13 (n-k = 2)
+tau=1/16 n=20: smallest |d|/h(n) = 1.793e-04 at k = 18 (n-k = 2)
+tau=1/16 n=25: smallest |d|/h(n) = 1.451e-04 at k = 23 (n-k = 2)
+tau=1/16 n=30: smallest |d|/h(n) = 1.219e-04 at k = 28 (n-k = 2)
+tau=1/16 n=40: smallest |d|/h(n) = 9.225e-05 at k = 38 (n-k = 2)
+tau=1/16, n=2..40: overall smallest |d|/h(n) = 9.225e-05 at (n,k) = (40, 38); mpmath cross-check: yes
+scan n=2..60, 2001 values of tau in [1e-4, 1e4]: d < 0 for every k = n-1 and k = n-2: True
+pairs (n,k) where d changes sign in tau (a boundary profile exists at some tau): 38
+   n=23 k=20 between tau=912.01 and 920.45
+   n=24 k=21 between tau=359.75 and 363.08
+   n=25 k=22 between tau=229.09 and 231.21
+   n=26 k=23 between tau=172.19 and 173.78
+   n=27 k=24 between tau=140.6 and 141.91
+   n=28 k=25 between tau=120.23 and 121.34
+   n=29 k=26 between tau=105.68 and 106.66
+   n=30 k=27 between tau=94.624 and 95.499
+   n=31 k=28 between tau=86.298 and 87.096
+   n=32 k=29 between tau=80.168 and 80.91
+   n=33 k=30 between tau=74.473 and 75.162
+   n=34 k=31 between tau=70.469 and 71.121
+tau=1/16 n=4: s_n = 0.0381, Pibar = 0.01235, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 4.92, b(n) = -6.144e-01
+tau=1/16 n=5: s_n = 0.0407, Pibar = 0.01238, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 6.56, b(n) = -4.102e-01
+tau=1/16 n=6: s_n = 0.0425, Pibar = 0.01240, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 8.20, b(n) = -2.563e-01
+tau=1/16 n=10: s_n = 0.0459, Pibar = 0.01243, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 14.73, b(n) = -2.877e-02
+tau=1/16 n=15: s_n = 0.0477, Pibar = 0.01244, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 22.94, b(n) = -1.400e-03
+tau=1/16 n=20: s_n = 0.0484, Pibar = 0.01245, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 31.03, b(n) = -5.919e-05
+tau=1/16 n=25: s_n = 0.0489, Pibar = 0.01245, equal-weight coefficient n s_n/(sqrt(2pi) Pibar) = 39.16, b(n) = -2.334e-06

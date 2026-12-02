@@ -1,0 +1,467 @@
+# records.toml: how each saved record behind a printed number was computed.
+#
+# One entry for each record that an item of manifest.toml reads and no item writes. The scripts are in paper1a/code
+# (commands are run from there) unless the path starts with paper1a/results (scripts kept with an independent check record).
+# "source" says where the command comes from, so that nobody takes a documented command for a tested one:
+#   run          the command line that the run itself wrote into the record
+#   readme       the README.md or repro.py of the record folder
+#   script head  the usage line at the head of the script; the arguments of the committed run are not recorded
+#   folder       the scripts kept in the record folder are run one by one
+#   not recorded no command is recorded anywhere; "note" says what is known
+# The master script does not run these commands. check_package.py requires an entry for every such record.
+
+[[record]]
+path = "paper1a/results/annealed_total.json"
+scripts = ["paper1a/code/checks/annealed_total.py"]
+commands = ["python checks/annealed_total.py --out ../results/annealed_total.json"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/approach-review/"
+scripts = ["paper1a/results/approach-review/review_checks.py"]
+commands = ["python paper1a/results/approach-review/review_checks.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/check_proofs.json"
+scripts = ["paper1a/code/check_proofs.py"]
+commands = ["python check_proofs.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/copartition_unequal.json"
+scripts = ["paper1a/code/checks/copartition_unequal.py"]
+commands = ["python checks/copartition_unequal.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/gauss-recheck-g5g7/"
+scripts = ["paper1a/results/gauss-recheck-g5g7/recheck_lemma2.py", "paper1a/results/gauss-recheck-g5g7/recheck_limit_game.py", "paper1a/results/gauss-recheck-g5g7/recheck_propN.py", "paper1a/results/gauss-recheck-g5g7/recheck_rates.py", "paper1a/results/gauss-recheck-g5g7/recheck_sim.py"]
+commands = ["python paper1a/results/gauss-recheck-g5g7/recheck_lemma2.py", "python paper1a/results/gauss-recheck-g5g7/recheck_limit_game.py", "python paper1a/results/gauss-recheck-g5g7/recheck_propN.py", "python paper1a/results/gauss-recheck-g5g7/recheck_rates.py", "python paper1a/results/gauss-recheck-g5g7/recheck_sim.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/gauss-universality/"
+scripts = ["paper1a/results/gauss-universality/g4_partA_recheck.py", "paper1a/results/gauss-universality/g4_threshold_check.py", "paper1a/results/gauss-universality/g5_lemma2_random.py", "paper1a/results/gauss-universality/g5_limit_game.py", "paper1a/results/gauss-universality/g5_rate_check.py", "paper1a/results/gauss-universality/g7_compare_sim.py", "paper1a/results/gauss-universality/g7_limit_game.py"]
+commands = ["python paper1a/results/gauss-universality/g4_partA_recheck.py", "python paper1a/results/gauss-universality/g4_threshold_check.py", "python paper1a/results/gauss-universality/g5_lemma2_random.py", "python paper1a/results/gauss-universality/g5_limit_game.py", "python paper1a/results/gauss-universality/g5_rate_check.py", "python paper1a/results/gauss-universality/g7_compare_sim.py", "python paper1a/results/gauss-universality/g7_limit_game.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/glove_scan.jsonl"
+scripts = ["paper1a/code/glove_rerun.py", "paper1a/code/glove_scan.py"]
+commands = ["python glove_scan.py", "python glove_rerun.py"]
+source = "script head"
+hours = 390.3
+
+[[record]]
+path = "paper1a/results/gn_certified.json"
+scripts = ["paper1a/code/checks/certify_gn.py"]
+commands = ["python checks/certify_gn.py"]
+source = "run"
+
+[[record]]
+path = "paper1a/results/kway_independent.json"
+scripts = ["paper1a/code/checks/kway_independent.py"]
+commands = ["python checks/kway_independent.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/linear_bound_certified.json"
+scripts = ["paper1a/code/checks/certify_linear_bound.py"]
+commands = ["python checks/certify_linear_bound.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/lower_band_check.jsonl"
+scripts = ["paper1a/code/lower_band_check.py"]
+commands = ["python lower_band_check.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/density.json"
+scripts = ["paper1a/code/checks/check_density.py"]
+commands = ["python checks/check_density.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/tightness-light-n40-theta100/"
+scripts = ["paper1a/results/tightness-light-n40-theta100/repro.py"]
+commands = ["python paper1a/results/tightness-light-n40-theta100/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/tightness-pivot-certificate-recheck/"
+scripts = ["paper1a/results/tightness-pivot-certificate-recheck/k_scan.py", "paper1a/results/tightness-pivot-certificate-recheck/lemma3_cov.py", "paper1a/results/tightness-pivot-certificate-recheck/lemma5_mc.py", "paper1a/results/tightness-pivot-certificate-recheck/my_quad.py", "paper1a/results/tightness-pivot-certificate-recheck/prop1_test.py", "paper1a/results/tightness-pivot-certificate-recheck/repairs_apply_check.py"]
+commands = ["python paper1a/results/tightness-pivot-certificate-recheck/k_scan.py", "python paper1a/results/tightness-pivot-certificate-recheck/lemma3_cov.py", "python paper1a/results/tightness-pivot-certificate-recheck/lemma5_mc.py", "python paper1a/results/tightness-pivot-certificate-recheck/my_quad.py", "python paper1a/results/tightness-pivot-certificate-recheck/prop1_test.py", "python paper1a/results/tightness-pivot-certificate-recheck/repairs_apply_check.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/tightness-pivot-certified/"
+scripts = ["paper1a/code/checks/pivotfloor_certify.py"]
+commands = ["python checks/pivotfloor_certify.py --procs 3"]
+source = "run"
+
+[[record]]
+path = "paper1a/results/tightness-pivot-sharpened/"
+scripts = ["paper1a/code/checks/pivotfloor_sharpen.py", "paper1a/code/checks/pivotfloor_sharpen_sim.py"]
+commands = ["python checks/pivotfloor_sharpen.py fixed --procs 3", "python checks/pivotfloor_sharpen.py random --procs 3", "python checks/pivotfloor_sharpen_sim.py fixed 100", "python checks/pivotfloor_sharpen_sim.py random 300"]
+source = "run"
+
+[[record]]
+path = "paper1a/results/tightness/"
+scripts = ["paper1a/results/tightness/repro.py"]
+commands = ["python paper1a/results/tightness/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/tightness-usable-constants/"
+scripts = ["paper1a/code/checks/usable_core.py", "paper1a/code/checks/usable_cut.py", "paper1a/code/checks/usable_truth.py"]
+commands = ["python checks/usable_truth.py run", "python checks/usable_truth.py summary", "python checks/usable_cut.py --all"]
+source = "readme"
+note = "The README also names usable_constants.py, usable_bound.py and usable_tradeshare.py. Their outputs are not in this record and do not enter the paper, as the README says."
+
+[[record]]
+path = "paper1a/results/tightness-usable-constants-recheck/"
+scripts = ["paper1a/results/tightness-usable-constants-recheck/a_thm2_prop4.py"]
+commands = ["python paper1a/results/tightness-usable-constants-recheck/a_thm2_prop4.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/tightness_n25_theta400_evaluation.json"
+scripts = ["paper1a/code/checks/predict_tightness_n25_theta400.py"]
+commands = ["python checks/predict_tightness_n25_theta400.py --evaluate"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/tightness_n25_theta400_prediction.json"
+scripts = ["paper1a/code/checks/predict_tightness_n25_theta400.py"]
+commands = ["python checks/predict_tightness_n25_theta400.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/general-full-recheck/"
+scripts = ["paper1a/results/general-full-recheck/fullcheck_budgets.py", "paper1a/results/general-full-recheck/fullcheck_common.py", "paper1a/results/general-full-recheck/fullcheck_identities.py", "paper1a/results/general-full-recheck/fullcheck_models.py", "paper1a/results/general-full-recheck/fullcheck_partB.py", "paper1a/results/general-full-recheck/fullcheck_pilimit.py", "paper1a/results/general-full-recheck/fullcheck_record.py", "paper1a/results/general-full-recheck/fullcheck_step3.py", "paper1a/results/general-full-recheck/fullcheck_summarize_budgets.py", "paper1a/results/general-full-recheck/fullcheck_thresholds_A.py", "paper1a/results/general-full-recheck/fullcheck_thresholds_D.py"]
+commands = ["python paper1a/results/general-full-recheck/fullcheck_budgets.py", "python paper1a/results/general-full-recheck/fullcheck_common.py", "python paper1a/results/general-full-recheck/fullcheck_identities.py", "python paper1a/results/general-full-recheck/fullcheck_models.py", "python paper1a/results/general-full-recheck/fullcheck_partB.py", "python paper1a/results/general-full-recheck/fullcheck_pilimit.py", "python paper1a/results/general-full-recheck/fullcheck_record.py", "python paper1a/results/general-full-recheck/fullcheck_step3.py", "python paper1a/results/general-full-recheck/fullcheck_summarize_budgets.py", "python paper1a/results/general-full-recheck/fullcheck_thresholds_A.py", "python paper1a/results/general-full-recheck/fullcheck_thresholds_D.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/general/"
+scripts = ["paper1a/results/general/repro.py"]
+commands = ["python paper1a/results/general/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/general-recheck/"
+scripts = ["paper1a/results/general-recheck/recheck_exact_lemmas.py", "paper1a/results/general-recheck/recheck_sim_pilimit.py", "paper1a/results/general-recheck/recheck_section7.py"]
+commands = ["python paper1a/results/general-recheck/recheck_exact_lemmas.py", "python paper1a/results/general-recheck/recheck_sim_pilimit.py", "python paper1a/results/general-recheck/recheck_section7.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/fixed-n-approach/"
+scripts = ["paper1a/results/fixed-n-approach/repro.py"]
+commands = ["python paper1a/results/fixed-n-approach/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/fixed-n-approach-recheck/"
+scripts = ["paper1a/results/fixed-n-approach-recheck/recheck_boundary.py", "paper1a/results/fixed-n-approach-recheck/recheck_lemma_c.py", "paper1a/results/fixed-n-approach-recheck/recheck_sim.py", "paper1a/results/fixed-n-approach-recheck/recheck_structure.py"]
+commands = ["python recheck_structure.py", "python recheck_lemma_c.py", "python recheck_boundary.py", "python recheck_sim.py run <n> <tau> <T> <N>, once for each file sim_n<n>_tau<tau>_T<T>.npz of the folder, with N the number of rows of the file (about 20 minutes in all on 4 cores)", "python recheck_sim.py report"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/joint-regime/"
+scripts = ["paper1a/results/joint-regime/repro.py"]
+commands = ["python paper1a/results/joint-regime/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/joint-regime-recheck/"
+scripts = ["paper1a/results/joint-regime-recheck/recheck_checks.py"]
+commands = ["python recheck_checks.py <part>, once for each part A to F (the head of the script says what each part checks)"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/plateau-finite-lower/"
+scripts = ["paper1a/code/checks/plateaulower_checks.py", "paper1a/code/checks/plateaulower_steps.py", "paper1a/results/plateau-finite-lower/certify_constants.py"]
+commands = ["python paper1a/results/plateau-finite-lower/certify_constants.py", "python paper1a/code/checks/plateaulower_checks.py", "python paper1a/code/checks/plateaulower_steps.py"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/exit-costs/"
+scripts = ["paper1a/results/exit-costs/repro.py"]
+commands = ["python paper1a/results/exit-costs/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/exit-costs-recheck/"
+scripts = ["paper1a/results/exit-costs-recheck/repro.py"]
+commands = ["python paper1a/results/exit-costs-recheck/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/floored-exit-costs/"
+scripts = ["paper1a/results/floored-exit-costs/repro.py"]
+commands = ["python paper1a/results/floored-exit-costs/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/floored-exit-costs-recheck/"
+scripts = ["paper1a/results/floored-exit-costs-recheck/recheck_limit.py", "paper1a/results/floored-exit-costs-recheck/recheck_small.py", "paper1a/results/floored-exit-costs-recheck/recheck_thm5.py"]
+commands = ["python recheck_small.py recheck_small_out.json", "python recheck_limit.py", "python recheck_thm5.py recheck_thm5_out.json"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/pivotlimit_pi_over_t.json"
+scripts = ["paper1a/code/checks/check_pivotlimit_pi.py"]
+commands = ["python checks/check_pivotlimit_pi.py", "python checks/check_pivotlimit_pi.py --aggregate"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/sharp/"
+scripts = ["paper1a/code/checks/sharp_certify_constants.py", "paper1a/code/checks/sharp_checks.py"]
+commands = ["python checks/sharp_certify_constants.py", "python checks/sharp_checks.py"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/thresholdproof-c4/"
+scripts = ["paper1a/code/checks/fourway_certify.py", "paper1a/code/checks/fourway_checks.py", "paper1a/code/checks/fourway_frames.py", "paper1a/code/checks/fourway_s4_probe.py"]
+commands = ["python checks/fourway_certify.py", "python checks/fourway_checks.py", "python checks/fourway_frames.py", "python checks/fourway_s4_probe.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/thresholdproof-c4-recheck/"
+scripts = ["paper1a/results/thresholdproof-c4-recheck/recheck_certify.py", "paper1a/results/thresholdproof-c4-recheck/recheck_gap.py", "paper1a/results/thresholdproof-c4-recheck/recheck_lib.py", "paper1a/results/thresholdproof-c4-recheck/recheck_probe.py"]
+commands = ["python paper1a/results/thresholdproof-c4-recheck/recheck_certify.py", "python paper1a/results/thresholdproof-c4-recheck/recheck_gap.py", "python paper1a/results/thresholdproof-c4-recheck/recheck_lib.py", "python paper1a/results/thresholdproof-c4-recheck/recheck_probe.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/thresholdproof-second-moment/"
+scripts = ["paper1a/code/checks/certify_covers.py", "paper1a/code/checks/covers_checks.py", "paper1a/code/checks/second_moment_probe.py"]
+commands = ["python checks/certify_covers.py", "python checks/covers_checks.py", "python checks/second_moment_probe.py 4 4 120", "python checks/second_moment_probe.py 5 3 120"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/thresholdproof-second-moment-recheck/"
+scripts = ["paper1a/results/thresholdproof-second-moment-recheck/recheck_enclose_A7.py", "paper1a/results/thresholdproof-second-moment-recheck/recheck_pm.py", "paper1a/results/thresholdproof-second-moment-recheck/recheck_pm_alt.py", "paper1a/results/thresholdproof-second-moment-recheck/recheck_theta_k_upper.py"]
+commands = ["python paper1a/results/thresholdproof-second-moment-recheck/recheck_enclose_A7.py", "python paper1a/results/thresholdproof-second-moment-recheck/recheck_pm.py", "python paper1a/results/thresholdproof-second-moment-recheck/recheck_pm_alt.py", "python paper1a/results/thresholdproof-second-moment-recheck/recheck_theta_k_upper.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/threshold-recheck/"
+scripts = ["paper1a/results/threshold-recheck/recheck_covers.py", "paper1a/results/threshold-recheck/recheck_enclose.py", "paper1a/results/threshold-recheck/recheck_odd.py"]
+commands = ["python paper1a/results/threshold-recheck/recheck_covers.py", "python paper1a/results/threshold-recheck/recheck_enclose.py", "python paper1a/results/threshold-recheck/recheck_odd.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/anyshape/"
+scripts = ["paper1a/code/checks/shapes_market_checks.py", "paper1a/code/checks/shapes_small_games.py"]
+commands = ["python checks/shapes_market_checks.py", "python checks/shapes_small_games.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/anyshape-recheck/"
+scripts = ["paper1a/code/checks/recheck_shapes_dirichlet.py", "paper1a/code/checks/recheck_shapes_lattice.py", "paper1a/code/checks/recheck_shapes_moments.py"]
+commands = ["python checks/recheck_shapes_dirichlet.py", "python checks/recheck_shapes_lattice.py", "python checks/recheck_shapes_moments.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/index-recheck-afar-n4/"
+scripts = ["paper1a/results/index-recheck-afar-n4/repro.py"]
+commands = ["python paper1a/results/index-recheck-afar-n4/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/index-coverage-lumpsum/"
+scripts = ["paper1a/results/index-coverage-lumpsum/repro.py"]
+commands = ["python paper1a/results/index-coverage-lumpsum/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/index-fig-competitors/"
+scripts = ["paper1a/results/index-fig-competitors/repro.py"]
+commands = ["python paper1a/results/index-fig-competitors/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/index-menu/"
+scripts = ["paper1a/results/index-menu/repro.py"]
+commands = ["python paper1a/results/index-menu/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/index-production-example/"
+scripts = ["paper1a/results/index-production-example/repro.py"]
+commands = ["python paper1a/results/index-production-example/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/many-levels/"
+scripts = ["paper1a/results/many-levels/repro.py"]
+commands = ["python paper1a/results/many-levels/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/many-levels-recheck/"
+scripts = ["paper1a/results/many-levels-recheck/limit_game_recheck.py", "paper1a/results/many-levels-recheck/summarize.py"]
+commands = ["python limit_game_recheck.py cells.jsonl <specs>", "python summarize.py cells.jsonl > summary.txt"]
+source = "readme"
+
+[[record]]
+path = "paper1a/results/welfare-two-sided/"
+scripts = ["paper1a/results/welfare-two-sided/repro.py"]
+commands = ["python paper1a/results/welfare-two-sided/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/welfare-two-sided-recheck/"
+scripts = ["paper1a/results/welfare-two-sided-recheck/repro.py"]
+commands = ["python paper1a/results/welfare-two-sided-recheck/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/replication-recheck/"
+scripts = ["paper1a/results/replication-recheck/recheck_replica.py"]
+commands = ["python paper1a/results/replication-recheck/recheck_replica.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/realized_energy_total.json.gz"
+scripts = ["paper1a/code/checks/realized_energy_total.py"]
+commands = ["python checks/realized_energy_total.py --census ../results/threshold_census.jsonl --exact ../results/realized_energy_exact.json --out ../results/realized_energy_total.json.gz"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/realized_gap.json"
+scripts = ["paper1a/code/checks/realized_gap.py"]
+commands = ["python checks/realized_gap.py --out ../results/realized_gap.json"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/second_moment_probe_k4.json"
+scripts = ["paper1a/code/checks/second_moment_probe.py"]
+commands = ["python checks/second_moment_probe.py 4"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/second_moment_probe_k5.json"
+scripts = ["paper1a/code/checks/second_moment_probe.py"]
+commands = ["python checks/second_moment_probe.py 5"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/threeway-infimum-certificate/"
+scripts = ["paper1a/results/threeway-infimum-certificate/repro.py"]
+commands = ["python paper1a/results/threeway-infimum-certificate/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/threeway_constant_certified.json"
+scripts = ["paper1a/code/checks/certify_threeway_constant.py"]
+commands = ["python checks/certify_threeway_constant.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/threeway_infimum_certified.json"
+scripts = ["paper1a/code/checks/certify_threeway_infimum.py"]
+commands = ["python checks/certify_threeway_infimum.py run 4"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/threeway_ja_certified.json"
+scripts = ["paper1a/code/checks/certify_threeway_ja.py"]
+commands = ["python checks/certify_threeway_ja.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/threshold-census/"
+scripts = ["paper1a/results/threshold-census/repro.py"]
+commands = ["python paper1a/results/threshold-census/repro.py"]
+source = "readme"
+note = "repro.py reruns the steps of this record; its head and README.md list them with their run times"
+
+[[record]]
+path = "paper1a/results/threshold_census.jsonl"
+scripts = ["paper1a/code/checks/threshold_census.py"]
+commands = []
+source = "not recorded"
+note = "the arguments of the committed run are not recorded; the head of checks/threshold_census.py gives the usage and the record lines hold the seed of each instance"
+
+[[record]]
+path = "paper1a/results/threshold_locate.jsonl"
+scripts = ["paper1a/code/threshold_locate.py"]
+commands = []
+source = "not recorded"
+hours = 0.8
+note = "the arguments of the committed run are not recorded; the head of threshold_locate.py gives the usage and the record lines hold the seed of each instance"
+
+[[record]]
+path = "paper1a/results/threshold_moments.jsonl"
+scripts = ["paper1a/code/threshold_moments.py"]
+commands = ["python threshold_moments.py"]
+source = "script head"
+
+[[record]]
+path = "paper1a/results/verify_new_proofs.json"
+scripts = ["paper1a/code/verify_new_proofs.py"]
+commands = ["python verify_new_proofs.py"]
+source = "run"
+
+[[record]]
+path = "paper1a/results/verify_tightness_extended.jsonl"
+scripts = ["paper1a/code/sims/verify_tightness.py"]
+commands = ["python sims/verify_tightness.py --extended"]
+source = "script head"
+hours = 5.1
+
+[[record]]
+path = "paper1a/results/verify_tightness_light_core.jsonl"
+scripts = ["paper1a/code/sims/verify_tightness_light.py"]
+commands = ["python sims/verify_tightness_light.py --core"]
+source = "script head"
+hours = 308.4
+note = "The committed run used the exhaustive table of coalitions up to the size its record lines state. The script now sets TABLE_MAX_N = 22 (sims/verify_tightness_light.py), so a rerun uses the table for games of up to 22 members and branch and bound above, which is the method of the later part of the committed run and not of all of it. The budgets are exact in both."
+
+[[record]]
+path = "paper1a/results/verify_tightness_light_ext.jsonl"
+scripts = ["paper1a/code/sims/verify_tightness_light.py"]
+commands = ["python sims/verify_tightness_light.py --ext"]
+source = "script head"
+hours = 126.1
+
+[[record]]
+path = "paper1a/results/verify_tightness_light_pilot.jsonl"
+scripts = ["paper1a/code/sims/verify_tightness_light.py"]
+commands = ["python sims/verify_tightness_light.py --pilot"]
+source = "script head"
+hours = 0.1
+
+[[record]]
+path = "paper1a/results/welfare-insertion-review/"
+scripts = ["paper1a/results/welfare-insertion-review/check_insertion.py"]
+commands = ["python paper1a/results/welfare-insertion-review/check_insertion.py"]
+source = "folder"
+
+[[record]]
+path = "paper1a/results/threshold/"
+scripts = ["paper1a/code/checks/thresholdproof_certify_upper.py", "paper1a/code/checks/thresholdproof_cover_constants.py", "paper1a/code/checks/thresholdproof_lemma_checks.py", "paper1a/code/checks/thresholdproof_odd_checks.py"]
+commands = ["python checks/thresholdproof_certify_upper.py --target 1.098", "python checks/thresholdproof_cover_constants.py", "python checks/thresholdproof_lemma_checks.py", "python checks/thresholdproof_odd_checks.py"]
+source = "readme"
+note = "The record's README.md and run_log.md describe the runs. checks/thresholdproof_cover_constants.py was run in full (45 seconds on 4 cores) and gave cover_constants.json equal up to run fields."
+

@@ -1,0 +1,23 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5.4cm, xmin=0, xmax=1, ymin=0.6, ymax=2.0,
+  xtick={0,0.25,0.5,0.75,1}, xticklabels={0,0.25,0.5,0.75,1}, xlabel={position along the path}, ylabel={$T/n^{3/2}$},
+  legend to name=threewaylegend, legend columns=1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(0,\thrcothree) (1,\thrcothree)};
+  \addplot[tblue, thick] coordinates {\twpath};
+  \addlegendentry{from independent to identical partitions}
+  \addplot[tred, densely dashed, thick] coordinates {\twface};
+  \addlegendentry{sharing one part, from the other two independent to identical}
+  \addlegendimage{tgray, densely dotted, thin}
+  \addlegendentry{first moment}
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, forget plot] coordinates {(1,\thrcothree)};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{threewaylegend} %
+\caption[The second moment of three-way partitions]{The second moment of the number of three-way partitions whose three complements are all on the grand coalition's side, in the smooth model of Proposition~\ref{prop:threeway}. For two partitions with overlap matrix $\mu$, the curves show $I_3(\mu)/(s_0J_3(\mu))$ along two paths through the overlaps: $I_3(\mu)$ is the rate at which pairs of partitions with that overlap become rare as membership grows, $J_3(\mu)$ how much more often they meet the condition together than two unrelated partitions, and $s_0 = 1/\sqrt{2\pi}$ the density of the shock at the balance point times the noise's standard deviation. Its infimum is $\theta_{\mathrm{three}}$. The smallest value is reached at identical partitions (dot), where it equals the first-moment constant $\ln 3/(s_0J_{3,1})$, which \thrcothree{} rounds down. Appendix~\ref{app:thresh:threeway} proves that the infimum is the value at the dot. The curves illustrate the ratio along the two paths. \emph{Source:} author's numerical computation, no data. \pkgsource{fig-threeway}}
+\label{fig:threeway}
+\end{figure}
+\begingroup\small\noindent\emph{Notes to Figure~\ref{fig:threeway}.} The infimum $\theta_{\mathrm{three}}$ is the largest number of markets per $n^{3/2}$ at which pairs with that overlap do not dominate the second moment. Near identical partitions both curves fall steeply, like the square root of the distance, and the quadrature stops at distance $0.02$. The value \twfacemin{} is reached by two partitions that share one part exactly and are independent on the other two. Computed by quadrature. The curves are evidence on the shape of the ratio, and the value of the infimum is proved in Appendix~\ref{app:thresh:threeway}. Script \fname{checks/check\_three\_way.py}, random overlaps from master seed 20261019.\par\endgroup\medskip

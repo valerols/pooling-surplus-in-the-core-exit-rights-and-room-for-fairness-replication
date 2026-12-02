@@ -1,0 +1,70 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[trim axis left, trim axis right] %
+\begin{axis}[thesis, every axis y label/.style={at={(rel axis cs:0,0.5)}, anchor=south, rotate=90, yshift=26pt, font=\small}, width=0.72\textwidth, height=7.5cm, xmin=0, xmax=0.105, ymin=0.08, ymax=0.37,
+  xtick={0,0.025,0.05,0.075,0.1}, xticklabels={0,0.025,0.05,0.075,0.1},
+  scaled x ticks=false, xlabel={$\theta^{-1/2}$, with $\theta$ the markets per $n^{3/2}$}, ylabel={mean shortfall from the bound, $1 - r$},
+  legend to name=rsimlegenda, legend columns=-1, legend style={font=\small, draw=none, /tikz/every even column/.append style={column sep=5pt}}]
+  \addplot[only marks, mark=*, mark size=1.6pt, tblue] coordinates {\rsimptsTen};
+  \addplot[only marks, mark=square*, mark size=1.5pt, tred] coordinates {\rsimptsFifteen};
+  \addplot[only marks, mark=triangle*, mark size=2pt, tgreen] coordinates {\rsimptsTwenty};
+  \addplot[only marks, mark=diamond*, mark size=2pt, tviolet] coordinates {\rsimptsTwentyFive};
+  \addlegendimage{black, thin}
+  \legend{$n = 10$, $n = 15$, $n = 20$, $n = 25$, fit}
+  \addplot[tblue, thin, forget plot] coordinates {\rsimlineTen};
+  \addplot[tred, thin, forget plot] coordinates {\rsimlineFifteen};
+  \addplot[tgreen, thin, forget plot] coordinates {\rsimlineTwenty};
+  \addplot[tviolet, thin, forget plot] coordinates {\rsimlineTwentyFive};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{rsimlegenda} %
+\caption[How tight the pivotal bound becomes in simulation]{How tight the pivotal bound $F \le 2\Pi/L$ becomes in simulated two-sided games with equal types, standard normal shocks and noise of standard deviation $\rsimnoisesd$. Here $r = FL/(2\Pi)$ ($\Pi$ the pivotal surplus, $L$ the distance to need), so $1 - r$ is the share by which the budget falls short of its pivotal bound $2\Pi/L$, and $g(n)$ is the limit of $1 - r$ as the number of markets per $n^{3/2}$, $\theta$, grows. The figure shows the mean of $1 - r$ in each cell, and the fitted lines $1 - r = g + b\theta^{-1/2}$, whose intercepts estimate $g(n)$ (Figure~\ref{fig:tightsim-g}); the fits use \rsimgventuresTen, \rsimgventuresFifteen, \rsimgventuresTwenty{} and \rsimgventuresTwentyFive{} simulated games at 10, 15, 20 and 25 members, in the cells with $\theta \ge 100$. \emph{Source:} author's simulation and computation, no data. \pkgsource{fig-tightsim}}
+\label{fig:tightsim}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[trim axis left, trim axis right] %
+\begin{axis}[thesis, every axis y label/.style={at={(rel axis cs:0,0.5)}, anchor=south, rotate=90, yshift=26pt, font=\small}, width=0.72\textwidth, height=7.5cm, xmode=log, ymode=log, xmin=9, xmax=28, ymin=0.06, ymax=0.35,
+  xtick={10,15,20,25}, xticklabels={10,15,20,25}, ytick={0.07,0.1,0.15,0.2,0.3}, yticklabels={0.07,0.1,0.15,0.2,0.3},
+  xlabel={members, $n$}, ylabel={limit of the shortfall, $g(n)$},
+  legend to name=rsimlegendb, legend columns=-1, legend style={font=\small, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[black, thin, forget plot] coordinates {(10,\gnClosedTen) (15,\gnClosedFifteen) (20,\gnClosedTwenty) (25,\gnClosedTwentyFive)};
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, error bars/.cd, y dir=both, y explicit] coordinates {\rsimgpts};
+  \addlegendentry{fitted, 90\% interval}
+  \addplot[only marks, mark=o, mark size=3pt, black, line width=0.6pt, forget plot] coordinates {(10,\gnClosedTen) (15,\gnClosedFifteen) (20,\gnClosedTwenty) (25,\gnClosedTwentyFive)};
+  \addlegendimage{black, thin, mark=o, mark size=3pt, mark options={line width=0.6pt}}
+  \addlegendentry{closed form, Lemma~\ref{lem:gn}}
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{rsimlegendb} %
+\caption[The limit of the shortfall from the pivotal bound]{The limit $g(n)$, as the number of markets per $n^{3/2}$ grows, of the shortfall $1 - r$ of the budget from its pivotal bound (Figure~\ref{fig:tightsim}), on logarithmic scales, in the same simulated two-sided games with equal types, standard normal shocks and noise of standard deviation $\rsimnoisesd$. The fitted $g(n)$, the intercepts of Figure~\ref{fig:tightsim}, with 90\% bootstrap intervals, and the values of $g(n)$ that the closed form of Lemma~\ref{lem:gn} gives for this model at the same four sizes, joined by a solid line and marked by open rings. \emph{Source:} author's simulation and computation, no data. \pkgsource{fig-tightsim-g}}
+\label{fig:tightsim-g}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[trim axis left, trim axis right] %
+\begin{axis}[thesis, every axis y label/.style={at={(rel axis cs:0,0.5)}, anchor=south, rotate=90, yshift=26pt, font=\small}, width=0.72\textwidth, height=7.5cm, xmin=8, xmax=27, ymin=0.95, ymax=1.05,
+  xtick={10,15,20,25}, ytick={0.95,0.975,1,1.025,1.05}, yticklabels={0.95,0.975,1,1.025,1.05},
+  xlabel={members, $n$}, ylabel={mean pivotal surplus over its limit, $\Pi/(c_0T)$},
+  legend to name=rsimlegendc, legend columns=-1, legend style={font=\small, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, error bars/.cd, y dir=both, y explicit] coordinates {\rsimpipts};
+  \addlegendentry{simulated mean, 90\% interval}
+  \addplot[black, thin] coordinates {\rsimkappa};
+  \addlegendentry{proved mean, $\kappa_{n-1}$}
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{rsimlegendc} %
+\caption[The simulated pivotal surplus against its exact mean]{The pivotal surplus $\Pi$ in the same simulated two-sided games with equal types, standard normal shocks and noise of standard deviation $\rsimnoisesd$ as Figure~\ref{fig:tightsim}: the mean of $\Pi/(c_0T)$, with $T$ the number of markets and $c_0 = f(a^\circ)\sigma^2/2$, with 90\% bootstrap intervals, pooled over the \rsimgventuresTen, \rsimgventuresFifteen, \rsimgventuresTwenty{} and \rsimgventuresTwentyFive{} simulated games at 10, 15, 20 and 25 members with $\theta \ge 100$, against its proved exact value $\kappa_{n-1}$ from Proposition~\ref{prop:pi-limit}(e) (solid line). The figure compares the simulations with a proved formula. \emph{Source:} author's simulation and computation, no data. \pkgsource{fig-tightsim-pi}}
+\label{fig:tightsim-pi}
+\end{figure}
+
+\FloatBarrier %
+\begingroup\small\noindent\emph{Notes to Figures~\ref{fig:tightsim}, \ref{fig:tightsim-g} and~\ref{fig:tightsim-pi}.} Figure~\ref{fig:tightsim} uses the cells with $\theta$ from 100 to 1{,}600 (100 to 400 for $n = 25$). The bootstrap intervals resample games within each cell. \emph{Purpose of Figure~\ref{fig:tightsim-g}.} It asks whether simulated games agree with the proved limiting gap, and how fast that gap falls with membership. It is consistent with Lemma~\ref{lem:gn}(e), by which the bound becomes exact as membership grows, once markets are many. It says nothing about observed data, and nothing about the form of the approach at a finite number of markets. The fitted points rest on the form assumed in Figure~\ref{fig:tightsim}. The solid line in Figure~\ref{fig:tightsim-g} joins the values that the closed form of Lemma~\ref{lem:gn} gives at the four sizes, \gnClosedTen, \gnClosedFifteen, \gnClosedTwenty{} and \gnClosedTwentyFive. The order $1/n$ of $g(n)$ and its constant are proved in the iterated limit, in which the number of markets grows first (Lemma~\ref{lem:gn}(e)). What is not proved is the fitted form of the approach at a finite number of markets, which Figure~\ref{fig:tightsim} fits. Appendix~\ref{app:approach} states what is proved about the approach. At 15 members the value of the closed form, \gnClosedFifteen{}, lies just above the 90\% interval of the fitted gap, \rsimgloFifteen{} to \rsimghiFifteen. At 10, 20 and 25 members it lies inside the interval. The fitted slope of $\log g$ in $\log n$ is \rsimslope{} (from \rsimslopelo{} to \rsimslopehi{}). Figure~\ref{fig:tightsim-pi} averages over all cells with $\theta \ge 100$, with $c_0 = f(a^\circ)\sigma^2/2$. Scripts \fname{sims/verify\_tightness\_light.py} (runs, master seed 20261012, each game's seed stored with its result in \fname{results/verify\_tightness\_light\_*.jsonl}), \fname{checks/analyze\_tightness\_sim.py} (fits, bootstrap seed 20261029) and \fname{checks/check\_gn\_closed\_form.py} (values of the closed form, in 60-digit arithmetic), certified by ball arithmetic with \fname{checks/certify\_gn.py}. Record: \fname{results/tightness/}.\par\endgroup\medskip

@@ -1,0 +1,64 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[scale=0.55]
+  \coordinate (A) at (4,6.928); \coordinate (B) at (0,0); \coordinate (C) at (8,0);
+  \fill[corefill] (barycentric cs:\tmxcCa) -- (barycentric cs:\tmxcCb) -- (barycentric cs:\tmxcCc) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[tviolet, semithick] (barycentric cs:\tmxcLoneA) -- (barycentric cs:\tmxcLoneB);
+  \draw[tviolet, semithick] (barycentric cs:\tmxcLtwoA) -- (barycentric cs:\tmxcLtwoB);
+  \coordinate (p) at (barycentric cs:\tmxcP);
+  \coordinate (r) at (barycentric cs:\tmxcR);
+  \coordinate (m) at (barycentric cs:\tmxcMix);
+  \draw[tgray, thin, densely dashed] (m) -- (p);
+  \draw[tgreen!70!black, semithick, -{Stealth[length=1.6mm]}] (r) -- (m);
+  \draw[tgray, thin] (4.91,-0.30) rectangle (7.77,1.84);
+  \node[lbl, tgray, anchor=north] at (6.34,-0.35) {(b)};
+  \node[odot] at (p) {};
+  \node[lbl, anchor=east] at ($(p) + (-0.2,0.05)$) {$p$};
+  \node[lbl, tviolet, anchor=east] at ($(barycentric cs:\tmxcLoneA) + (-0.25,0)$) {$x_1 = \tmxMone$};
+  \node[lbl, tviolet, anchor=east] at ($(barycentric cs:\tmxcLtwoA) + (-0.3,0.05)$) {$x_2 = \tmxMone$};
+  \node[lbl, tblue!70!black, anchor=west] at (8.4,2.6) {core};
+  \draw[leader, tblue!70!black] (8.35,2.55) -- (6.75,1.05);
+  \node[lbl, above] at (A) {member 1}; \node[lbl, below left] at (B) {member 2}; \node[lbl, below right] at (C) {member 3};
+  \node[lbl, align=center] at (4,-2.4) {(a) All splits of $\tmxV$};
+  \coordinate (O) at (16.5,3.4);
+  \begin{scope}
+  \coordinate (A) at (8.1,24.41); \coordinate (B) at (-5.9,0.166); \coordinate (C) at (22.1,0.166);
+  \coordinate (p) at (barycentric cs:\tmxcP);
+  \coordinate (r) at (barycentric cs:\tmxcR);
+  \coordinate (m) at (barycentric cs:\tmxcMix);
+  \coordinate (xs) at (barycentric cs:\tmxcXs);
+  \clip (11.3,-1.35) rectangle (21.3,8.0);
+  \fill[corefill] (barycentric cs:\tmxcCa) -- (barycentric cs:\tmxcCb) -- (barycentric cs:\tmxcCc) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[tviolet, semithick] (barycentric cs:\tmxcLoneA) -- (barycentric cs:\tmxcLoneB);
+  \draw[tviolet, semithick] (barycentric cs:\tmxcLtwoA) -- (barycentric cs:\tmxcLtwoB);
+  \draw[tgray, thin, densely dashed] (m) -- (p);
+  \end{scope}
+  \draw[tgreen!70!black, line width=1.3pt, -{Stealth[length=2.2mm]}, shorten >=2.5pt] (r) -- (m);
+  \draw[tred, thick, -{Stealth[length=2.2mm]}] (xs) -- ($(xs)!0.19!(p)$);
+  \draw[tgray, thin] (11.3,-1.35) rectangle (21.3,8.0);
+  \node[dot] at (xs) {};
+  \node[dot] at (r) {};
+  \node[dot, fill=tgreen!70!black] at (m) {};
+  \node[lbl, anchor=north] at ($(xs) + (0,-0.15)$) {$x^*$, the market split};
+  \node[lbl, anchor=north west] at ($(r) + (0.25,-0.05)$) {$r^*$};
+  \node[lbl, tgreen!60!black, anchor=south west] at ($(m) + (0.3,0.15)$) {mix at $F = \tmxF$};
+  \node[lbl, tred, align=right, anchor=east] at ($(xs)!0.19!(p) + (-0.15,0.1)$) {leaves\\the core};
+  \node[lbl, tviolet, anchor=north west] at (11.4,4.92) {$x_1 = \tmxMone$};
+  \node[lbl, tviolet, anchor=west] at (12.75,7.4) {$x_2 = \tmxMone$};
+  \node[lbl, tgray, anchor=east] at (11.15,6.4) {to $p$};
+  \node[lbl, tblue!70!black] at (16.9,4.2) {core};
+  \node[lbl, align=center] at (16.3,-2.4) {(b) The core, enlarged};
+\end{tikzpicture}
+\caption[The two-market example in the triangle of all splits]{The two-market example in the triangle of all splits
+of the surplus $V = \tmxV$ among three members. A member receives more the closer the point lies to its corner. The
+core (shaded) is the small triangle in which members 1 and 2 receive at most $\tmxMone$ each and member 3 at most
+$\tmxMthree$, and panel~(b) enlarges the rectangle of panel~(a). The violet lines $x_1 = \tmxMone$ and
+$x_2 = \tmxMone$ are the caps that bind. From the market split $x^* = \tmxXstar$ every move toward the equal-needs
+target $p = \tmxP$ leaves the core at once (red), since member 2 already receives its cap. From the best anchor
+$r^* = \tmxRstar$ the mix $(1 - F)\,r^* + F p$ stays stable for the share $F = \tmxF$ of the way to $p$
+(green) and stops at $\tmxMix$, where both caps bind. Which stable split the coalition starts from decides how much can follow need. The
+figure illustrates the argument. \emph{Source:} author's construction (exact arithmetic, no data). \pkgsource{fig-intro-example}}
+\label{fig:intro-example}
+\end{figure}

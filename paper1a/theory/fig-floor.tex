@@ -1,0 +1,30 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=2.4cm}, thesis, width=0.44\textwidth,
+  height=5.4cm, xmin=0, xmax=1, ymode=log, ymin=0.1, ymax=100, xlabel={$|S|/n$}]
+\nextgroupplot[ylabel={$n\,\E\,\iota_t(S)/\operatorname{side}(S)$}, title={\small (a) smooth positions},
+  legend to name=floorlegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[black!55, dashed, thin, domain=0:1] {\floorlimit};
+  \addlegendentry{limit $\varphi(0)/2$ in (a)}
+  \addplot[mark=square*, mark size=1.8pt, tblue] coordinates {\floortwenty};
+  \addlegendentry{$n = 20$}
+  \addplot[mark=*, mark size=1.8pt, tred] coordinates {\flooreighty};
+  \addlegendentry{$n = 80$}
+  \addplot[mark=triangle*, mark size=2.2pt, tgreen] coordinates {\floorthreetwenty};
+  \addlegendentry{$n = 320$}
+\nextgroupplot[title={\small (b) glove markets}]
+  \addplot[mark=square*, mark size=1.8pt, tblue] coordinates {\glovefloortwenty};
+  \addplot[mark=*, mark size=1.8pt, tred] coordinates {\gloveflooreighty};
+  \addplot[mark=triangle*, mark size=2.2pt, tgreen] coordinates {\glovefloorthreetwenty};
+\end{groupplot}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{floorlegend} %
+\caption[The slack of every coalition and the floor under the budget]{In each market, every coalition has an expected slack of at least the order of its smaller side over $n$, and the floor does not fall as the grand coalition grows. For the smooth positions of the scan (a), Step~1 of the proof of Theorem~\ref{thm:floor} bounds the expected slack of a coalition of $s$ of the $n$ members below by a constant times $(n - s)/n$, which is at least of the order of its smaller side over $n$%
+. For its glove markets (b), Lemma~\ref{lem:gloveslack} bounds it below by a constant times the smaller side over $n$. %
+Each point is the mean slack per market of the worst coalition of its size, scaled by $\operatorname{side}(S)/n$, where $\operatorname{side}(S)$ is the smaller of $|S|$ and $n - |S|$, and computed over every coalition. The constants that the proofs guarantee are far smaller, so the figure tests the order $\operatorname{side}(S)/n$ of the lower bounds, not their constants. The figure reports numerical computations. \emph{Source:} author's numerical computation, no data. \pkgsource{fig-floor}}
+\label{fig:floor}
+\end{figure}
+\begingroup\small\noindent\emph{Notes to Figure~\ref{fig:floor}.} In (a) the slack is computed by quadrature from the closed form of Lemma~\ref{lem:shock}, over a grid of type sums. In (b) it is computed from the distributions of the two sides' net positions given the shock, for coalitions of lowest, highest and middle types, half lowest and half highest, and random coalitions. Scripts \fname{make\_threshold\_tex.py} (types from master seed 20261018) and \fname{checks/check\_glove\_floor.py} (master seed 20261019).\par\endgroup\medskip

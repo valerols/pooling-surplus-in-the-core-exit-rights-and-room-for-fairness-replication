@@ -1,0 +1,26 @@
+Part A' (exact, Rademacher noise): largest |bin deviation| over 12 bins, and largest pointwise p - Phi
+  normal shock  n= 25 k= 12 x=0.48  max|bin dev| = 0.0194   max pointwise (p - Phi) = +0.0485   BE term = 0.2242
+  normal shock  n= 25 k=  5 x=0.20  max|bin dev| = 0.0150   max pointwise (p - Phi) = +0.0381   BE term = 0.2800
+  normal shock  n= 25 k= 21 x=0.84  max|bin dev| = 0.0106   max pointwise (p - Phi) = +0.0300   BE term = 0.3055
+  normal shock  n=100 k= 20 x=0.20  max|bin dev| = 0.0038   max pointwise (p - Phi) = +0.0196   BE term = 0.1400
+  normal shock  n=100 k= 50 x=0.50  max|bin dev| = 0.0057   max pointwise (p - Phi) = +0.0394   BE term = 0.1120
+  normal shock  n=100 k= 84 x=0.84  max|bin dev| = 0.0019   max pointwise (p - Phi) = +0.0084   BE term = 0.1528
+  normal shock  n=400 k=336 x=0.84  max|bin dev| = 0.0005   max pointwise (p - Phi) = +0.0022   BE term = 0.0764
+  normal shock  n=400 k=200 x=0.50  max|bin dev| = 0.0020   max pointwise (p - Phi) = +0.0195   BE term = 0.0560
+  skewed shock  n= 25 k= 12 x=0.48  max|bin dev| = 0.0194   max pointwise (p - Phi) = +0.0485   BE term = 0.2242
+  skewed shock  n= 25 k=  5 x=0.20  max|bin dev| = 0.0150   max pointwise (p - Phi) = +0.0383   BE term = 0.2800
+  skewed shock  n= 25 k= 21 x=0.84  max|bin dev| = 0.0106   max pointwise (p - Phi) = +0.0302   BE term = 0.3055
+  skewed shock  n=100 k= 20 x=0.20  max|bin dev| = 0.0038   max pointwise (p - Phi) = +0.0196   BE term = 0.1400
+  skewed shock  n=100 k= 50 x=0.50  max|bin dev| = 0.0057   max pointwise (p - Phi) = +0.0394   BE term = 0.1120
+  skewed shock  n=100 k= 84 x=0.84  max|bin dev| = 0.0019   max pointwise (p - Phi) = +0.0084   BE term = 0.1528
+  skewed shock  n=400 k=336 x=0.84  max|bin dev| = 0.0005   max pointwise (p - Phi) = +0.0022   BE term = 0.0764
+  skewed shock  n=400 k=200 x=0.50  max|bin dev| = 0.0020   max pointwise (p - Phi) = +0.0195   BE term = 0.0560
+Part B' (exact, Rademacher noise): ratio pi_n(s) / (s0 sqrt((n-s)/(ns)))
+  normal shock  n= 10  s=1: 0.9381   s=n/2: 0.7745   s=n-1: 0.9459
+  normal shock  n=100  s=1: 0.9846   s=n/2: 0.7955   s=n-1: 0.9947
+  skewed shock  n= 10  s=1: 0.9446   s=n/2: 0.7768   s=n-1: 0.9476
+  skewed shock  n=100  s=1: 0.9910   s=n/2: 0.7957   s=n-1: 0.9949
+Part C' (estimated, 200 games a cell, binomial s.e.), n = 12, normal shock, sigma^2 = 1/16
+  normal     theta=2: 0.000 (0.000)  theta=4: 0.005 (0.005)  theta=6: 0.050 (0.015)  theta=8: 0.190 (0.028)  theta=12: 0.565 (0.035)
+  Rademacher theta=2: 0.000 (0.000)  theta=4: 0.010 (0.007)  theta=6: 0.095 (0.021)  theta=8: 0.260 (0.031)  theta=12: 0.670 (0.033)
+runtime 50 s

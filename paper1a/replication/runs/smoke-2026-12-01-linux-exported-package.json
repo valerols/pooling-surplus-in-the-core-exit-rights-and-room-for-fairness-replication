@@ -1,0 +1,364 @@
+{
+ "items": {
+  "num-comp-record": {
+   "command": "python checks/computational_inventory.py",
+   "seconds": 0.6,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/comp-record-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/computational_inventory.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-checks": {
+   "command": "python make_checks_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/checks-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-intro-example": {
+   "command": "python make_intro_example.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/intro-example-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/intro-example/intro_example.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-index-fig-scatter": {
+   "command": "python checks/index_fig_scatter.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/index-fig-scatter-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/index-fig-scatter/scatter_summary.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-scan": {
+   "command": "python scan_appendix_table.py",
+   "seconds": 0.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/scan-data.tex": "byte-equal",
+    "paper1a/theory/scan-table.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/glove_scan_cells.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-locate": {
+   "command": "python make_locate_tex.py",
+   "seconds": 0.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/locate-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-census": {
+   "command": "python make_census_tex.py",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/census-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-bracket": {
+   "command": "python checks/check_bracket.py",
+   "seconds": 2.5,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/bracket-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/bracket_check.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-three-way": {
+   "command": "python checks/check_three_way.py --tex-only",
+   "seconds": 0.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/three-way-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/three_way.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-thresholdproof": {
+   "command": "python make_thresholdproof_tex.py",
+   "seconds": 0.5,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/thresholdproof-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-anyshape": {
+   "command": "python make_anyshape_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/anyshape-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-mirror-het": {
+   "command": "python checks/check_mirror_het.py --tex-only",
+   "seconds": 0.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/mirror-het-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/mirror_het.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-mixture": {
+   "command": "python checks/check_mixture.py --tex-only",
+   "seconds": 0.5,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/mixture-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/mixture.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-nongauss": {
+   "command": "python checks/check_nongauss.py --tex-only",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/nongauss-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/nongauss.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-pivotlimit": {
+   "command": "python checks/make_pivotlimit_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/pivotlimit-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-general": {
+   "command": "python make_general_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/general-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-general-thresholds": {
+   "command": "python checks/make_general_thresholds_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/general-thresholds-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-exit-costs": {
+   "command": "python checks/make_exit_costs_tex.py",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/exit-costs-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-welfare-levels": {
+   "command": "python make_welfare_levels_tex.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/welfare-levels-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-approach": {
+   "command": "python make_approach_tex.py",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/approach-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-certificates": {
+   "command": "python make_certificates_tex.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/certificates-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/tightness-pivot-certificate/certificates_tex.run.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-plateau": {
+   "command": "python make_plateau_tex.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/plateau-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/plateau-order/plateau_tex.run.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  }
+ },
+ "mode": "smoke",
+ "python": "Python 3.13.18",
+ "started": "2026-12-01T17:08:53+00:00",
+ "volatile_fields": [
+  "argv",
+  "command",
+  "commit",
+  "cpu_count",
+  "cpus",
+  "date",
+  "dirty",
+  "duration",
+  "duration_s",
+  "elapsed",
+  "elapsed_s",
+  "end",
+  "end_utc",
+  "ended",
+  "environment",
+  "generated",
+  "generated_at",
+  "generated_from_commit",
+  "generator_sha256",
+  "git_commit",
+  "git_dirty",
+  "host",
+  "hostname",
+  "libraries",
+  "machine",
+  "numpy",
+  "platform",
+  "processes",
+  "python",
+  "repo_commit",
+  "rows_before",
+  "run",
+  "run_id",
+  "runtime",
+  "runtime_s",
+  "scipy",
+  "script_commit",
+  "script_sha256",
+  "sec",
+  "seconds",
+  "secs",
+  "sessions",
+  "start",
+  "start_utc",
+  "started",
+  "threads",
+  "time_s",
+  "timestamp",
+  "timestamps",
+  "utc",
+  "versions",
+  "wall",
+  "wall_seconds",
+  "workers",
+  "written"
+ ],
+ "system": "Linux",
+ "cpus": 4,
+ "libraries": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "highspy": "1.16.0",
+  "mpmath": "1.3.0",
+  "python-flint": "0.9.0"
+ },
+ "minutes": 0.1,
+ "items_ok": 22,
+ "items_planned": 22,
+ "in_git_checkout": false
+}

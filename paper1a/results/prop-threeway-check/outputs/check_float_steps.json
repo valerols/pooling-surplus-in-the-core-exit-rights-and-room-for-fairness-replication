@@ -1,0 +1,21 @@
+{
+ "angle_cells": 3693,
+ "min_abs_Gsuminf_over_p3u": 0.00022167723771268714,
+ "at_cell": 603,
+ "cells_below_threshold": [],
+ "n_cells_below_threshold": 0,
+ "n_negative_Gsuminf": 2,
+ "max_search_depth_bound": 12,
+ "at": [
+  1470,
+  3,
+  3.1297684929163463
+ ],
+ "nodes_used_by_C": 23884,
+ "min_abs_Jbar_used": 0.031288500759454475,
+ "min_Jbar_used": 0.031288500759454475,
+ "n_used_nonpositive": 0,
+ "min_Jbar_all_nodes": 3.8658713837431494e-17,
+ "smallest_g_used": 0.01556396484375,
+ "verdict": "pass"
+}

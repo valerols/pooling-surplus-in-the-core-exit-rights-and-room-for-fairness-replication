@@ -1,0 +1,71 @@
+approach_small_cases.py. Evaluation and simulation, not a proof.
+
+Part A. Limit budget three ways (linear program, duality formula over all minimal balanced collections, Proposition 42(a) (prop:gnw(a))).
+  minimal balanced collections: {2: 1, 3: 5, 4: 41, 5: 1291}
+  cases: 210; largest difference between the three routes: 1.31e-14
+  cases with F_inf < 1: 69; with more than one active collection: 1 (the constructed tie is the only one expected)
+  cases that disagree with Lemma B: 0
+
+  constructed tie: w = [3.0, 2.575767, 1.0, 1.0], tau = 1.0, F_inf = 0.865781, active sizes [1, 2], boundary sizes [], active collections 2, ok = True
+  constructed boundary: w = [2.126422, 2.126422, 1.0, 1.0], tau = 1.0, F_inf = 1.000000, active sizes [], boundary sizes [2], active collections 0, ok = True
+
+Part B. sqrt(T)(F - F_inf) and sqrt(T)(r - r_inf): simulated mean (standard error) and sd, against the predicted mean and sd of the limit.
+
+n2 regular (cap): w = [2.0, 1.0], tau = 1.0, regime regular, F_inf = 1.00000, r_inf = 0.16667
+   predicted: F mean +0.0000 sd 0.0000;  r mean +0.0000 sd 1.1215
+   T =   1000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.0292 (0.0255) sd 1.1402 [z +1.1, sd ratio 1.017]; LP gap 0.0e+00
+   T =  10000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.0162 (0.0254) sd 1.1348 [z +0.6, sd ratio 1.012]; LP gap 0.0e+00
+   T = 100000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean -0.0169 (0.0255) sd 1.1408 [z -0.7, sd ratio 1.017]; LP gap 0.0e+00
+n2 kink (equal): w = [1.0, 1.0], tau = 1.0, regime kink, F_inf = 1.00000, r_inf = 0.00000
+   predicted: F mean +0.0000 sd 0.0000;  r mean +0.8968 sd 0.6776
+   T =   1000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.9239 (0.0153) sd 0.6848 [z +1.8, sd ratio 1.011]; LP gap 0.0e+00
+   T =  10000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.8785 (0.0150) sd 0.6721 [z -1.2, sd ratio 0.992]; LP gap 0.0e+00
+   T = 100000: F mean +0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.8880 (0.0150) sd 0.6714 [z -0.6, sd ratio 0.991]; LP gap 0.0e+00
+n3 regular (F<1): w = [3.0, 1.0, 1.0], tau = 1.0, regime regular, F_inf = 0.85545, r_inf = 0.42259
+   predicted: F mean +0.0000 sd 1.2162;  r mean +0.0000 sd 0.9781
+   T =   1000: F mean -0.0730 (0.0269) sd 1.2036 [z -2.7, sd ratio 0.990];  r mean +0.0187 (0.0223) sd 0.9959 [z +0.8, sd ratio 1.018]; LP gap 7.8e-16
+   T =  10000: F mean -0.0189 (0.0276) sd 1.2347 [z -0.7, sd ratio 1.015];  r mean +0.0051 (0.0214) sd 0.9566 [z +0.2, sd ratio 0.978]; LP gap 4.4e-16
+   T = 100000: F mean -0.0052 (0.0279) sd 1.2496 [z -0.2, sd ratio 1.027];  r mean +0.0236 (0.0219) sd 0.9793 [z +1.1, sd ratio 1.001]; LP gap 4.4e-16
+n3 regular (cap): w = [2.0, 1.0, 1.0], tau = 1.0, regime regular, F_inf = 1.00000, r_inf = 0.30875
+   predicted: F mean +0.0000 sd 0.0000;  r mean +0.0000 sd 1.4864
+   T =   1000: F mean -0.2649 (0.0131) sd 0.5869 [share of ventures with F < 1: 0.2780];  r mean -0.0402 (0.0304) sd 1.3607 [z -1.3, sd ratio 0.915]; LP gap 1.1e-15
+   T =  10000: F mean -0.0192 (0.0029) sd 0.1308 [share of ventures with F < 1: 0.0360];  r mean +0.0463 (0.0331) sd 1.4799 [z +1.4, sd ratio 0.996]; LP gap 8.9e-16
+   T = 100000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.0335 (0.0333) sd 1.4894 [z +1.0, sd ratio 1.002]; LP gap 8.9e-16
+n3 kink (equal): w = [1.0, 1.0, 1.0], tau = 1.0, regime kink, F_inf = 1.00000, r_inf = 0.00000
+   predicted: F mean +0.0000 sd 0.0000;  r mean +1.7231 sd 0.9038
+   T =   1000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +1.7521 (0.0201) sd 0.8983 [z +1.4, sd ratio 0.994]; LP gap 1.0e-15
+   T =  10000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +1.7076 (0.0201) sd 0.9001 [z -0.8, sd ratio 0.996]; LP gap 6.7e-16
+   T = 100000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +1.6982 (0.0195) sd 0.8735 [z -1.3, sd ratio 0.966]; LP gap 6.7e-16
+n4 regular (F<1): w = [3.0, 1.0, 1.0, 1.0], tau = 1.0, regime regular, F_inf = 0.68570, r_inf = 0.46157
+   predicted: F mean +0.0000 sd 1.1587;  r mean +0.0000 sd 0.8509
+   T =   1000: F mean -0.0397 (0.0255) sd 1.1389 [z -1.6, sd ratio 0.983];  r mean -0.0695 (0.0190) sd 0.8505 [z -3.7, sd ratio 0.999]; LP gap 1.9e-15
+   T =  10000: F mean +0.0047 (0.0262) sd 1.1706 [z +0.2, sd ratio 1.010];  r mean -0.0173 (0.0189) sd 0.8457 [z -0.9, sd ratio 0.994]; LP gap 2.2e-16
+   T = 100000: F mean -0.0249 (0.0255) sd 1.1409 [z -1.0, sd ratio 0.985];  r mean -0.0077 (0.0185) sd 0.8253 [z -0.4, sd ratio 0.970]; LP gap 1.1e-16
+n4 regular (cap): w = [2.0, 2.0, 1.0, 1.0], tau = 1.0, regime regular, F_inf = 1.00000, r_inf = 0.44876
+   predicted: F mean +0.0000 sd 0.0000;  r mean +0.0000 sd 1.9547
+   T =   1000: F mean -0.7210 (0.0211) sd 0.9418 [share of ventures with F < 1: 0.5750];  r mean -0.2821 (0.0384) sd 1.7153 [z -7.4, sd ratio 0.878]; LP gap 3.6e-15
+   T =  10000: F mean -0.0843 (0.0076) sd 0.3397 [share of ventures with F < 1: 0.1080];  r mean +0.0563 (0.0424) sd 1.8962 [z +1.3, sd ratio 0.970]; LP gap 3.4e-15
+   T = 100000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +0.0028 (0.0434) sd 1.9396 [z +0.1, sd ratio 0.992]; LP gap 3.4e-15
+n4 kink (equal): w = [1.0, 1.0, 1.0, 1.0], tau = 1.0, regime kink, F_inf = 1.00000, r_inf = 0.00000
+   predicted: F mean +0.0000 sd 0.0000;  r mean +2.5009 sd 1.0757
+   T =   1000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +2.4829 (0.0245) sd 1.0949 [z -0.7, sd ratio 1.018]; LP gap 3.4e-15
+   T =  10000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +2.5114 (0.0243) sd 1.0878 [z +0.4, sd ratio 1.011]; LP gap 3.3e-15
+   T = 100000: F mean -0.0000 (0.0000) sd 0.0000 [share of ventures with F < 1: 0.0000];  r mean +2.4992 (0.0241) sd 1.0791 [z -0.1, sd ratio 1.003]; LP gap 3.1e-15
+n4 kink (F<1): w = [3.0, 2.0, 2.0, 1.0], tau = 0.25, regime kink, F_inf = 0.89717, r_inf = 0.32435
+   predicted: F mean -0.0009 sd 2.0102;  r mean +1.5638 sd 1.6187
+   T =   1000: F mean -0.1709 (0.0431) sd 1.9280 [z -3.9, sd ratio 0.959];  r mean +1.4886 (0.0369) sd 1.6506 [z -2.0, sd ratio 1.020]; LP gap 3.4e-15
+   T =  10000: F mean +0.0318 (0.0441) sd 1.9703 [z +0.7, sd ratio 0.980];  r mean +1.5082 (0.0357) sd 1.5949 [z -1.6, sd ratio 0.985]; LP gap 2.4e-15
+   T = 100000: F mean -0.0536 (0.0437) sd 1.9539 [z -1.2, sd ratio 0.972];  r mean +1.6002 (0.0356) sd 1.5931 [z +1.0, sd ratio 0.984]; LP gap 2.2e-16
+n4 tie of two cuts: w = [3.0, 2.5758, 1.0, 1.0], tau = 1.0, regime tie, F_inf = 0.86578, r_inf = 0.55015
+   predicted: F mean -0.5817 sd 1.2334;  r mean -0.3718 sd 1.4751
+   T =   1000: F mean -0.7350 (0.0290) sd 1.2957 [z -5.3, sd ratio 1.051];  r mean -0.4900 (0.0300) sd 1.3411 [z -3.9, sd ratio 0.909]; LP gap 2.6e-15
+   T =  10000: F mean -0.6096 (0.0280) sd 1.2505 [z -1.0, sd ratio 1.014];  r mean -0.3823 (0.0323) sd 1.4437 [z -0.3, sd ratio 0.979]; LP gap 1.2e-15
+   T = 100000: F mean -0.6065 (0.0273) sd 1.2211 [z -0.9, sd ratio 0.990];  r mean -0.3351 (0.0326) sd 1.4572 [z +1.1, sd ratio 0.988]; LP gap 8.9e-16
+n4 boundary: w = [2.1264, 2.1264, 1.0, 1.0], tau = 1.0, regime boundary, F_inf = 1.00000, r_inf = 0.48505
+   predicted: F mean -0.5982 sd 0.8762;  r mean -0.2939 sd 1.7868
+   T =   1000: F mean -1.1831 (0.0250) sd 1.1158 [z -23.4, sd ratio 1.273];  r mean -0.6320 (0.0353) sd 1.5794 [z -9.6, sd ratio 0.884]; LP gap 3.0e-15
+   T =  10000: F mean -0.9128 (0.0222) sd 0.9916 [z -14.2, sd ratio 1.132];  r mean -0.4443 (0.0375) sd 1.6772 [z -4.0, sd ratio 0.939]; LP gap 3.4e-15
+   T = 100000: F mean -0.6276 (0.0196) sd 0.8745 [z -1.5, sd ratio 0.998];  r mean -0.2836 (0.0389) sd 1.7413 [z +0.3, sd ratio 0.975]; LP gap 3.6e-15
+
+Cells outside tolerance at T = 100000 (|z| > 3.5, or sd ratio outside [0.93, 1.07], or more than 1% of ventures with F < 1 where the predicted limit of F is the constant one): []
+Runtime 234.97 s.

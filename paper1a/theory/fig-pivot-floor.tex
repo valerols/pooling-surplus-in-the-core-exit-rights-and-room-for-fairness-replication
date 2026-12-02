@@ -1,0 +1,53 @@
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5.4cm, xmin=8, xmax=42, ymin=0, ymax=1,
+  xtick={10,15,20,25,30,40}, ytick={0,0.2,0.4,0.6,0.8,1}, yticklabels={0,0.2,0.4,0.6,0.8,1},
+  xlabel={members $n$}, ylabel={tightness ratio $r$},
+  legend to name=pvfloorlegend, legend columns=2, legend style={font=\scriptsize, draw=none,
+  /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[black, dashed, thick] coordinates {\pvFigInfA};
+  \addlegendentry{limit $r_\infty$ (Lemma~\ref{lem:gn})}
+  \addplot[only marks, mark=*, mark size=0.8pt, gray!70] coordinates {\pvFigSimPtsA};
+  \addlegendentry{simulated $r$, one game each}
+  \addplot[only marks, mark=diamond*, mark size=2.4pt, black, error bars/.cd, y dir=both, y explicit] coordinates {\pvFigSimMeanA};
+  \addlegendentry{mean of simulated $r$, $\pm 2$ s.e.}
+  \addplot[only marks, mark=square*, mark size=1.8pt, tred] coordinates {\pvFigCutA};
+  \addlegendentry{mean of Proposition~\ref{prop:moved-anchor} in the same games}
+  \addplot[tblue, thick, mark=*, mark size=1.8pt] coordinates {\pvFigSFloorA};
+  \addlegendentry{pivot floor, probability $\ge 0.95$ (Theorem~\ref{thm:pivot-floor})}
+\end{axis}
+\end{tikzpicture}
+\caption{$\tau = 1/16$}
+\end{subfigure}\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5.4cm, xmin=8, xmax=42, ymin=0, ymax=1,
+  xtick={10,15,20,25,30,40}, ytick={0,0.2,0.4,0.6,0.8,1}, yticklabels={0,0.2,0.4,0.6,0.8,1},
+  xlabel={members $n$}, ylabel={tightness ratio $r$}]
+  \addplot[black, dashed, thick] coordinates {\pvFigInfB};
+  \addplot[only marks, mark=*, mark size=0.8pt, gray!70] coordinates {\pvFigSimPtsB};
+  \addplot[only marks, mark=diamond*, mark size=2.4pt, black, error bars/.cd, y dir=both, y explicit] coordinates {\pvFigSimMeanB};
+  \addplot[only marks, mark=square*, mark size=1.8pt, tred] coordinates {\pvFigCutB};
+  \addplot[tblue, thick, mark=*, mark size=1.8pt] coordinates {\pvFigSFloorB};
+\end{axis}
+\end{tikzpicture}
+\caption{$\tau = 1$}
+\end{subfigure}
+
+\smallskip
+\pgfplotslegendfromname{pvfloorlegend} %
+\caption[The pivot floor against the simulated tightness ratio]{The pivot floor against the simulated tightness ratio, at $T = 8{,}760$ markets, for two values of $\tau$, members' noise variance relative to the common shock, with $\lfloor n/2 \rfloor$ members of needs weight two fixed before the positions are
+drawn. Blue: the floor of Theorem~\ref{thm:pivot-floor} for these weights, which holds with probability at least $0.95$,
+certified by ball arithmetic (Table~\ref{tab:pivot-floor}). The simulated games have the same fixed weights, so this is the
+floor that applies to them. Gray: the tightness ratio $r = FL/(2\Pi)$ of each simulated game (budget $F$, distance $L$ from need to the market split, pivotal surplus $\Pi$; one when the bound is exact), with the budget computed exactly by a linear program over all coalitions, drawn slightly to the
+left of its number of members so that the means do not hide it. Black diamonds: their
+mean, with two standard errors. Red: the mean, over the same games, of the floor of
+Proposition~\ref{prop:moved-anchor} at the market split, which needs the whole game. Dashed: the limit $r_\infty$ as
+markets are added, from the closed form of Lemma~\ref{lem:gn}. The figure reports evidence about the model, not about the observed energy communities of \citet{suteu2026energy},
+and a floor at probability $0.95$ is a different kind of quantity from a mean. \emph{Source:} author's numerical computation and simulation, no data. \pkgsource{fig-pivot-floor}}
+\label{fig:pivot-floor}
+\end{figure}

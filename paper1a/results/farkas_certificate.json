@@ -1,0 +1,53 @@
+{
+ "check_w0": {
+  "theta": 2.643993661561583,
+  "argmax_x": 0.8400000000000001,
+  "prop_bracket_theta_up": 2.64
+ },
+ "box": {
+  "scale": 0.24328872646209146,
+  "theta": 1.4160491632331655,
+  "argmax_x": 0.8300000000000001
+ },
+ "gauss": {
+  "scale": 0.14942061442529062,
+  "theta": 1.2263801709502753,
+  "argmax_x": 0.8400000000000001
+ },
+ "tent": {
+  "scale": 0.36858250639655343,
+  "theta": 1.252111983368008,
+  "argmax_x": 0.8300000000000001
+ },
+ "piecewise_linear": {
+  "knots": [
+   0.0,
+   0.25,
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "values": [
+   1.0,
+   0.361133614304308,
+   0.027507014785571493,
+   0.031220806205705186,
+   0.00450545012736105,
+   0.08590570592655034,
+   0.03553971256961044,
+   0.06634748612934027
+  ],
+  "theta": 1.4291185628835692,
+  "argmax_x": 0.8300000000000001,
+  "iterations": 400
+ },
+ "best": [
+  "gauss",
+  1.2263801709502753
+ ],
+ "seconds": 144.23160910606384,
+ "note": "Upper bound from one certificate family (linear in positions, sign-weighted near balance). First moment, union over group sizes x on a grid of 99 values; numerical integration on u in [0, 12], 4801 points."
+}

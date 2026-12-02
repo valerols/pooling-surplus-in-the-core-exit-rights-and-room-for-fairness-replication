@@ -1,0 +1,48 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[scale=0.55]
+  \coordinate (A) at (4,6.928); \coordinate (B) at (0,0); \coordinate (C) at (8,0);
+  \draw[tgray, densely dashed] (barycentric cs:A=5,B=5,C=-1) -- (barycentric cs:A=5,B=-1,C=5)
+     -- (barycentric cs:A=-1,B=5,C=5) -- cycle;
+  \fill[corefill] (barycentric cs:A=5,B=4,C=0) -- (barycentric cs:A=4,B=5,C=0) -- (barycentric cs:A=0,B=5,C=4)
+     -- (barycentric cs:A=0,B=4,C=5) -- (barycentric cs:A=4,B=0,C=5) -- (barycentric cs:A=5,B=0,C=4) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[tred, thick] (barycentric cs:A=5,B=3,C=1) -- (barycentric cs:A=5,B=1,C=3)
+     -- (barycentric cs:A=3,B=1,C=5) -- (barycentric cs:A=1,B=3,C=5) -- (barycentric cs:A=1,B=5,C=3)
+     -- (barycentric cs:A=3,B=5,C=1) -- cycle;
+  \node[dot] (r) at (barycentric cs:A=3,B=3,C=3) {};
+  \node[lbl, below=1pt] at (r) {$r$};
+  \node[lbl, align=center] at (4,-3.7) {(a) A fat core};
+  \node[lbl, tgray, align=left, anchor=west] at (7.3,6.3) {$\mathcal X$: every split\\with $x \le M$ and\\$\sum_i (M_i - x_i) = \Pi$};
+  \draw[leader, tgray] (7.25,6.3) -- (barycentric cs:A=5,B=0.2,C=3.8);
+  \node[lbl, tred, align=left, anchor=west] at (7.3,3.0) {largest cube in $\mathcal X$:\\half-width $\Pi/n = 2$,\\inside the core};
+  \draw[leader, tred] (7.25,3.0) -- (barycentric cs:A=3.2,B=1.4,C=4.4);
+  \node[lbl, tblue!70!black, anchor=east] at (0.9,5.0) {core};
+  \draw[leader, tblue!70!black] (0.95,4.95) -- (2.6,3.6);
+  \begin{scope}[xshift=15cm]
+  \coordinate (A) at (4,6.928); \coordinate (B) at (0,0); \coordinate (C) at (8,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[tblue!28, line width=4pt, shorten <=1.6pt, shorten >=1.6pt] (A) -- (B);
+  \path (B) -- (barycentric cs:A=3,B=3,C=0) node[lbl, tblue!70!black, sloped, above=8pt, pos=0.4] {core: $x_3 = 0$};
+  \coordinate (r) at (barycentric cs:A=3,B=3,C=0);
+  \coordinate (pp) at (barycentric cs:A=2,B=2,C=2);
+  \coordinate (q) at (barycentric cs:A=4,B=2,C=0);
+  \draw[tgray, thin, densely dashed] (r) -- (pp);
+  \draw[tred, thick, -{Stealth[length=2.2mm]}] (r) -- ($(r)!0.38!(pp)$);
+  \node[lbl, tred, align=left, anchor=west] at ($(r)!0.38!(pp) + (0.3,0.65)$) {leaves\\the core};
+  \draw[tgreen!70!black, thin, -{Stealth[length=2.2mm]}, shorten >=2.5pt] (r) -- (q);
+  \node[odot] (p) at (pp) {};
+  \node[lbl, below=3pt] at (p) {$p$, equal needs};
+  \node[odot, fill=tgreen!50] at (q) {};
+  \node[dot] at (r) {};
+  \node[lbl, anchor=south east] at ($(r) + (-0.35,-0.05)$) {$r$};
+  \node[lbl, tgreen!60!black, anchor=east] at ($(q) + (-0.4,0.12)$) {$p'$};
+  \node[lbl, tgreen!60!black, anchor=east] at ($(q) + (0.1,0.75)$) {stays in the core};
+  \node[lbl, tred, align=center, anchor=north] at (4,-0.95) {member 3 would receive something,\\so members 1 and 2 leave};
+  \node[lbl, align=center] at (4,-3.7) {(b) A flat core};
+  \node[lbl, above] at (A) {member 1}; \node[lbl, below left] at (B) {member 2}; \node[lbl, below right] at (C) {member 3};
+  \end{scope}
+\end{tikzpicture}
+\caption[Flat and fat cores, in the triangle of all ways to split the surplus among three members]{Flat and fat cores, in the triangle of all ways to split the surplus among three members. (a) Each pair saves 4 and all three save 9. The core (shaded) lies in the triangle $\mathcal X$ of Theorem~\ref{thm:shape}(a) (dashed), the splits that pay no member more than it adds to the grand coalition and leave the total headroom equal to the pivotal surplus and contains the largest cube that $\mathcal X$ allows (red hexagon). Every target has a positive claims budget. (b) Member 3 adds nothing. The core is the edge $x_3 = 0$. A move from a stable split $r$ toward the equal split $p$ leaves the core at once, so $F = 0$ (Proposition~\ref{prop:aff}). A target $p'$ on the edge keeps room. The figure illustrates the argument. \emph{Source:} author's construction, a stylized example with no data. \pkgsource{fig-coreshape}}
+\label{fig:coreshape}
+\end{figure}

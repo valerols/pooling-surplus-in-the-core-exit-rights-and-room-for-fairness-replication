@@ -1,0 +1,52 @@
+# rules.toml: the rules of Theoretical Economics (TE) and of the Econometric Society (ES) that the package follows,
+# as read on the date in package.toml. One table, printed in README.md. Recheck the sources before a submission.
+
+[[rule]]
+rule = "The ES Data and Code Availability Policy covers papers with simulation or computational results. Authors provide code, records and documentation sufficient to replicate every result, including those of the appendices."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/data-and-code-availability-policy and https://www.econometricsociety.org/publications/theoretical-economics/journal-content/papers-with-data"
+met = "The paper has simulations, numerical computations and computer-assisted proof steps. Every generated number, figure and table of the paper and of its appendices has an item here (Sections 5 and 7)."
+
+[[rule]]
+rule = "A seed is fixed wherever code generates simulated data."
+source = "ES Data and Code Availability Policy (as above)"
+met = "Every random draw uses a seed derived from a master seed stated in the script and listed per item in Section 5. Records written also store the seed of each instance."
+
+[[rule]]
+rule = "A master script is strongly encouraged."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/package"
+met = "`paper1a/replication/run_all.py`, with the modes smoke, quick and full, and `--item` for one item."
+
+[[rule]]
+rule = "A single README in PDF format at the top of the package. The template of the Social Science Data Editors is strongly encouraged."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/package"
+met = "`README.pdf`, built from this file, which follows the template's sections in its order."
+
+[[rule]]
+rule = "The package is deposited with a licence that allows access and replication."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/package"
+met = "BSD 3-Clause for code (`LICENSE`), Creative Commons Attribution 4.0 for records and documents (`LICENSE-RECORDS`)."
+
+[[rule]]
+rule = "Data are provided in non-proprietary formats."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/package"
+met = "Records are JSON, JSON Lines, CSV and text. Twelve NumPy `.npz` files of one independent check hold simulated arrays that its own script rewrites from its seeds; NumPy is free software and its format is documented and open."
+
+[[rule]]
+rule = "The package is checked by the ES Data Editor at conditional acceptance and deposited in the ES Journals' Community at Zenodo. A personal web page or a GitHub profile is not a trusted repository."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/FAQs"
+met = "GitHub holds the released exports of this package and nothing else. Each release is archived at Zenodo, and the paper cites the Zenodo DOI that names all versions. The deposit in the ES community is made at conditional acceptance."
+
+[[rule]]
+rule = "If a computation is too heavy, a simplified version that runs in reasonable time may be asked for."
+source = "https://www.econometricsociety.org/publications/es-data-editor-website/FAQs"
+met = "The quick mode regenerates every number of the paper from the saved records and must reproduce the generated files byte for byte. Section 5.1 gives the run time of every item in both modes."
+
+[[rule]]
+rule = "Computer-assisted proofs: no page of the ES or of TE addresses them (pages read on the date given in the heading of this table)."
+source = "none found"
+met = "Section 5.3 lists the computer-assisted steps, what each certifies, with which arithmetic and library (Section 4.1 gives the versions), and the independent second code that rechecks each."
+
+[[rule]]
+rule = "TE: online supplementary appendices are discouraged. Proofs belong in the paper, a regular appendix is fine, and a longer working-paper version may be kept in an open repository."
+source = "https://www.econometricsociety.org/publications/theoretical-economics/submission-guidelines and https://www.econometricsociety.org/publications/theoretical-economics/journal-content/editorial-standards"
+met = "The package holds computations only. No proof and no result of the paper is in it. The long version of the paper is the working paper."

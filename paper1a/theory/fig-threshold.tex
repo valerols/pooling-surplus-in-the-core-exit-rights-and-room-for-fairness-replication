@@ -1,0 +1,31 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{semilogxaxis}[thesis, width=\dimexpr\textwidth-33pt\relax, height=5.6cm, xmin=0.15, xmax=150, ymin=-0.05, ymax=1.1,
+  xlabel={normalized market intensity $\theta = T/n^{3/2}$}, ylabel={share of games with $F = 0$},
+  xtick={0.25,1,4,16,64}, xticklabels={0.25,1,4,16,64}, clip=false,
+  legend to name=thresholdlegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[draw=none, fill=tgray!14, forget plot] coordinates {(\thrsmoothlo,-0.05) (\thrsmoothhi,-0.05)
+    (\thrsmoothhi,1.1) (\thrsmoothlo,1.1)} \closedcycle;
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrcothree,-0.05) (\thrcothree,1.1)};
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(\thrlin,-0.05) (\thrlin,1.1)};
+  \addplot[only marks, mark=o, mark size=2.4pt, semithick, tblue] coordinates {\thrsmoothptsnA};
+  \addlegendentry{$n = 8$}
+  \addplot[only marks, mark=square, mark size=2.1pt, semithick, tred] coordinates {\thrsmoothptsnB};
+  \addlegendentry{$n = 12$}
+  \addplot[only marks, mark=triangle, mark size=2.6pt, semithick, tgreen] coordinates {\thrsmoothptsnC};
+  \addlegendentry{$n = 16$}
+  \addplot[only marks, mark=diamond, mark size=2.6pt, semithick, tviolet] coordinates {\thrsmoothptsnD};
+  \addlegendentry{$n = 24$}
+  \addplot[only marks, mark=pentagon, mark size=2.5pt, semithick, tcyan] coordinates {\thrsmoothptsnE};
+  \addlegendentry{$n = 32$}
+  \draw[tgray, densely dashed, thin] (axis cs:\thrcothree,1.1) -- ([yshift=14pt]axis cs:\thrcothree,1.1) node[lbl, anchor=south west, xshift=1pt, inner sep=1pt] {lower end, \thrcothree};
+  \draw[tgray, densely dotted, thin] (axis cs:\thrlin,1.1) -- ([yshift=3pt]axis cs:\thrlin,1.1) node[lbl, anchor=south west, xshift=1pt, inner sep=1pt] {upper end, \thrlin};
+\end{semilogxaxis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{thresholdlegend} %
+\caption[The core-thickening threshold in normalized market intensity $\theta=T/n^{3/2}$]{The share of simulated games with a zero fairness budget against the number of markets per $n^{3/2}$, $\theta = T/n^{3/2}$, for smooth positions and equal needs. Games of \thrnlist{} members, all even, \thrcellmin{} to \thrcellmax{} per marker. The shaded band, from \thrsmoothlo{} to \thrsmoothhi, is where this sample is in transition. It is read from the markers, so it has no standard error of its own. The two lines are certified constants of propositions proved for the benchmark with standard normal shocks and noise and all types zero. Below the lower line, at \thrcothree, the budget is zero with a probability that tends to one as membership grows, even or odd (Proposition~\ref{prop:threeway}). Above the upper line, at \thrlin, it is positive for every target with a probability that tends to one (Proposition~\ref{prop:linear}). The markers come from simulated games whose members differ in type, so the lines are a guide for them and not a bound. The figure combines simulations (the markers) and proved results with certified constants (the lines). \emph{Source:} author's computation on random games, no data. \pkgsource{fig-threshold}}
+\label{fig:threshold}
+\end{figure}

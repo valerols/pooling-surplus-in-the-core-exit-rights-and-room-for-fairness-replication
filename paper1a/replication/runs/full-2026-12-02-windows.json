@@ -1,0 +1,553 @@
+{
+ "items": {
+  "num-comp-record": {
+   "command": "python checks/computational_inventory.py",
+   "seconds": 11.8,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/comp-record-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/computational_inventory.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-checks": {
+   "command": "python make_checks_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/checks-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-intro-example": {
+   "command": "python make_intro_example.py",
+   "seconds": 0.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/intro-example-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/intro-example/intro_example.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-index-fig-scatter": {
+   "command": "python checks/index_fig_scatter.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/index-fig-scatter-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/index-fig-scatter/scatter_summary.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [
+    "a working note"
+   ],
+   "ok": true
+  },
+  "num-small": {
+   "command": "python small_communities.py",
+   "seconds": 83.8,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/small-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/small_communities.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-statics": {
+   "command": "python make_statics_tex.py",
+   "seconds": 36.5,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/statics-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/statics.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-phasemap": {
+   "command": "python make_phase_map.py",
+   "seconds": 23.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/phasemap-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/phasemap.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-fig-regimes": {
+   "command": "python fig_regimes.py",
+   "seconds": 13.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/fig-regimes-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/fig_regimes.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-threshold": {
+   "command": "python make_threshold_tex.py",
+   "seconds": 6.8,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/generated/bracket-bounds.tex": "byte-equal",
+    "paper1a/theory/threshold-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/threshold_estimates.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-scan": {
+   "command": "python scan_appendix_table.py",
+   "seconds": 0.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/scan-data.tex": "byte-equal",
+    "paper1a/theory/scan-table.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/glove_scan_cells.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-locate": {
+   "command": "python make_locate_tex.py",
+   "seconds": 0.7,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/locate-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-census": {
+   "command": "python make_census_tex.py",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/census-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-bracket": {
+   "command": "python checks/check_bracket.py",
+   "seconds": 4.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/bracket-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/bracket_check.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-bracket-cert": {
+   "command": "python checks/certify_bracket.py",
+   "seconds": 25.9,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/bracket-cert-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/bracket_certified.json": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-three-way": {
+   "command": "python checks/check_three_way.py",
+   "seconds": 2956.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/three-way-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/three_way.json": "differs, /infimum/grid_min_weights[1]: 0.5 against 0.0 (relative difference 1.0e+00); largest relative difference of a number 1.0e+00 at /infimum/grid_min_weights[1]"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": false
+  },
+  "num-thresholdproof": {
+   "command": "python make_thresholdproof_tex.py",
+   "seconds": 1.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/thresholdproof-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-anyshape": {
+   "command": "python make_anyshape_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/anyshape-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-mirror-het": {
+   "command": "python checks/check_mirror_het.py",
+   "seconds": 108.6,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/mirror-het-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/mirror_het.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [
+    "paper1a/results/mirror_het.partial.jsonl"
+   ],
+   "ok": true
+  },
+  "num-mixture": {
+   "command": "python checks/check_mixture.py",
+   "seconds": 102.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/mixture-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/mixture.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [
+    "paper1a/results/mixture.partial.jsonl"
+   ],
+   "ok": true
+  },
+  "num-nongauss": {
+   "command": "python checks/check_nongauss.py",
+   "seconds": 1100.8,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/nongauss-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/nongauss.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [
+    "paper1a/results/nongauss.partial.jsonl"
+   ],
+   "ok": true
+  },
+  "num-dependence": {
+   "command": "python checks/check_blocks.py",
+   "seconds": 37.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/dependence-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/dependence.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-glove-floor": {
+   "command": "python checks/check_glove_floor.py",
+   "seconds": 130.9,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/glove-floor-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/glove_floor.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-gn": {
+   "command": "python checks/check_gn_closed_form.py",
+   "seconds": 14.9,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/gn-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/gn_closed_form.json": "equal-up-to-run-fields, paths written with backslashes",
+    "paper1a/results/gn_closed_form.txt": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-tightsim": {
+   "command": "python checks/analyze_tightness_sim.py",
+   "seconds": 11.8,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/tightsim-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/tightness_sim_se.json": "equal-up-to-run-fields, paths written with backslashes",
+    "paper1a/results/tightness_sim_test.json": "equal-up-to-run-fields, paths written with backslashes",
+    "paper1a/results/tightness_sim_test.png": "not-compared, a log, a text table or a picture, rewritten with its run times",
+    "paper1a/results/tightness_sim_test.txt": "equal"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-idecay": {
+   "command": "python checks/make_idecay.py",
+   "seconds": 10.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/idecay-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/idecay/data_provenance.json": "differs-as-documented, the record names the input as of commit 69b9d7c (340 rows of verify_tightness_light_core.jsonl); the file has 480 rows now, and the rows used are unchanged (found: /inputs/paper1a/results/verify_tightness_light_core.jsonl/sha256: b3ed428c4a6135b421f3a2f6a5b8cdfb2d2a1defbdf6d8518620b8bbeeb6 against 55a4b054fad1e0851559d287c99b491ffe5f3f88f27649175b8315c84d0a; largest relative difference of a number 2.9e-01 at /inputs/paper1a/results/verify_tightness_light_core.jsonl/bytes)",
+    "paper1a/results/idecay/environment.json": "equal-up-to-run-fields",
+    "paper1a/results/idecay/idecay.jsonl": "equal-within-1e-9, floating point: largest relative difference 5.0e-16",
+    "paper1a/results/idecay/run_log.md": "not-compared, a log, a text table or a picture, rewritten with its run times",
+    "paper1a/results/idecay/run_manifest.json": "not-compared, an append-only list of runs, which gains one entry at each run",
+    "paper1a/results/idecay/summary.json": "equal-within-1e-9, floating point: largest relative difference 1.9e-12"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-pivotlimit": {
+   "command": "python checks/make_pivotlimit_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/pivotlimit-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-general": {
+   "command": "python make_general_tex.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/general-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-general-thresholds": {
+   "command": "python checks/make_general_thresholds_tex.py",
+   "seconds": 0.0,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/general-thresholds-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-exit-costs": {
+   "command": "python checks/make_exit_costs_tex.py",
+   "seconds": 0.2,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/exit-costs-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-welfare-levels": {
+   "command": "python make_welfare_levels_tex.py",
+   "seconds": 0.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/welfare-levels-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-approach": {
+   "command": "python make_approach_tex.py",
+   "seconds": 0.3,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/approach-data.tex": "byte-equal"
+   },
+   "records": {},
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-certificates": {
+   "command": "python make_certificates_tex.py",
+   "seconds": 0.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/certificates-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/tightness-pivot-certificate/certificates_tex.run.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-plateau": {
+   "command": "python make_plateau_tex.py",
+   "seconds": 0.4,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/plateau-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/plateau-order/plateau_tex.run.json": "equal-up-to-run-fields"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  },
+  "num-fig-replica": {
+   "command": "python make_fig_replica.py",
+   "seconds": 20.1,
+   "returncode": 0,
+   "generated": {
+    "paper1a/theory/fig-replica-data.tex": "byte-equal"
+   },
+   "records": {
+    "paper1a/results/replication/fig_replica.json": "equal-up-to-run-fields, paths written with backslashes"
+   },
+   "unlisted_reads": [],
+   "new_files": [],
+   "ok": true
+  }
+ },
+ "mode": "full",
+ "python": "Python 3.12.1",
+ "started": "2026-12-01T21:49:02+00:00",
+ "volatile_fields": [
+  "argv",
+  "command",
+  "commit",
+  "cpu_count",
+  "cpus",
+  "date",
+  "dirty",
+  "duration",
+  "duration_s",
+  "elapsed",
+  "elapsed_s",
+  "end",
+  "end_utc",
+  "ended",
+  "environment",
+  "generated",
+  "generated_at",
+  "generated_from_commit",
+  "generator_sha256",
+  "git_commit",
+  "git_dirty",
+  "host",
+  "hostname",
+  "libraries",
+  "machine",
+  "numpy",
+  "platform",
+  "processes",
+  "python",
+  "repo_commit",
+  "rows_before",
+  "run",
+  "run_id",
+  "runtime",
+  "runtime_s",
+  "scipy",
+  "script_commit",
+  "script_sha256",
+  "sec",
+  "seconds",
+  "secs",
+  "sessions",
+  "start",
+  "start_utc",
+  "started",
+  "threads",
+  "time_s",
+  "timestamp",
+  "timestamps",
+  "utc",
+  "versions",
+  "wall",
+  "wall_seconds",
+  "workers",
+  "written"
+ ],
+ "system": "Windows",
+ "cpus": 24,
+ "libraries": {
+  "numpy": "2.5.0",
+  "scipy": "1.18.0",
+  "highspy": "1.15.1",
+  "mpmath": "1.3.0",
+  "sympy": "1.14.0",
+  "python-flint": "0.9.0",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2"
+ },
+ "minutes": 101.2,
+ "items_ok": 33,
+ "items_planned": 34,
+ "in_git_checkout": true
+}

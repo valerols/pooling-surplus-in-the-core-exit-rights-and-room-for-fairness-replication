@@ -1,0 +1,5 @@
+instances 1997 (general 1000, market 997); Theorem 2 cases 3390, of which with the k-hypothesis 2883; Proposition 4 cases (gamma on grid 1/20) 9414
+exact-rational stability failures of the constructed anchor or mix: Theorem 2 0, Proposition 4 0
+LP violations (F below the certificate by more than 1e-7): Theorem 2 0, Proposition 4 0
+least F - F_b -1.249e-15; least r - bound(k form) -3.220e-15; least F - F_gamma -7.216e-16
+instances with rho1 = 0: 867; with F = 1: 138

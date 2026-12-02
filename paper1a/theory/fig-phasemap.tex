@@ -1,0 +1,38 @@
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.8\linewidth, height=5.8cm, xmode=log, log basis x=2, xmin=6.5, xmax=620, ymin=0, ymax=6.8,
+  xtick={8,16,32,64,128,256,512}, xticklabels={8,16,32,64,128,256,512}, xlabel={markets $T$},
+  ylabel={budget in members' worth, $nF$},
+  legend to name=phasemaplegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tgreen, thick, mark=*, mark size=1.2pt, error bars/.cd, y dir=both, y explicit] coordinates {\pmapnFd};
+  \addplot[tred, thick, mark=square*, mark size=1.2pt, error bars/.cd, y dir=both, y explicit] coordinates {\pmapnFc};
+  \addplot[tblue, thick, mark=triangle*, mark size=1.6pt, error bars/.cd, y dir=both, y explicit] coordinates {\pmapnFb};
+  \addplot[tviolet, thick, mark=diamond*, mark size=1.6pt, error bars/.cd, y dir=both, y explicit] coordinates {\pmapnFa};
+  \legend{{$\sigma = 2$},{$\sigma = 1$},{$\sigma = 0.5$},{$\sigma = 0.2$}}
+\end{axis}
+\end{tikzpicture}
+\caption{Mean budget}
+\end{subfigure}\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.8\linewidth, height=5.8cm, xmode=log, log basis x=2, xmin=6.5, xmax=620, ymin=0, ymax=1.05,
+  xtick={8,16,32,64,128,256,512}, xticklabels={8,16,32,64,128,256,512}, xlabel={markets $T$},
+  ylabel={share of games with $F > 0$}]
+  \addplot[tgreen, thick, mark=*, mark size=1.2pt] coordinates {\pmapposd};
+  \addplot[tred, thick, mark=square*, mark size=1.2pt] coordinates {\pmapposc};
+  \addplot[tblue, thick, mark=triangle*, mark size=1.6pt] coordinates {\pmapposb};
+  \addplot[tviolet, thick, mark=diamond*, mark size=1.6pt] coordinates {\pmapposa};
+\end{axis}
+\end{tikzpicture}
+\caption{Games with room for fairness}
+\end{subfigure}
+
+\smallskip
+\pgfplotslegendfromname{phasemaplegend} %
+\caption[Room for fairness against markets and members' own variation]{Room for fairness against markets and members' own variation. Games of $n = 10$ members in the smooth model with a common shock of standard deviation one, members' own noise of standard deviation $\sigma$, $T$ markets and needs weights 1 or 2. Each point is a mean over games, with 95\% intervals. Room appears once there are enough markets, and the more members differ, the fewer markets it takes and the larger it grows: with $\sigma = 2$ and 512 markets the grand coalition can pass about \pmapmax{} members' worth of its surplus to need. The figure reports simulations of the model. See the notes below. \emph{Source:} author's simulation, no data, script \fname{make\_phase\_map.py}, seeds derived from master seed 20261019. \pkgsource{fig-phasemap}}
+\label{fig:phasemap}
+\end{figure}

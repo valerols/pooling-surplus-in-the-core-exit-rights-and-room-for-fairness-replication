@@ -1,0 +1,5 @@
+K3      K=3 vbar=0.7006 (se 8.7e-04) c=3.46e-05 C=1087  n=10: T>=4.63e+06 [4.6e+06, 8.8e+04, 12]  n=100: T>=1.09e+08 [1.1e+08, 1.2e+05, 1.2e+02]  n=1000: T>=2.92e+09 [2.9e+09, 1.5e+05, 1.2e+03]
+K3low   K=3 vbar=0.2778 (se 1.1e-03) c=1.13e-05 C=2742  n=10: T>=4.32e+07 [4.3e+07, 5.6e+05, 12]  n=100: T>=1.02e+09 [1e+09, 7.4e+05, 1.2e+02]  n=1000: T>=2.72e+10 [2.7e+10, 9.2e+05, 1.2e+03]
+K2prod  K=2 vbar=0.8650 (se 1.1e-03) c=6.2e-05 C=391.4  n=10: T>=1.44e+06 [1.4e+06, 5.8e+04, 27]  n=100: T>=3.39e+07 [3.4e+07, 7.6e+04, 2.7e+02]  n=1000: T>=9.07e+08 [9.1e+08, 9.5e+04, 2.7e+03]
+games: 432; Pi above the Step 3 bound: 0; max Pi/bound = 0.000394; nF > C: 0; max nF/C = 0.000157
+share of markets with E_t: min 0.140, pi_0 at n = 8: 0.575 (2 pi_0 > 1 at every n of these games, so the count of Step 3 is vacuous here; only Pi <= n y_max (count of markets with E_t) is tested)

@@ -1,0 +1,18 @@
+{
+ "failed_checks": 0,
+ "fails": [],
+ "stats": {
+  "max_primal_dual": 5.482956311197995e-10,
+  "budgets": 2016,
+  "b_cuts": 13490,
+  "floored_identity_cases": 672,
+  "ventures": 48,
+  "max_delta": 1.4918338692479556,
+  "max_eta": 0.03162410171493831,
+  "c_cap_cases": 48,
+  "c_below_cases": 562,
+  "a_informative": 67
+ },
+ "seconds": 32.0,
+ "master_seed": 2026111620
+}

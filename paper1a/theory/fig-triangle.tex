@@ -1,0 +1,23 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1.35cm,y=0.97cm]
+  \fill[orange!20] (2,0) -- (4,0) -- (4,1) -- cycle;
+  \draw[axis] (-0.2,0) -- (7.3,0) node[right, lbl] {common shock $a_t$};
+  \draw[axis] (0,-3.1) -- (0,2.9) node[above, lbl] {net position};
+  \draw[very thick, tblue] (0.4,-0.8) -- (6.6,2.3);
+  \draw[very thick, tred] (3.81,-0.3) -- (5.45,2.32);
+  \fill (2,0) circle (1.7pt) node[below=4pt, lbl] {$a_S$};
+  \fill (4,0) circle (1.7pt) node[below=4pt, lbl] {$a_N$};
+  \draw[decorate, decoration={brace, amplitude=4pt, mirror}] (2,-0.75) -- (4,-0.75)
+    node[midway, below=5pt, lbl] {$\Delta = |a_N - a_S|$};
+  \draw[densely dashed, black!60] (4,0) -- (4,1);
+  \draw[decorate, decoration={brace, amplitude=4pt}] (3.94,0.02) -- (3.94,0.98)
+    node[midway, left=2.5pt, yshift=-3pt, lbl] {$|S|\,\Delta$};
+  \node[lbl, tblue, fill=white, inner sep=1pt] at (6.3,1.55) {$Z_t(S)$, slope $|S|$};
+  \node[lbl, tred, fill=white, inner sep=1pt] at (5.95,2.65) {$Z_t(N)$, slope $n$};
+  \node[draw=black!35, fill=white, rounded corners, align=center, lbl] at (3.7,-2.45)
+    {shaded area $= \displaystyle\int_{a_S}^{a_N} |Z_t(S)|\,da = \tfrac12\,|S|\,\Delta^2$};
+\end{tikzpicture}
+\caption[Why a coalition's slack grows with the square of the distance between two balance points (Lemma~\ref{lem:shock})]{Why a coalition's slack grows with the square of the distance between two balance points (Lemma~\ref{lem:shock}). The net positions of a coalition $S$ and of the grand coalition rise linearly with the market's common shock and cross zero at $a_S$ and $a_N$. When the shock lands between the two, they point in opposite directions, and $S$ must trade its whole net position across its boundary: that trade is its slack. The shaded triangle has area $\tfrac12|S|\Delta^2$, with $\Delta = a_N - a_S$ the distance between the two balance points. The figure illustrates the argument. \emph{Source:} author's construction, a schematic illustration with no data. \pkgsource{fig-triangle}}
+\label{fig:triangle}
+\end{figure}

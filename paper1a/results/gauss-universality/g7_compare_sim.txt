@@ -1,0 +1,58 @@
+planned games: 384; completed: 384; failed linear programs: 0
+D1: 384 of 384 games pass
+D2: 384 of 384 games pass
+D3: 384 of 384 games pass
+D4: 384 of 384 games pass
+games in which Lemma 79 (lem:compare) is informative (delta + eps <= 1): 56 of 384; there the bound over F lies between 0.0121 and 0.5698
+games with F = 0: 0; with r undefined (Pi = 0): 0
+
+law                                          n  theta games   mean r     s.e. mean dlt mean eta inform
+normal shock, normal noise [benchmark]       8     25     8   0.5626   0.0361   0.7524   0.0039      0
+normal shock, normal noise [benchmark]       8    100     8   0.6572   0.0138   0.3365   0.0016      0
+normal shock, normal noise [benchmark]       8    400     8   0.6666   0.0100   0.1675   0.0009      2
+normal shock, normal noise [benchmark]      12     25     8   0.5734   0.0308   0.7214   0.0029      0
+normal shock, normal noise [benchmark]      12    100     8   0.7214   0.0162   0.3903   0.0014      0
+normal shock, normal noise [benchmark]      12    400     8   0.7255   0.0104   0.1733   0.0007      7
+Laplace shock, normal noise                  8     25     8   0.5764   0.0379   0.6102   0.0032      0
+Laplace shock, normal noise                  8    100     8   0.6159   0.0205   0.3117   0.0017      0
+Laplace shock, normal noise                  8    400     8   0.6674   0.0095   0.1451   0.0009      3
+Laplace shock, normal noise                 12     25     8   0.5616   0.0175   0.6015   0.0029      0
+Laplace shock, normal noise                 12    100     8   0.6767   0.0132   0.3370   0.0017      0
+Laplace shock, normal noise                 12    400     8   0.7457   0.0056   0.1520   0.0007      8
+bimodal shock, normal noise                  8     25     8   0.4163   0.0409   1.0000   0.0021      0
+bimodal shock, normal noise                  8    100     8   0.5866   0.0290   0.5499   0.0007      0
+bimodal shock, normal noise                  8    400     8   0.6302   0.0230   0.3192   0.0006      0
+bimodal shock, normal noise                 12     25     8   0.3722   0.0205   0.9533   0.0016      0
+bimodal shock, normal noise                 12    100     8   0.5911   0.0194   0.6753   0.0008      0
+bimodal shock, normal noise                 12    400     8   0.7134   0.0079   0.3433   0.0004      1
+normal shock, uniform noise                  8     25     8   0.5240   0.0325   0.7211   0.0032      0
+normal shock, uniform noise                  8    100     8   0.6587   0.0227   0.3444   0.0016      0
+normal shock, uniform noise                  8    400     8   0.6642   0.0095   0.1890   0.0009      1
+normal shock, uniform noise                 12     25     8   0.5640   0.0156   0.7682   0.0028      0
+normal shock, uniform noise                 12    100     8   0.6911   0.0103   0.3749   0.0012      1
+normal shock, uniform noise                 12    400     8   0.7156   0.0065   0.1816   0.0006      8
+normal shock, Rademacher noise               8     25     8   0.5774   0.0264   0.6313   0.0028      0
+normal shock, Rademacher noise               8    100     8   0.6511   0.0177   0.3422   0.0011      0
+normal shock, Rademacher noise               8    400     8   0.6714   0.0108   0.1751   0.0006      3
+normal shock, Rademacher noise              12     25     8   0.5978   0.0371   0.7208   0.0020      0
+normal shock, Rademacher noise              12    100     8   0.7036   0.0197   0.3266   0.0010      0
+normal shock, Rademacher noise              12    400     8   0.7445   0.0131   0.1732   0.0005      8
+normal shock, centred exponential noise      8     25     8   0.5990   0.0213   0.7720   0.0043      0
+normal shock, centred exponential noise      8    100     8   0.6212   0.0227   0.3830   0.0017      0
+normal shock, centred exponential noise      8    400     8   0.6739   0.0101   0.1592   0.0009      2
+normal shock, centred exponential noise     12     25     8   0.6119   0.0231   0.7735   0.0036      0
+normal shock, centred exponential noise     12    100     8   0.7080   0.0186   0.4417   0.0021      0
+normal shock, centred exponential noise     12    400     8   0.7314   0.0082   0.2337   0.0008      3
+Cauchy shock, Student t5 noise               8     25     8   0.5294   0.0265   0.8111   0.0031      0
+Cauchy shock, Student t5 noise               8    100     8   0.5884   0.0143   0.4043   0.0016      0
+Cauchy shock, Student t5 noise               8    400     8   0.6366   0.0148   0.2300   0.0008      1
+Cauchy shock, Student t5 noise              12     25     8   0.5287   0.0192   0.8248   0.0028      0
+Cauchy shock, Student t5 noise              12    100     8   0.6723   0.0081   0.4117   0.0016      0
+Cauchy shock, Student t5 noise              12    400     8   0.7142   0.0092   0.2010   0.0006      6
+skewed shock, Laplace noise                  8     25     8   0.5612   0.0250   0.8924   0.0028      0
+skewed shock, Laplace noise                  8    100     8   0.6166   0.0256   0.4283   0.0013      0
+skewed shock, Laplace noise                  8    400     8   0.6501   0.0162   0.2323   0.0007      0
+skewed shock, Laplace noise                 12     25     8   0.5606   0.0220   0.9190   0.0027      0
+skewed shock, Laplace noise                 12    100     8   0.6834   0.0140   0.5913   0.0013      0
+skewed shock, Laplace noise                 12    400     8   0.7322   0.0062   0.2495   0.0006      2
+runtime 67 s; numpy 2.5.3

@@ -1,0 +1,26 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=2.0cm},
+  thesis, width=0.45\textwidth, height=5.4cm, xmode=log, ymode=log, xmin=6.5, xmax=40, ymin=12, ymax=4000,
+  xtick={8,12,16,24,32}, xticklabels={8,12,16,24,32}, ytick={40,160,640,2560}, yticklabels={40,160,640,2560},
+  xlabel={$n$}, ylabel={$T$}]
+\nextgroupplot[title={\small (a) smooth positions}]
+  \addplot[tgray, densely dashed, thin, domain={max(6.5,(12/\thrcothree)^(2/3))}:40, samples=2] {\thrcothree*x^1.5};
+  \addplot[tgray, densely dotted, thin, domain=6.5:40, samples=2] {\thrlin*x^1.5};
+  \addplot[only marks, mark=*, mark size=2.6pt, tred] coordinates {\phsmoothall};
+  \addplot[only marks, mark=halfcircle*, mark size=2.6pt, tred] coordinates {\phsmoothsome};
+  \addplot[only marks, mark=o, mark size=2.6pt, tred] coordinates {\phsmoothnone};
+  \node[lbl] at (axis cs:15,1265) {fat core: $F \asymp 1/n$};
+  \node[lbl, anchor=east] at (axis cs:38,21) {flat core: $F = 0$};
+\nextgroupplot[title={\small (b) glove markets}]
+  \addplot[tgray, densely dashed, thin, domain={max(6.5,(12/\thrglovelo)^(2/3))}:40, samples=2] {\thrglovelo*x^1.5};
+  \addplot[tgray, densely dashed, thin, domain=6.5:40, samples=2] {\thrglovehi*x^1.5};
+  \addplot[only marks, mark=*, mark size=2.6pt, tblue] coordinates {\phgloveall};
+  \addplot[only marks, mark=halfcircle*, mark size=2.6pt, tblue] coordinates {\phglovesome};
+  \addplot[only marks, mark=o, mark size=2.6pt, tblue] coordinates {\phglovenone};
+\end{groupplot}
+\end{tikzpicture}
+\caption[A phase diagram in the plane of members $n$ and markets $T$, both on log scales]{The phase diagram shows the core-thickening threshold in the plane of members and markets. Each marker is a cell of the scan of Figure~\ref{fig:threshold} (\xref{Appendix}{app:scan}): filled when every game of the cell has a zero budget, half filled when some do, and empty when none does. Lines of slope $3/2$ are curves $T = c\,n^{3/2}$. In panel~(a) they are the two certified constants for the benchmark with standard normal shocks and noise and all types zero. Below $c = \thrcothree$ (dashed) the budget is zero with a probability that tends to one as membership grows, even or odd (Proposition~\ref{prop:threeway}). Above $c = \thrlin$ (dotted) it is positive for every target with a probability that tends to one (Proposition~\ref{prop:linear}). The markers come from simulated games of \thrnlist{} members, all even, whose members differ in type, so the lines are a guide for them and not a bound. In panel~(b) the lines enclose the transition seen in the simulated glove markets ($c$ from \thrglovelo{} to \thrglovehi), and no line there is proved. The figure combines proved results with certified constants (the lines of panel~(a)) and simulations (the markers). \emph{Source:} author's computation on random games, no data. \pkgsource{fig-phase}}
+\label{fig:phase}
+\end{figure}

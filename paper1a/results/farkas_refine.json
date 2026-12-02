@@ -1,0 +1,30 @@
+[
+ {
+  "label": "base",
+  "x_points": 99,
+  "u_max": 12.0,
+  "u_points": 4801,
+  "theta_w0": 2.643993661561583,
+  "gauss_tau": 0.21120525343314028,
+  "gauss_theta": 1.226378667774836,
+  "gauss_binding_x": 0.8300000000000001,
+  "stretched_tau": 0.012188209915296159,
+  "stretched_p": 0.4415155219258403,
+  "stretched_theta": 1.115513793165656,
+  "stretched_binding_x": 0.8400000000000001
+ },
+ {
+  "label": "fine",
+  "x_points": 199,
+  "u_max": 16.0,
+  "u_points": 12001,
+  "theta_w0": 2.6442735133086055,
+  "gauss_tau": 0.21296790476775498,
+  "gauss_theta": 1.2264932070941934,
+  "gauss_binding_x": 0.8350000000000001,
+  "stretched_tau": 0.012211667987344951,
+  "stretched_p": 0.4417969314151185,
+  "stretched_theta": 1.115649949719945,
+  "stretched_binding_x": 0.84
+ }
+]

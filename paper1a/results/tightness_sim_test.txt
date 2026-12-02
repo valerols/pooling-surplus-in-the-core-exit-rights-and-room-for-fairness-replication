@@ -1,0 +1,93 @@
+Tightness′ simulation test: g(n) = lim over theta of 1 - r, r = F L / (2 Pi). Simulation only, read only.
+Model: equal types, Gaussian shocks N(0,1), noise sd 0.25, gap 1, no storage, i.i.d. needs; exact F, Pi, L.
+n = 25 has theta = 100, 200 and 400 (400 added 29 Oct). n = 30 has only a 2-instance timing pilot at theta = 100: reported, not fitted.
+
+  n  theta    src   k capped  mean 1-r median 1-r
+ 10     10  pilot   5      1    0.5184     0.5266
+ 10     20   core  50      3    0.4527     0.4579
+ 10     50  pilot   5      2    0.4321     0.4057
+ 10    100   core  50      4    0.3449     0.3398
+ 10    200   core  50      5    0.3244     0.3171
+ 10    400    ext  50      2    0.3156     0.3109
+ 10    800    ext  50      2    0.3069     0.2953
+ 10   1600    ext  50      3    0.2866     0.2671
+ 15     10  pilot   5      0    0.5818     0.5554
+ 15     20   core  50      0    0.4440     0.4414
+ 15     50  pilot   5      0    0.3533     0.3556
+ 15    100   core  50      0    0.3180     0.3188
+ 15    200   core  50      0    0.2611     0.2574
+ 15    400    ext  50      0    0.2384     0.2361
+ 15    800    ext  50      0    0.2225     0.2186
+ 15   1600    ext  50      0    0.2073     0.2063
+ 20     10  pilot   5      0    0.6232     0.6349
+ 20     20   core  30      0    0.4482     0.4376
+ 20     50  pilot   5      0    0.3403     0.3546
+ 20    100   core  30      0    0.2750     0.2802
+ 20    200   core  30      0    0.2416     0.2404
+ 20    400    ext  20      0    0.2082     0.2069
+ 20    800    ext  20      0    0.1922     0.1882
+ 25    100   core  20      0    0.2696     0.2689
+ 25    200   core  20      0    0.2237     0.2214
+ 25    400    ext  20      0    0.1859     0.1825
+ 30    100   core  20      0    0.2610     0.2611
+ 30    200   core  20      0    0.2157     0.2095
+ 40    100   core  10      0    0.2382     0.2359
+
+n = 30: 40 instances at theta [100.0, 200.0], mean 1 - r 0.2384, mean Pi/(c0 T) 0.9997; reported, excluded from g(30): one theta value
+n = 40: 10 instances at theta [100.0], mean 1 - r 0.2382, mean Pi/(c0 T) 0.9478; reported, excluded from g(40): one theta value
+
+Check: model A on theta in {20, 50, 100, 200}, with the pilot's five ventures at theta 20, reproduces the stored extension-run fit (stored g = 0.2492, 0.1730, 0.1473 at n = 10, 15, 20): n=10: g=0.2492, n=15: g=0.1730, n=20: g=0.1473, n=25: g=0.1130
+
+g(n) by model A, 90% bootstrap interval; n g; slope of log g in log n (Theta(1/n) means -1)
+  (i) theta in {100, 200}:
+     n=10: g=0.2749 [0.2100, 0.3435] ng=2.75   n=15: g=0.1236 [0.0862, 0.1611] ng=1.85   n=20: g=0.1610 [0.1288, 0.1935] ng=3.22   n=25: g=0.1130 [0.0683, 0.1587] ng=2.83
+     slope -0.830 [-1.354, -0.410]
+  (ii) all theta >= 100:
+     n=10: g=0.2764 [0.2616, 0.2930] ng=2.76   n=15: g=0.1690 [0.1613, 0.1771] ng=2.54   n=20: g=0.1460 [0.1334, 0.1586] ng=2.92   n=25: g=0.1038 [0.0808, 0.1262] ng=2.60
+     slope -1.015 [-1.246, -0.826]
+  (iii) shared b for n = 15, 20, 25, theta >= 100:
+     n=10: g=0.2764 [0.2611, 0.2918] ng=2.76   n=15: g=0.1694 [0.1628, 0.1756] ng=2.54   n=20: g=0.1377 [0.1293, 0.1467] ng=2.75   n=25: g=0.1216 [0.1120, 0.1316] ng=3.04
+     slope -0.900 [-1.007, -0.792]
+  (ii) without capped instances:
+     n=10: g=0.2772 [0.2635, 0.2911] ng=2.77   n=15: g=0.1690 [0.1611, 0.1770] ng=2.54   n=20: g=0.1460 [0.1335, 0.1585] ng=2.92   n=25: g=0.1038 [0.0815, 0.1262] ng=2.60
+     slope -1.018 [-1.241, -0.830]
+  (ii) on cell medians:
+     n=10: g=0.2582 [0.2368, 0.2723] ng=2.58   n=15: g=0.1653 [0.1567, 0.1732] ng=2.48   n=20: g=0.1366 [0.1261, 0.1542] ng=2.73   n=25: g=0.0976 [0.0645, 0.1356] ng=2.44
+     slope -1.018 [-1.373, -0.695]
+  theta >= 200, n <= 20:
+     n=10: g=0.2739 [0.2542, 0.2945] ng=2.74   n=15: g=0.1800 [0.1712, 0.1885] ng=2.70   n=20: g=0.1400 [0.1238, 0.1555] ng=2.80
+     slope -0.973 [-1.172, -0.785]
+  (ii) without n = 10:
+     n=15: g=0.1690 [0.1612, 0.1775] ng=2.54   n=20: g=0.1460 [0.1338, 0.1580] ng=2.92   n=25: g=0.1038 [0.0807, 0.1275] ng=2.60
+     slope -0.934 [-1.409, -0.528]
+  (ii) leave out n = 10:
+     n=15: g=0.1690 [0.1608, 0.1769] ng=2.54   n=20: g=0.1460 [0.1344, 0.1585] ng=2.92   n=25: g=0.1038 [0.0807, 0.1259] ng=2.60
+     slope -0.934 [-1.415, -0.566]
+  (ii) leave out n = 15:
+     n=10: g=0.2764 [0.2607, 0.2916] ng=2.76   n=20: g=0.1460 [0.1335, 0.1579] ng=2.92   n=25: g=0.1038 [0.0802, 0.1266] ng=2.60
+     slope -1.034 [-1.263, -0.852]
+  (ii) leave out n = 20:
+     n=10: g=0.2764 [0.2608, 0.2918] ng=2.76   n=15: g=0.1690 [0.1614, 0.1773] ng=2.54   n=25: g=0.1038 [0.0811, 0.1264] ng=2.60
+     slope -1.064 [-1.345, -0.839]
+  (ii) leave out n = 25:
+     n=10: g=0.2764 [0.2607, 0.2919] ng=2.76   n=15: g=0.1690 [0.1612, 0.1768] ng=2.54   n=20: g=0.1460 [0.1336, 0.1584] ng=2.92
+     slope -0.940 [-1.088, -0.802]
+  (ii) without the largest 1 - r per cell:
+     n=10: g=0.2725 [0.2579, 0.2863] ng=2.72   n=15: g=0.1679 [0.1608, 0.1751] ng=2.52   n=20: g=0.1435 [0.1323, 0.1552] ng=2.87   n=25: g=0.1033 [0.0822, 0.1239] ng=2.58
+     slope -1.010 [-1.217, -0.838]
+
+Model-free view: mean 1 - r against n at fixed theta (not g), slope of log mean(1 - r) in log n
+  theta 100: n=10: 0.3449, n=15: 0.3180, n=20: 0.2750, n=25: 0.2696;  slope -0.291 [-0.358, -0.219]
+  theta 200: n=10: 0.3244, n=15: 0.2611, n=20: 0.2416, n=25: 0.2237;  slope -0.400 [-0.464, -0.335]
+
+Low-theta cells (the real-data regime, theta about 19 at 30 homes in IDEAL): mean 1 - r at theta 10 and 20:
+  theta 10: n=10: 0.518, n=15: 0.582, n=20: 0.623
+  theta 20: n=10: 0.453, n=15: 0.444, n=20: 0.448
+
+seed 20261029; 2000 bootstrap replicates; read only, no solver runs.
+Proved theory in the same runs: E Pi / (c0 T) = kappa_(n-1) (prop:pi-limit(e)), pooled over theta >= 100
+  n = 10: 250 ventures, mean Pi/(c0 T) 0.9929 [0.9843, 1.0013], kappa_(n-1) 0.9967, z -0.74
+  n = 15: 250 ventures, mean Pi/(c0 T) 1.0049 [0.9977, 1.0122], kappa_(n-1) 0.9978, z +1.58
+  n = 20: 100 ventures, mean Pi/(c0 T) 1.0091 [0.9973, 1.0197], kappa_(n-1) 0.9984, z +1.53
+  n = 25: 60 ventures, mean Pi/(c0 T) 0.9959 [0.9816, 1.0099], kappa_(n-1) 0.9987, z -0.32
+  largest |z| over the 17 fitted cells with theta >= 100: 1.90

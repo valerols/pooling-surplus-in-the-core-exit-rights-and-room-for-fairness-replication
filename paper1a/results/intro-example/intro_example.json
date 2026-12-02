@@ -1,0 +1,486 @@
+{
+ "what": "The two-market example of Section sec:model:example (Figure fig:intro-example), and the symmetric game considered for Section sec:room:axioms",
+ "words": "every number exact (rational arithmetic): values, core vertices, thresholds, budgets (exact program by vertex enumeration, the duality formula over every minimal balanced collection, and the closed form for three members, all equal), M, Pi, L and far",
+ "two_market": {
+  "markets": {
+   "a": {
+    "gap": "1",
+    "positions": [
+     "2",
+     "-1",
+     "0"
+    ],
+    "state": "long",
+    "supply_unit": "0",
+    "demand_unit": "1",
+    "supply": "2",
+    "demand": "1",
+    "excess": "1"
+   },
+   "b": {
+    "gap": "1",
+    "positions": [
+     "-4",
+     "-4",
+     "4"
+    ],
+    "state": "short",
+    "supply_unit": "1",
+    "demand_unit": "0",
+    "supply": "4",
+    "demand": "8",
+    "excess": "4"
+   }
+  },
+  "values": {
+   "1": "0",
+   "2": "0",
+   "3": "0",
+   "12": "1",
+   "13": "4",
+   "23": "4",
+   "123": "5"
+  },
+  "V": "5",
+  "needs_weights": [
+   "1",
+   "1",
+   "1"
+  ],
+  "target_p": [
+   "5/3",
+   "5/3",
+   "5/3"
+  ],
+  "M": [
+   "1",
+   "1",
+   "4"
+  ],
+  "Pi": "1",
+  "core_vertices": [
+   [
+    "0",
+    "1",
+    "4"
+   ],
+   [
+    "1",
+    "0",
+    "4"
+   ],
+   [
+    "1",
+    "1",
+    "3"
+   ]
+  ],
+  "F": "3/7",
+  "F_lp_vertices_enumerated": 4,
+  "F_closed_form_three_members": "3/7",
+  "single_coalition_bound_U": "3/5",
+  "best_anchors": [
+   [
+    "1/2",
+    "1/2",
+    "4"
+   ]
+  ],
+  "minimal_balanced_collections": [
+   {
+    "collection": [
+     [
+      "1",
+      "1"
+     ],
+     [
+      "23",
+      "1"
+     ]
+    ],
+    "E": "1",
+    "D": "5/3",
+    "ratio": "3/5"
+   },
+   {
+    "collection": [
+     [
+      "2",
+      "1"
+     ],
+     [
+      "13",
+      "1"
+     ]
+    ],
+    "E": "1",
+    "D": "5/3",
+    "ratio": "3/5"
+   },
+   {
+    "collection": [
+     [
+      "3",
+      "1"
+     ],
+     [
+      "12",
+      "1"
+     ]
+    ],
+    "E": "4",
+    "D": "4",
+    "ratio": "1"
+   },
+   {
+    "collection": [
+     [
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1"
+     ],
+     [
+      "3",
+      "1"
+     ]
+    ],
+    "E": "5",
+    "D": "5",
+    "ratio": "1"
+   },
+   {
+    "collection": [
+     [
+      "12",
+      "1/2"
+     ],
+     [
+      "13",
+      "1/2"
+     ],
+     [
+      "23",
+      "1/2"
+     ]
+    ],
+    "E": "1/2",
+    "D": "7/6",
+    "ratio": "3/7"
+   }
+  ],
+  "binding_collections": [
+   [
+    [
+     "12",
+     "1/2"
+    ],
+    [
+     "13",
+     "1/2"
+    ],
+    [
+     "23",
+     "1/2"
+    ]
+   ]
+  ],
+  "far_p_core_l1": "14/3",
+  "two_Pi_over_far": "3/7",
+  "market_split_x_star": [
+   "0",
+   "1",
+   "4"
+  ],
+  "threshold_of_x_star": "0",
+  "mix_at_best_anchor": [
+   "1",
+   "1",
+   "3"
+  ],
+  "L": "14/3",
+  "two_Pi_over_L": "3/7",
+  "F_L_over_two_Pi": "1",
+  "pivotal_by_market": {
+   "a": {
+    "1": "1"
+   },
+   "b": {
+    "1": "0",
+    "2": "0"
+   }
+  },
+  "Pi_by_member_M_minus_x_star": [
+   "1",
+   "0",
+   "0"
+  ],
+  "binding_lines": {
+   "x_1 = M_1": [
+    [
+     "1",
+     "4",
+     "0"
+    ],
+    [
+     "1",
+     "0",
+     "4"
+    ]
+   ],
+   "x_2 = M_2": [
+    [
+     "4",
+     "1",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "4"
+    ]
+   ]
+  }
+ },
+ "symmetric": {
+  "values": {
+   "1": "0",
+   "2": "0",
+   "3": "0",
+   "12": "1/2",
+   "13": "1/2",
+   "23": "1/2",
+   "123": "1"
+  },
+  "V": "1",
+  "needs_weights": [
+   "4",
+   "1",
+   "1"
+  ],
+  "target_p": [
+   "2/3",
+   "1/6",
+   "1/6"
+  ],
+  "M": [
+   "1/2",
+   "1/2",
+   "1/2"
+  ],
+  "Pi": "1/2",
+  "core_vertices": [
+   [
+    "0",
+    "1/2",
+    "1/2"
+   ],
+   [
+    "1/2",
+    "0",
+    "1/2"
+   ],
+   [
+    "1/2",
+    "1/2",
+    "0"
+   ]
+  ],
+  "F": "3/4",
+  "F_lp_vertices_enumerated": 4,
+  "F_closed_form_three_members": "3/4",
+  "single_coalition_bound_U": "3/4",
+  "best_anchors": [
+   [
+    "0",
+    "1/2",
+    "1/2"
+   ]
+  ],
+  "minimal_balanced_collections": [
+   {
+    "collection": [
+     [
+      "1",
+      "1"
+     ],
+     [
+      "23",
+      "1"
+     ]
+    ],
+    "E": "1/2",
+    "D": "2/3",
+    "ratio": "3/4"
+   },
+   {
+    "collection": [
+     [
+      "2",
+      "1"
+     ],
+     [
+      "13",
+      "1"
+     ]
+    ],
+    "E": "1/2",
+    "D": "1/2",
+    "ratio": "1"
+   },
+   {
+    "collection": [
+     [
+      "3",
+      "1"
+     ],
+     [
+      "12",
+      "1"
+     ]
+    ],
+    "E": "1/2",
+    "D": "1/2",
+    "ratio": "1"
+   },
+   {
+    "collection": [
+     [
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "1"
+     ],
+     [
+      "3",
+      "1"
+     ]
+    ],
+    "E": "1",
+    "D": "1",
+    "ratio": "1"
+   },
+   {
+    "collection": [
+     [
+      "12",
+      "1/2"
+     ],
+     [
+      "13",
+      "1/2"
+     ],
+     [
+      "23",
+      "1/2"
+     ]
+    ],
+    "E": "1/4",
+    "D": "1/3",
+    "ratio": "3/4"
+   }
+  ],
+  "binding_collections": [
+   [
+    [
+     "1",
+     "1"
+    ],
+    [
+     "23",
+     "1"
+    ]
+   ],
+   [
+    [
+     "12",
+     "1/2"
+    ],
+    [
+     "13",
+     "1/2"
+    ],
+    [
+     "23",
+     "1/2"
+    ]
+   ]
+  ],
+  "far_p_core_l1": "4/3",
+  "two_Pi_over_far": "3/4",
+  "shapley": [
+   "1/3",
+   "1/3",
+   "1/3"
+  ],
+  "equal_split": [
+   "1/3",
+   "1/3",
+   "1/3"
+  ],
+  "max_min_excess": "1/6",
+  "nucleolus": [
+   "1/3",
+   "1/3",
+   "1/3"
+  ],
+  "threshold_of_shapley": "1/2",
+  "l1_p_to_shapley": "2/3",
+  "in_paper": "no (Figure fig:competitors already shows a fixed anchor, the nucleolus, stopping short of the budget, and the two-market example shows the market split at a zero threshold)"
+ },
+ "checks": [
+  "v(S) from Lemma lem:value matches the stated values",
+  "x* stable, its prices dual feasible with value V",
+  "core vertices against every coalition",
+  "core equals the box x <= M, x >= 0 on a grid of 91 splits",
+  "each threshold: the mix at it is stable",
+  "F by the exact program = F by duality = F by the closed form",
+  "best anchor unique (vertices of the set of best anchors)",
+  "binding collection receives v(S) + F (p(S) - v(S))^+ at the mix",
+  "Pi from eq:Pi by market equals sum M - V",
+  "F L / (2 Pi) = 1, far = L",
+  "symmetric game: Shapley = equal split = unique max-min-excess split"
+ ],
+ "outputs": [
+  "theory/intro-example-data.tex",
+  "results/intro-example/intro_example.json"
+ ],
+ "run": {
+  "script": "paper1a/code/make_intro_example.py",
+  "version": 1,
+  "script_commit": "d7d9aaa6 (modified)",
+  "repo_commit": "00357a12",
+  "dirty": [
+   "aper1a/code/make_intro_example.py"
+  ],
+  "command": "make_intro_example.py",
+  "master_seed": null,
+  "seeds": null,
+  "repetitions": null,
+  "settings": {
+   "arithmetic": "exact rationals (fractions.Fraction)",
+   "draws": "none",
+   "programs": "vertex enumeration, exact"
+  },
+  "python": "3.13.18",
+  "libraries": {
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "pandas": "3.1.2",
+   "highspy": "1.16.0",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "python-flint": "0.9.0"
+  },
+  "platform": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "started": "2026-12-01T20:03:28Z",
+  "run_id": "2026-12-01T20:03:28Z",
+  "ended": "2026-12-01T20:03:28Z",
+  "seconds": 0.0
+ }
+}

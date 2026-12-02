@@ -1,0 +1,25 @@
+{
+ "record": "verify_tightness_light_core.jsonl",
+ "script": "paper1a/code/sims/verify_tightness_light.py",
+ "version": 2,
+ "master_seed": 20261012,
+ "seeds": "instance (n, theta, rep): numpy default_rng([20261012, 14, n, theta, rep]); the line's field seed",
+ "repetitions": {
+  "n=10 theta=20": 50,
+  "n=15 theta=20": 50,
+  "n=20 theta=20": 30
+ },
+ "settings": {
+  "mode": "core",
+  "sigma": 0.25,
+  "time_limit": 600.0,
+  "tol_rel": 1e-07,
+  "oracle": "table (exhaustive, nbfast.py) for n <= 22, else LP branch and bound (nbbb.py); a second separation with presolve on checks every instance",
+  "workers": 4,
+  "separation_mip": "HiGHS (highspy), mip_rel_gap 0, mip_abs_gap 1e-10, threads 1",
+  "lp": "scipy linprog (HiGHS), primal and dual feasibility tolerance 1e-10"
+ },
+ "planned": 130,
+ "completed": 130,
+ "seconds_total": 46.8
+}

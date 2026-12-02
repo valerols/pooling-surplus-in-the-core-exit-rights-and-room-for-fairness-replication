@@ -1,0 +1,721 @@
+\section{Computational record: what was computed, how, and what it supports}\label{app:comp}
+
+This appendix records what the paper computes (simulations of random games for Sections~\ref{sec:large}
+and~\ref{sec:large:threshold}, and numerical checks of the proofs), how every computed number was obtained and checked,
+and what it supports: the computations illustrate or check the theorems, and only the computer-assisted steps of
+Propositions~\ref{prop:bracket}, \ref{prop:linear}, \ref{prop:linear-floor} and~\ref{prop:threeway}
+(Section~\ref{sec:large:threshold}) and the constants of Proposition~\ref{prop:approach-plateau-order} enter a proof.
+
+\input{app-comp-design}
+
+
+This appendix documents every computation behind a number, figure or table of the paper. For each exercise it says
+what was computed and why, the model or data, the grids and seeds, how many instances were planned, completed and
+failed, how the optimization was solved and stopped, what the solver reports, what was checked independently, what
+was found and what the limits are. Where an earlier appendix already describes a step in full, this one points to it
+and adds only what is missing.
+
+\paragraph*{Sources.} Every count below is read from the result files of the replication package, in
+\fname{paper1a/results/}, by \fname{code/checks/computational\_inventory.py}, which also records the version of each
+file in \fname{results/computational\_inventory.json}. The script counts records, distinct instances, completed
+instances and instances whose every attempt failed, so that a failed attempt later solved again, or a record saved
+twice, is never counted as a second instance. Results computed but not yet in the replication files are not counted,
+and where such results exist the text says so.
+
+\paragraph*{Completion, checks and purpose.} Each exercise is described in three respects. Its
+\emph{completion} is how much of the planned work has saved results, recorded as completed, partially completed, failed
+(an error is recorded for every attempt), planned with no saved records, or no saved records. Its
+\emph{checks} are what the saved results support about the numbers (Section~\ref{app:comp:cert}). Its
+\emph{purpose} is how the paper uses the result, as evidence for a stated number or as a diagnostic or check. An exploratory exercise can be complete,
+and a complete exercise can carry no optimality certificate.
+
+\subsection{What supports a computed budget}\label{app:comp:cert}
+
+We distinguish six things: the mathematical problem, the numerical checks of feasibility, the computed dual
+quantity, the agreement between primal and dual, the agreement with formulations that write out every coalition, and
+rigorous certificates. Each is described below with what it checks and what it does not.
+
+\emph{(1) The exact mathematical problem.} The budget $F$ is the optimal value of Program~\ref{prog:budget}, a linear
+program with one constraint for every coalition in each of two families (Proposition~\ref{prop:lp}). This
+characterization is exact. Every number reported for a particular game is a numerical solution of it, computed in
+floating point by the algorithm of Appendix~\ref{app:alg:cg} (Figure~\ref{fig:comp-pipeline}).
+
+\emph{(2) Numerical feasibility checks.} The master linear program, on a working set of coalitions, is solved by HiGHS
+through SciPy with primal and dual feasibility tolerances of $10^{-10}$ after every constraint is divided by $V$, and
+the code stops with an error unless the solver reports an optimal solution. For the current solution $(\beta, y)$,
+a separation problem then finds the coalition that the anchor $y/\beta$ or the mix $y + (1 - \beta)p$ short-changes
+most. Three methods are used, each run to solver-reported optimality under the stated tolerances, and each with a rule that turns a
+limit into an error rather than a silent answer.
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt]
+\item \emph{Mixed-integer program} (\texttt{nbcore.ExactOracle}): HiGHS, relative optimality gap $0$, absolute gap
+$10^{-10}$, one thread, a time limit per call (ten minutes unless stated). A status other than optimal stops the run
+with an error. If the solver's dual bound shows that a coalition may be short-changed by more than $10^{-6}V$ while
+the incumbent is not short-changed by more than $10^{-7}V$, the run also stops with an error. This never happened. In
+the first run of the tightness simulations presolve is switched off as a precaution, after HiGHS~1.15.1 returned a
+wrong optimum in a related program (Section~\ref{app:comp:recheck}).
+\item \emph{Exhaustive table} (\texttt{nbfast.TableOracle}, used up to 25 members in the core cells of the
+tightness simulations and up to 20 in their extension, as each game's record says. The script now caps it at 22
+members, so a rerun of the 25-member core cells uses branch and bound unless the environment variable
+\texttt{NB\_ORACLE} is set to \texttt{table}): the value of every one of the $2^n$ coalitions is tabulated
+once, and separation is a maximum over the table. Enumeration removes the search error of separation. It does not
+make the arithmetic exact: every value and every comparison is a floating-point operation.
+\item \emph{Branch and bound} (\texttt{nbbb.LPBBOracle}, for the larger games of the tightness simulations): the
+linear relaxation is solved by warm-started dual simplex with feasibility tolerances $10^{-9}$, and a node is pruned
+when its bound is at most the incumbent plus $10^{-9}V$. A node or time limit raises an error, and an instance that
+hits it has no result.
+\end{enumerate}
+The loop stops when separation finds no coalition short-changed by more than $10^{-7}V$. At that point the reported
+anchor and mix satisfy every core constraint up to $10^{-7}V$ (the anchor's violation scaled by $\beta$), as
+evaluated in floating point. In the tightness simulations every game is separated once more at the final solution,
+with tolerance $10^{-9}V$, and the record keeps the outcome. This checks approximate feasibility in floating point. It does not
+bound the error in $F$.
+
+\emph{(3) The computed dual quantity.} The duals of the final master problem, normalized by their common coverage,
+define nonnegative weights $\lambda$ on coalitions (Appendix~\ref{app:alg:cg}). For $\lambda$ to be a valid balanced
+collection, every member must be covered with total weight one. The result files of this paper's simulations do not store the collection, so for them
+the balance residual $\max_i \lvert \sum_{S \ni i}
+\lambda_S - 1\rvert$ cannot be recomputed. \citet{suteu2026energy} recomputes it for the collections of its
+observed communities. $E(\lambda)$ and $D(\lambda)$ are then evaluated from the coalition values in
+floating point. In exact arithmetic, Theorem~\ref{thm:duality} makes $E(\lambda)/D(\lambda)$ an upper bound on $F$
+for every balanced collection. Numerically, the computed ratio is that bound up to the balance residual and rounding.
+
+\emph{(4) Primal and dual agreement.} The reported budget $F_{\mathrm{master}} = 1 - \beta$ and the ratio $E/D$
+are both upper-side quantities: the master problem has fewer constraints than Program~\ref{prog:budget}, so its value
+is at least $F$ up to solver tolerance, and $E/D \ge F$ by duality. Their agreement indicates that the master problem has
+found the coalitions that bind and that its primal and dual are consistent. It is not a lower bound on $F$, and the
+size of the disagreement is not an error bound. The simulations of this paper do not record the ratio, and
+\citet{suteu2026energy} reports the agreement in its observed communities. A lower bound in exact arithmetic would need a split that satisfies
+every constraint exactly, and the final split satisfies them only up to the tolerance of item~(2).
+
+\emph{(5) Agreement with formulations over all coalitions.} Where every coalition can be listed,
+Program~\ref{prog:budget} is solved again with every constraint written out (\texttt{needs\_budget\_bruteforce}), so
+no separation is involved. The two values agree to within $\crBruteMax$ in \crBruteCount{} solves. This rules out a
+separation error in those instances. The direct program is itself a floating-point linear program with the solver's
+tolerances, so the agreement is between two numerical solutions.
+
+\emph{(6) Rigorous certificates.} The computations in the paper whose numerical error is bounded rigorously include
+the enclosures in ball arithmetic behind Propositions~\ref{prop:bracket}, \ref{prop:linear}, \ref{prop:linear-floor}
+and~\ref{prop:threeway} and the constants of Proposition~\ref{prop:approach-plateau-order} (Section~\ref{app:comp:theory}). Their numbers are certified. No computed
+budget carries a rigorous bound on its objective error. Items~(2) to~(5), taken together, find that in the instances
+checked the computed budgets agree with every available independent quantity to the order of floating-point rounding.
+They are numerical results with solver checks, not proofs, and no theorem of the paper depends on them.
+
+Where the text speaks of a budget computed with the exact program, it means a budget computed in this way: the optimal value of the exact
+formulation, found without sampling or approximating the set of coalitions, with every separation problem solved to solver-reported optimality under the stated tolerances.
+
+
+\input{fig-comp-pipeline}
+\input{fignotes-comp-pipeline}
+
+\subsection{Inventory}\label{app:comp:inventory}
+
+Table~\ref{tab:comp-inventory} lists every exercise whose results the paper uses, with its saved records. Records and
+instances differ when a failed attempt was solved again or a record was saved twice, and the completed count never
+includes either. The sections that follow take the exercises in turn.
+
+\begin{table}[!htbp]
+\centering
+\caption[Every computational exercise and its saved records]{Every computational exercise and its saved records.
+Records: lines in the result file. Instances: distinct instances. Done: instances with a successful result. Failed:
+instances whose every attempt failed. The records of batteries and of Shapley values belong to \citet{suteu2026choosing} and are not listed here. The table is a record of the results in the replication files. \emph{Source:} author's computations, the result files in
+\fname{paper1a/results/}, counted by \fname{checks/computational\_inventory.py}. \pkgsource{tab-comp-inventory}}
+\label{tab:comp-inventory}
+\begin{singlespace}\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.36\linewidth}rrrrl@{}}
+\toprule
+Exercise & Result file & Records & Instances & Done & Failed & Where \\
+\midrule
+Scan of random games & \fname{glove\_scan.jsonl} & \crscanrec & \crscaninst & \crscandone & \crscanfail & App.~\ref{app:scan} \\
+Weakest-cut floor & \fname{lower\_band\_check.jsonl} & \crbandrec & \crbandinst & \crbanddone & \crbandfail & Fig.~\ref{fig:band} \\
+Core fatness & \fname{threshold\_locate.jsonl} & \crlocaterec & \crlocateinst & \crlocatedone & \crlocatefail & check of Fig.~\ref{fig:locate} \\
+Threshold moments & \fname{threshold\_moments.jsonl} & \crmomentsrec & \crmomentsinst & \crmomentsdone & \crmomentsfail & Fig.~\ref{fig:moments} \\
+Tightness, first run & \fname{verify\_tightness\_extended.jsonl} & \crrthirteenxrec & \crrthirteenxinst & \crrthirteenxdone & \crrthirteenxfail & App.~\ref{app:comp:r13} \\
+Tightness, pilot & \fname{verify\_tightness\_light\_pilot.jsonl} & \crrthirteenprec & \crrthirteenpinst & \crrthirteenpdone & \crrthirteenpfail & Fig.~\ref{fig:tightsim} \\
+Tightness, core cells & \fname{verify\_tightness\_light\_core.jsonl} & \crrthirteencrec & \crrthirteencinst & \crrthirteencdone & \crrthirteencfail & Fig.~\ref{fig:tightsim} \\
+Tightness, extension & \fname{verify\_tightness\_light\_ext.jsonl} & \crrthirteenerec & \crrthirteeneinst & \crrthirteenedone & \crrthirteenefail & Fig.~\ref{fig:tightsim} \\
+Alternative indices & \fname{index-menu/menu\_values.jsonl} & \crrmenurec & \crrmenuinst & \crrmenudone & \crrmenufail & Fig.~\ref{fig:scatter-indices} \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}
+
+Deterministic computations and Monte Carlo checks that do not solve a budget for each instance (the threshold constants and the checks of proofs) are listed in
+Section~\ref{app:comp:theory}. Their outputs are single files, and they are complete.
+
+\subsection{Random games: the scan, the floor, the threshold}\label{app:comp:scan}
+
+\emph{The scan} (Appendix~\ref{app:scan}). \crscandone{} of the 1{,}920 planned games completed, with seeds derived
+from master seed 20261012. The file holds \crscanrec{} records, one per attempt. \crScanFailAtt{} attempts on \crScanFailVent{} distinct
+games, all with $T = 2{,}560$ and $n \ge 24$, are recorded as failed. In these records a failure means that a
+separation problem reached its time limit, so the attempt saved an error and no budget. It does not mean a wrong value.
+\crScanSecond{} of these games succeeded at the second attempt and \crScanThird{} at the third, and none is
+without a successful record (Appendix~\ref{app:scan}). The records do not store the time limit used by each attempt. In the 960 games with at most ten
+members the direct solution agrees to within $\crscanbrutediffmax$. \crscansecondstotalhours{} hours of single-thread
+computing in total, the longest game $\crscansecondsmax$ seconds. \emph{The weakest-cut floor} of
+Figure~\ref{fig:band}: \fname{lower\_band\_check.py} draws \crbanddone{} small games from the scan's generators
+($n = 6, 8, 12$, equal needs), solves their budgets directly over all coalitions, and compares them with the upper
+bound $\min\{1, 2\Pi/L\}$ and with the floor of Section~\ref{sec:room:band}.
+
+\emph{Core fatness} (Appendix~\ref{app:alg:locate}). \crlocatedone{} games, 30 at each of 13 values of
+$\theta$ from 0.3 to 3 for $n = 12, 16, 20$, seeds from master seed 20261019. Fatness is a linear program solved by
+constraint generation with tolerance $10^{-9}V$. A game is classified as flat when its fatness is at most
+$10^{-9}V$. The stored values are either at most $3 \times 10^{-14}V$ or at least $9.8 \times 10^{-7}V$, so no
+classification is near the cutoff. One recheck with the solver's default tolerance found a spurious $3.1 \times
+10^{-8}V$, and with tolerance $10^{-10}$ the stored class was obtained again
+(\fname{results/threshold\_locate\_flatflag\_note.txt}). This run is an independent check of Figure~\ref{fig:locate}, which is drawn from the census
+of Appendix~\ref{app:threshold:census} (record \fname{results/threshold-census/}). Logistic fits of $\theta_{1/2}(n)$, the value of
+$\theta$ at which half of the games at $n$ members have a positive budget for every target, are computed from this run
+by \fname{make\_locate\_tex.py} and are not printed.
+
+\emph{Threshold moments} (Figure~\ref{fig:moments}). \crmomentsdone{} draws, at $n = 100, 200, 400$ and four values of
+$T/n^{3/2}$, seeds from master seed 20261018. Given each draw's net positions, \fname{threshold\_moments.py} computes the expected number of
+mirroring cuts per member and the second-moment ratio of Proposition~\ref{prop:mirror}, with the bivariate
+probabilities by Gauss--Legendre quadrature, independently of the series used in the proof. No optimization is
+involved.
+
+\emph{Comparative statics} (Figures~\ref{fig:statics} to~\ref{fig:phasemap}). In random games of the same models, these
+three figures show how the budget moves with the settings of a game, with dependence between markets, and with the
+members' own variation. Each is followed by its notes.
+
+\input{fig-statics}
+\input{fignotes-statics}
+
+\input{fig-dependence}
+\input{fignotes-dependence}
+
+\input{fig-phasemap}
+\input{fignotes-phasemap}
+
+\subsection{How tight the pivotal bound becomes}\label{app:comp:r13}
+
+\emph{What and why.} Theorem~\ref{thm:pivot} gives $FL \le 2\Pi$. The simulations estimate the ratio
+$r = FL/(2\Pi)$ in random games, to see how close the budget comes to its bound as markets are added and members
+grow. For the model simulated here, Lemma~\ref{lem:fixedn} shows that $1 - r$ tends to a limit $g(n)$ as
+$\theta \to \infty$, and Lemma~\ref{lem:gn}(e) shows that $g(n)$ is of order $1/n$ in this iterated limit. The joint limit along a growth law with $\theta_n \to \infty$ is Corollary~\ref{cor:joint}. The form in which $1 - r$ approaches $g(n)$ at finite $\theta$ remains a conjecture in part: Appendix~\ref{app:approach} proves the first-order law in the number of markets and, for two needs levels, the law of the mean approach at every number of markets, while the size of that law's plateau in the simulated games, and its growth with $n$, are estimated from the simulations. The results are reported in Appendix~\ref{app:exact:more} and Figure~\ref{fig:tightsim}.
+
+\emph{Model.} Identical members, $z_{it} = a_t + \varepsilon_{it}$ with common shocks $a_t \sim N(0, 1)$ and noise
+$\varepsilon_{it} \sim N(0, \rsimnoisesd^2)$, price gap one, no storage, needs weights independent and uniform on $\{1, 2\}$,
+and $T = \operatorname{round}(\theta n^{3/2})$ markets. For each game the budget is computed as in Section~\ref{app:comp:cert}, $\Pi$, $L$ and $V$ from their closed
+forms, and $r$ follows.
+
+\emph{Seeds and pairing.} Game $k$ of the cell $(n, \theta)$ is drawn from
+\texttt{default\_rng(\allowbreak[20261012,\allowbreak{} 14,\allowbreak{} n,\allowbreak{} \(\theta\),\allowbreak{} k])}. Each cell therefore has its own random streams. Games in
+different cells are independent, there are no common random numbers across $\theta$, and the games within a cell
+are independent and identically distributed. The first run (\fname{verify\_tightness.py}) used the tag 13 in place of 14,
+so its games are different.
+
+\emph{Grids and status.} Table~\ref{tab:comp-tightness} lists every cell of the light protocol (the runs of
+\fname{sims/verify\_tightness\_light.py}, which compute for each game its budget, $\Pi$, $L$ and $V$ and nothing else) that a
+script grid plans at $\theta = 20$ or $\theta \ge 100$, with the counts in the replication files, which are what every status in the table describes. All cells up to 25
+members are complete. At 30 members, the cells $\theta = 100$
+and $\theta = 200$ are complete (\rthirtyadone{} of \rthirtyaplan{} and \rthirtybdone{} of \rthirtybplan{}), and the cell $\theta = 400$ holds none. Results for these cells that are not in the replication files are not
+counted, and nothing here or in Figures~\ref{fig:tightsim} to~\ref{fig:tightsim-pi} uses them. The cells at 40 members, listed in the script's grid, were dropped for a time
+because one game was expected to take 22 to 100 hours, and were later reinstated. The cell $\theta = 100$ is complete (\rfortyadone{} of \rfortyaplan{}), and the other cells at 40 members hold none. The pilot (45 games at $\theta = 10, 20, 50$) and the first run (\crrthirteenxdone{} games at
+$n = 10, 15, 20$, $\theta = 100, 200$, one attempt stopped at a time limit and solved again) are complete. The record of the pilot, core and extension files is in \fname{results/tightness/}. It holds their hashes, the seeds, the games planned, completed and failed in each cell, and the fitted gaps and the gaps computed from the closed form of Lemma~\ref{lem:gn} at 10, 15, 20 and 25 members.
+
+\begin{table}[!htbp]
+\centering
+\caption[The tightness simulations, cell by cell]{The tightness simulations, cell by cell. Planned: games in the
+script's grid. Done: games with a saved result in the result file. Failed: games whose every attempt failed.
+Check: games that passed the final re-separation at $10^{-9}V$. Times in minutes of one thread per game. The table reports the result file as recorded. The 40-member cells were dropped for a time and later reinstated. The cell $\theta = 100$ is complete, and the other two hold no committed game. \emph{Source:} author's simulation, no data, script \fname{sims/verify\_tightness\_light.py}, master seed 20261012,
+records counted by \fname{checks/computational\_inventory.py}. \pkgsource{tab-comp-tightness}}
+\label{tab:comp-tightness}
+\begin{singlespace}\scriptsize
+\begin{tabular}{@{}rrrrrlrrr@{}}
+\toprule
+$n$ & $\theta$ & Planned & Done & Failed & Completion & Check & Median & Longest \\
+\midrule
+\crRthirteenRows
+\bottomrule
+\end{tabular}
+\end{singlespace}
+\end{table}
+
+\emph{Solver and checks.} The separation methods are those of Section~\ref{app:comp:cert}: the exhaustive
+table where every coalition can be listed and branch and bound above (Table~\ref{tab:comp-tightness}), and in the first
+run the mixed-integer program with presolve off. Every completed game passed the final re-separation at $10^{-9}V$
+(\crFinalPassed{} of \crFinalCount{} over all tightness files), and in the 40 games of the first run small enough
+to enumerate, the direct solution agrees to within $\crrthirteenxbrutediffmax$.
+The ten games of the cell with 40 members and $\theta = 100$ were also solved again from the start at tolerance
+$10^{-9}V$, and every budget came back unchanged to within $\crFortyResolveDiffMax$ (record
+\fname{results/tightness-light-n40-theta100/}).
+
+\emph{Runtime.} Figure~\ref{fig:comp-runtime} shows how the time per game grows. Below 25 members it stays within
+minutes. At 25 members the exhaustive table of $2^{25}$ coalitions and, from $\theta = 400$, branch and bound take
+hours, and at 30 members branch and bound takes hours as well, and the spread within a cell is wide:
+at 25 members and $\theta = 400$ the fastest game took \crTwentyFiveFourMin{} minutes and the slowest
+\crTwentyFiveFourMax. This growth explains why
+the cells at 40 members were dropped at first, and the length of the runs at 30, and it is why completion is read from the
+saved records rather than assumed.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.96\textwidth, height=5.8cm, ymode=log, xmin=8, xmax=42, ymin=0.001, ymax=2000,
+  xtick={10,15,20,25,30,40}, xlabel={members $n$}, ylabel={minutes per game},
+  legend to name=compruntimelegend, legend columns=2, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tblue, thick, mark=*, mark size=1.2pt] coordinates {\crRunMedcorea};
+  \addplot[tblue, densely dashed, mark=o, mark size=1.2pt] coordinates {\crRunMaxcorea};
+  \addplot[tred, thick, mark=square*, mark size=1.2pt] coordinates {\crRunMedcoreb};
+  \addplot[tred, densely dashed, mark=square, mark size=1.2pt] coordinates {\crRunMaxcoreb};
+  \addplot[tgreen, thick, mark=triangle*, mark size=1.5pt] coordinates {\crRunMedextc};
+  \addplot[tgreen, densely dashed, mark=triangle, mark size=1.5pt] coordinates {\crRunMaxextc};
+  \legend{{$\theta = 100$, median}, {$\theta = 100$, longest}, {$\theta = 200$, median}, {$\theta = 200$, longest},
+    {$\theta = 400$, median}, {$\theta = 400$, longest}}
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{compruntimelegend} %
+\caption[Time per game in the tightness simulations]{Time per game in the tightness simulations. Median
+(solid) and longest (dashed) time per game in each completed cell, in minutes of one thread
+on a logarithmic scale. The cells with no committed game, at 30 and 40 members with $\theta = 400$ markets per $n^{3/2}$ ($\theta = T/n^{3/2}$, with $T$ markets and $n$ members) and at 40 members with
+$\theta = 200$, are not drawn (Table~\ref{tab:comp-tightness}). The figure reports the record of the simulations.
+\emph{Source:} author's simulation, no data, script \fname{sims/verify\_tightness\_light.py}, master seed 20261012, records
+counted by \fname{checks/computational\_inventory.py}. \pkgsource{fig-comp-runtime}}
+\label{fig:comp-runtime}
+\end{figure}
+
+\emph{Estimation.} \fname{checks/analyze\_tightness\_sim.py} reads the pilot, core and extension files, keeps the completed
+games, and fits for each $n$ the model $1 - r = g + b\,\theta^{-1/2}$ by least squares on the games' values at
+$\theta \ge 100$ (model~A). Its intercept estimates $g(n)$. The slope of $\log g$ on $\log n$ tests the order $1/n$,
+which predicts $-1$. Eleven variants (choices of $\theta$, a common $b$, cell medians, leaving out capped games,
+one size or the largest value per cell) check robustness. \emph{Bootstrap.} Ninety per cent intervals come from
+\(2{,}000\) replicates. Each replicate resamples the games of every $(n, \theta)$ cell that enters the fit, with replacement and
+independently across cells, and refits. Resampling within cells matches the design, because cells are independent and
+games within a cell are independent and identically distributed. The intervals describe sampling variation given
+the model. They do not cover the error of extrapolating to $\theta = \infty$. The games at 30 and 40 members
+are reported in Table~\ref{tab:comp-tightness} but not used. The script fits the sizes up to 25 members, the sizes that
+were complete at two or more values of $\theta \ge 100$ when the fit was made, and that scope was kept. The fitted slope is
+\rsimslope{} with interval \rsimslopelo{} to \rsimslopehi, and \rsimcontain{} of \rsimvariants{} variants contain $-1$.
+
+\emph{A held-out prediction.} Before any game of the cell $n = 25$, $\theta = 400$ existed, the script
+\fname{checks/predict\_tightness\_n25\_theta400.py} fitted two models to the 40 games at $n = 25$, $\theta = 100, 200$
+and saved their predictions for the new cell (version \texttt{62cac47} of the replication files). Model~A
+predicts the mean of $1 - r$, model~B, a power law $\log(1 - r) = \alpha + s \log\theta$ with limit zero, predicts its
+geometric mean. Parameter uncertainty comes from \crHoReps{} replicates that resample games within each of the two
+cells, and the predictive interval for a mean of 20 new games adds their sampling noise, taken from the
+$\theta = 200$ cell and scaled to the predicted level. The 20 games were computed and saved the next day (version \texttt{9b1a7dc}),
+and the saved predictions were then evaluated without refitting (version \texttt{0f4f2c0}). Model~A predicted \crHoPredA{} (90\%
+predictive interval \crHoLoA{} to \crHoHiA), and the simulated mean is \crHoObsMean{} (Monte Carlo standard error \crHoObsMeanSe, \crHoObsN{} games, $z = \crHoZA$). Model~B predicted
+\crHoPredB{} (\crHoLoB{} to \crHoHiB), and the simulated geometric mean is \crHoObsGeo{} (Monte Carlo standard error \crHoObsGeoSe, the same \crHoObsN{} games, $z = \crHoZB$). Both
+predictions hold. They target different statistics, so the test does not rank the models. Only after this evaluation
+was the cell added to the estimation above (version \texttt{84c5610}). The refit is not out of sample.
+
+\emph{Limits.} One model of games, one noise level and one distribution of needs. Up to 25 members, the
+extrapolation in $\theta$ rests on the functional form of model~A. The cells at 30 members would extend the size
+range of the estimate, and they are incomplete in the replication files. For this model, the order $1/n$ of $g(n)$
+in the iterated limit is proved (Lemma~\ref{lem:gn}(e)). These simulations bear on what remains conjectural: the
+approach of $1 - r$ to $g(n)$ at finite $\theta$, and the fixed-$\theta$ behaviour, which Corollary~\ref{cor:joint} does not address since it needs $\theta_n \to \infty$. More cells would add evidence on these, and they
+cannot prove them. Their incompleteness does not affect any theorem of the paper, none of which depends on them.
+
+\emph{Double counting inside the disfavoured side.} The first term of the pivotal room, $L_1 = I^- + H^-$ in
+Proposition~\ref{prop:room}(c), contains the double counting $I^-$ of the members' caps inside the disfavoured side.
+Proposition~\ref{prop:anchor-slack} bounds it by a term of order $\theta^{-1/2} + 1/t$. Figure~\ref{fig:idecay} shows
+$|I^-|/\Pi$ in the games of this section. Its median falls at a rate close to $\theta^{-1/2}$ for each $n$, and it
+lies well below the bound. This is evidence on the rate, not on the level.
+
+\input{fig-idecay}
+
+\subsection{Threshold constants and checks of proofs}\label{app:comp:theory}
+
+These computations check statements whose proofs are in Appendices~\ref{app:proofs} to~\ref{app:exact}. No proof depends on them, except
+the computer-assisted steps of Propositions~\ref{prop:bracket}, \ref{prop:linear} and~\ref{prop:linear-floor}, which
+Appendix~\ref{app:threshold:summary} states as such, and the equality $\theta_{\mathrm{three}} = \ln 3/(s_0J_{3,1})$ with
+the bound on $1/(2s_0J_a)$ of Proposition~\ref{prop:threeway} (Appendix~\ref{app:thresh:threeway}). The proof of
+Proposition~\ref{prop:approach-plateau-order} also uses constants, closed forms that are certified in ball arithmetic
+and marked as such in that proof. \fname{checks/certify\_bracket.py} encloses the mirroring
+constant of Proposition~\ref{prop:bracket} in ball arithmetic (Arb, through \fname{python-flint}), every printed ball
+contains the exact value, and the pieces near zero and in the tails are bounded by hand in the script's comments
+(record \fname{results/bracket-certificate/}). \fname{checks/thresholdproof\_certify\_upper.py} computes every number of the
+linear certificate of Proposition~\ref{prop:linear} in the same arithmetic (record
+\fname{results/threshold/}), and an earlier certificate for another weight, \fname{checks/certify\_linear\_bound.py}
+(record \fname{results/linear-bound-certificate/}), is kept as a check.
+
+\emph{The upper end and its floor.} What and why: the computer-assisted steps of
+Propositions~\ref{prop:linear} and~\ref{prop:linear-floor}, which lower the proved upper end of the threshold and show how
+far the method of Proposition~\ref{prop:linear} can go. Model: standard normal shocks and noise and zero types, so
+$s_0 = 1/\sqrt{2\pi}$, with the weight $\hat w$ of Appendix~\ref{app:threshold:summary}. Settings: Arb ball arithmetic
+through python-flint 0.9.0, \linbits{} bits for the certificate of Proposition~\ref{prop:linear} and \floorpartabits{} bits for the
+floor, Python 3.13 on 4 cores. The certificate halves cells of $[2^{-14}, 1 - 2^{-14}]$, from width $2^{-9}$ down to
+$2^{-16}$, while the certified ratio exceeds \thrlin, and the multipliers are chosen in floating point, which every
+nonnegative choice allows (Step~6 of the proof of Proposition~\ref{prop:linear}). Planned and completed: every cell, in one
+run of \linseconds{} seconds, with no cell left without a bound and no failed or excluded instance. The run of record was
+made and repeated the same day with the same result. Certified: $\theta_{\mathrm{lin}} \le
+\thrlincert$ on \lincells{} cells that cover the range without gaps, the two inequalities (E1) and (E2) of the proof
+of Proposition~\ref{prop:linear}, and $\theta_\infty$ between
+\floorinfauthlo{} and \floorinfauthhi. Checks: an independent recomputation enclosed $\theta_\infty$ again with its own
+code, between \thrinflo{} and \thrinfhi, and recomputed every $R_l$ of the certificate without Kummer's function, with the
+same largest ratio (record \fname{results/threshold-recheck/}). The script \fname{checks/thresholdproof\_lemma\_checks.py} checks
+Lemmas~\ref{lem:hazard} and~\ref{lem:hazard-tails} and Proposition~\ref{prop:linear-floor}(a) on grids and random
+weights, compares twelve $R_l$ with floating-point quadrature, and simulates Step~2 of the proof of
+Proposition~\ref{prop:linear} for the new weight, with seeds derived from master seed 20261122. Findings: the upper end
+comes down from 1.118 to \thrlin, and no weight can bring it below \thrinflo. Limits: the numbers are for
+$s_0 = 1/\sqrt{2\pi}$, and they rest on the integration routine of Arb and, in the certificate, on the guard that keeps
+the scaled form inside its domain. Deterministic, no seed.
+
+\emph{Regular covers and odd membership.} What and why: the first-moment constants of the
+regular covers of Appendix~\ref{app:thresh:covers} and checks of Proposition~\ref{prop:odd}. Model: as above. The
+constants $\theta_{m,r}$ come from the integrals of \fname{checks/kway\_independent.py}, by
+\fname{checks/thresholdproof\_cover\_constants.py}, in floating point. They are computed, not certified. Checks: a Monte Carlo test
+of the one-market probability of Proposition~\ref{prop:covers}(b) at \covmcpoints{} points, \covmcdraws{} draws each, with
+$|z|$ at most \covmcz, and an exact check on \covheldgames{} games with six members that the complements of a cover with
+zero slack are held. An independent recomputation evaluated the table again by another contour of the Laplace inversion. The script
+\fname{checks/thresholdproof\_odd\_checks.py} checked Steps~2 and~3 of an earlier proof of Proposition~\ref{prop:odd}, with a weaker
+bound, which the proof of Appendix~\ref{app:mirror} has replaced, and simulated games
+with odd and even membership (\oddsimgames{} games for each size and value of $\theta$), which give the shares printed
+after the proposition. An independent recomputation repeated the
+simulation by brute force over all cuts at 21 and 23 members. Seeds derive from master seed 20261122. Planned and
+completed: every pair $(m, r)$ of the record and every simulated game, with no failed or excluded instance. Limits: the
+comparison $\theta_{7,2} > \theta_7$ of this run is computed, not certified (the run below certifies it), and the
+simulations are at 23 members or fewer.
+
+\emph{Second moments and the lower ends for every $n$.} What and why: the certified constants at
+$m = 7$ and the comparison with every split into equal parts in Appendix~\ref{app:thresh:covers}, and checks of the proofs
+of Propositions~\ref{prop:odd} and~\ref{prop:threeway} for every $n$ and of the paragraph there on second moments over more
+parts. Model: as above. The script \fname{checks/certify\_covers.py} encloses $\ln(1/p_7)$ at the \smpoints{} ends
+and midpoints of \smcells{} cells in Arb through python-flint 0.9.0, at \smbits{} bits (128 bits for more than eight
+parts), and bounds $A_k$ from below for every $k$ from 4 to 499. Planned and completed: every cell and every $k$, in one
+run of \smseconds{} seconds on 4 cores, with no failed or excluded instance. Two earlier runs are kept in the run log of
+the record, one stopped by an error and one whose bounds for $k$ from 40 to 499 were too weak to decide, and both are
+superseded. Certified: $\theta_7$ between \smthetasevenlo{} and \smthetasevenhi, $\theta_{7,2}$ between
+\smthetaseventwolo{} and \smthetaseventwohi, their ratio between \smratiolo{} and \smratiohi, and $\theta_{7,2} > \theta_k$
+for every $k \ge 2$. The convexity of $\ln(1/p_7)$ that the two-sided enclosure uses is proved, and as a check the second
+differences on the cells are positive on \smconvexpos{} cells, undecided within the radii on \smconvexundecided, and
+negative on none. Checks: the script \fname{checks/covers\_checks.py} (seeds derived from master seed 20261123 and written into
+its record) checks the law of the overlap and the correlation of Step~2 of the proof of Proposition~\ref{prop:odd} exactly
+for odd $n$ from 5 to 31, the moments given the grand coalition's positions against simulated noise, both propositions on
+whole simulated games (no counted cut or partition fails), Steps~7 to~9 of the proof of Proposition~\ref{prop:threeway}
+for $n$ from 13 to 1{,}001, the local constants $1/(2s_0J_{a,k})$ and the ceilings of two-level schemes. These are
+computed and estimated, not certified. The script \fname{checks/second\_moment\_probe.py} evaluated $I_k/(s_0J_k)$ on
+families of overlaps for $k = 4$ and $5$ (computed, on samples, with no value below $\theta_k$). An independent enclosure
+by other code, with a different treatment of both ends, placed $A_7$ inside the interval of the certificate and gave
+certified upper bounds on $\theta_k$ for \smrecheckk{} values of $k$ (record \fname{results/thresholdproof-second-moment-recheck/}).
+These bounds give the ceiling \smnestedmax{} of two-level schemes. Findings: $\theta_{7,2}$ exceeds the constant of every
+split into equal parts, and every two-level scheme of the kind described stops below \smnestedbelow. Limits: the
+comparison is for equal parts, the numbers are for $s_0 = 1/\sqrt{2\pi}$, and they rest on the integration routine of
+Arb. The certificate is deterministic and uses no seed.
+
+\emph{A zero budget with probability tending to one.} What and why: the constants that
+Appendix~\ref{app:thresh:sharp} prints for the variance carried by the cycle statistics, and checks of its lemmas. Model:
+standard normal shocks and noise and zero types, $s_0 = 1/\sqrt{2\pi}$. The script \fname{checks/sharp\_certify\_constants.py}
+encloses $J_2$, the limits of the ratio of moments, the variances $v$ and the shares of the cycle lengths at $\theta = 0.2$, $0.4$
+and $\theta_{\mathrm{low}}$, and the same for three parts at $\theta = 0.6$ and $\theta_{\mathrm{three}}$, in the ball arithmetic of Arb
+(record \fname{results/sharp/constants\_certified.json}). It is deterministic, uses no seed, and every planned constant was
+completed. Certified: $J_2$ between \shJtwolo{} and \shJtwohi, and the constants printed in the subsection. Checks: the script
+\fname{checks/sharp\_checks.py} (master seed 20261123, every block with its seed) tests Lemma~\ref{lem:hermite-frame} by Monte
+Carlo against quadrature, Lemma~\ref{lem:cycle-moments} on simulated arrays, the mechanism by enumeration
+of all cuts or partitions in small games, and Lemma~\ref{lem:cycle-graph} by an exact enumeration of the patterns of
+up to four cycles. A first run of one check, with a faulty script, is kept in the run log and superseded. These are estimated or
+computed, not certified, and no proof rests on them. An independent recomputation by other code (record
+\fname{results/sharp-recheck/}) enclosed the constants again inside the intervals of the record and found no violation of the
+lemmas. Limits: the limits of the subsection have no rate, and the simulated shares at these sizes say nothing about the limit.
+
+\emph{The inequality $(C_4)$ and $\theta_4$.} What and why: the constant $\theta_4$ and the two proved
+neighbourhoods printed in the paragraph after Proposition~\ref{prop:covers}, and a probe of the inequality. Model: as above. The
+script \fname{checks/fourway\_certify.py} encloses $A_4$ on \cfcells{} cells, as for $A_7$ above, and the constants of the two
+neighbourhoods, in Arb at \cfbits{} bits (record \fname{results/thresholdproof-c4/c4\_certified.json}). It is deterministic and uses no seed.
+Certified: $\theta_4$ between \cfthetafourlo{} and \cfthetafourhi, the off-mass \cfoffmass{} and the radius $\|\mu - U\|_F \le \cfindepmu$. An
+independent enclosure by other code, with another formula for $p_4$, placed $\theta_4$ between \cfrecheckthetafourlo{} and
+\cfrecheckthetafourhi{} (record \fname{results/thresholdproof-c4-recheck/}). The probe (scripts \fname{checks/fourway\_frames.py} and
+\fname{checks/fourway\_s4\_probe.py}, scrambled Sobol points from master seed 20261123) screened \cfscreen{} overlaps by an
+interpolated table, whose interpolated ratio falls below $\theta_4$ at \cfscreenbelow{} of them, all inside the two neighbourhoods or where the
+table is coarse, and evaluated \cfprobecount{} overlaps directly, none below $\theta_4$. The independent check evaluated the \cfscreengap{} flagged
+overlaps outside the neighbourhoods directly and found none below. These values are computed by quasi-Monte Carlo, with an error
+of about \cfprobeerr, and are not certified. Limits: the inequality $(C_4)$ is not proved, and the probe is evidence only.
+
+\emph{The constants of the threshold with noise of any shape.} What and why: checks of the lemmas
+behind Proposition~\ref{prop:universal}, which prints no number of its own. They look for errors and are not part of any
+proof. Model: members of one type, with type zero, standard normal shocks, and noise with variance one of five laws, normal,
+uniform, Laplace, centred exponential and the two-point law $\pm1$. The script \fname{checks/shapes\_market\_checks.py}
+computes, by Fourier inversion on a lattice and with no random draw, the conditional probabilities given the noise sum
+that one halving, and that two halvings with overlap zero, mirror the grand coalition in one market, for uniform,
+Laplace and centred exponential noise, from \rvKonenmin{} to \rvKonenmax{} members, for two values of the noise sum and
+four windows (record \fname{results/anyshape/market\_checks.json}). Every planned cell was completed. The values are
+computed in floating point. With the
+window in units of the standard deviation of the tilted law, $n$ times the logarithm of the probability of one cut over
+its normal value stays at most \rvKonetiltmax{} in absolute value, while with the plain standard deviation its largest
+value grows from \rvKoneplainsmall{} to \rvKoneplainlarge{} between these sizes. And $n$ times the logarithm of the
+probability of the pair over the square of that of one cut differs from the term $c_4w(\kappa)^2$ of
+Lemma~\ref{lem:univ-transfer} by at most \rvKonedevsmall{} at \rvKonenmin{} members and \rvKonedevlarge{} at
+\rvKonenmax. The script \fname{checks/shapes\_small\_games.py} (master seed 20261130, every stream with its seed in the
+record \fname{results/anyshape/}) estimates two things. First, the tilted probability of Lemma~\ref{lem:univ-tools}(c)
+for coalitions of \rvKtwon{} members, with \rvKtworeps{} draws per cell and standard errors of at most \rvKtwosemax.
+For normal and for uniform noise every cell is within two standard errors of the normal value. For the centred
+exponential law the largest difference is \rvKtwodiff, and in the same cell it is \rvKtwodifflarge{} at \rvKtwonlarge{}
+members (standard error at most \rvKtwoselarge), which agrees with an error that tends to zero, all that the lemma
+claims. Second, the share of games with 16 and with 20 members in which some halving mirrors the grand coalition in
+every market, with all halvings enumerated, \rvgames{} games per cell, at $\theta = 0.2$, $0.4$ and $0.6$, with binomial
+standard errors of at most \rvKthreesemax. The shares of the uniform, Laplace and centred exponential laws differ from
+the normal ones by at most \rvKthreegapsixteen{} at 16 members and \rvKthreegaptwenty{} at 20. For the two-point law the
+share at $\theta = 0.2$ and 20 members is \rvKfourtwopoint{} (standard error \rvKfourtwopointse) against \rvKfournormal{}
+(\rvKfournormalse) for normal noise, and it falls from 16 to 20 members at each of the three values of $\theta$, as
+part~(d) of the proposition leads one to expect. An independent recomputation by other code (record
+\fname{results/anyshape-recheck/}, no seed) evaluated Lemmas~\ref{lem:univ-frames} and~\ref{lem:univ-transfer} with exact
+Beta and Dirichlet integrals for gamma noise (computed), the moments of Lemma~\ref{lem:univ-row} in rational arithmetic,
+and part~(d) by an enumeration of \rvlatticeconfigs{} configurations, with \rvlatticeviolations{} violations. Limits: the
+sizes are far from the limit, the simulated shares say nothing about it, and no proof rests on these checks.
+
+\emph{The plateau at a finite number of markets.} What and why: the constants of part~(e) of
+Proposition~\ref{prop:approach-plateau-order}. The script \fname{results/plateau-finite-lower/certify\_constants.py} encloses
+every constant of Steps~12 to~14, closed forms in square roots and $\pi$, in Arb at 256 bits (record \fname{certify.json} there),
+and \fname{make\_plateau\_tex.py} rounds each in the safe direction. Deterministic, no seed, every claim certified. Checks:
+\fname{checks/plateaulower\_checks.py} and \fname{checks/plateaulower\_steps.py} (master seed 20261123) test the one-market identities by quadrature,
+single steps of the proof, and the two-stage choice on \plSchemeVentures{} simulated ventures, with no violation. An independent
+recomputation (record \fname{results/plateau-finite-lower-recheck/}) enclosed the constants in two engines and found the same
+values. Limits: the bound is far from the estimated plateau, and the bound on the coefficient does not reach the simulated sizes.
+
+\emph{The constants of the order of the plateau.} What and why: the constants of parts~(a) to~(d) of
+Proposition~\ref{prop:approach-plateau-order}. The script \fname{results/plateau-order/certify\_constants.py} encloses each one,
+a closed form in square roots, $e$, $\pi$ and $\Phi(1)$, in Arb at 256 bits, and decides on the ball every inequality that the
+proof uses with the number the paper prints (record \fname{certify.json} there). The smallest ratio of part~(b) is taken over
+every class size from 4 to 2{,}000, each in its own ball. \fname{make\_plateau\_tex.py} writes a constant only if it equals the
+certified number. Deterministic, no seed, every claim certified. Check: the same script recomputes every constant with a second
+library (\fname{mpmath}, 60 digits) and finds each inside its ball. Limits: the second library shares the formulas of the
+first, so it guards against an error of arithmetic and not against a mistyped formula, and the scans of elementary inequalities
+in \fname{checks/plateau\_constants.py} remain computations in floating point, on which no step of the proof rests.
+
+\emph{Beyond the normal benchmark.} What and why: the constant $2c_0/\bar v$ of
+Table~\ref{tab:beyond}, and checks of the route of the proof of Theorem~\ref{thm:beyond} in the limit game, where the
+membership is fixed and the number of markets has grown first. Model: one type, price gap one, no storage, two needs
+levels with weight two for a half or a quarter of the members, and noise variance $1/16$ or $1$. The script
+\fname{results/gauss-universality/g5\_limit\_game.py} takes six shock laws with normal noise and memberships from \bnNmin{}
+to \bnNmaxGfive{} (\bnCellsGfive{} cells). The script \fname{g7\_limit\_game.py} takes three shock laws (normal, bimodal and
+skewed) and six noise laws (normal, Laplace, uniform, Rademacher, centred exponential and Student with five degrees of
+freedom), with memberships from \bnNmin{} to \bnLargestN{} (\bnCellsGseven{} cells). Settings: the expected value $h(s)$ of a
+coalition in one market by quadrature, through the heat kernel for normal noise and through the characteristic functions
+of shock and noise otherwise, and the budgets of the limit game and of the reference game of Lemma~\ref{lem:convex-ref} by
+linear programs over the anchors that treat each needs class alike (HiGHS through SciPy). Planned and completed: every
+cell, with no failed or excluded cell, each script in under a minute. Computed in floating point, not certified. Checks:
+for normal shock and noise the quadrature agrees with the closed form of Lemma~\ref{lem:gn}(a). In every cell the
+reference game satisfies parts~(a) to~(c) of Lemma~\ref{lem:convex-ref}, its single-coalition bound equals its budget by
+linear program, its budget lies below that of the limit game, and the tightness ratio of the limit game is at most one,
+and in the cells of \fname{g7\_limit\_game.py} the bound of Proposition~\ref{prop:iso-anyshape}(e) holds. Each check would
+detect a wrong minorant, a wrong case of Lemma~\ref{lem:convex-ref}(c), a wrong direction of the comparison of
+Lemma~\ref{lem:compare}, or a wrong constant. The independent check recomputed the table with another formula for $\bar v$ and the
+limit-game route in cells of its own (\fname{results/gauss-recheck-g5g7/recheck\_limit\_game.py}), and reproduced every value of
+the table. Findings: the values of Table~\ref{tab:beyond}, and the limit game is not convex in \bnNotConvex{} of the
+\bnCellsGseven{} cells of the second script while its tightness ratio approaches one. Limits: the cells are at fixed
+membership, so they test steps of the proof, not the thresholds of the theorem, and that the limit game is not convex is a
+computed finding in these cells, not a theorem. Deterministic, no seed. Records \fname{results/gauss-universality/} and
+\fname{results/gauss-recheck-g5g7/}.
+
+\emph{Beyond two-sided markets.} What and why: checks of Lemmas~\ref{lem:gen-form}
+to~\ref{lem:gen-slack}, Proposition~\ref{prop:gen-pi-limit} and Theorems~\ref{thm:gen-floor} and~\ref{thm:gen-exact} of
+Appendix~\ref{app:general}, and the numbers printed at the end of that appendix. Model: $K$ price systems with valuations
+$y_{ik} = A_k + b_{ik} + e_{ik}$, levels $A_k = 2.5 + G_k$ with the $G_k$ independent, uniform on $[-1, 1]$ or a rescaled
+beta law, and members' parts $e_{ik}$ independent and uniform on $[-1/2, 1/2]$, so every comparison noise has variance
+$1/6$, and $f_{jk}$ by Lemma~\ref{lem:gen-state}, computed by the trapezoid rule on two grids that agree to six digits.
+Settings: the script \fname{checks/check\_general.py} (version 1.0, master seed 20261123, every record with its seed)
+has four parts. The identities: \rsixteenIdPlanned{} random integer games with two to four systems, three to seven members and
+valuations from 0 to 12, checked in exact arithmetic on every proper coalition. The limit of $\Pi/T$: \rsixteenPiCells{} cells
+of \rsixteenPiMarkets{} simulated markets, five settings (three systems with the uniform law, with the beta law and with
+types, two systems, four systems with the beta law) and $n$ from 5 to 160. The slack: \rsixteenSlackCells{} cells of
+\rsixteenSlackMarkets{} markets at $n = 16$ and $64$. The budgets: \rsixteenBudGames{} games, \rsixteenBudReps{} per cell, with $n$
+from 6 to 12, $\theta = 25$, $100$ and $400$, weights one and two in equal numbers and three settings, solved by a linear
+program over all proper coalitions (HiGHS through SciPy, feasibility tolerances $10^{-10}$, no time limit). Planned and
+completed: every game and cell. In the identities \rsixteenIdSkipped{} games had a tie in the grand coalition, which
+Lemma~\ref{lem:gen-sandwich} excludes, and were skipped, and every linear program was solved. No other instance failed or was excluded. The parts ran in a Linux container in \rsixteenSecIdentities, \rsixteenSecPilimit, \rsixteenSecSlack{} and \rsixteenSecBudget{} seconds. Certified: nothing. The identities are exact, the means estimated with
+their Monte Carlo standard errors, and the budgets computed in floating point. Checks: each check would have detected a sign
+error in a comparison, a wrong optimal system, a missing case of Lemma~\ref{lem:gen-sandwich}(b), a wrong restriction to the
+cheapest pair, a wrong factor one half or a failure of exactness specific to three systems. The independent check of these results
+ran its own code (record \fname{results/general-recheck/}, master seeds 7700123 and 7700124): exact games with two to five
+systems, ties included, with no failure of the lemmas, and the limit of $\Pi/T$ in a model with a normal state, noise
+variances that differ by system and Laplace and skewed noise, consistent with $c_\Pi$, and it rechecked every number reported here against the record. The fuller independent check of the appendix (record \fname{results/general-full-recheck/}, master
+seed 20261201) ran its own code. It checked the lemmas on exact games with ties, computed budgets by linear program in
+four models that meet Assumption~\ref{ass:general}, estimated by Monte Carlo the moments of Steps~2 and~3 of the proof
+of Theorem~\ref{thm:gen-floor} and the limit of Proposition~\ref{prop:gen-pi-limit} with shifted types, and computed the thresholds of
+Theorems~\ref{thm:gen-floor} and~\ref{thm:gen-exact} at explicit parameters in floating point from the constants of the
+proofs, with the modulus $w$ of~\ref{cond:S2}(c) taken as a maximum over a grid. The thresholds printed beside the two theorems come from that record
+through \fname{checks/make\_general\_thresholds\_tex.py}. Findings: the numbers printed at the end of Appendix~\ref{app:general}. Limits: the budgets are at
+sizes far below the thresholds of Theorem~\ref{thm:gen-exact}, so they test the direction and the level, not the theorem's
+range, and the simulated settings have states with a density, inside Assumption~\ref{ass:gen-state}. Record
+\fname{results/general/}.
+
+\emph{The infimum of Proposition~\ref{prop:threeway}.} What and why: the hypotheses of Proposition~\ref{prop:tw-cover},
+so that the infimum that defines $\theta_{\mathrm{three}}$ is attained at the relabellings
+(Appendix~\ref{app:thresh:threeway}). The infimum had been evaluated only on a grid of overlaps, in floating point. Model:
+the law of the pair $(d, d')$ of the proof of Proposition~\ref{prop:threeway}, which normal noise and equal types fix
+whatever the variance, the common type and the law of the shocks. It checks the hypotheses of Proposition~\ref{prop:tw-cover} with $m_{\max} = 0.008$,
+$r_0 = 0.2$, $\kappa_- = 10^{-4}$, $\kappa_+ = 6$, 4,435 cells of $\kappa$, the nodes $\sigma^+ = 1 - (i/256)^2$ for
+$0 \le i \le 256$ and boxes halved one coordinate at a time to at most $14$ halvings per coordinate, all in Arb ball
+arithmetic (python-flint 0.9.0, 64 bits) with outward rounding. Script \fname{checks/threeway\_cert\_lib.py} encloses, on each
+cell, $p_3$ (from its values at the two ends, as $\mathcal T(\kappa)$ grows with $\kappa$), $\alpha$ and $\mathcal P_3$,
+$\mathcal P_4$, $\mathcal P_5$ (\fname{moment} at the two ends and \fname{moment\_lipschitz}, a certified bound of the
+derivative in $\kappa$), and, on the cells that meet $[0.04, 3.2]$, the extremes of $\mathcal G_0$, $\mathcal G_1$,
+$\mathcal G_2$ and $\mathcal G_0 + \mathcal G_1 + \mathcal G_2$ over $[0, \frac\pi6]$ (\fname{angle\_extremes}, with
+\fname{lipschitz\_theta} and \fname{lipschitz\_kappa} for Lemma~\ref{lem:tw-angle}). Elsewhere every $\Upsilon_i$ is replaced by
+$\varrho$, as Lemma~\ref{lem:tw-her} allows. Script \fname{checks/certify\_threeway\_infimum.py} computes the table
+$\bar J_3$ of Lemma~\ref{lem:tw-cells} at all 33,153 nodes (\fname{jbar}), checks~\eqref{eq:tw-N1} and~\eqref{eq:tw-N2}
+(\fname{stage\_local}, with $c_{\mathrm{erf}}$ from below and $J_{3,1}$ from above in the first and from below in the
+second), and builds the cover
+(\fname{stage\_cover}), whose leaf volumes it adds up in exact fractions. Script \fname{checks/recheck\_threeway\_infimum.py}
+replays the cover and redoes every leaf test with exact comparisons of balls, so that no leaf decision rests on a
+conversion to floating point. The tables and the values $\bar J_3$ are stored as floating-point numbers rounded outward,
+each bound moved outward by $10^{-12}$ times its size. This covers every conversion, and the few roundings to nearest
+that it does not cover move a value $\bar J_3$ by less than $2\cdot10^{-14}$, below its own padding at every node that
+a table box uses, where $\bar J_3 \ge 0.03$. The sides of
+$\mathcal T$ that bound a chord in \fname{angle\_G} are chosen in floating point at the middle of each piece. The choice
+is exact because the angle search never goes beyond 12 halvings, so every angle is a multiple of $2^{-15}\pi/6$, far
+from the angles within $2.3\cdot10^{-9}\pi/6$ of $\pi/6$ where it could fail. The results are in \fname{results/threeway\_infimum\_certified.json} and the record
+\fname{results/threeway-infimum-certificate/}. Condition~\eqref{eq:tw-N1} holds with ratio at least $1.0424$
+and~\eqref{eq:tw-N2} with ratio at most $0.8221$. The cover has 113,671 boxes, 15,510 empty, 11,442 copies, 90 relabelling
+boxes, 1,095 independence boxes and 85,534 table boxes, none left open, and their volumes add up to the root volume
+exactly. The independent check accepts every box. So Proposition~\ref{prop:tw-cover} applies, and Proposition~\ref{prop:tw-main}
+follows. The computation checks the inequalities that the lemmas reduce the claim to, and the lemmas are proved in Appendix~\ref{app:thresh:threeway}. It
+rests on the separate certificate of $J_{3,1}$ and on the integration routine of Arb.
+Planned: every cell, every node and the whole cover. Completed: all of them, in one run of 19 minutes on 24 processes, with no failed and no excluded instance. Stopping rule: a box is halved until it passes a test of
+Proposition~\ref{prop:tw-cover} or reaches the depth limit, and an interval of angles is halved until its certified bound is
+within $4\cdot10^{-5}$ (for $\mathcal G_0$) or $10^{-4}$ of the best value found, plus half the change allowed along the
+cell of $\kappa$. Checks: the script first recomputes $J_{3,1}$ with its own $p_3$ and finds an enclosure that overlaps the
+certified one, and samples recomputed on a second computer (nine cells, seven rows of the table, the whole cover) are
+identical. Findings: the infimum is attained at the relabellings. Limits: the equality holds under the assumptions of
+Proposition~\ref{prop:threeway}, and its interval is for $s_0 = 1/\sqrt{2\pi}$. It rests on the certificate of $J_{3,1}$
+and on the integration routine of Arb, and the table of cells was checked by recomputing samples, not in full.
+Deterministic, no seed, and resumable: each block of cells, nodes and boxes is saved when it finishes, and a restart skips
+the saved blocks.
+
+\emph{The local constant $J_a$.} \fname{checks/certify\_threeway\_ja.py} encloses $J_a = \int\alpha(|y|)^2/(2p_3(|y|)^2)\,dy$
+in the same arithmetic, so that every number in the statement of Proposition~\ref{prop:threeway} is certified. Written as $J_a = \int_0^\infty(\alpha/p_3)^2\,d\kappa$, the integrand lies in $[1 - 8\kappa^2, 1]$ for $\kappa \le 10^{-3}$, the piece on $[10^{-3}, 8]$ is a certified integral of the square of a quotient of two certified integrals, and the integrand is at most $2e^{-\kappa^2}/(1 - e^{-64})^2$ beyond. The result is $J_a \in [0.647987424, 0.647987428]$,
+so $1/(2s_0J_a) \in [1.934164282, 1.934164291]$ with $s_0 = 1/\sqrt{2\pi}$, printed rounded up as \thrthreelocal. The trapezoid
+value of \fname{checks/check\_three\_way.py} agrees to $10^{-3}$, and an independent quadrature lies inside the enclosure.
+Deterministic, no seed, under one second (record \fname{results/threeway-ja-certificate/}). These, with the constants of Proposition~\ref{prop:approach-plateau-order} above, are the only steps of a proof that rest on a computation. The other
+checks compare a proved formula, bound or inequality with values computed in floating point, by simulation or by
+quadrature, and they would detect a wrong constant, a sign error or a misstated condition, not prove anything.
+The other checks of this subsection derive their seeds from master seed 20261019, except \fname{check\_density.py} and \fname{check\_pivotlimit\_pi.py}
+(20261028), \fname{fig\_regimes.py} (20261012), \fname{small\_communities.py} (20261018) and
+\fname{check\_proofs.py} and \fname{verify\_new\_proofs.py} (20261006).
+
+The last \crInsTotal{} rows of Table~\ref{tab:comp-checks} name their master seeds and record folders in the coverage
+column, and their outcome column gives the completion, the findings, and whether the numbers are computed, estimated
+or certified, in that order. They are, in the order of the table,
+\begin{itemize}
+\item the rows for Proposition~\ref{prop:welfare-cost}, Appendix~\ref{app:exit-costs} and Appendix~\ref{app:approach}
+\item the reruns of Tables~\ref{tab:mirrorhet} and~\ref{tab:nongauss} and of the figures of Appendix~\ref{app:comp:scan}
+(\crInsMeasure{} rows, while the rows of the measurement of the pivotal surplus on observed data moved to
+\citet{suteu2026energy})
+\item the certificates of Proposition~\ref{prop:moved-anchor}, Theorems~\ref{thm:pivot-floor} and~\ref{thm:pivot-random}
+and Lemma~\ref{lem:gn} (\crInsCert{} rows, Appendix~\ref{app:comp:certs})
+\item Proposition~\ref{prop:replica} with Figure~\ref{fig:replica} (\crInsReplica{} rows, the exact search for a
+counterexample, the three exact examples, the figure and an independent recomputation)
+\item the results of the threshold, Propositions~\ref{prop:linear}, \ref{prop:linear-floor}, \ref{prop:covers},
+\ref{prop:odd} and~\ref{prop:threeway} (\crInsThreshold{} rows, the certificate and the floor, the checks of the
+lemmas, the covers, odd membership, the certified constants at seven sets, the checks of the second moments and the
+independent recomputations)
+\item Theorem~\ref{thm:beyond} with Table~\ref{tab:beyond} (\crInsBeyond{} rows, the two limit-game scripts and the
+independent recomputation)
+\item the results of Appendix~\ref{app:general} beyond two-sided markets (the last \crInsGeneral{} rows, the four parts
+of \fname{check\_general.py}, the independent recomputation, and the checks and the computed thresholds of the
+fuller independent check).
+\end{itemize}
+
+Table~\ref{tab:comp-checks} lists each check with the result it concerns, the coverage and the outcome
+that its saved output records, and what the output does not record. Every entry is read from the saved file in
+\fname{results/} by \fname{checks/computational\_inventory.py}. Where a script asserts a tolerance, the output saves
+the worst value and the run would have stopped had it been exceeded. Several outputs store means per grid point but
+not the number of replicates behind each, and two store figure data without any pass or fail field. Those entries
+document what was computed, and the corresponding figures show the comparison, but the record cannot confirm a
+replicate count that it does not contain. Every output file is in the replication files, and in that sense the status of each check is completed.
+
+\begin{singlespace}\scriptsize
+\rowcolors{2}{gray!12}{white}%
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-4\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr 0.245\linewidth-4\tabcolsep\relax}>{\raggedright\arraybackslash}p{0.14\linewidth}@{}}
+\caption[Checks of proofs and their saved outputs]{Checks of proofs and their saved outputs. Coverage and outcome
+are read from the saved output of each script. Missing: what the output does not record. Short labels in the table (checks K1 to K9, comparisons P1 to P4, rules R1
+to R4, outcome A, regions A to C and the like) are those of the record of the row, which defines them, and the rules
+R1 to R4 are not the appendices of this part. The table is a record of the results in the replication files. \emph{Source:} author's
+numerical computations and simulations, no data, the scripts named, outputs in \fname{paper1a/results/}, read by
+\fname{checks/computational\_inventory.py}. \pkgsource{tab-comp-checks}}
+\label{tab:comp-checks}\\
+\toprule
+\rowcolor{white}Script & Result & Coverage & Outcome & Missing \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{white}Script & Result & Coverage & Outcome & Missing \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\crCheckRows
+\end{longtable}
+\rowcolors{1}{}{}
+\end{singlespace}
+
+\input{fig-bracket}
+\input{fignotes-bracket}
+
+\input{fig-theta-theory}
+\input{fignotes-theta-theory}
+
+\subsection{The two certificates}\label{app:comp:certs}
+
+\emph{What and why.} The numbers behind Proposition~\ref{prop:moved-anchor} and behind an earlier version of
+Theorem~\ref{thm:pivot-floor}, which Appendix~\ref{app:pivot-floor} describes. The
+proposition is proved for every game and needs no number. Its printed numbers are numerical tests of it and the value
+it gives in the limit game. The
+theorem is proved for any choice of its parameters, and its table evaluates it at the sizes of the application.
+\emph{Model.} The model of Proposition~\ref{prop:tight}, with noise variance $\tau = 1/16$ or $1$, price gap one, no
+storage, and $\lfloor n/2 \rfloor$ members of needs weight two fixed before the positions are drawn, the others of
+weight one. \emph{Grids and seeds.} The table: $n = 10$, $15$, $20$, $25$, $30$ and $40$, $T = 2{,}000$, $4{,}000$ and
+$8{,}760$, both $\tau$, \pvCellsTotal{} cells, all planned cells done, no random draws
+(\fname{checks/pivotfloor\_table.py}). The simulated games of Figure~\ref{fig:pivot-floor} and of the test of the
+proposition: \maVentures{} planned and done, none failed or excluded, at $n = 10$, $15$ and $20$ and the three $T$
+(no games at $n = 20$ with $\tau = 1$), seeds $[20261117, 10, n, T, \tau\text{ index}, \text{draw}]$ written into every
+line of \fname{results/tightness-usable-constants/truth.jsonl} (\fname{checks/usable\_truth.py}). The simulated games of the
+comparison at ten members: \pvTenVentures{} in six cells, seed 20261117 (\fname{checks/pivotfloor\_sim.py}). \emph{Solver
+settings.} The moments of the theorem by Gauss--Legendre quadrature in double precision, each normal variable truncated
+at nine standard deviations, the Chernoff parameters by bounded scalar minimization, $\gamma$ by bisection on a grid of
+step $1/1024$. The budgets of the simulated games by a linear program over all coalitions (HiGHS through SciPy,
+tolerance $10^{-9}$ relative to the largest isolation cost). \emph{What is certified.} In this computation,
+nothing: the values of its table were computed and the means of the simulated games estimated. Its floors were
+certified later (next paragraph).
+\emph{Checks.} A rerun of the first table reproduced all \pvRerunCells{} cells exactly
+(\fname{results/tightness-pivot-certificate/rerun-2026-11-22/}). A second evaluation covered \pvFinerCells{} cells on a finer
+grid, and an independent recomputation evaluated \pvQuadCells{} cells with a floor by another quadrature and tested the
+lemmas and the proposition in exact arithmetic (Table~\ref{tab:comp-checks}). \emph{Findings and limits.}
+Appendices~\ref{app:band} and~\ref{app:pivot-floor}. The floors hold for exactly $\lfloor n/2 \rfloor$ members of weight
+two, not for weights drawn at random, and say nothing about the observed communities. All numbers are written by
+\fname{make\_certificates\_tex.py} into \fname{theory/certificates-data.tex}, which documents its run in
+\fname{results/tightness-pivot-certificate/certificates\_tex.run.json}.
+
+\emph{The certified floors.} \emph{What and why.} The paragraph above describes the first
+version of the pivot floor, the earlier version of Appendix~\ref{app:pivot-floor}, whose table was computed and not
+certified. Two later computations replaced it. The first certifies the \pvSOldCells{} floors of that table and the
+values of $g(n)$ of Lemma~\ref{lem:gn}. The second certifies the tables of Theorem~\ref{thm:pivot-floor} in its present
+form and of Theorem~\ref{thm:pivot-random}. The floors of both rest on the reductions of
+Lemmas~\ref{lem:pivot-onedim} to~\ref{lem:pivot-tails}. \emph{Model.} As above, with $k = \lfloor n/2 \rfloor$
+members of weight two fixed (Table~\ref{tab:pivot-floor}) or weights drawn uniformly from one and two
+(Table~\ref{tab:pivot-random}). \emph{Grids and seeds.} The earlier version's \pvSOldCells{} cells with a floor
+(\fname{checks/pivotfloor\_certify.py}, version \pvCertVersion), Table~\ref{tab:pivot-floor}, \pvSCellsTotal{} cells, and
+Table~\ref{tab:pivot-random}, \pvRCells{} cells (\fname{checks/pivotfloor\_sharpen.py}), and $g(n)$ for $n = 2$ to $60$, $100$ and
+$1{,}000$ at three noise variances (\fname{checks/certify\_gn.py}). No random draws in any of them. The tests of the
+certificate on \pvSimGames{} simulated games of ten members, master seed 20261122 (\fname{checks/pivotfloor\_sharpen\_sim.py}).
+\emph{Planned, completed, failed, excluded.} Every planned cell was completed. In \pvSCellsNone{} cells of
+Table~\ref{tab:pivot-floor} the search found no $\gamma$, which the table prints as ``none''. None failed and none was
+excluded. \emph{Solver settings and stopping rule.} The search in floating point under the rules of
+Appendix~\ref{app:pivot-floor}, fixed before the runs. The certificate in ball arithmetic at \pvCertPrec{} bits (python-flint
+\pvCertFlint), rigorous integration with tails below $10^{\pvCertTailExp}$, a cell certified when the ball of its total lies
+below $1/20$. \emph{What is certified.} Every floor and failure bound of Tables~\ref{tab:pivot-floor}
+and~\ref{tab:pivot-random}, the floors of the earlier version, and the printed values of $g(n)$. The search, the ratio of
+the means $\rho$ of Lemma~\ref{lem:gn}(a), the entries ``none'' and the simulated means are not certified. \emph{Checks.} A
+rerun, from a scratch copy of the scripts with empty record folders, reproduced every certified
+record field by field (\pvSRerunOld, \pvSRerunFixed{} and \pvSRerunRandom{} cells, and the enclosures of $g(n)$,
+\fname{results/tightness-pivot-sharpened/rerun-2026-11-23.txt}). Two independent recomputations checked the totals, evaluated cells and
+$g(n)$ by other quadratures in floating point, and tested the certificate in exact arithmetic
+(Table~\ref{tab:comp-checks}). \emph{Findings and limits.} Appendix~\ref{app:pivot-floor}. The certificate trusts the Arb
+library. No second rigorous library was used. The floors are certified, not optimal.
+
+\subsection{Independent check of stored budgets}\label{app:comp:recheck}
+
+In the first pilot of the tightness simulations, HiGHS~1.15.1 returned wrong optima, reported as optimal with zero
+gap, for a variant of the separation program with an added constraint on coalition size, through invalid cuts at the
+root node. The budgets of the paper use the program without that constraint. A missed coalition would make a stored
+budget too high, never too low, because the dual certificate is an upper bound in exact arithmetic. Every stored budget computed
+with that version was nevertheless recomputed (\fname{checks/check\_highs\_cuts.py}): by exhaustive enumeration of
+the separation problem up to 20 members, which removes the search error of separation, and above 20 members by a cross-check that solves the budget
+again with presolve off and re-separates the final anchor and mix three more times and by local search, which is
+a numerical check rather than a certification. The recheck of the observed energy communities is reported in \citet{suteu2026energy}. The record
+\fname{results/check\_highs\_cuts.txt} also covers the scan and the core-fatness games, and no stored budget of
+these changed. One flat flag of a core-fatness game differed under the
+default tolerance and was obtained as stored at tolerance $10^{-10}$ (Section~\ref{app:comp:scan}).

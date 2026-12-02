@@ -1,0 +1,26 @@
+{
+ "stats": {
+  "small_pairs": 550,
+  "L51c": 55,
+  "P37c": 550,
+  "P37d": 550,
+  "P37e": 550,
+  "P38": 550,
+  "T16a": 275,
+  "max_gap_G": 0.16764250169188294,
+  "P36": 550,
+  "P37b": 550,
+  "L52a_phi": 81,
+  "L52a_c0": 16,
+  "L52b": 17,
+  "limit_cells": 1323,
+  "T12a": 1323,
+  "T15b": 1323,
+  "T16b": 1323,
+  "limit_floor_binds": 333,
+  "limit_skipped_stable_target": 9,
+  "T17a": 1
+ },
+ "n_failures": 0,
+ "runtime_s": 10.7
+}
