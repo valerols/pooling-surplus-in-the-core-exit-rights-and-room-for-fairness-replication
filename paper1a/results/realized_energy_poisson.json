@@ -1,0 +1,176 @@
+{
+ "ventures": 5346,
+ "observed_zero_budgets": 5,
+ "observed_mirroring_cuts": 5,
+ "S": 22.427964165959,
+ "poisson_p_ge_obs": 0.9999976911928802,
+ "poisson_p_le_obs": 1.0907391234128096e-05,
+ "poissonbinomial_p_ge_obs": 0.9999990235979352,
+ "poissonbinomial_p_le_obs": 5.0434520780647795e-06,
+ "S_binom": 4.428382807180376,
+ "poisson_p_ge_obs_binom": 0.4542510333550739,
+ "poisson_p_le_obs_binom": 0.7151134403775266,
+ "by_n": {
+  "10": {
+   "ventures": 932,
+   "S": 9.763710145555555,
+   "S_binom": 2.0608292868824574,
+   "observed": 2
+  },
+  "12": {
+   "ventures": 971,
+   "S": 6.488547816079744,
+   "S_binom": 1.283825189411493,
+   "observed": 0
+  },
+  "14": {
+   "ventures": 989,
+   "S": 3.778410599733049,
+   "S_binom": 0.6918412476123421,
+   "observed": 3
+  },
+  "16": {
+   "ventures": 980,
+   "S": 1.3747402175566346,
+   "S_binom": 0.23142268997560433,
+   "observed": 0
+  },
+  "18": {
+   "ventures": 980,
+   "S": 0.7563538385953612,
+   "S_binom": 0.12020485631460442,
+   "observed": 0
+  },
+  "20": {
+   "ventures": 494,
+   "S": 0.2662015484386584,
+   "S_binom": 0.040259536983874966,
+   "observed": 0
+  }
+ },
+ "largest_E": [
+  {
+   "n": 12,
+   "theta": 0.5,
+   "rep": 61,
+   "rho_min": 1.201974638689882,
+   "E": 0.4277784351881233,
+   "F_zero": false
+  },
+  {
+   "n": 10,
+   "theta": 0.3,
+   "rep": 70,
+   "rho_min": 1.2665687574804363,
+   "E": 0.40339439957297274,
+   "F_zero": false
+  },
+  {
+   "n": 10,
+   "theta": 0.6,
+   "rep": 87,
+   "rho_min": 1.2768945787443062,
+   "E": 0.34286212446076864,
+   "F_zero": false
+  },
+  {
+   "n": 10,
+   "theta": 0.6,
+   "rep": 71,
+   "rho_min": 1.241104131653669,
+   "E": 0.3007644328433382,
+   "F_zero": false
+  },
+  {
+   "n": 14,
+   "theta": 0.3,
+   "rep": 155,
+   "rho_min": 1.2337052048631794,
+   "E": 0.2989304666043797,
+   "F_zero": false
+  },
+  {
+   "n": 12,
+   "theta": 0.6,
+   "rep": 65,
+   "rho_min": 1.2065993255034098,
+   "E": 0.28637950584508687,
+   "F_zero": false
+  },
+  {
+   "n": 12,
+   "theta": 0.3,
+   "rep": 132,
+   "rho_min": 1.2661485814392013,
+   "E": 0.2825701608814518,
+   "F_zero": false
+  },
+  {
+   "n": 10,
+   "theta": 0.7,
+   "rep": 30,
+   "rho_min": 1.2247727929655243,
+   "E": 0.27282221392871686,
+   "F_zero": false
+  },
+  {
+   "n": 10,
+   "theta": 0.5,
+   "rep": 63,
+   "rho_min": 1.3212087334690008,
+   "E": 0.2574498993717862,
+   "F_zero": false
+  },
+  {
+   "n": 14,
+   "theta": 0.6,
+   "rep": 126,
+   "rho_min": 1.2114460898657327,
+   "E": 0.25144786318661205,
+   "F_zero": false
+  }
+ ],
+ "check_outliers": [
+  {
+   "n": 10,
+   "theta": 0.6,
+   "rep": 96,
+   "recorded": -3.0899211199707106,
+   "recomputed": -3.089921119970711,
+   "E_venture": 0.12920020904843957
+  },
+  {
+   "n": 10,
+   "theta": 0.6,
+   "rep": 182,
+   "recorded": -2.478957920309138,
+   "recomputed": -2.4789579203091385,
+   "E_venture": 0.24577592831555944
+  },
+  {
+   "n": 14,
+   "theta": 0.6,
+   "rep": 155,
+   "recorded": -2.38237238329456,
+   "recomputed": -2.382372383294559,
+   "E_venture": 0.2472796492754601
+  },
+  {
+   "n": 14,
+   "theta": 0.7,
+   "rep": 76,
+   "recorded": -3.4740697800929583,
+   "recomputed": -3.4740697800929574,
+   "E_venture": 0.0800323832823514
+  },
+  {
+   "n": 14,
+   "theta": 0.9,
+   "rep": 3,
+   "recorded": -7.046014390844911,
+   "recomputed": -7.04601439084491,
+   "E_venture": 0.0028108907170093685
+  }
+ ],
+ "note": "Poisson calibration of the realized first moment of mirroring cuts at rho_min >= 1.2. Numerical, first moment; p_x by Monte Carlo."
+}

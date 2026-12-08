@@ -1,0 +1,149 @@
+\NeedsTeXFormat{LaTeX2e}
+\expandafter\ifx\csname @currpath\endcsname\relax\def\@currpath{}\fi
+\ProvidesPackage{\@currpath research-style}[2026/10/27 v1.1 thesis typography, merged family style]
+\newif\ifrs@classic
+\DeclareOption{classic}{\rs@classictrue}
+\ProcessOptions\relax
+\PassOptionsToPackage{hyphens}{url}
+
+\RequirePackage{iftex}
+\ifPDFTeX
+  \RequirePackage[T1]{fontenc}
+  \RequirePackage[utf8]{inputenc}
+\fi
+\RequirePackage{libertine}          %
+\RequirePackage{amsmath,amssymb,amsthm,mathtools}
+\RequirePackage[USenglish]{babel}
+\RequirePackage{microtype}
+
+\RequirePackage[a4paper,margin=1in]{geometry}
+\RequirePackage{setspace}
+\doublespacing
+\RequirePackage{xcolor}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs,array,tabularx,multirow}
+\RequirePackage{enumitem}
+\setlist{itemsep=0.15em, topsep=0.4em}
+\RequirePackage{caption}
+\captionsetup{font={small,stretch=1.1}, labelsep=colon, justification=justified,
+  singlelinecheck=true}
+\RequirePackage{subcaption}
+\captionsetup[sub]{font={small}, labelformat=parens, labelsep=space}
+
+\definecolor{tblue}{RGB}{0,0,255}
+\definecolor{tred}{RGB}{225,0,0}
+\definecolor{tviolet}{RGB}{150,60,215}
+\definecolor{tcyan}{RGB}{0,185,225}
+\definecolor{tgreen}{RGB}{0,140,70}
+\definecolor{tgray}{RGB}{105,105,105}
+\definecolor{boxgray}{RGB}{244,244,248}
+\definecolor{corefill}{RGB}{205,225,255}
+
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathreplacing,
+  shapes.geometric,fit,backgrounds}
+\RequirePackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepgfplotslibrary{fillbetween}
+\tikzset{
+  axis/.style={-{Stealth[length=2.2mm]}, thin, black},
+  guide/.style={densely dotted, thick, black},
+  dot/.style={circle, fill=black, inner sep=1.5pt},
+  odot/.style={circle, draw=black, fill=white, inner sep=1.5pt},
+  lbl/.style={font=\footnotesize},
+  curvelbl/.style={font=\footnotesize\itshape, sloped},
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, inner sep=5pt},
+}
+\pgfplotsset{
+  thesis/.style={
+    axis lines=left,
+    axis line style={-{Stealth[length=2.2mm]}, thin},
+    tick style={thin, black},
+    tick label style={font=\footnotesize},
+    label style={font=\small},
+    legend style={draw=none, fill=none, font=\footnotesize},
+    legend cell align=left,
+    every axis plot/.append style={thick},
+    every axis x label/.style={at={(rel axis cs:0.5,0)}, anchor=north, yshift=-14pt, font=\small},
+    every axis y label/.style={at={(rel axis cs:0,1)}, anchor=south, yshift=5pt, font=\small},
+    clip=false,
+  },
+}
+
+\ifrs@classic %
+  \pgfplotsset{thesis/.append style={
+    every axis x label/.style={at={(rel axis cs:1,0)}, anchor=west, xshift=5pt, font=\small}}}
+\fi
+
+\RequirePackage[skins,breakable]{tcolorbox}
+\tcbset{thesisbox/.style={enhanced, breakable, arc=0pt, outer arc=0pt,
+  left=9pt, right=9pt, top=6pt, bottom=6pt, before skip=12pt, after skip=12pt,
+  fontupper=\small\setstretch{1.25}}}
+\newtcolorbox{bigidea}{thesisbox, colback=boxgray, colframe=tblue,
+  boxrule=0pt, leftrule=2.5pt}
+\newtcolorbox{casestudy}[1]{thesisbox, colback=white, colframe=tgray, boxrule=0.5pt,
+  colbacktitle=boxgray, coltitle=black, fonttitle=\small\bfseries,
+  title={Case study: #1}}
+\newtcolorbox{foryourinfo}[1]{thesisbox, colback=white, colframe=tgray, boxrule=0.5pt,
+  colbacktitle=boxgray, coltitle=black, fonttitle=\small\bfseries,
+  title={For your information: #1}}
+\newtcolorbox{quickquiz}{thesisbox, colback=boxgray, colframe=tviolet,
+  boxrule=0pt, leftrule=2.5pt, fonttitle=\small\bfseries, coltitle=black,
+  title={Quick Quiz}, attach title to upper={\ }, }
+\newtcolorbox{statusbox}{thesisbox, colback=boxgray, colframe=tred,
+  boxrule=0pt, leftrule=2.5pt}
+
+\newtheoremstyle{plainbreak}{\topsep}{\topsep}{\itshape}{}{\bfseries}{.}{\newline}
+  {\thmname{#1}\thmnumber{ #2}\thmnote{ {\mdseries(#3)}}}
+\newtheoremstyle{definitionbreak}{\topsep}{\topsep}{\normalfont}{}{\bfseries}{.}{\newline}
+  {\thmname{#1}\thmnumber{ #2}\thmnote{ {\mdseries(#3)}}}
+\ifrs@classic\theoremstyle{plain}\else\theoremstyle{plainbreak}\fi
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\ifrs@classic\theoremstyle{definition}\else\theoremstyle{definitionbreak}\fi
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newtheorem*{claim}{Claim}
+
+\RequirePackage[round,authoryear]{natbib}
+\setlength{\bibsep}{4pt plus 1pt}
+\RequirePackage{url}
+\urlstyle{same}
+\RequirePackage[colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue,
+  bookmarksnumbered=true]{hyperref}
+
+\defcitealias{red2018}{Directive 2018/2001}
+\defcitealias{iemd2019}{Directive 2019/944}
+
+\newcommand{\thesistitlepage}[5]{%
+  \begin{titlepage}
+    \centering
+    \null\vspace*{3.2cm}
+    {\fontsize{20}{26}\selectfont #1\par}
+    \vspace{0.6cm}
+    {\large\itshape #2\par}
+    \vspace{1.1cm}
+    {\large #3\par}
+    \vspace{0.4cm}
+    {\large #4\par}
+    \vfill
+    {\small #5\par}
+    \vspace*{1cm}
+  \end{titlepage}}
+
+\newcommand{\lei}{\text{ lei}}
+\newcommand{\kWh}{\,\mathrm{kWh}}
+\newcommand{\abar}{\bar{\alpha}}
+\newcommand{\R}{\mathbb{R}}
+\ExplSyntaxOn
+\NewDocumentCommand{\fname}{m}{\group_begin:
+  \tl_set:Nn \l_tmpa_tl {#1}
+  \tl_replace_all:Nnn \l_tmpa_tl {/} {/\allowbreak}
+  \tl_replace_all:Nnn \l_tmpa_tl {\_} {\_\allowbreak}
+  \texttt{\l_tmpa_tl}
+  \group_end:}
+\ExplSyntaxOff
+\endinput

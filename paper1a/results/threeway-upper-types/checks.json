@@ -1,0 +1,1206 @@
+{
+ "script": "paper1a/code/checks/threeway_upper_types_checks.py",
+ "master_seed": 20261202,
+ "block": 41,
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "U1": {
+  "what": "Lemma G: F(m) = gamma(s T(c) - m) against p_3(c); 11 values of c, both signs, 648 polar and 200 random shifts per sign; rotation invariance; gradient and Hessian of ln F at 0 (central differences); midpoint log-concavity on 60 random segments per (c, s)",
+  "seed": [
+   20261202,
+   41,
+   1
+  ],
+  "largest relative excess (F(m) - p_3(c))/p_3(c) over all shifts": -1.5656028995727346e-10,
+  "where (c, s, m)": [
+   3.0,
+   1.0,
+   6.123233995736766e-20,
+   0.001
+  ],
+  "largest |F(R m) - F(m)|/p_3 (R: rotation by 120 degrees)": 4.672365724886753e-15,
+  "largest |grad ln F(0)| (central differences)": 4.3640593453779054e-08,
+  "largest eigenvalue of the Hessian of ln F at 0 (should be negative)": -0.00031334031971951817,
+  "smallest ln F(m_lam) - (1-lam) ln F(m0) - lam ln F(m1) (log-concavity; should be >= 0)": 6.852942053654101e-07,
+  "smallest and largest (p_3 - F(m))/(|m|^2 p_3) at |m| = 0.01 (quadratic decay)": [
+   0.00015563323411525525,
+   0.49978756573949473
+  ],
+  "largest relative difference of p_3 between the two quadratures": 2.6646235533882953e-15,
+  "rows": [
+   {
+    "c": 0.02,
+    "p_3(c)": 0.0006613301212970825,
+    "max over shifts of (F(m) - p_3)/p_3": -4.997999194711925e-07
+   },
+   {
+    "c": 0.05,
+    "p_3(c)": 0.004124649938073237,
+    "max over shifts of (F(m) - p_3)/p_3": -4.987517360747576e-07
+   },
+   {
+    "c": 0.1,
+    "p_3(c)": 0.01637578230222032,
+    "max over shifts of (F(m) - p_3)/p_3": -4.950296555407788e-07
+   },
+   {
+    "c": 0.2,
+    "p_3(c)": 0.06359548955785732,
+    "max over shifts of (F(m) - p_3)/p_3": -4.804710064154163e-07
+   },
+   {
+    "c": 0.35,
+    "p_3(c)": 0.18003421172091483,
+    "max over shifts of (F(m) - p_3)/p_3": -4.4301805261021644e-07
+   },
+   {
+    "c": 0.5,
+    "p_3(c)": 0.32770508565867296,
+    "max over shifts of (F(m) - p_3)/p_3": -3.918416825865829e-07
+   },
+   {
+    "c": 0.75,
+    "p_3(c)": 0.5748970912133617,
+    "max over shifts of (F(m) - p_3)/p_3": -2.936944556633299e-07
+   },
+   {
+    "c": 1.0,
+    "p_3(c)": 0.7649851201425457,
+    "max over shifts of (F(m) - p_3)/p_3": -2.0055096508856824e-07
+   },
+   {
+    "c": 1.5,
+    "p_3(c)": 0.9491609547993318,
+    "max over shifts of (F(m) - p_3)/p_3": -7.044529621789411e-08
+   },
+   {
+    "c": 2.0,
+    "p_3(c)": 0.9929833992939807,
+    "max over shifts of (F(m) - p_3)/p_3": -1.5603317574954254e-08
+   },
+   {
+    "c": 3.0,
+    "p_3(c)": 0.9999668642544995,
+    "max over shifts of (F(m) - p_3)/p_3": -1.5656028995727346e-10
+   }
+  ],
+  "pass": true,
+  "seconds": 2.7
+ },
+ "U2": {
+  "what": "Lemma B, n = 12..600: the spectrum of Sigma'_n, the norm of Lt^{-1} - I, and the dilation needed",
+  "largest max|eigenvalue - 1|/beta_n (should be <= 1)": 0.49999999999999856,
+  "largest ||Lt^{-1} - I||/beta_n (should be <= 1)": 0.2664276356868979,
+  "largest (smallest c needed)/c'_n (should be <= 1)": 0.9941774838002622,
+  "number of n with a needed c above 1 (a dilation is needed)": 392,
+  "rows": [
+   {
+    "n": 12,
+    "sizes": [
+     4,
+     4,
+     4
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9999999999999998,
+     1.0000000000000002
+    ],
+    "beta_n": 0.19444444444444442,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0,
+    "c'_n": 1.5046296296296295
+   },
+   {
+    "n": 13,
+    "sizes": [
+     5,
+     4,
+     4
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9230769230769231,
+     1.0650887573964498
+    ],
+    "beta_n": 0.1775147928994083,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.1140359040996415,
+    "c'_n": 1.4592626308602639
+   },
+   {
+    "n": 14,
+    "sizes": [
+     5,
+     5,
+     4
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9183673469387758,
+     1.0714285714285712
+    ],
+    "beta_n": 0.16326530612244897,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.118033988749895,
+    "c'_n": 1.421282798833819
+   },
+   {
+    "n": 15,
+    "sizes": [
+     5,
+     5,
+     5
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9999999999999998,
+     1.0000000000000002
+    ],
+    "beta_n": 0.1511111111111111,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0,
+    "c'_n": 1.389037037037037
+   },
+   {
+    "n": 100,
+    "sizes": [
+     34,
+     33,
+     33
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9900000000000003,
+     1.0097999999999998
+    ],
+    "beta_n": 0.0204,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.014964539816929,
+    "c'_n": 1.051208
+   },
+   {
+    "n": 101,
+    "sizes": [
+     34,
+     34,
+     33
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9899029506911089,
+     1.00990099009901
+    ],
+    "beta_n": 0.020194098617782572,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0150384378451047,
+    "c'_n": 1.0506890704755212
+   },
+   {
+    "n": 102,
+    "sizes": [
+     34,
+     34,
+     34
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9999999999999998,
+     1.0000000000000002
+    ],
+    "beta_n": 0.019992310649750097,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0,
+    "c'_n": 1.050180548959299
+   },
+   {
+    "n": 599,
+    "sizes": [
+     200,
+     200,
+     199
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9983249767977238,
+     1.0016694490818028
+    ],
+    "beta_n": 0.0033500464045529417,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0025094142341708,
+    "c'_n": 1.008380727354697
+   },
+   {
+    "n": 600,
+    "sizes": [
+     200,
+     200,
+     200
+    ],
+    "eigenvalues of Sigma'_n": [
+     0.9999999999999998,
+     1.0000000000000002
+    ],
+    "beta_n": 0.0033444444444444446,
+    "smallest c with Lt^{-1} sqrt3 Q^T T_nu(1) in T(c)": 1.0,
+    "c'_n": 1.0083667037037038
+   }
+  ],
+  "pass": true,
+  "seconds": 0.0
+ },
+ "U3": {
+  "what": "Claim 1 and Lemma B end to end, small games (six with types, two with equal types), 16 partitions x 3 markets, 400000 simulated noise vectors per case",
+  "seed": [
+   20261202,
+   41,
+   3
+  ],
+  "largest |z| of simulated against quadrature": 2.4148216931604822,
+  "largest (quadrature - p_3(c'_n kappa))/p_3(c'_n kappa) (should be <= 0)": -0.007986455866734684,
+  "cases with probability above p_3(kappa) itself": 4,
+  "cases": [
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.3121054677455777,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.06189,
+     0.061147469987084875,
+     0.06264094514897615
+    ],
+    "quadrature": 0.06205788438102115,
+    "z-score": -0.44010245175608603,
+    "p_3(c'_n kappa)": 0.2781311580329854,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.3121054677455777,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.5274775,
+     0.5259300690409218,
+     0.529024403176327
+    ],
+    "quadrature": 0.5291073719718886,
+    "z-score": -2.0651454039501913,
+    "p_3(c'_n kappa)": 0.9499809533649717,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.3121054677455777,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.954865,
+     0.9542172601756227,
+     0.955504002861367
+    ],
+    "quadrature": 0.9543514120935866,
+    "z-score": 1.5562413494725433,
+    "p_3(c'_n kappa)": 0.9999687455287025,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.35587023129372447,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.1295625,
+     0.12852533505169716,
+     0.13060678024346756
+    ],
+    "quadrature": 0.12868234380109803,
+    "z-score": 1.6624248004710926,
+    "p_3(c'_n kappa)": 0.2781311580329854,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.35587023129372447,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.74714,
+     0.7457906322915504,
+     0.74848462068892
+    ],
+    "quadrature": 0.7465546248873294,
+    "z-score": 0.8511209284213924,
+    "p_3(c'_n kappa)": 0.9499809533649717,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 12,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.35587023129372447,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.9906475,
+     0.9903444546554823,
+     0.9909411210778485
+    ],
+    "quadrature": 0.9906600199702973,
+    "z-score": -0.0823186050011,
+    "p_3(c'_n kappa)": 0.9999687455287025,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.7555085850755943,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.0372975,
+     0.036714694684871034,
+     0.03788919281939337
+    ],
+    "quadrature": 0.036996681605813556,
+    "z-score": 1.0079502720677709,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.7555085850755943,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.3452,
+     0.3437281095012576,
+     0.3466748638685863
+    ],
+    "quadrature": 0.3450472490007234,
+    "z-score": 0.20322156230236543,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 1.7555085850755943,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.93808,
+     0.9373288861276601,
+     0.9388226993125135
+    ],
+    "quadrature": 0.9385583399270865,
+    "z-score": -1.259808462950281,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 1.3434659962564204,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.0598375,
+     0.05910667309471742,
+     0.060576781465385
+    ],
+    "quadrature": 0.05967625326893569,
+    "z-score": 0.43050821044384757,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 1.3434659962564204,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.52783,
+     0.5262826261656963,
+     0.5293768392807976
+    ],
+    "quadrature": 0.5287880675869953,
+    "z-score": -1.213883980732836,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 1.3434659962564204,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.9483975,
+     0.9477076057550683,
+     0.9490787815084686
+    ],
+    "quadrature": 0.948338610999083,
+    "z-score": 0.16826718378243405,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.0748684251519625,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.0016975,
+     0.001574622570574766,
+     0.0018299487319224448
+    ],
+    "quadrature": 0.0017839507458081373,
+    "z-score": -1.2956718881959532,
+    "p_3(c'_n kappa)": 0.2530860266985902,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.0748684251519625,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.055505,
+     0.05479969482198178,
+     0.0562188429559814
+    ],
+    "quadrature": 0.0548038482279675,
+    "z-score": 1.948388384274378,
+    "p_3(c'_n kappa)": 0.9333617113636672,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.0748684251519625,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.743585,
+     0.7422294616480953,
+     0.7449358596161593
+    ],
+    "quadrature": 0.7436594651172385,
+    "z-score": -0.10786664605113867,
+    "p_3(c'_n kappa)": 0.999912700868459,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 1.7109401616879703,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.037885,
+     0.037297762936458666,
+     0.03848111328321412
+    ],
+    "quadrature": 0.037737789164911446,
+    "z-score": 0.48857903755328713,
+    "p_3(c'_n kappa)": 0.2530860266985902,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 1.7109401616879703,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.34957,
+     0.3480937267374521,
+     0.3510491626942379
+    ],
+    "quadrature": 0.3484441804200884,
+    "z-score": 1.4943639129413817,
+    "p_3(c'_n kappa)": 0.9333617113636672,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 14,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 1.7109401616879703,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.9606175,
+     0.9600102910818534,
+     0.9612158614621776
+    ],
+    "quadrature": 0.9604911685706824,
+    "z-score": 0.41015463638429334,
+    "p_3(c'_n kappa)": 0.999912700868459,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.060439520772362,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.00234,
+     0.0021949682647135183,
+     0.0024945906967622157
+    ],
+    "quadrature": 0.0022859190743939515,
+    "z-score": 0.7162104199643776,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.060439520772362,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.0658025,
+     0.06503829904942861,
+     0.06657504093605417
+    ],
+    "quadrature": 0.06648479470927905,
+    "z-score": -1.7321286101800317,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.060439520772362,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.6432575,
+     0.6417715768946093,
+     0.6447406714417578
+    ],
+    "quadrature": 0.6438962773687404,
+    "z-score": -0.8436907794069715,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 2.173211471115762,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.01411,
+     0.013749124581838404,
+     0.014480208303648564
+    ],
+    "quadrature": 0.013974001884382773,
+    "z-score": 0.7327541804185108,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 2.173211471115762,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.2251525,
+     0.22386073098510129,
+     0.2264495482349771
+    ],
+    "quadrature": 0.22519288481730437,
+    "z-score": -0.061146835457366336,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "two clusters",
+    "partition": "random",
+    "|mean of d| (shift)": 2.173211471115762,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.9085225,
+     0.9076251617410029,
+     0.9094119914341781
+    ],
+    "quadrature": 0.9080455582376422,
+    "z-score": 1.0438910461786315,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.5023051349873997,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.00043,
+     0.0003703701617182969,
+     0.0004992254866850958
+    ],
+    "quadrature": 0.00039928228991440785,
+    "z-score": 0.9724460787564666,
+    "p_3(c'_n kappa)": 0.21205962037317388,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.5023051349873997,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.0395525,
+     0.0389528908370245,
+     0.04016095335361589
+    ],
+    "quadrature": 0.0395505148301933,
+    "z-score": 0.006441905094502729,
+    "p_3(c'_n kappa)": 0.8949780703322332,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 3.5023051349873997,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.384865,
+     0.3833582370158433,
+     0.3863739744759976
+    ],
+    "quadrature": 0.38376420047188087,
+    "z-score": 1.431635762451469,
+    "p_3(c'_n kappa)": 0.9995635545906268,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "random",
+    "|mean of d| (shift)": 1.5928790149994676,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.0398475,
+     0.039245732874652633,
+     0.04045810564968218
+    ],
+    "quadrature": 0.03943345307484292,
+    "z-score": 1.345499145497656,
+    "p_3(c'_n kappa)": 0.21205962037317388,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "random",
+    "|mean of d| (shift)": 1.5928790149994676,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.4306725,
+     0.42913862415670895,
+     0.43220770747312226
+    ],
+    "quadrature": 0.4318946373374333,
+    "z-score": -1.5604385032665986,
+    "p_3(c'_n kappa)": 0.8949780703322332,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 20,
+    "types": "skewed",
+    "partition": "random",
+    "|mean of d| (shift)": 1.5928790149994676,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.943865,
+     0.943147385710046,
+     0.9445740886129147
+    ],
+    "quadrature": 0.9431300474433553,
+    "z-score": 2.0070679549375146,
+    "p_3(c'_n kappa)": 0.9995635545906268,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 2.930942594442239,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.0028675,
+     0.0027064943438683455,
+     0.003038054485484697
+    ],
+    "quadrature": 0.0029704501340890423,
+    "z-score": -1.1964423141411,
+    "p_3(c'_n kappa)": 0.1820555078269652,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 2.930942594442239,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.082245,
+     0.08139758600997356,
+     0.08310043815100242
+    ],
+    "quadrature": 0.08247449127600681,
+    "z-score": -0.5276273264396963,
+    "p_3(c'_n kappa)": 0.8548938963299796,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 2.930942594442239,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.6878775,
+     0.6864397353733626,
+     0.6893116559102755
+    ],
+    "quadrature": 0.6874401042066735,
+    "z-score": 0.5967886274455705,
+    "p_3(c'_n kappa)": 0.9986531351586191,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.7266925414384686,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.1089925,
+     0.10803050176755791,
+     0.10996200863237224
+    ],
+    "quadrature": 0.1080547118395129,
+    "z-score": 1.9104856439908138,
+    "p_3(c'_n kappa)": 0.1820555078269652,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.7266925414384686,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.6815275,
+     0.6800819734810207,
+     0.6829695397722458
+    ],
+    "quadrature": 0.6810077238424641,
+    "z-score": 0.7053103345145608,
+    "p_3(c'_n kappa)": 0.8548938963299796,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 31,
+    "types": "uniform",
+    "partition": "random",
+    "|mean of d| (shift)": 0.7266925414384686,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.98439,
+     0.9840011625426879,
+     0.9847695333835484
+    ],
+    "quadrature": 0.9846920654627775,
+    "z-score": -1.5560464263913565,
+    "p_3(c'_n kappa)": 0.9986531351586191,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.13675,
+     0.13568871254922688,
+     0.13781826468976377
+    ],
+    "quadrature": 0.13733682462473698,
+    "z-score": -1.0782617381454778,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.762695,
+     0.7613740574143166,
+     0.7640108967885832
+    ],
+    "quadrature": 0.7643155293406352,
+    "z-score": -2.4148216931604822,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.9915725,
+     0.9912844468022406,
+     0.9918511111638606
+    ],
+    "quadrature": 0.9915941871761568,
+    "z-score": -0.1502367427131433,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.137095,
+     0.13603258002843438,
+     0.13816439058385988
+    ],
+    "quadrature": 0.13733682462473698,
+    "z-score": -0.4443409993439783,
+    "p_3(c'_n kappa)": 0.26444794356888857,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.7647625,
+     0.7634455154117179,
+     0.7660743990790233
+    ],
+    "quadrature": 0.7643155293406352,
+    "z-score": 0.6660505412493088,
+    "p_3(c'_n kappa)": 0.9414375221906158,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 13,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.991585,
+     0.9912971550404582,
+     0.9918634026855456
+    ],
+    "quadrature": 0.9915941871761568,
+    "z-score": -0.0636436671394278,
+    "p_3(c'_n kappa)": 0.999944971124026,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.13749,
+     0.13642628615652602,
+     0.13856067686868112
+    ],
+    "quadrature": 0.13728109384475637,
+    "z-score": 0.3839204170648539,
+    "p_3(c'_n kappa)": 0.2530860266985902,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.765305,
+     0.7639890611393951,
+     0.7666158429311063
+    ],
+    "quadrature": 0.7642461305543482,
+    "z-score": 1.5777070756730989,
+    "p_3(c'_n kappa)": 0.9333617113636672,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "sorted blocks (large shift)",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.991725,
+     0.991439498236824,
+     0.9920010568000854
+    ],
+    "quadrature": 0.9919269422123855,
+    "z-score": -1.4272440188495206,
+    "p_3(c'_n kappa)": 0.999912700868459,
+    "p_3(kappa)": 0.9929833992939807
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 0.3,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.137685,
+     0.1366206485016349,
+     0.13875631077804818
+    ],
+    "quadrature": 0.13728109384475637,
+    "z-score": 0.7422845889598263,
+    "p_3(c'_n kappa)": 0.2530860266985902,
+    "p_3(kappa)": 0.13636929374600434
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 1.0,
+    "sign": -1.0,
+    "simulated (Wilson 95%)": [
+     0.7639975,
+     0.7626790458673307,
+     0.7653108833173894
+    ],
+    "quadrature": 0.7642461305543482,
+    "z-score": -0.3704575539831741,
+    "p_3(c'_n kappa)": 0.9333617113636672,
+    "p_3(kappa)": 0.7649851201425457
+   },
+   {
+    "n": 14,
+    "types": "equal",
+    "partition": "random",
+    "|mean of d| (shift)": 0.0,
+    "kappa": 2.0,
+    "sign": 1.0,
+    "simulated (Wilson 95%)": [
+     0.99185,
+     0.9915666076152283,
+     0.9921239450207042
+    ],
+    "quadrature": 0.9919269422123855,
+    "z-score": -0.5437957281294817,
+    "p_3(c'_n kappa)": 0.999912700868459,
+    "p_3(kappa)": 0.9929833992939807
+   }
+  ],
+  "pass": true,
+  "seconds": 7.2
+ },
+ "U4": {
+  "what": "J_{3,1} by two quadratures; ln3/(s0 J_{3,1}) at s0 = 1/sqrt(2 pi) against the certified theta_three; one draw of the first-moment exponent at n = 3000, theta = 1.1 ln3/(s0 J_{3,1})",
+  "seed": [
+   20261202,
+   41,
+   4
+  ],
+  "J_{3,1} (scipy quad)": 3.722833420908778,
+  "J_{3,1} (Gauss-Legendre in log k)": 3.722833420897363,
+  "bound on the omitted piece near 0 of the second rule": 1.1416300021985014e-11,
+  "ln 3/(s0 J_{3,1}), s0 = 1/sqrt(2 pi)": 0.7397087955013382,
+  "certified theta_three enclosure (results/sharp/constants_certified.json)": [
+   0.7397087951039816,
+   0.7397087956338352
+  ],
+  "one draw: n, T, theta, s0 at -bbar": [
+   3000,
+   133702,
+   0.8136796750514721,
+   0.3989385883055578
+  ],
+  "one draw: sum_t ln(1/p_3(c'_n kappa_t)) / (theta s0 J_{3,1} n)": 1.005157802242275,
+  "one draw: ln of the first-moment bound, n ln3 - sum_t ln(1/p_3(c'_n kappa_t))": -348.24916357734173,
+  "pass": true,
+  "seconds": 0.5
+ },
+ "U5": {
+  "what": "Section 5: the regular simplex {x in H : s x_j <= c} of k = 4, 5 parts, 40 shifts per (k, c, s), 400000 common normal draws",
+  "seed": [
+   20261202,
+   41,
+   5
+  ],
+  "largest z-score of an excess F(m) - F(0)": 2.04837440878797,
+  "rows": [
+   {
+    "k": 4,
+    "c": 0.3,
+    "s": 1.0,
+    "Pr at m = 0": 0.032625,
+    "largest z of (F(m) - F(0))": 1.8921548559980976,
+    "smallest z": -34.952819715949666
+   },
+   {
+    "k": 4,
+    "c": 0.3,
+    "s": -1.0,
+    "Pr at m = 0": 0.03259,
+    "largest z of (F(m) - F(0))": 0.9734171045027887,
+    "smallest z": -34.465196635114125
+   },
+   {
+    "k": 4,
+    "c": 1.0,
+    "s": 1.0,
+    "Pr at m = 0": 0.5305925,
+    "largest z of (F(m) - F(0))": -0.1787958461565412,
+    "smallest z": -143.64644331747814
+   },
+   {
+    "k": 4,
+    "c": 1.0,
+    "s": -1.0,
+    "Pr at m = 0": 0.531015,
+    "largest z of (F(m) - F(0))": -1.601758849684604,
+    "smallest z": -149.5804301039245
+   },
+   {
+    "k": 4,
+    "c": 2.0,
+    "s": 1.0,
+    "Pr at m = 0": 0.9580925,
+    "largest z of (F(m) - F(0))": 0.2379853662897694,
+    "smallest z": -127.54389679678665
+   },
+   {
+    "k": 4,
+    "c": 2.0,
+    "s": -1.0,
+    "Pr at m = 0": 0.958215,
+    "largest z of (F(m) - F(0))": 0.6440985846304123,
+    "smallest z": -131.3047691574258
+   },
+   {
+    "k": 5,
+    "c": 0.3,
+    "s": 1.0,
+    "Pr at m = 0": 0.0104775,
+    "largest z of (F(m) - F(0))": 0.5644752543756691,
+    "smallest z": -20.719201007460388
+   },
+   {
+    "k": 5,
+    "c": 0.3,
+    "s": -1.0,
+    "Pr at m = 0": 0.0105475,
+    "largest z of (F(m) - F(0))": 2.04837440878797,
+    "smallest z": -20.654528264045886
+   },
+   {
+    "k": 5,
+    "c": 1.0,
+    "s": 1.0,
+    "Pr at m = 0": 0.4174825,
+    "largest z of (F(m) - F(0))": 0.22894862785949815,
+    "smallest z": -125.306914504094
+   },
+   {
+    "k": 5,
+    "c": 1.0,
+    "s": -1.0,
+    "Pr at m = 0": 0.41744,
+    "largest z of (F(m) - F(0))": -0.735442413361415,
+    "smallest z": -119.15993979209729
+   },
+   {
+    "k": 5,
+    "c": 2.0,
+    "s": 1.0,
+    "Pr at m = 0": 0.9368275,
+    "largest z of (F(m) - F(0))": -0.45028106521464906,
+    "smallest z": -132.3898371967155
+   },
+   {
+    "k": 5,
+    "c": 2.0,
+    "s": -1.0,
+    "Pr at m = 0": 0.936355,
+    "largest z of (F(m) - F(0))": 0.7322916688526184,
+    "smallest z": -120.14189519801181
+   }
+  ],
+  "pass": true,
+  "seconds": 6.0
+ },
+ "seconds": 16.5
+}

@@ -1,0 +1,127 @@
+Group moment j = 2 with the exact factor K2 (Lemma S4); Kt for comparison
+  fixed tau 1/16 n 10 T 8760: recheck M-1 -1.290614276357724e-03 (finer -1.290614276357725e-03); stored [-1.290614276357731e-03, -1.290614276357714e-03]; outside by 0.0e+00; T|dlogM| 8.7e-14
+      with Kt instead: M-1 -1.137907e-03; binom(n,2) M^T: K2 5.4954e-04, Kt 2.0974e-03
+  fixed tau 1/16 n 10 T 2000: recheck M-1 -4.317862715111375e-03 (finer -4.317862715111373e-03); stored [-4.317862715111380e-03, -4.317862715111367e-03]; outside by 0.0e+00; T|dlogM| 1.6e-14
+      with Kt instead: M-1 -4.090849e-03; binom(n,2) M^T: K2 7.8459e-03, Kt 1.2378e-02
+  fixed tau 1/16 n 10 T 4000: recheck M-1 -2.474137448674736e-03 (finer -2.474137448674736e-03); stored [-2.474137448674756e-03, -2.474137448674716e-03]; outside by 0.0e+00; T|dlogM| 7.8e-14
+      with Kt instead: M-1 -2.257558e-03; binom(n,2) M^T: K2 2.2381e-03, Kt 5.3333e-03
+  fixed tau 1/16 n 15 T 8760: recheck M-1 -1.464753519179919e-03 (finer -1.464753519179916e-03); stored [-1.464753519179992e-03, -1.464753519179842e-03]; outside by 0.0e+00; T|dlogM| 6.8e-13
+      with Kt instead: M-1 -1.330052e-03; binom(n,2) M^T: K2 2.7833e-04, Kt 9.0729e-04
+  fixed tau 1/16 n 15 T 2000: recheck M-1 -4.565813193101211e-03 (finer -4.565813193101211e-03); stored [-4.565813193101213e-03, -4.565813193101205e-03]; outside by 0.0e+00; T|dlogM| 1.0e-14
+      with Kt instead: M-1 -4.476675e-03; binom(n,2) M^T: K2 1.1125e-02, Kt 1.3307e-02
+  fixed tau 1/16 n 15 T 4000: recheck M-1 -2.682916233370360e-03 (finer -2.682916233370361e-03); stored [-2.682916233370366e-03, -2.682916233370354e-03]; outside by 0.0e+00; T|dlogM| 2.4e-14
+      with Kt instead: M-1 -2.535862e-03; binom(n,2) M^T: K2 2.2606e-03, Kt 4.0771e-03
+  fixed tau 1/16 n 20 T 4000: recheck M-1 -2.757927260921556e-03 (finer -2.757927260921559e-03); stored [-2.757927260921564e-03, -2.757927260921555e-03]; outside by 0.0e+00; T|dlogM| 6.9e-15
+      with Kt instead: M-1 -2.669157e-03; binom(n,2) M^T: K2 3.0278e-03, Kt 4.3227e-03
+  fixed tau 1/16 n 20 T 8760: recheck M-1 -1.550732149983014e-03 (finer -1.550732149983013e-03); stored [-1.550732149983018e-03, -1.550732149983009e-03]; outside by 0.0e+00; T|dlogM| 4.4e-14
+      with Kt instead: M-1 -1.441155e-03; binom(n,2) M^T: K2 2.3689e-04, Kt 6.1950e-04
+  fixed tau 1/16 n 20 T 2000: recheck M-1 -4.711921985146302e-03 (finer -4.711921985146302e-03); stored [-4.711921985146307e-03, -4.711921985146298e-03]; outside by 0.0e+00; T|dlogM| 8.7e-15
+      with Kt instead: M-1 -4.694709e-03; binom(n,2) M^T: K2 1.5009e-02, Kt 1.5537e-02
+  fixed tau 1/16 n 25 T 4000: recheck M-1 -2.783374138392461e-03 (finer -2.783374138392462e-03); stored [-2.783374138392468e-03, -2.783374138392457e-03]; outside by 0.0e+00; T|dlogM| 1.7e-14
+      with Kt instead: M-1 -2.736192e-03; binom(n,2) M^T: K2 4.3168e-03, Kt 5.2162e-03
+  fixed tau 1/16 n 25 T 8760: recheck M-1 -1.590837637684422e-03 (finer -1.590837637684422e-03); stored [-1.590837637684432e-03, -1.590837637684413e-03]; outside by 0.0e+00; T|dlogM| 7.8e-14
+      with Kt instead: M-1 -1.505344e-03; binom(n,2) M^T: K2 2.6308e-04, Kt 5.5699e-04
+  fixed tau 1/16 n 30 T 4000: recheck M-1 -2.795283697082630e-03 (finer -2.795283697082630e-03); stored [-2.795283697082931e-03, -2.795283697082329e-03]; outside by 0.0e+00; T|dlogM| 1.2e-12
+      with Kt instead: M-1 -2.774979e-03; binom(n,2) M^T: K2 5.9674e-03, Kt 6.4737e-03
+  fixed tau 1/16 n 30 T 8760: recheck M-1 -1.604335589854740e-03 (finer -1.604335589854740e-03); stored [-1.604335589854744e-03, -1.604335589854736e-03]; outside by 0.0e+00; T|dlogM| 3.8e-14
+      with Kt instead: M-1 -1.539772e-03; binom(n,2) M^T: K2 3.3886e-04, Kt 5.9708e-04
+  fixed tau 1/16 n 40 T 8760: recheck M-1 -1.606103337532822e-03 (finer -1.606103337532822e-03); stored [-1.606103337532825e-03, -1.606103337532819e-03]; outside by 0.0e+00; T|dlogM| 2.5e-14
+      with Kt instead: M-1 -1.572684e-03; binom(n,2) M^T: K2 5.9826e-04, Kt 8.0211e-04
+  fixed tau 1 n 10 T 2000: recheck M-1 -6.125278907575244e-03 (finer -6.125278907575249e-03); stored [-6.125278907575271e-03, -6.125278907575226e-03]; outside by 0.0e+00; T|dlogM| 3.6e-14
+      with Kt instead: M-1 -5.458376e-03; binom(n,2) M^T: K2 2.0725e-04, Kt 7.9276e-04
+  fixed tau 1 n 10 T 4000: recheck M-1 -4.076302775858522e-03 (finer -4.076302775858524e-03); stored [-4.076302775858534e-03, -4.076302775858507e-03]; outside by 0.0e+00; T|dlogM| 5.9e-14
+      with Kt instead: M-1 -3.567460e-03; binom(n,2) M^T: K2 3.6098e-06, Kt 2.7850e-05
+  fixed tau 1 n 10 T 8760: recheck M-1 -2.841352097217294e-03 (finer -2.841352097217298e-03); stored [-2.841352097217308e-03, -2.841352097217287e-03]; outside by 0.0e+00; T|dlogM| 6.1e-14
+      with Kt instead: M-1 -2.454856e-03; binom(n,2) M^T: K2 6.7318e-10, Kt 2.0064e-08
+  fixed tau 1 n 15 T 2000: recheck M-1 -6.368748027600071e-03 (finer -6.368748027600070e-03); stored [-6.368748027600089e-03, -6.368748027600048e-03]; outside by 0.0e+00; T|dlogM| 4.7e-14
+      with Kt instead: M-1 -5.824498e-03; binom(n,2) M^T: K2 2.9626e-04, Kt 8.8573e-04
+  fixed tau 1 n 15 T 4000: recheck M-1 -3.782072110347205e-03 (finer -3.782072110347205e-03); stored [-3.782072110347263e-03, -3.782072110347142e-03]; outside by 0.0e+00; T|dlogM| 2.5e-13
+      with Kt instead: M-1 -3.360731e-03; binom(n,2) M^T: K2 2.7454e-05, Kt 1.4899e-04
+  fixed tau 1 n 15 T 8760: recheck M-1 -2.419308014823453e-03 (finer -2.419308014823455e-03); stored [-2.419308014823484e-03, -2.419308014823424e-03]; outside by 0.0e+00; T|dlogM| 2.5e-13
+      with Kt instead: M-1 -2.109580e-03; binom(n,2) M^T: K2 6.3970e-08, Kt 9.7048e-07
+  fixed tau 1 n 20 T 2000: recheck M-1 -6.636935811767173e-03 (finer -6.636935811767173e-03); stored [-6.636935811767213e-03, -6.636935811767127e-03]; outside by 0.0e+00; T|dlogM| 9.2e-14
+      with Kt instead: M-1 -6.207251e-03; binom(n,2) M^T: K2 3.1244e-04, Kt 7.4199e-04
+  fixed tau 1 n 20 T 4000: recheck M-1 -3.957876192109262e-03 (finer -3.957876192109265e-03); stored [-3.957876192109301e-03, -3.957876192109230e-03]; outside by 0.0e+00; T|dlogM| 1.2e-13
+      with Kt instead: M-1 -3.581411e-03; binom(n,2) M^T: K2 2.4523e-05, Kt 1.1118e-04
+  fixed tau 1 n 20 T 8760: recheck M-1 -2.196579151651488e-03 (finer -2.196579151651484e-03); stored [-2.196579151651556e-03, -2.196579151651415e-03]; outside by 0.0e+00; T|dlogM| 6.5e-13
+      with Kt instead: M-1 -1.930247e-03; binom(n,2) M^T: K2 8.1819e-07, Kt 8.4759e-06
+  fixed tau 1 n 25 T 2000: recheck M-1 -6.756228808468745e-03 (finer -6.756228808468741e-03); stored [-6.756228808468873e-03, -6.756228808468615e-03]; outside by 0.0e+00; T|dlogM| 2.6e-13
+      with Kt instead: M-1 -6.430026e-03; binom(n,2) M^T: K2 3.8799e-04, Kt 7.4824e-04
+  fixed tau 1 n 25 T 4000: recheck M-1 -4.114061583692293e-03 (finer -4.114061583692291e-03); stored [-4.114061583692342e-03, -4.114061583692241e-03]; outside by 0.0e+00; T|dlogM| 2.1e-13
+      with Kt instead: M-1 -3.783424e-03; binom(n,2) M^T: K2 2.0679e-05, Kt 7.8015e-05
+  fixed tau 1 n 25 T 8760: recheck M-1 -2.271708145878806e-03 (finer -2.271708145878805e-03); stored [-2.271708145879034e-03, -2.271708145878577e-03]; outside by 0.0e+00; T|dlogM| 2.0e-12
+      with Kt instead: M-1 -2.020117e-03; binom(n,2) M^T: K2 6.6797e-07, Kt 6.0810e-06
+  fixed tau 1 n 30 T 2000: recheck M-1 -6.797267517668144e-03 (finer -6.797267517668143e-03); stored [-6.797267517668148e-03, -6.797267517668139e-03]; outside by 0.0e+00; T|dlogM| 8.7e-15
+      with Kt instead: M-1 -6.557661e-03; binom(n,2) M^T: K2 5.1797e-04, Kt 8.3911e-04
+  fixed tau 1 n 30 T 4000: recheck M-1 -4.214825292299623e-03 (finer -4.214825292299625e-03); stored [-4.214825292299689e-03, -4.214825292299560e-03]; outside by 0.0e+00; T|dlogM| 2.5e-13
+      with Kt instead: M-1 -3.931081e-03; binom(n,2) M^T: K2 2.0004e-05, Kt 6.2524e-05
+  fixed tau 1 n 30 T 8760: recheck M-1 -2.373777585075095e-03 (finer -2.373777585075093e-03); stored [-2.373777585075097e-03, -2.373777585075088e-03]; outside by 0.0e+00; T|dlogM| 5.7e-14
+      with Kt instead: M-1 -2.136069e-03; binom(n,2) M^T: K2 3.9528e-07, Kt 3.1864e-06
+  fixed tau 1 n 40 T 2000: recheck M-1 -6.787590914069070e-03 (finer -6.787590914069072e-03); stored [-6.787590914069075e-03, -6.787590914069062e-03]; outside by 0.0e+00; T|dlogM| 1.6e-14
+      with Kt instead: M-1 -6.673212e-03; binom(n,2) M^T: K2 9.4704e-04, Kt 1.1923e-03
+  fixed tau 1 n 40 T 4000: recheck M-1 -4.291737421001414e-03 (finer -4.291737421001411e-03); stored [-4.291737421001629e-03, -4.291737421001197e-03]; outside by 0.0e+00; T|dlogM| 8.7e-13
+      with Kt instead: M-1 -4.091098e-03; binom(n,2) M^T: K2 2.6335e-05, Kt 5.8959e-05
+  fixed tau 1 n 40 T 8760: recheck M-1 -2.520014289211562e-03 (finer -2.520014289211563e-03); stored [-2.520014289211573e-03, -2.520014289211553e-03]; outside by 0.0e+00; T|dlogM| 8.0e-14
+      with Kt instead: M-1 -2.315842e-03; binom(n,2) M^T: K2 1.9625e-07, Kt 1.1788e-06
+  random tau 1/16 n 10 T 8760: recheck M-1 -1.416347165030011e-03 (finer -1.416347165030013e-03); stored [-1.416347165030022e-03, -1.416347165030004e-03]; outside by 0.0e+00; T|dlogM| 6.8e-14
+      with Kt instead: M-1 -1.254117e-03; binom(n,2) M^T: K2 1.8240e-04, Kt 7.5688e-04
+  random tau 1/16 n 15 T 8760: recheck M-1 -1.529437477480105e-03 (finer -1.529437477480103e-03); stored [-1.529437477480216e-03, -1.529437477479994e-03]; outside by 0.0e+00; T|dlogM| 9.8e-13
+      with Kt instead: M-1 -1.392411e-03; binom(n,2) M^T: K2 1.5780e-04, Kt 5.2503e-04
+  random tau 1/16 n 20 T 8760: recheck M-1 -1.611436848839039e-03 (finer -1.611436848839038e-03); stored [-1.611436848839043e-03, -1.611436848839034e-03]; outside by 0.0e+00; T|dlogM| 4.4e-14
+      with Kt instead: M-1 -1.501544e-03; binom(n,2) M^T: K2 1.3907e-04, Kt 3.6472e-04
+  random tau 1/16 n 25 T 8760: recheck M-1 -1.648858908523636e-03 (finer -1.648858908523636e-03); stored [-1.648858908523650e-03, -1.648858908523623e-03]; outside by 0.0e+00; T|dlogM| 1.2e-13
+      with Kt instead: M-1 -1.564263e-03; binom(n,2) M^T: K2 1.5812e-04, Kt 3.3216e-04
+  random tau 1/16 n 30 T 8760: recheck M-1 -1.660790099970242e-03 (finer -1.660790099970242e-03); stored [-1.660790099970247e-03, -1.660790099970237e-03]; outside by 0.0e+00; T|dlogM| 4.7e-14
+      with Kt instead: M-1 -1.597876e-03; binom(n,2) M^T: K2 2.0649e-04, Kt 3.5862e-04
+  random tau 1 n 10 T 8760: recheck M-1 -3.094453536715662e-03 (finer -3.094453536715664e-03); stored [-3.094453536715674e-03, -3.094453536715652e-03]; outside by 0.0e+00; T|dlogM| 9.1e-14
+      with Kt instead: M-1 -2.681276e-03; binom(n,2) M^T: K2 7.2838e-11, Kt 2.7467e-09
+  random tau 1/16 n 40 T 8760: recheck M-1 -1.651477068175156e-03 (finer -1.651477068175156e-03); stored [-1.651477068175159e-03, -1.651477068175153e-03]; outside by 0.0e+00; T|dlogM| 2.8e-14
+      with Kt instead: M-1 -1.619892e-03; binom(n,2) M^T: K2 4.0178e-04, Kt 5.3009e-04
+  random tau 1 n 15 T 8760: recheck M-1 -2.539437069391799e-03 (finer -2.539437069391799e-03); stored [-2.539437069391828e-03, -2.539437069391765e-03]; outside by 0.0e+00; T|dlogM| 3.0e-13
+      with Kt instead: M-1 -2.217966e-03; binom(n,2) M^T: K2 2.2275e-08, Kt 3.7475e-07
+  random tau 1 n 20 T 8760: recheck M-1 -2.294980083498468e-03 (finer -2.294980083498465e-03); stored [-2.294980083498541e-03, -2.294980083498388e-03]; outside by 0.0e+00; T|dlogM| 7.0e-13
+      with Kt instead: M-1 -2.020403e-03; binom(n,2) M^T: K2 3.4487e-07, Kt 3.8417e-06
+  random tau 1 n 25 T 8760: recheck M-1 -2.359801376880314e-03 (finer -2.359801376880315e-03); stored [-2.359801376880578e-03, -2.359801376880051e-03]; outside by 0.0e+00; T|dlogM| 2.3e-12
+      with Kt instead: M-1 -2.102504e-03; binom(n,2) M^T: K2 3.0820e-07, Kt 2.9505e-06
+  random tau 1 n 30 T 8760: recheck M-1 -2.454446691449917e-03 (finer -2.454446691449915e-03); stored [-2.454446691449920e-03, -2.454446691449912e-03]; outside by 0.0e+00; T|dlogM| 4.6e-14
+      with Kt instead: M-1 -2.212891e-03; binom(n,2) M^T: K2 1.9466e-07, Kt 1.6233e-06
+  random tau 1 n 40 T 8760: recheck M-1 -2.579401973012707e-03 (finer -2.579401973012705e-03); stored [-2.579401973012717e-03, -2.579401973012694e-03]; outside by 0.0e+00; T|dlogM| 1.1e-13
+      with Kt instead: M-1 -2.373684e-03; binom(n,2) M^T: K2 1.1649e-07, Kt 7.0936e-07
+worst over j = 2: outside 0.0e+00, T|dlogM| 2.3e-12, |coarse - fine| 5.2e-18
+
+Two-sided moment (Mtwo for theta = 1, MtwoH with m = 1 for theta < 1)
+  fixed tau 1/16 n 10 T 8760 k 5 theta 1: recheck M-1 -6.075203667933488e-04 (finer -6.075203667933485e-04); stored [-6.075203671232139e-04, -6.075203664634252e-04]; outside by 0.0e+00; T|dlogM| 2.9e-09
+  fixed tau 1/16 n 10 T 2000 k 5 theta 0: recheck M-1 -2.565047535145863e-03 (finer -2.565047535145863e-03); stored [-2.565047535478168e-03, -2.565047534813499e-03]; outside by 0.0e+00; T|dlogM| 6.7e-10
+  fixed tau 1/16 n 10 T 4000 k 5 theta 1/2: recheck M-1 -1.329065812951595e-03 (finer -1.329065812951594e-03); stored [-1.329065813266156e-03, -1.329065812636993e-03]; outside by 0.0e+00; T|dlogM| 1.3e-09
+  fixed tau 1/16 n 15 T 2000 k 7 theta 0: recheck M-1 -2.565395872130615e-03 (finer -2.565395872130616e-03); stored [-2.565395872587476e-03, -2.565395871673743e-03]; outside by 0.0e+00; T|dlogM| 9.2e-10
+  fixed tau 1/16 n 20 T 2000 k 10 theta 0: recheck M-1 -2.565530353863888e-03 (finer -2.565530353863887e-03); stored [-2.565530354355729e-03, -2.565530353371996e-03]; outside by 0.0e+00; T|dlogM| 9.9e-10
+  fixed tau 1/16 n 25 T 4000 k 12 theta 1: recheck M-1 -1.329212410040204e-03 (finer -1.329212410040204e-03); stored [-1.329212410596271e-03, -1.329212409484005e-03]; outside by 0.0e+00; T|dlogM| 2.2e-09
+  fixed tau 1/16 n 40 T 8760 k 20 theta 1: recheck M-1 -6.089681742492681e-04 (finer -6.089681742492654e-04); stored [-6.089681744932740e-04, -6.089681740050141e-04]; outside by 0.0e+00; T|dlogM| 2.1e-09
+  fixed tau 1 n 10 T 8760 k 5 theta 1: recheck M-1 -6.071278330070735e-04 (finer -6.071278330070716e-04); stored [-6.071278330105264e-04, -6.071278330034822e-04]; outside by 0.0e+00; T|dlogM| 3.1e-11
+  fixed tau 1 n 15 T 2000 k 7 theta 1: recheck M-1 -2.655793197097806e-03 (finer -2.655793197097800e-03); stored [-2.655793197106887e-03, -2.655793197088493e-03]; outside by 0.0e+00; T|dlogM| 1.9e-11
+  fixed tau 1 n 25 T 4000 k 12 theta 1: recheck M-1 -1.332309842156315e-03 (finer -1.332309842156317e-03); stored [-1.332309842192144e-03, -1.332309842120162e-03]; outside by 0.0e+00; T|dlogM| 1.4e-10
+  fixed tau 1 n 40 T 8760 k 20 theta 1: recheck M-1 -6.075877624510851e-04 (finer -6.075877624510814e-04); stored [-6.075877629922727e-04, -6.075877619096025e-04]; outside by 0.0e+00; T|dlogM| 4.7e-09
+  random tau 1/16 n 10 k 2 theta 1: recheck M-1 -4.322624806370979e-04 (finer -4.322624806370967e-04); stored [-4.322624809718957e-04, -4.322624803022490e-04]; outside by 0.0e+00; T|dlogM| 2.9e-09
+  random tau 1/16 n 10 k 7 theta 0: recheck M-1 -4.649450837269838e-04 (finer -4.649450837269841e-04); stored [-4.649450841194455e-04, -4.649450833345002e-04]; outside by 0.0e+00; T|dlogM| 3.4e-09
+  random tau 1/16 n 10 k 8 theta 0: recheck M-1 -3.529795941342544e-04 (finer -3.529795941342537e-04); stored [-3.529795943753503e-04, -3.529795938931485e-04]; outside by 0.0e+00; T|dlogM| 2.1e-09
+  random tau 1/16 n 15 k 3 theta 1: recheck M-1 -2.954807846313902e-04 (finer -2.954807846313887e-04); stored [-2.954807847498365e-04, -2.954807845128371e-04]; outside by 0.0e+00; T|dlogM| 1.0e-09
+  random tau 1/16 n 15 k 10 theta 1/2: recheck M-1 -5.111484511635049e-04 (finer -5.111484511635032e-04); stored [-5.111484515191868e-04, -5.111484508078055e-04]; outside by 0.0e+00; T|dlogM| 3.1e-09
+  random tau 1/16 n 15 k 11 theta 0: recheck M-1 -3.417530250020426e-04 (finer -3.417530250020420e-04); stored [-3.417530252266406e-04, -3.417530247774094e-04]; outside by 0.0e+00; T|dlogM| 2.0e-09
+  random tau 1/16 n 15 k 12 theta 0: recheck M-1 -2.163168720689046e-04 (finer -2.163168720689051e-04); stored [-2.163168725050397e-04, -2.163168716327545e-04]; outside by 0.0e+00; T|dlogM| 3.8e-09
+  random tau 1/16 n 20 k 5 theta 1: recheck M-1 -3.263637274693306e-04 (finer -3.263637274693318e-04); stored [-3.263637280517059e-04, -3.263637268869136e-04]; outside by 0.0e+00; T|dlogM| 5.1e-09
+  random tau 1/16 n 20 k 14 theta 1/4: recheck M-1 -4.307295488294880e-04 (finer -4.307295488294876e-04); stored [-4.307295494165205e-04, -4.307295482424141e-04]; outside by 0.0e+00; T|dlogM| 5.1e-09
+  random tau 1/16 n 20 k 15 theta 0: recheck M-1 -2.470027058868155e-04 (finer -2.470027058868153e-04); stored [-2.470027065657614e-04, -2.470027052078136e-04]; outside by 0.0e+00; T|dlogM| 5.9e-09
+  random tau 1/16 n 25 k 7 theta 1: recheck M-1 -3.416445484522231e-04 (finer -3.416445484522243e-04); stored [-3.416445490510306e-04, -3.416445478533734e-04]; outside by 0.0e+00; T|dlogM| 5.2e-09
+  random tau 1/16 n 25 k 18 theta 1/4: recheck M-1 -3.413130024025957e-04 (finer -3.413130024025938e-04); stored [-3.413130027613946e-04, -3.413130020437604e-04]; outside by 0.0e+00; T|dlogM| 3.1e-09
+  random tau 1/16 n 30 k 9 theta 1: recheck M-1 -3.468561088910697e-04 (finer -3.468561088910681e-04); stored [-3.468561091544985e-04, -3.468561086273703e-04]; outside by 0.0e+00; T|dlogM| 2.3e-09
+  random tau 1 n 10 k 2 theta 1: recheck M-1 -4.321446626764952e-04 (finer -4.321446626764961e-04); stored [-4.321446626800180e-04, -4.321446626728207e-04]; outside by 0.0e+00; T|dlogM| 3.2e-11
+  random tau 1 n 10 k 7 theta 3/4: recheck M-1 -5.445562922856430e-04 (finer -5.445562922856444e-04); stored [-5.445562923930046e-04, -5.445562921782039e-04]; outside by 0.0e+00; T|dlogM| 9.4e-10
+  random tau 1 n 10 k 8 theta 1/4: recheck M-1 -4.319741406257813e-04 (finer -4.319741406257805e-04); stored [-4.319741407217016e-04, -4.319741405298150e-04]; outside by 0.0e+00; T|dlogM| 8.4e-10
+  random tau 1/16 n 40 k 13 theta 1: recheck M-1 -3.424520492838229e-04 (finer -3.424520492838225e-04); stored [-3.424520495278991e-04, -3.424520490396067e-04]; outside by 0.0e+00; T|dlogM| 2.1e-09
+  random tau 1 n 15 k 3 theta 1: recheck M-1 -2.956604281076749e-04 (finer -2.956604281076791e-04); stored [-2.956604281160001e-04, -2.956604280989936e-04]; outside by 0.0e+00; T|dlogM| 7.6e-11
+  random tau 1 n 15 k 12 theta 1/2: recheck M-1 -2.958005938307643e-04 (finer -2.958005938307631e-04); stored [-2.958005940324144e-04, -2.958005936290603e-04]; outside by 0.0e+00; T|dlogM| 1.8e-09
+  random tau 1 n 20 k 5 theta 1: recheck M-1 -3.268820587570968e-04 (finer -3.268820587570937e-04); stored [-3.268820590133835e-04, -3.268820585005368e-04]; outside by 0.0e+00; T|dlogM| 2.2e-09
+  random tau 1 n 25 k 7 theta 1: recheck M-1 -3.412367643696180e-04 (finer -3.412367643696108e-04); stored [-3.412367644424977e-04, -3.412367642964423e-04]; outside by 0.0e+00; T|dlogM| 6.4e-10
+  random tau 1 n 30 k 9 theta 1: recheck M-1 -3.470916494773371e-04 (finer -3.470916494773229e-04); stored [-3.470916497307113e-04, -3.470916492233445e-04]; outside by 0.0e+00; T|dlogM| 2.2e-09
+  random tau 1 n 40 k 13 theta 1: recheck M-1 -3.427255456151183e-04 (finer -3.427255456151098e-04); stored [-3.427255461558298e-04, -3.427255450740507e-04]; outside by 0.0e+00; T|dlogM| 4.7e-09
+worst over the two-sided moments: outside 0.0e+00, T|dlogM| 5.9e-09, |coarse - fine| 1.4e-17

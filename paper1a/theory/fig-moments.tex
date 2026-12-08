@@ -1,0 +1,29 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.9cm}, thesis, width=0.45\textwidth,
+  height=5.2cm, xmin=0.12, xmax=0.88, xtick={0.2,0.4,0.6,0.8}, xlabel={$T/n^{3/2}$},
+  title style={yshift=11pt}, error bars/y dir=both, error bars/y explicit]
+\nextgroupplot[ylabel={$\frac1n \ln \E[N_U \mid R]$}, ymin=-0.6, ymax=0.62, title={\small expected number of mirroring cuts},
+  legend to name=momentslegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[black!50, thin, forget plot] coordinates {(0.12,0) (0.88,0)};
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrmirror,-0.6) (\thrmirror,0.62)};
+  \addplot[mark=square*, mark size=1.7pt, tblue, xshift=-2pt] coordinates {\momfirsta}; \addlegendentry{$n = 100$}
+  \addplot[mark=*, mark size=1.7pt, tred] coordinates {\momfirstb}; \addlegendentry{$n = 200$}
+  \addplot[mark=triangle*, mark size=2.1pt, tgreen, xshift=2pt] coordinates {\momfirstc}; \addlegendentry{$n = 400$}
+\nextgroupplot[ylabel={$1/Q$}, ymin=-0.03, ymax=1.05, title={\small Paley--Zygmund lower bound}]
+  \addplot[black!50, densely dashed, thin, forget plot] coordinates {(0.12,1) (0.88,1)};
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrmirror,-0.03) (\thrmirror,1.05)};
+  \addplot[black!22, line width=3.2pt, domain=0.12:\thrlow, samples=40, forget plot] {sqrt(1 - 2*\thrsJtwo*x)};
+  \addplot[mark=square*, mark size=1.7pt, tblue, xshift=-2pt] coordinates {\mompza};
+  \addplot[mark=*, mark size=1.7pt, tred] coordinates {\mompzb};
+  \addplot[mark=triangle*, mark size=2.1pt, tgreen, xshift=2pt] coordinates {\mompzc};
+\end{groupplot}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{momentslegend} %
+\caption[The two counts behind Proposition~\ref{prop:mirror}]{The two counts behind Proposition~\ref{prop:mirror}, in the smooth model with all types equal. Left. The expected number of mirroring cuts that split the members in half, per member on a log scale. It is positive below about $T/n^{3/2} = \thrmirror$ (dashed) and negative above. Right. The lower bound $1/Q$ on the probability that such a cut exists, where $Q$ is the ratio of the second moment to the squared first moment. At $T/n^{3/2} = 0.2$ and $0.4$, $Q$ is at most \momQlow{} in every draw, so a mirroring cut exists with probability at least \momPZlow. The wide grey curve is the limit of this Paley--Zygmund bound in the proof of Proposition~\ref{prop:bracket}(a), below \thrlow. Points are medians and bars the range over \momdraws{} seeded draws of the markets for $n = 100$, $200$ and $400$. The figure reports simulations, with the proved limit for comparison. \emph{Source:} author's simulation, no data. \pkgsource{fig-moments}}
+\label{fig:moments}
+\end{figure}
+\begingroup\small\noindent\emph{Notes to Figure~\ref{fig:moments}.} The expected number of mirroring cuts on the left is given the grand coalition's net positions. The wide grey curve is $\sqrt{1 - 2\theta s_0J_2}$, the inverse of the limit of $Q$, not the limit of the probability. Above the crossing the bound collapses. Both counts are computed by Gauss--Legendre quadrature from the distribution of overlaps. Script \fname{threshold\_moments.py}, seeds derived from master seed 20261018.\par\endgroup\medskip

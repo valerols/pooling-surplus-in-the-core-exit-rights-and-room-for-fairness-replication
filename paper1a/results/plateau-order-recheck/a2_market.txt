@@ -1,0 +1,34 @@
+Part 1. Lemma 1 (quadrature of the note's integral) and phi against markets simulated from the positions.
+    triple (2, 4, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (1, 5, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+  n=6 tau=0.0625: 19 triples, 4000000 markets; z of E f(A)f(B): max |z| = 1.83; rel se 0.0000 to 0.0180
+    triple (5, 5, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (6, 4, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (1, 9, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+  n=10 tau=0.0625: 19 triples, 4000000 markets; z of E f(A)f(B): max |z| = 1.83; rel se 0.0000 to 0.0197
+    triple (6, 4, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (7, 3, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (2, 8, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (1, 9, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+  n=10 tau=1.0: 19 triples, 4000000 markets; z of E f(A)f(B): max |z| = 3.69; rel se 0.0000 to 0.0123
+    triple (1, 14, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+  n=15 tau=0.5: 19 triples, 4000000 markets; z of E f(A)f(B): max |z| = 3.69; rel se 0.0000 to 0.0145
+    triple (7, 1, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+    triple (1, 7, 0): product identically zero in the simulation; Lemma 1 gives 0.00e+00
+  n=8 tau=1.9: 19 triples, 4000000 markets; z of E f(A)f(B): max |z| = 1.62; rel se 0.0000 to 0.0094
+  All 83 cells: rms z = 0.97, mean z = 0.28, |z|>2: 2, |z|>3: 1, max |z| = 3.69
+  phi: closed form (2.1) vs quadrature over the balance, largest relative difference 2.95e-15; vs simulation rms z 0.92, max |z| 3.05
+  Would have detected: a wrong factor, base point or sign in Lemma 1 of more than a few per cent in E f f (relative se per cell is printed above).
+Part 2. Lemma 2: exact E D^2 from Lemma 1 (4[k(a)+k(0)-k(c1)-k(c2)]) vs the double integral, vs (3.1), vs simulation.
+  1542 cases (n in 5,9,13,21,41; tau 1/64..10; every a <= (n-1)/2, every 1<=c1<=a-1): bound/exact from 0.9378 (9, 10.0, 4, 2) to 0.999998 (41, 0.015625, 2, 1) (must be <= 1); two exact forms agree to 0.0e+00 (relative)
+  n=9 tau=0.0625 a=4 c1=2: E D^2 exact 4.3725e-03, simulated 4.3945e-03 (2.4e-05), z=0.92; mean D 5.73e-06 (4.7e-05); (3.1)/exact 0.9989
+  n=9 tau=0.0625 a=4 c1=1: E D^2 exact 3.3660e-03, simulated 3.3773e-03 (1.9e-05), z=0.61; mean D 3.75e-05 (4.1e-05); (3.1)/exact 0.9989
+  n=13 tau=1.0 a=6 c1=3: E D^2 exact 3.4943e-01, simulated 3.5093e-01 (1.0e-03), z=1.46; mean D 1.60e-05 (4.2e-04); (3.1)/exact 0.9881
+  n=13 tau=1.0 a=6 c1=1: E D^2 exact 2.0414e-01, simulated 2.0447e-01 (6.1e-04), z=0.54; mean D 2.57e-04 (3.2e-04); (3.1)/exact 0.9888
+  n=21 tau=0.25 a=10 c1=5: E D^2 exact 6.2607e-02, simulated 6.2717e-02 (2.8e-04), z=0.39; mean D 4.73e-05 (1.8e-04); (3.1)/exact 0.9978
+Part 3. Lemma 3 in quadrature.
+  3(a): largest E f^2 / (2 sigma^3/(3 pi u sqrt v)) = 1.0000 (must be <= 1)
+  3(b): 5840 pairs A in Q, negative covariances 0, smallest correlation 0.0319
+Part 4. Lemma 8 by quadrature of the exact moment generating functions.
+  108 cases: largest ln E e^(mu(f-phi)) / (mu^2 B R(1)/2) = 0.9966; largest ln E e^(-mu(f-phi)) / (mu^2 B/2) = 0.9755 (both must be <= 1)
+Runtime 166 s; numpy 2.5.5, mpmath 1.4.1, python 3.13.18

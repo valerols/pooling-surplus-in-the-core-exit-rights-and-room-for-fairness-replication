@@ -1,0 +1,15 @@
+{
+ "N1_exact": true,
+ "N2_exact": true,
+ "leaves": {
+  "S": 11442,
+  "E": 15510,
+  "C": 85534,
+  "U": 1095,
+  "R": 90
+ },
+ "same_counts_as_run": true,
+ "strict_failures": 0,
+ "failures": [],
+ "seconds": 14.9
+}

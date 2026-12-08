@@ -1,0 +1,840 @@
+{
+ "recorded_utc": "2026-11-12T15:10:18Z",
+ "data": "Simulated only: no household or external data. Equal-type Gaussian model of verify_tightness_light.py: z_it = a_t + eps_it, a_t ~ N(0, 1), eps_it ~ N(0, 0.25^2), price gap 1, no storage, needs weights i.i.d. uniform on {1, 2}, T = round(theta n^1.5) markets.",
+ "seeds": {
+  "master": 20261012,
+  "tag": 14,
+  "venture": "[20261012, 14, n, theta, rep], stored with each result",
+  "bootstrap_of_the_fits": "[20261029, variant], 2,000 replicates (analyze_tightness_sim.py)",
+  "closed_form_check": "20261102 (check_gn_closed_form.py, its Monte Carlo check only)"
+ },
+ "files": [
+  {
+   "path": "results/verify_tightness_light_pilot.jsonl",
+   "role": "output",
+   "sha256": "3791aad496cb164117c5832b7954ce9f97742e8fb3272822923ef81dcbadeff6",
+   "bytes": 62430,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": 45,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "a5bca9e 2026-10-27T18:45:38+00:00 Rename paper1/ to paper1a/"
+  },
+  {
+   "path": "results/verify_tightness_light_core.jsonl",
+   "role": "output",
+   "sha256": "55a4b054fad1e0851559d287c99b491ffe5f3f88f27649175b8315c84d0a3732",
+   "bytes": 734703,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": 480,
+   "first_commit": "ce0d02e 2026-10-26T13:43:13+00:00 tightness g(n) run, cloud part: records so far (in progress, PROVISIONAL)",
+   "last_commit": "5540d95 2026-11-17T14:16:51+00:00 verify_tightness_light_core.jsonl: the theta = 20 cells (50, 50, 30 ventures at n = 10, 15, 20), one documented run (sidecar .run.json); the first five draws reproduce the pilot's to 1e-13; summary regenerated"
+  },
+  {
+   "path": "results/verify_tightness_light_ext.jsonl",
+   "role": "output",
+   "sha256": "e6005f9f32f110b5f7daa39ec3e0e3827702384fbb98d9b54d63f5e069523634",
+   "bytes": 504879,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": 360,
+   "first_commit": "a28f7f9 2026-10-27T22:01:58+00:00 tightness light: core run 300/300 and ext run 340, runner with table/branch-and-bound oracle",
+   "last_commit": "9b1a7dc 2026-10-29T06:58:12+02:00 tightness: n = 25 at theta 400 (20 instances) and n = 30 timing pilot (2 instances)"
+  },
+  {
+   "path": "results/verify_tightness_light_pilot_summary.json",
+   "role": "output",
+   "sha256": "372e4913a0c1b25849fa4089cb6faf759aed5d942f4639b670fc728b8a32c311",
+   "bytes": 27748,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "a5bca9e 2026-10-27T18:45:38+00:00 Rename paper1/ to paper1a/"
+  },
+  {
+   "path": "results/verify_tightness_light_pilot_summary.txt",
+   "role": "output",
+   "sha256": "ded73253ceceb0b2bfad01ac023d1605924018e896d9a28c9490c952594892c3",
+   "bytes": 11981,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "a5bca9e 2026-10-27T18:45:38+00:00 Rename paper1/ to paper1a/"
+  },
+  {
+   "path": "results/verify_tightness_light_core_summary.json",
+   "role": "output",
+   "sha256": "37f95ade9bd1102087ba1371a00c334114c76180404a0759ed5df826c30a2974",
+   "bytes": 56665,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "5540d95 2026-11-17T14:16:51+00:00 verify_tightness_light_core.jsonl: the theta = 20 cells (50, 50, 30 ventures at n = 10, 15, 20), one documented run (sidecar .run.json); the first five draws reproduce the pilot's to 1e-13; summary regenerated"
+  },
+  {
+   "path": "results/verify_tightness_light_core_summary.txt",
+   "role": "output",
+   "sha256": "28b81f8d56eb79fd51a6d54b3887ab107fdd5ab1aa6338bd64bf01abbb12efe6",
+   "bytes": 22933,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "5540d95 2026-11-17T14:16:51+00:00 verify_tightness_light_core.jsonl: the theta = 20 cells (50, 50, 30 ventures at n = 10, 15, 20), one documented run (sidecar .run.json); the first five draws reproduce the pilot's to 1e-13; summary regenerated"
+  },
+  {
+   "path": "results/verify_tightness_light_ext_summary.json",
+   "role": "output",
+   "sha256": "967ad77226440b2d8f214bef68a22148abe06f121ca6142a0c6cb672d8ee6f75",
+   "bytes": 5314,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "a28f7f9 2026-10-27T22:01:58+00:00 tightness light: core run 300/300 and ext run 340, runner with table/branch-and-bound oracle",
+   "last_commit": "9b1a7dc 2026-10-29T06:58:12+02:00 tightness: n = 25 at theta 400 (20 instances) and n = 30 timing pilot (2 instances)"
+  },
+  {
+   "path": "results/verify_tightness_light_ext_summary.txt",
+   "role": "output",
+   "sha256": "1e531e2338f0a83ea6756b7925aeb06bb8e710b9aa6bbad41b84f0e35b05186b",
+   "bytes": 3240,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "a28f7f9 2026-10-27T22:01:58+00:00 tightness light: core run 300/300 and ext run 340, runner with table/branch-and-bound oracle",
+   "last_commit": "9b1a7dc 2026-10-29T06:58:12+02:00 tightness: n = 25 at theta 400 (20 instances) and n = 30 timing pilot (2 instances)"
+  },
+  {
+   "path": "results/tightness_sim_test.json",
+   "role": "output",
+   "sha256": "2d235b3159fd8b8867cd5b587ae27ca0853a0b88158319c01c2ea6cd1dee66f4",
+   "bytes": 16283,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "27d7854 2026-10-28T08:49:34+00:00 Analysis: test tightness's provisional form on the n=25 and n=30 simulation runs",
+   "last_commit": "70f7712 2026-11-18T06:45:06+00:00 analyze_tightness_sim.py and make_rtheta_fig.py rerun on the committed records: the theta = 20 cells are now read from the core file (50, 50 and 30 ventures) instead of the pilot's five"
+  },
+  {
+   "path": "results/tightness_sim_test.txt",
+   "role": "output",
+   "sha256": "f450b9c35f42d89f8fbea15199071acad8ce4a21d720b4cee2e1b3b3fa9920e9",
+   "bytes": 6136,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "27d7854 2026-10-28T08:49:34+00:00 Analysis: test tightness's provisional form on the n=25 and n=30 simulation runs",
+   "last_commit": "70f7712 2026-11-18T06:45:06+00:00 analyze_tightness_sim.py and make_rtheta_fig.py rerun on the committed records: the theta = 20 cells are now read from the core file (50, 50 and 30 ventures) instead of the pilot's five"
+  },
+  {
+   "path": "results/tightness_sim_test.png",
+   "role": "output",
+   "sha256": "b1703eb1962a75d273fa7f70a88c886ddfe09bbb3bdf91e6f514e777e700e593",
+   "bytes": 140777,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "27d7854 2026-10-28T08:49:34+00:00 Analysis: test tightness's provisional form on the n=25 and n=30 simulation runs",
+   "last_commit": "70f7712 2026-11-18T06:45:06+00:00 analyze_tightness_sim.py and make_rtheta_fig.py rerun on the committed records: the theta = 20 cells are now read from the core file (50, 50 and 30 ventures) instead of the pilot's five"
+  },
+  {
+   "path": "results/gn_closed_form.json",
+   "role": "output",
+   "sha256": "a0307e82024749fb6f3812a768007d255153d7df23e44ac74b155dab16582378",
+   "bytes": 4216,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model",
+   "last_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model"
+  },
+  {
+   "path": "results/gn_closed_form.txt",
+   "role": "output",
+   "sha256": "89f4c1d100255969cc5182f6568ad80e75d0fb256047182a8a20b57e32f8d194",
+   "bytes": 1334,
+   "hashed_as": "bytes as stored",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model",
+   "last_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model"
+  },
+  {
+   "path": "results/verify_tightness_light_core_heartbeat.txt",
+   "role": "progress log",
+   "sha256": "bbfe9c279b28b6119d9a9e90f94bbd3463539ba755c19d70718e7c2f7da43fb7",
+   "bytes": 153907,
+   "hashed_as": "bytes as stored",
+   "in_git": false,
+   "rows": null,
+   "first_commit": null,
+   "last_commit": null,
+   "note": "exists only on the author's computer; ignored by git and not part of the committed evidence"
+  },
+  {
+   "path": "results/verify_tightness_light_ext_heartbeat.txt",
+   "role": "progress log",
+   "sha256": "03f0e22544f642532dc0963d03c9c765ff6d34e08889bc33d1d8b65c41b2d5f8",
+   "bytes": 17070,
+   "hashed_as": "bytes as stored",
+   "in_git": false,
+   "rows": null,
+   "first_commit": null,
+   "last_commit": null,
+   "note": "exists only on the author's computer; ignored by git and not part of the committed evidence"
+  },
+  {
+   "path": "theory/tightsim-data.tex",
+   "role": "macros",
+   "sha256": "b75ddebdd9e6f8ec9e822de3cce776dbe93e3d2c5028bed284957e05b0ced194",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "5bbd619 2026-10-28T08:57:31+00:00 tightness\u2032: simulation figure in the appendix (numerical evidence)",
+   "last_commit": "54d0393 2026-11-18T06:45:06+00:00 WIP checkpoint: every data file regenerated from the current records (text not yet updated; \\lvagreepct is gone)"
+  },
+  {
+   "path": "theory/gn-data.tex",
+   "role": "macros",
+   "sha256": "635b01310049dbeaacaa103bd717d2b92716b934c02b72de944f0f91ed5ea88a",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model",
+   "last_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model"
+  },
+  {
+   "path": "code/sims/verify_tightness_light.py",
+   "role": "script",
+   "sha256": "a3a2d66af46189965cc56db6913980d56e285c1863cda0546b4ada38d7710538",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "66a8218 2026-10-26T15:50:46+02:00 Make HiGHS cut recheck resumable for n=50 and add light tightness diagnostic script with pilot",
+   "last_commit": "c7235b4 2026-11-17T14:15:09+00:00 verify_tightness_light.py: document each solving run with runmeta.py (run_id on each line, sidecar <record>.run.json), version 2"
+  },
+  {
+   "path": "code/sims/verify_tightness.py",
+   "role": "script",
+   "sha256": "5834df7e83c09aed7e8eff36ca9d9796c09c7a108bcc055ce679aa49c09026e0",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "eb950d7 2026-10-25T21:40:08+00:00 tightness verification: protocol and simulation script (pilot, core, full modes)",
+   "last_commit": "a5bca9e 2026-10-27T18:45:38+00:00 Rename paper1/ to paper1a/"
+  },
+  {
+   "path": "code/checks/analyze_tightness_sim.py",
+   "role": "script",
+   "sha256": "735dfee2dedd950eeaf6d82ff3f47b802c365673d3944a85ac251af95ed1865d",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "27d7854 2026-10-28T08:49:34+00:00 Analysis: test tightness's provisional form on the n=25 and n=30 simulation runs",
+   "last_commit": "59a4a44 2026-11-17T14:53:14+00:00 Generators: a standard error that rounds up to the next power of ten prints with two significant digits (0.00998 as 0.010)"
+  },
+  {
+   "path": "code/checks/check_gn_closed_form.py",
+   "role": "script",
+   "sha256": "258449c23c3354e42c538c5ae040fe1d6eefba77db3752ac623a5819296e80a2",
+   "bytes": null,
+   "hashed_as": "text, Unix line endings",
+   "in_git": true,
+   "rows": null,
+   "first_commit": "f5ad920 2026-11-02T22:38:48+02:00 tightness'/tightness: closed form, positivity, order of g(n), and iterated-limit constant for the runners' model",
+   "last_commit": "f71d1a4 2026-11-05T15:05:07+00:00 Update the proof ledger and check_gn_closed_form.py to the restructured label names"
+  }
+ ],
+ "cells": [
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 10,
+   "theta": 100,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.007,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 10,
+   "theta": 200,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.008,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 15,
+   "theta": 100,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.091,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 15,
+   "theta": 200,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.183,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 20,
+   "theta": 100,
+   "planned": 30,
+   "records": 30,
+   "completed": 30,
+   "failed": 0,
+   "passed_final_check": 30,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 1.271,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 20,
+   "theta": 200,
+   "planned": 30,
+   "records": 30,
+   "completed": 30,
+   "failed": 0,
+   "passed_final_check": 30,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 2.972,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 25,
+   "theta": 100,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 22.046,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 25,
+   "theta": 200,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 46.694,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second separation, exhaustive table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 30,
+   "theta": 100,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 24.485,
+   "oracle": [
+    "bb"
+   ],
+   "second_check": [
+    "second separation, bb"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 30,
+   "theta": 200,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 143.779,
+   "oracle": [
+    "bb"
+   ],
+   "second_check": [
+    "second separation, bb"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_core.jsonl",
+   "n": 40,
+   "theta": 100,
+   "planned": 10,
+   "records": 10,
+   "completed": 10,
+   "failed": 0,
+   "passed_final_check": 9,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 66.78,
+   "oracle": [
+    "bb"
+   ],
+   "second_check": [
+    "second separation, bb"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 10,
+   "theta": 400,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.018,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 10,
+   "theta": 800,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.07,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 10,
+   "theta": 1600,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.402,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 15,
+   "theta": 400,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.715,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 15,
+   "theta": 800,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 3.478,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 15,
+   "theta": 1600,
+   "planned": 50,
+   "records": 50,
+   "completed": 50,
+   "failed": 0,
+   "passed_final_check": 50,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 6.955,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 20,
+   "theta": 400,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 6.462,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 20,
+   "theta": 800,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 14.379,
+   "oracle": [
+    "table"
+   ],
+   "second_check": [
+    "second separation, table"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_ext.jsonl",
+   "n": 25,
+   "theta": 400,
+   "planned": 20,
+   "records": 20,
+   "completed": 20,
+   "failed": 0,
+   "passed_final_check": 20,
+   "in_figure": true,
+   "used_for_g": true,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 93.666,
+   "oracle": [
+    "bb"
+   ],
+   "second_check": [
+    "second separation, bb"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 10,
+   "theta": 10,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.001,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 10,
+   "theta": 20,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": true,
+   "worker_hours": 0.001,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 10,
+   "theta": 50,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.002,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 15,
+   "theta": 10,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.002,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 15,
+   "theta": 20,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": true,
+   "worker_hours": 0.004,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 15,
+   "theta": 50,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.008,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 20,
+   "theta": 10,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.008,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 20,
+   "theta": 20,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": true,
+   "worker_hours": 0.013,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  },
+  {
+   "file": "results/verify_tightness_light_pilot.jsonl",
+   "n": 20,
+   "theta": 50,
+   "planned": 5,
+   "records": 5,
+   "completed": 5,
+   "failed": 0,
+   "passed_final_check": 5,
+   "in_figure": false,
+   "used_for_g": false,
+   "used_for_the_low_theta_sentence": false,
+   "worker_hours": 0.035,
+   "oracle": [
+    "field absent"
+   ],
+   "second_check": [
+    "second MIP, presolve on"
+   ]
+  }
+ ],
+ "refreshed_utc": "2026-11-18T07:01:58Z"
+}

@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\caption[Held coalitions in games solved over all coalitions, by membership and cause]{Held coalitions in games solved over all coalitions, by
+membership and cause. Standard normal shocks and noise, zero types, \cenlocthetas{} values of $\theta = T/n^{3/2}$ at
+each membership, those of \xref{Figure}{fig:locate}. Solved. Games in the census. Held coalition. Games in which some coalition is held, so that
+the budget is zero for every target outside a hyperplane. Cause. Classified in a fixed order, a mirroring cut if one exists, otherwise the co-partition with the fewest parts,
+from 3 to \censearchparts, and otherwise another balanced collection. The column Other counts the games
+with a held coalition for which the search found no cut and no co-partition with up to \censearchparts{} parts. The table reports computations on simulated games. \emph{Source:} author's numerical computation, no data. \pkgsource{tab-census}}
+\label{tab:census}
+\begin{singlespace}\small
+\rowcolors{3}{gray!12}{white}%
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{5}{c}{Cause of the held coalition} \\
+\cmidrule(l){4-8}
+$n$ & Solved & Held coalition & Cut & Three parts & Four parts & Five or more & Other \\
+\midrule
+10 & \cenventten & \cenzeroten & \cencutten & \centhreeten & \cenfourten & \cenfiveplusten & \cenotherten \\
+12 & \cenventtwelve & \cenzerotwelve & \cencuttwelve & \centhreetwelve & \cenfourtwelve & \cenfiveplustwelve & \cenothertwelve \\
+14 & \cenventfourteen & \cenzerofourteen & \cencutfourteen & \centhreefourteen & \cenfourfourteen & \cenfiveplusfourteen & \cenotherfourteen \\
+16 & \cenventsixteen & \cenzerosixteen & \cencutsixteen & \centhreesixteen & \cenfoursixteen & \cenfiveplussixteen & \cenothersixteen \\
+18 & \cenventeighteen & \cenzeroeighteen & \cencuteighteen & \centhreeeighteen & \cenfoureighteen & \cenfivepluseighteen & \cenothereighteen \\
+20 & \cenventtwenty & \cenzerotwenty & \cencuttwenty & \centhreetwenty & \cenfourtwenty & \cenfiveplustwenty & \cenothertwenty \\
+\midrule
+All & \cenventall & \cenzeroall & \cencutall & \centhreeall & \cenfourall & \cenfiveplusall & \cenotherall \\
+\bottomrule
+\end{tabular}
+\end{singlespace}
+\end{table}

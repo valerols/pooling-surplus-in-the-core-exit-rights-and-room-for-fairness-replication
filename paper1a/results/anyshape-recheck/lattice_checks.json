@@ -1,0 +1,359 @@
+{
+ "script": "checks/recheck_shapes_lattice.py",
+ "seed": null,
+ "note": "exhaustive enumeration, exact arithmetic",
+ "L1": [
+  {
+   "law": "pm1",
+   "n": 6,
+   "J": 0,
+   "delta_J": "1",
+   "alpha": "1/2",
+   "critical_configs": 300,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 180,
+   "of_which_some_cut_mirrors": 180
+  },
+  {
+   "law": "pm1",
+   "n": 8,
+   "J": 0,
+   "delta_J": "1",
+   "alpha": "1/2",
+   "critical_configs": 1260,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 588,
+   "of_which_some_cut_mirrors": 588
+  },
+  {
+   "law": "pm1",
+   "n": 10,
+   "J": 0,
+   "delta_J": "1",
+   "alpha": "1/2",
+   "critical_configs": 5472,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 2520,
+   "of_which_some_cut_mirrors": 2520
+  },
+  {
+   "law": "pm1",
+   "n": 6,
+   "J": 2,
+   "delta_J": "1/2",
+   "alpha": "1/12",
+   "critical_configs": 120,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 120,
+   "of_which_some_cut_mirrors": 120
+  },
+  {
+   "law": "pm1",
+   "n": 7,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 140,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "pm1",
+   "n": 9,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 1260,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "pm1",
+   "n": 11,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 5544,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "pm1",
+   "n": 9,
+   "J": 3,
+   "delta_J": "1/2",
+   "alpha": "1/16",
+   "critical_configs": 0,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m1_2",
+   "n": 6,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 246,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 90,
+   "of_which_some_cut_mirrors": 90
+  },
+  {
+   "law": "m1_2",
+   "n": 8,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 972,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 588,
+   "of_which_some_cut_mirrors": 588
+  },
+  {
+   "law": "m1_2",
+   "n": 10,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 4022,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 1740,
+   "of_which_some_cut_mirrors": 1740
+  },
+  {
+   "law": "m1_2",
+   "n": 6,
+   "J": 2,
+   "delta_J": "1/2",
+   "alpha": "1/12",
+   "critical_configs": 90,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 90,
+   "of_which_some_cut_mirrors": 90
+  },
+  {
+   "law": "m1_2",
+   "n": 7,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 42,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m1_2",
+   "n": 9,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 504,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m1_2",
+   "n": 11,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 1980,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m1_2",
+   "n": 9,
+   "J": 3,
+   "delta_J": "1/2",
+   "alpha": "1/16",
+   "critical_configs": 504,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 504,
+   "of_which_some_cut_mirrors": 504
+  },
+  {
+   "law": "m2_1",
+   "n": 6,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 246,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 90,
+   "of_which_some_cut_mirrors": 90
+  },
+  {
+   "law": "m2_1",
+   "n": 8,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 972,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 588,
+   "of_which_some_cut_mirrors": 588
+  },
+  {
+   "law": "m2_1",
+   "n": 10,
+   "J": 0,
+   "delta_J": "3/2",
+   "alpha": "3/4",
+   "critical_configs": 4022,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 1740,
+   "of_which_some_cut_mirrors": 1740
+  },
+  {
+   "law": "m2_1",
+   "n": 6,
+   "J": 2,
+   "delta_J": "1/2",
+   "alpha": "1/12",
+   "critical_configs": 90,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 90,
+   "of_which_some_cut_mirrors": 90
+  },
+  {
+   "law": "m2_1",
+   "n": 7,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 42,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m2_1",
+   "n": 9,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 504,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m2_1",
+   "n": 11,
+   "J": 1,
+   "delta_J": "1/2",
+   "alpha": "1/8",
+   "critical_configs": 1980,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 0,
+   "of_which_some_cut_mirrors": 0
+  },
+  {
+   "law": "m2_1",
+   "n": 9,
+   "J": 3,
+   "delta_J": "1/2",
+   "alpha": "1/16",
+   "critical_configs": 504,
+   "violations": 0,
+   "configs_with_an_allowed_cut": 504,
+   "of_which_some_cut_mirrors": 504
+  }
+ ],
+ "L2": [
+  {
+   "law": "pm1",
+   "n": 6,
+   "partitions": 15,
+   "configs": 384,
+   "violations": 0,
+   "configs_K_multiple_of_3": 132,
+   "of_which_some_partition_has_zero_slack": 132
+  },
+  {
+   "law": "pm1",
+   "n": 9,
+   "partitions": 280,
+   "configs": 3072,
+   "violations": 0,
+   "configs_K_multiple_of_3": 1020,
+   "of_which_some_partition_has_zero_slack": 1020
+  },
+  {
+   "law": "m1_2",
+   "n": 6,
+   "partitions": 15,
+   "configs": 384,
+   "violations": 0,
+   "configs_K_multiple_of_3": 132,
+   "of_which_some_partition_has_zero_slack": 132
+  },
+  {
+   "law": "m1_2",
+   "n": 9,
+   "partitions": 280,
+   "configs": 3072,
+   "violations": 0,
+   "configs_K_multiple_of_3": 1020,
+   "of_which_some_partition_has_zero_slack": 1020
+  },
+  {
+   "law": "m2_1",
+   "n": 6,
+   "partitions": 15,
+   "configs": 384,
+   "violations": 0,
+   "configs_K_multiple_of_3": 132,
+   "of_which_some_partition_has_zero_slack": 132
+  },
+  {
+   "law": "m2_1",
+   "n": 9,
+   "partitions": 280,
+   "configs": 3072,
+   "violations": 0,
+   "configs_K_multiple_of_3": 1020,
+   "of_which_some_partition_has_zero_slack": 1020
+  }
+ ],
+ "L3": [
+  {
+   "n": 5,
+   "identity_holds_for_all_l": true,
+   "max_|mu - nu nu|/|K|": "6/25",
+   "failures": []
+  },
+  {
+   "n": 7,
+   "identity_holds_for_all_l": true,
+   "max_|mu - nu nu|/|K|": "12/49",
+   "failures": []
+  },
+  {
+   "n": 21,
+   "identity_holds_for_all_l": true,
+   "max_|mu - nu nu|/|K|": "110/441",
+   "failures": []
+  },
+  {
+   "n": 101,
+   "identity_holds_for_all_l": true,
+   "max_|mu - nu nu|/|K|": "2550/10201",
+   "failures": []
+  },
+  {
+   "n": 1001,
+   "identity_holds_for_all_l": true,
+   "max_|mu - nu nu|/|K|": "250500/1002001",
+   "failures": []
+  }
+ ]
+}

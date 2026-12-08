@@ -1,0 +1,24 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.62\textwidth, height=5.2cm, xmin=0, xmax=0.85, ymin=-1.75, ymax=-1.45,
+  xtick={0,0.2,0.4,0.6,0.8}, ytick={-1.7,-1.6,-1.5},
+  xlabel={share $\alpha$ divided according to need},
+  ylabel={best welfare $\overline\Phi(\alpha)$},
+  legend columns=1, legend style={at={(0.5,-0.32)}, anchor=north, draw=none, font=\footnotesize}]
+  \addplot[tblue, thick] coordinates {\wfCoords};
+  \addlegendentry{best welfare among stable mixes of share $\alpha$}
+  \addplot[tgray, densely dotted, thin] coordinates {(\wfKinkdec,-1.75) (\wfKinkdec,-1.45)};
+  \addlegendentry{$\alpha^* = \wfKink$, the end of the flat part}
+  \addplot[tred, densely dashed, thin] coordinates {(\wfFdec,-1.75) (\wfFdec,-1.45)};
+  \addlegendentry{the budget $F = \wfF$}
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue] coordinates {(\wfFdec,\wfEnddec)};
+  \addlegendentry{$\overline\Phi(F) = \wfEnd$}
+\end{axis}
+\end{tikzpicture}
+\caption[The frontier between the share and welfare in a three-member example]{The best welfare that stability allows at each share $\alpha$ of the
+surplus divided according to need, in the three-member example of Remark~\ref{rem:welfare-frontier}(e), where welfare
+$\Phi$ is minus the squared distance to the needs-based split. The curve is flat up to $\alpha^*$ and then falls ever
+faster until the budget $F$.}
+\label{fig:welfare-frontier}
+\end{figure}

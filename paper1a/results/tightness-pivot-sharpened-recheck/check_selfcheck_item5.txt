@@ -1,0 +1,3 @@
+Kt: min over lam of T log M_2 = -11.318 at lam 3.10
+K2: min over lam of T log M_2 = -12.557 at lam 3.50
+K2 at lam 3.10 (the Kt optimum): T log M_2 = -12.403

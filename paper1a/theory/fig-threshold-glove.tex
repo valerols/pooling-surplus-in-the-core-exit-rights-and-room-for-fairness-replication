@@ -1,0 +1,38 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{semilogxaxis}[thesis, width=\dimexpr\textwidth-33pt\relax, height=5.6cm, xmin=0.15, xmax=150, ymin=-0.05, ymax=1.1,
+  xlabel={Core-thickening threshold (normalized market intensity) $\theta = T/n^{3/2}$}, ylabel={share of games with $F = 0$},
+  xtick={0.25,1,4,16,64}, xticklabels={0.25,1,4,16,64},
+  clip=false, legend to name=thresholdglovelegend, legend columns=3, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[draw=none, fill=tred!12, forget plot] coordinates {(\thrsmoothlo,-0.05) (\thrsmoothhi,-0.05)
+    (\thrsmoothhi,1.1) (\thrsmoothlo,1.1)} \closedcycle;
+  \addplot[draw=none, fill=tblue!10, forget plot] coordinates {(\thrglovelo,-0.05) (\thrglovehi,-0.05)
+    (\thrglovehi,1.1) (\thrglovelo,1.1)} \closedcycle;
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrcothree,-0.05) (\thrcothree,1.1)};
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(\thrlin,-0.05) (\thrlin,1.1)};
+  \addplot[only marks, mark=*, mark size=2pt, tblue] coordinates {\thrglovepts};
+  \addlegendentry{glove markets}
+  \addplot[only marks, mark=o, mark size=2.4pt, tred] coordinates {\thrsmoothptsnA};
+  \addlegendentry{smooth, $n = 8$}
+  \addplot[only marks, mark=square, mark size=2.1pt, tred] coordinates {\thrsmoothptsnB};
+  \addlegendentry{smooth, $n = 12$}
+  \addplot[only marks, mark=triangle, mark size=2.6pt, tred] coordinates {\thrsmoothptsnC};
+  \addlegendentry{smooth, $n = 16$}
+  \addplot[only marks, mark=diamond, mark size=2.6pt, tred] coordinates {\thrsmoothptsnD};
+  \addlegendentry{smooth, $n = 24$}
+  \addplot[only marks, mark=pentagon, mark size=2.5pt, tred] coordinates {\thrsmoothptsnE};
+  \addlegendentry{smooth, $n = 32$}
+  \draw[tgray, densely dashed, thin] (axis cs:\thrcothree,1.1) -- ([yshift=14pt]axis cs:\thrcothree,1.1) node[lbl, anchor=south west, xshift=1pt, inner sep=1pt] {lower end, \thrcothree};
+  \draw[tgray, densely dotted, thin] (axis cs:\thrlin,1.1) -- ([yshift=3pt]axis cs:\thrlin,1.1) node[lbl, anchor=south west, xshift=1pt, inner sep=1pt] {upper end, \thrlin};
+\end{semilogxaxis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{thresholdglovelegend} %
+\caption[Glove markets beside smooth positions]{Glove markets beside smooth positions. The share of simulated games with a zero
+fairness budget against $\theta = T/n^{3/2}$. Glove markets turn later and over a wider range, between \thrglovelo{}
+and \thrglovehi{} in this sample, against \thrsmoothlo{} to \thrsmoothhi{} for smooth positions. The two lines are the
+certified constants of Figure~\ref{fig:threshold}. No line is proved for glove markets.}
+\label{fig:threshold-glove}
+\end{figure}

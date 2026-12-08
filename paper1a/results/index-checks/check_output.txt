@@ -1,0 +1,307 @@
+===== check_index_exact.py (exit 0, 22 PASS, 0 FAIL, 0.5 s) =====
+n=3 minimal balanced collections: [[(1,), (2,), (3,)], [(1,), (2, 3)], [(1, 2), (1, 3), (2, 3)], [(1, 2), (3,)], [(1, 3), (2,)]]
+PASS n=3: exactly 5 minimal balanced collections (3 partitions {i,jk}, singletons, three pairs)
+n=3 core vertices: [(Fraction(1, 5), Fraction(2, 5), Fraction(2, 5)), (Fraction(2, 5), Fraction(1, 5), Fraction(2, 5)), (Fraction(2, 5), Fraction(2, 5), Fraction(1, 5))]
+PASS n=3: core = triangle with vertices the permutations of (2/5,2/5,1/5)
+PASS n=3: p outside the core
+PASS n=3: F = 1/2 by the duality formula
+PASS n=3: anchor (1/5,2/5,2/5) and mix (2/5,3/10,3/10) are stable
+PASS n=3: projection onto x1 gives F1 = 1/2
+PASS n=3: tight single-group bound U~ = 1/2 = F
+PASS n=3: single-group bound from v, U = 2/3 (v({1}) = 0 is not tight)
+PASS n=3: raising v({1}) to 1/5 leaves the core unchanged
+PASS n=3: ... but changes U to 1/2 (A0 is not vacuous on cores)
+PASS n=4: p >= 0 and p(N) = V
+n=4 core vertices: [(Fraction(2, 5), Fraction(1, 5), Fraction(1, 5), Fraction(1, 5)), (Fraction(1, 2), Fraction(1, 10), Fraction(1, 10), Fraction(3, 10)), (Fraction(1, 2), Fraction(1, 10), Fraction(3, 10), Fraction(1, 10)), (Fraction(1, 2), Fraction(3, 10), Fraction(1, 10), Fraction(1, 10))]
+PASS n=4: core nonempty, contains (1/2,1/5,1/5,1/10)
+PASS n=4: p outside the core
+  Q=[1]: tight interval [2/5, 1/2], p(Q)=11/20, F1=2/3
+  Q=[2]: tight interval [1/10, 3/10], p(Q)=11/50, F1=1
+  Q=[3]: tight interval [1/10, 3/10], p(Q)=11/50, F1=1
+  Q=[4]: tight interval [1/10, 3/10], p(Q)=1/100, F1=20/29
+  Q=[1, 2]: tight interval [3/5, 4/5], p(Q)=77/100, F1=1
+  Q=[1, 3]: tight interval [3/5, 4/5], p(Q)=77/100, F1=1
+  Q=[1, 4]: tight interval [3/5, 4/5], p(Q)=14/25, F1=5/6
+  Q=[2, 3]: tight interval [1/5, 2/5], p(Q)=11/25, F1=5/6
+  Q=[2, 4]: tight interval [1/5, 2/5], p(Q)=23/100, F1=1
+  Q=[3, 4]: tight interval [1/5, 2/5], p(Q)=23/100, F1=1
+  Q=[1, 2, 3]: tight interval [7/10, 9/10], p(Q)=99/100, F1=20/29
+  Q=[1, 2, 4]: tight interval [7/10, 9/10], p(Q)=39/50, F1=1
+  Q=[1, 3, 4]: tight interval [7/10, 9/10], p(Q)=39/50, F1=1
+  Q=[2, 3, 4]: tight interval [1/2, 3/5], p(Q)=9/20, F1=2/3
+PASS n=4: U~ = 2/3
+PASS n=4: certificate collection is balanced
+PASS n=4: E = 1/15, D = 17/150, E/D = 10/17
+PASS n=4: anchor (3/7,6/35,6/35,8/35) stable, mix at 10/17 equals (1/2,1/5,1/5,1/10) and is stable
+n=4: F by duality over 41 minimal balanced collections = 10/17
+PASS n=4: F = 10/17 exactly (duality formula and explicit anchor agree)
+PASS n=4: U~ > F
+PASS centroid ray exit parameter s = 1/4 (independent of h)
+PASS recalibrated centroid index psi(1/4) = 2/5 < 1/2 = F(segment)
+PASS on a segment the centroid gauge is F/(2-F): F=1/2 -> 1/3, psi(1/3) = 1/2
+all checks passed
+===== check_index_subcore_exact.py (exit 0, 7 PASS, 0 FAIL, 0.5 s) =====
+vertices of the optimal-anchor set: {(Fraction(3, 7), Fraction(6, 35), Fraction(6, 35), Fraction(8, 35))}
+PASS optimal anchor set is the single point r* = (3/7, 6/35, 6/35, 8/35)
+PASS optimal mix s* = (1/2, 1/5, 1/5, 1/10)
+d = s* - r* = [Fraction(1, 14), Fraction(1, 35), Fraction(1, 35), Fraction(-9, 70)]  (times 70: [Fraction(5, 1), Fraction(2, 1), Fraction(2, 1), Fraction(-9, 1)] )
+PASS no proper coalition S has r*(S) = s*(S)
+PASS midpoint of r*, s* satisfies every x(S) >= v(S) strictly
+number of one-dimensional core directions: 9
+no line through p in a one-dimensional core direction meets C: every collinear subcore is a point, F = 0
+best lower bound from collinear subcores (dimension <= 1): 0  vs F = 10/17
+PASS d (the optimal chord direction) is not a one-dimensional core direction
+PASS no one-dimensional core direction gives a line through p that meets C
+PASS best collinear-subcore lower bound (0) is strictly below F
+all checks passed
+===== check_index_target_exact.py (exit 0, 10 PASS, 0 FAIL, 26.5 s) =====
+I_low example: core vertices [(Fraction(3, 10), Fraction(1, 2), Fraction(1, 5)), (Fraction(4, 5), Fraction(0, 1), Fraction(1, 5))]
+PASS core is the segment x3 = 1/5, x1 in [3/10, 4/5]
+PASS p = (1/10, 7/10, 1/5) is admissible, on the line of the core, and outside it
+PASS F = 5/7 (so I_low = 0 violates N7)
+PASS U~ = 5/7 = F on this collinear core (N7 for U~)
+PASS G fails N6: G^2 = F = 1/2 > (2/3)^2 = F(v^Q,p^Q)^2
+F along p = (p1, (1-p1)/2, (1-p1)/2): {Fraction(2, 5): Fraction(1, 1), Fraction(7, 10): Fraction(2, 5), Fraction(1, 1): Fraction(1, 4)}
+PASS F = 1, 2/5, 1/4 at p1 = 2/5, 7/10, 1 (1/F = 5 p1 - 1)
+PASS G fails T2: (1/G(mid))^2 = 5/2 > (3/2)^2
+PASS p = r* + (17/10)(s* - r*), so T1-ii with c = r*, base target s* (in C), lambda = 1, mu = 17/10 demands I(p) >= 10/17
+PASS spot check: T1 holds for F and U~ on rays from the core vertices and s* (grid of lambda)
+PASS spot check: T2 (1/I convex in p) holds for F and U~ on pairwise mixtures of five targets
+all checks passed
+===== check_index_depth_exact.py (exit 0, 15 PASS, 0 FAIL, 0.9 s) =====
+PASS baseline: F(v,p) = 10/17, U~(v,p) = 2/3
+PASS B: v~(S) = min(r*(S), s*(S)) >= v(S) >= 0 for every nonempty proper S
+PASS B: r*, s* in C(v~)
+PASS B: F(v~, p) = 10/17
+B: C(v~) has 8 vertices; affine dimension 3
+PASS B: C(v~) is three-dimensional (no one-dimensional anchor-mix core here)
+PASS B: C(v~) is a proper subcore of C(v)
+C: DM reduced game on 12: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(27, 100)})
+C: DM reduced game on 13: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(27, 100)})
+C: DM reduced game on 14: grand 14/25, F = 12/17, U~ = 12/17
+C: DM reduced game on 23: grand 11/25, F = 1, U~ = 1
+C: DM reduced game on 24: grand 23/100, F = 13/17, U~ = 13/17
+C: DM reduced game on 34: grand 23/100, F = 13/17, U~ = 13/17
+C: DM reduced game on 123: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(0, 1), (3,): Fraction(0, 1), (1, 2): Fraction(3, 5), (1, 3): Fraction(3, 5), (2, 3): Fraction(49, 100)})
+C: DM reduced game on 124: grand 39/50, F = 8/17, U~ = 8/17
+C: DM reduced game on 134: grand 39/50, F = 8/17, U~ = 8/17
+C: DM reduced game on 234: grand 9/20, F = 15/17, U~ = 15/17
+C: subsets where F(reduced) > F(v,p): [('14', Fraction(12, 17)), ('23', Fraction(1, 1)), ('24', Fraction(13, 17)), ('34', Fraction(13, 17)), ('234', Fraction(15, 17))]
+C: subsets where U~(reduced) < U~(v,p) = 2/3: [('124', Fraction(8, 17)), ('134', Fraction(8, 17))]
+C: subsets whose complement reduced game has a negative value: ['14', '23', '24', '34', '124', '134', '234']
+PASS C: DM at x = p, direction I(v,p) >= I(reduced) fails for F (S = {1,4} gives 12/17 > 10/17)
+PASS C: DM at x = p, direction I(v,p) <= I(reduced) also fails for F (S = {1,2,4} gives 8/17 < 10/17)
+PASS C: DM at x = p has an empty reduced core for S = {1,2}, {1,3}, {1,2,3} (closure fails)
+PASS C: complement reduced game at x = p leaves index's domain (negative values) for some S
+PASS D: two-member replica grand worth 2V
+D: two-member venture F = 6/7 ; 2-fold replica F = 6/7
+PASS D: F(v^2, p^2) = F(v, p) = 6/7 for the two-member venture (target outside the core)
+PASS D: 3-fold replica grand worth 3V (decomposition worth of profile (3,3,3,3))
+D: bloc T* (one copy of 12 and of 13): v^3(T*) = 6/5, v^3(complement) = 8/5, interval [6/5, 7/5], p^3(T*) = 77/50
+PASS D: bloc venture of the 3-fold replica at T* has F = F_1 = 10/17
+PASS D: hence any index satisfying N5, N6 has I(v^3, p^3) <= 10/17 < 2/3 = U~(v, p)
+all checks passed
+===== check_index_dm_core_exact.py (exit 0, 3 PASS, 0 FAIL, 0.5 s) =====
+
+=== Proposition 6 venture: F = 10/17, U~ = 2/3
+  x=r*     rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=r*     rule=prop     admissible 10/10  min F_red=9/34  min over pairs=23/85  max F_red=1
+  x=r*     rule=shift    admissible 10/10  min F_red=60/187  min over pairs=50/119  max F_red=1
+  x=s*     rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=s*     rule=prop     admissible 10/10  min F_red=39/74  min over pairs=28/53  max F_red=1
+  x=s*     rule=shift    admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert0  rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=vert0  rule=prop     admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert0  rule=shift    admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert1  rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=vert1  rule=prop     admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert1  rule=shift    admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert2  rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=vert2  rule=prop     admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert2  rule=shift    admissible 8/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert3  rule=restrict admissible 0/10  min F_red=None  min over pairs=None  max F_red=None
+  x=vert3  rule=prop     admissible 10/10  min F_red=0  min over pairs=0  max F_red=1
+  x=vert3  rule=shift    admissible 8/10  min F_red=0  min over pairs=0  max F_red=1
+
+=== three-member example: F = 1/2, U~ = 1/2
+  x=r      rule=restrict admissible 0/3  min F_red=None  min over pairs=None  max F_red=None
+  x=r      rule=prop     admissible 3/3  min F_red=4/5  min over pairs=4/5  max F_red=1
+  x=r      rule=shift    admissible 3/3  min F_red=2/3  min over pairs=2/3  max F_red=1
+  x=s      rule=restrict admissible 0/3  min F_red=None  min over pairs=None  max F_red=None
+  x=s      rule=prop     admissible 3/3  min F_red=4/9  min over pairs=4/9  max F_red=1
+  x=s      rule=shift    admissible 3/3  min F_red=2/5  min over pairs=2/5  max F_red=1
+  x=vert0  rule=restrict admissible 0/3  min F_red=None  min over pairs=None  max F_red=None
+  x=vert0  rule=prop     admissible 3/3  min F_red=4/5  min over pairs=4/5  max F_red=1
+  x=vert0  rule=shift    admissible 3/3  min F_red=2/3  min over pairs=2/3  max F_red=1
+  x=vert1  rule=restrict admissible 1/3  min F_red=0  min over pairs=0  max F_red=0
+  x=vert1  rule=prop     admissible 3/3  min F_red=0  min over pairs=0  max F_red=1
+  x=vert1  rule=shift    admissible 3/3  min F_red=0  min over pairs=0  max F_red=1
+  x=vert2  rule=restrict admissible 1/3  min F_red=0  min over pairs=0  max F_red=0
+  x=vert2  rule=prop     admissible 3/3  min F_red=0  min over pairs=0  max F_red=1
+  x=vert2  rule=shift    admissible 3/3  min F_red=0  min over pairs=0  max F_red=1
+
+=== I_low one-dimensional example: F = 5/7, U~ = 5/7
+  x=r      rule=restrict admissible 1/3  min F_red=5/7  min over pairs=5/7  max F_red=5/7
+  x=r      rule=prop     admissible 3/3  min F_red=0  min over pairs=0  max F_red=5/7
+  x=r      rule=shift    admissible 2/3  min F_red=0  min over pairs=0  max F_red=5/7
+  x=s      rule=restrict admissible 1/3  min F_red=5/7  min over pairs=5/7  max F_red=5/7
+  x=s      rule=prop     admissible 3/3  min F_red=0  min over pairs=0  max F_red=5/7
+  x=s      rule=shift    admissible 3/3  min F_red=0  min over pairs=0  max F_red=5/7
+PASS Prop. 6 baseline F = 10/17
+PASS three-member baseline F = 1/2
+PASS I_low example baseline F = 5/7, mix at x1 = 3/10
+
+Consistency inequalities for F (True = F satisfies it for that x and rule):
+  Prop6     x=r*     rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=r*     rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=r*     rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=s*     rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=s*     rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=s*     rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert0  rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=vert0  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert0  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert1  rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=vert1  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert1  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert2  rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=vert2  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert2  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert3  rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  Prop6     x=vert3  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  Prop6     x=vert3  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=r      rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  3-member  x=r      rule=prop     {'F>=all': False, 'F<=all': True, 'F>=min': False}
+  3-member  x=r      rule=shift    {'F>=all': False, 'F<=all': True, 'F>=min': False}
+  3-member  x=s      rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  3-member  x=s      rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=s      rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert0  rule=restrict {'F>=all': None, 'F<=all': None, 'F>=min': None}
+  3-member  x=vert0  rule=prop     {'F>=all': False, 'F<=all': True, 'F>=min': False}
+  3-member  x=vert0  rule=shift    {'F>=all': False, 'F<=all': True, 'F>=min': False}
+  3-member  x=vert1  rule=restrict {'F>=all': True, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert1  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert1  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert2  rule=restrict {'F>=all': True, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert2  rule=prop     {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  3-member  x=vert2  rule=shift    {'F>=all': False, 'F<=all': False, 'F>=min': True}
+  I_low ex. x=r      rule=restrict {'F>=all': True, 'F<=all': True, 'F>=min': True}
+  I_low ex. x=r      rule=prop     {'F>=all': True, 'F<=all': False, 'F>=min': True}
+  I_low ex. x=r      rule=shift    {'F>=all': True, 'F<=all': False, 'F>=min': True}
+  I_low ex. x=s      rule=restrict {'F>=all': True, 'F<=all': True, 'F>=min': True}
+  I_low ex. x=s      rule=prop     {'F>=all': True, 'F<=all': False, 'F>=min': True}
+  I_low ex. x=s      rule=shift    {'F>=all': True, 'F<=all': False, 'F>=min': True}
+all checks passed
+===== check_index_replication_recheck_exact.py (exit 0, 18 PASS, 0 FAIL, 0.8 s) =====
+PASS baseline: F(v,p) = 10/17, U~(v,p) = 2/3
+PASS B: v~(S) = min(r*(S), s*(S)) >= v(S) >= 0 for every nonempty proper S
+PASS B: r*, s* in C(v~)
+PASS B: F(v~, p) = 10/17
+B: C(v~) has 8 vertices; affine dimension 3
+PASS B: C(v~) is three-dimensional (no one-dimensional anchor-mix core here)
+PASS B: C(v~) is a proper subcore of C(v)
+C: DM reduced game on 12: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(27, 100)})
+C: DM reduced game on 13: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(27, 100)})
+C: DM reduced game on 14: grand 14/25, F = 12/17, U~ = 12/17
+C: DM reduced game on 23: grand 11/25, F = 1, U~ = 1
+C: DM reduced game on 24: grand 23/100, F = 13/17, U~ = 13/17
+C: DM reduced game on 34: grand 23/100, F = 13/17, U~ = 13/17
+C: DM reduced game on 123: EMPTY core (values {(1,): Fraction(59, 100), (2,): Fraction(0, 1), (3,): Fraction(0, 1), (1, 2): Fraction(3, 5), (1, 3): Fraction(3, 5), (2, 3): Fraction(49, 100)})
+C: DM reduced game on 124: grand 39/50, F = 8/17, U~ = 8/17
+C: DM reduced game on 134: grand 39/50, F = 8/17, U~ = 8/17
+C: DM reduced game on 234: grand 9/20, F = 15/17, U~ = 15/17
+C: subsets where F(reduced) > F(v,p): [('14', Fraction(12, 17)), ('23', Fraction(1, 1)), ('24', Fraction(13, 17)), ('34', Fraction(13, 17)), ('234', Fraction(15, 17))]
+C: subsets where U~(reduced) < U~(v,p) = 2/3: [('124', Fraction(8, 17)), ('134', Fraction(8, 17))]
+C: subsets whose complement reduced game has a negative value: ['14', '23', '24', '34', '124', '134', '234']
+PASS C: DM at x = p, direction I(v,p) >= I(reduced) fails for F (S = {1,4} gives 12/17 > 10/17)
+PASS C: DM at x = p, direction I(v,p) <= I(reduced) also fails for F (S = {1,2,4} gives 8/17 < 10/17)
+PASS C: DM at x = p has an empty reduced core for S = {1,2}, {1,3}, {1,2,3} (closure fails)
+PASS C: complement reduced game at x = p leaves index's domain (negative values) for some S
+PASS D: two-member replica grand worth 2V
+D: two-member venture F = 6/7 ; 2-fold replica F = 6/7
+PASS D: F(v^2, p^2) = F(v, p) = 6/7 for the two-member venture (target outside the core)
+PASS D: 3-fold replica grand worth 3V (decomposition worth of profile (3,3,3,3))
+D: bloc T* (one copy of 12 and of 13): v^3(T*) = 6/5, v^3(complement) = 8/5, interval [6/5, 7/5], p^3(T*) = 77/50
+PASS D: bloc venture of the 3-fold replica at T* has F = F_1 = 10/17
+PASS D: hence any index satisfying N5, N6 has I(v^3, p^3) <= 10/17 < 2/3 = U~(v, p)
+all checks passed
+PASS two-member venture: F = 6/7, so I_low(v,p) = 6/7 (n = 2: I_low = F)
+PASS 2-fold replica: p^2 is not in C(v^2), so I_low(v^2,p^2) = 0 < 6/7 = I_low(v,p): REP<= fails for I_low
+PASS Lemma R1: replica worth >= singleton decomposition for every T (nonnegativity)
+all checks passed
+===== check_index_replication_review.py (exit 0, 71 PASS, 0 FAIL, 0.4 s) =====
+PASS A1: n=2, k=2: x(T) equal on all transversals forces equal treatment (rank 2)
+PASS A1: n=2, k=3: x(T) equal on all transversals forces equal treatment (rank 4)
+PASS A1: n=3, k=2: x(T) equal on all transversals forces equal treatment (rank 3)
+PASS A1: n=3, k=3: x(T) equal on all transversals forces equal treatment (rank 6)
+PASS A1: n=4, k=2: x(T) equal on all transversals forces equal treatment (rank 4)
+PASS A1: n=4, k=3: x(T) equal on all transversals forces equal treatment (rank 8)
+A2: vertices of C(v^2), two-member example: [(Fraction(3, 10), Fraction(3, 10), Fraction(7, 10), Fraction(7, 10)), (Fraction(9, 10), Fraction(9, 10), Fraction(1, 10), Fraction(1, 10))]
+PASS A2: every vertex of C(v^2) is equal-treatment
+PASS A2: dim C(v^2) = dim C(v) = 1
+PASS B: v^1(123) = 3/5 > 0 = v(123): the 1-fold replica is not v itself
+PASS B: C(v^1) = C(v) (same vertex set)
+PASS C: v^3 >= 0 on every proper type profile
+PASS C: v^3(N^3) = 3V
+PASS C: r* and s* are in C(v)
+PASS C: r*^3 and s*^3 are in C(v^3) (all type profiles)
+PASS C: s* = (7/17) r* + (10/17) p, so F(v^3,p^3) >= 10/17 and F(v,p) >= 10/17 from the definition
+PASS C: p is not in C(v)
+PASS D[Prop 6 venture]: k=1, T* profile (1, 0, 0, 0), complement (0, 1, 1, 1): bloc [0, 1/2], F_1(bloc) = 10/11 <= min(1, E/D) = 10/11
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=1, T* profile (0, 1, 1, 0), complement (1, 0, 0, 1): bloc [0, 2/5], F_1(bloc) = 10/11 <= min(1, E/D) = 10/11
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=1, T* profile (0, 1, 1, 0), complement (1, 0, 0, 1): bloc [0, 2/5], F_1(bloc) = 10/11 <= min(1, E/D) = 10/11
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=2, T* profile (2, 1, 1, 1), complement (0, 1, 1, 1): bloc [6/5, 3/2], F_1(bloc) = 6/7 <= min(1, E/D) = 18/19
+PASS D[Prop 6 venture]: k=2, T* profile (2, 1, 1, 1), complement (0, 1, 1, 1): bloc [6/5, 3/2], F_1(bloc) = 6/7 <= min(1, E/D) = 18/19
+PASS D[Prop 6 venture]: k=2, T* profile (1, 1, 1, 0), complement (1, 1, 1, 2): bloc [3/5, 9/10], F_1(bloc) = 10/13 <= min(1, E/D) = 10/11
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=2, T* profile (1, 2, 2, 1), complement (1, 0, 0, 1): bloc [11/10, 7/5], F_1(bloc) = 15/17 <= min(1, E/D) = 20/21
+PASS D[Prop 6 venture]: k=2, T* profile (1, 1, 1, 0), complement (1, 1, 1, 2): bloc [3/5, 9/10], F_1(bloc) = 10/13 <= min(1, E/D) = 10/13
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=2, T* profile (1, 2, 2, 1), complement (1, 0, 0, 1): bloc [11/10, 7/5], F_1(bloc) = 15/17 <= min(1, E/D) = 35/36
+PASS D[Prop 6 venture]: k=2, T* profile (1, 2, 2, 1), complement (1, 0, 0, 1): bloc [11/10, 7/5], F_1(bloc) = 15/17 <= min(1, E/D) = 20/21
+PASS D[Prop 6 venture]: k=2, T* profile (1, 1, 1, 0), complement (1, 1, 1, 2): bloc [3/5, 9/10], F_1(bloc) = 10/13 <= min(1, E/D) = 10/13
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=2, T* profile (1, 2, 2, 1), complement (1, 0, 0, 1): bloc [11/10, 7/5], F_1(bloc) = 15/17 <= min(1, E/D) = 35/36
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=2, T* profile (2, 1, 1, 1), complement (0, 1, 1, 1): bloc [6/5, 3/2], F_1(bloc) = 6/7 <= min(1, E/D) = 6/7
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=3, T* profile (2, 1, 1, 0), complement (1, 2, 2, 3): bloc [6/5, 7/5], F_1(bloc) = 10/17 <= min(1, E/D) = 10/17
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: D+ = supp lambda gives E = D
+PASS D[Prop 6 venture]: k=3, T* profile (2, 3, 3, 2), complement (1, 0, 0, 1): bloc [11/5, 12/5], F_1(bloc) = 5/6 <= min(1, E/D) = 60/61
+PASS D[Prop 6 venture]: k=3, T* profile (3, 2, 2, 2), complement (0, 1, 1, 1): bloc [23/10, 5/2], F_1(bloc) = 4/5 <= min(1, E/D) = 50/51
+PASS D: in the Prop 6 venture the smallest bloc bound is 10/17 = the anchor-certified F (duality-free closure)
+PASS D[Sec 3.1 example]: k=1, T* profile (1, 0, 0), complement (0, 1, 1): bloc [0, 2/5], F_1(bloc) = 2/3 <= min(1, E/D) = 2/3
+PASS D[Sec 3.1 example]: D+ = supp lambda gives E = D
+PASS D[Sec 3.1 example]: D+ = supp lambda gives E = D
+PASS D[Sec 3.1 example]: D+ = supp lambda gives E = D
+PASS D[Sec 3.1 example]: k=2, T* profile (2, 1, 1), complement (0, 1, 1): bloc [6/5, 7/5], F_1(bloc) = 1/2 <= min(1, E/D) = 1/2
+D: three-member example, smallest bloc bound = 1/2
+PASS E: U~(v,p) = 2/3 (vertex enumeration, profiles in {0,1}^4)
+E: U~(v^3,p^3) computed from C(v^3) = {x^3 : x in C(v)} over all type profiles: 10/17
+PASS E: U~(v^3,p^3) = 10/17 < 2/3 = U~(v,p): U~ violates REP<= (packet direction)
+PASS F: two-member example: F = F_1(3/10, 9/10, 1/5) = 6/7
+PASS F: p^2 is outside C(v^2), so I_low(v^2,p^2) = 0 < 6/7
+PASS G: p = r* + (17/10)(s* - r*) with r*, s* in C(v) and p >= 0 not in C(v)
+PASS H: anchor (1/5,2/5,2/5) and its 1/2-mix lie in C(v), so F >= 1/2; D gave a bloc bound 1/2, so F = 1/2
+PASS H: dim C(v) = 2 for the three-member example
+PASS H: G(v,p)^2 = F = 1/2 > (2/3)^2 = F(bloc at {1})^2 = G(bloc)^2: G violates N6
+all checks passed

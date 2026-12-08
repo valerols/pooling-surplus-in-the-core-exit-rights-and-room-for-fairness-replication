@@ -1,0 +1,48 @@
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[b]{0.52\textwidth}
+\centering
+\begin{tikzpicture}
+\newcommand{\tilerow}[3]{%
+  \fill[tblue!35] (0,#1) rectangle ({#3*0.048},{#1+0.3});
+  \foreach \k in {1,...,#2} {\draw[black!55, line width=0.15pt] ({(\k-1)*0.048},#1) rectangle ({\k*0.048},{#1+0.3});}
+  \node[anchor=east, font=\scriptsize] at (-0.1,{#1+0.15}) {$n=#2$};
+  \node[anchor=west, font=\scriptsize] at ({#2*0.048+0.05},{#1+0.15}) {$nF=#3$};}
+\tilerow{2.5}{5}{2.5}
+\tilerow{2}{10}{3}
+\tilerow{1.5}{20}{2}
+\tilerow{1}{30}{3.2}
+\tilerow{0.5}{50}{2.8}
+\tilerow{0}{100}{2.6}
+\path (0,-0.95); %
+\end{tikzpicture}
+\caption{The surplus $V$ in tiles of $V/n$, and the shaded part $FV$}
+\end{subfigure}\hfill
+\begin{subfigure}[b]{0.44\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5cm, xmode=log, xmin=4, xmax=60, ymin=0, ymax=11,
+  xtick={5,10,20,30,50}, xticklabels={5,10,20,30,50}, xlabel={homes $n$}, ylabel={room for fairness $nF$},
+  every axis y label/.style={at={(ticklabel cs:0.5)}, rotate=90, anchor=south, font=\small},
+  y filter/.expression={y*exp(x)},
+  legend to name=introroomlegend, legend columns=3, legend style={font=\scriptsize, draw=none,
+  /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[draw=none, fill=black!10, area legend] coordinates {\keyBband} -- cycle;
+  \addplot[tblue, thin, mark=*, mark size=1pt] coordinates {\keyFA};
+  \addplot[tred, thin, mark=square*, mark size=1pt] coordinates {\keyFB};
+  \addplot[tcyan, thin, mark=triangle*, mark size=1.3pt] coordinates {\keyFC};
+  \addplot[tviolet, thin, mark=diamond*, mark size=1.3pt] coordinates {\keyFD};
+  \legend{{pivotal bound},{IDEAL, 3 kWp},{Ausgrid, own panels},{Ausgrid, 3 kWp},{Low Carbon London, 3 kWp}}
+\end{axis}
+\end{tikzpicture}
+\caption{Observed communities of \citet{suteu2026energy}}
+\end{subfigure}
+
+\smallskip
+\pgfplotslegendfromname{introroomlegend}
+\caption[The room for fairness as members join]{The room for fairness as members join. (a) Each bar is the surplus $V$ of $n$ members in
+tiles of $V/n$, and the shaded tiles count the room for fairness $nF$. (b) $nF$ in observed energy communities
+\citep[Figure~\ref{J-fig:key}(a)]{suteu2026energy}, below the theory's limit (grey band), which these data do not test.
+\emph{Source:} (a) author's construction, (b) author's computations on public household data.}
+\label{fig:intro-room}
+\end{figure}

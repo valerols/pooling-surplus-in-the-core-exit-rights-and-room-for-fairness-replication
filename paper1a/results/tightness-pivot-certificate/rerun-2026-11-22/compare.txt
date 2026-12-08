@@ -1,0 +1,39 @@
+Rerun of pivotfloor_table.py against the stored table: 36 cells, the same verdict (floor or none) in 36, the same printed floor (two decimals, rounded down) in 36.
+Largest absolute differences: gamma 0.000e+00, gamma_part_i 0.000e+00, rho 0.000e+00, fail_total 0.000e+00, floor 0.000e+00
+
+tau=0.0625 n=10 T=2000: floor stored 0.000000 rerun 0.000000; gamma 0.334 / 0.334; rho 0.771179 / 0.771179; total 0.076816 / 0.076816
+tau=0.0625 n=10 T=4000: floor stored 0.387020 rerun 0.387020; gamma 0.505 / 0.505; rho 0.603646 / 0.603646; total 0.016347 / 0.016347
+tau=0.0625 n=10 T=8760: floor stored 0.486974 rerun 0.486974; gamma 0.644 / 0.644; rho 0.500701 / 0.500701; total 0.014169 / 0.014169
+tau=0.0625 n=15 T=2000: floor stored 0.118591 rerun 0.118591; gamma 0.126 / 0.126; rho 0.495842 / 0.495842; total 0.028734 / 0.028734
+tau=0.0625 n=15 T=4000: floor stored 0.316301 rerun 0.316301; gamma 0.362 / 0.362; rho 0.399120 / 0.399120; total 0.011496 / 0.011496
+tau=0.0625 n=15 T=8760: floor stored 0.457226 rerun 0.457226; gamma 0.540 / 0.540; rho 0.335249 / 0.335249; total 0.012821 / 0.012821
+tau=0.0625 n=20 T=2000: floor stored 0.000000 rerun 0.000000; gamma 0.000 / 0.000; rho 0.358005 / 0.358005; total 0.000000 / 0.000000
+tau=0.0625 n=20 T=4000: floor stored 0.223593 rerun 0.223593; gamma 0.239 / 0.239; rho 0.288313 / 0.288313; total 0.009398 / 0.009398
+tau=0.0625 n=20 T=8760: floor stored 0.405929 rerun 0.405929; gamma 0.450 / 0.450; rho 0.241264 / 0.241264; total 0.010753 / 0.010753
+tau=0.0625 n=25 T=2000: floor stored 0.000000 rerun 0.000000; gamma 0.000 / 0.000; rho 0.296595 / 0.296595; total 0.000000 / 0.000000
+tau=0.0625 n=25 T=4000: floor stored 0.128904 rerun 0.128904; gamma 0.133 / 0.133; rho 0.238925 / 0.238925; total 0.007452 / 0.007452
+tau=0.0625 n=25 T=8760: floor stored 0.347179 rerun 0.347179; gamma 0.373 / 0.373; rho 0.199396 / 0.199396; total 0.010390 / 0.010390
+tau=0.0625 n=30 T=2000: floor stored 0.000000 rerun 0.000000; gamma 0.000 / 0.000; rho 0.247540 / 0.247540; total 0.000000 / 0.000000
+tau=0.0625 n=30 T=4000: floor stored 0.040669 rerun 0.040669; gamma 0.041 / 0.041; rho 0.198329 / 0.198329; total 0.005071 / 0.005071
+tau=0.0625 n=30 T=8760: floor stored 0.287714 rerun 0.287714; gamma 0.302 / 0.302; rho 0.164420 / 0.164420; total 0.008839 / 0.008839
+tau=0.0625 n=40 T=2000: floor stored 0.000000 rerun 0.000000; gamma 0.000 / 0.000; rho 0.195359 / 0.195359; total 0.000000 / 0.000000
+tau=0.0625 n=40 T=4000: floor stored 0.000000 rerun 0.000000; gamma 0.000 / 0.000; rho 0.155216 / 0.155216; total 0.000000 / 0.000000
+tau=0.0625 n=40 T=8760: floor stored 0.178835 rerun 0.178835; gamma 0.183 / 0.183; rho 0.127253 / 0.127253; total 0.008011 / 0.008011
+tau=1.0    n=10 T=2000: floor stored 0.441360 rerun 0.441360; gamma 0.602 / 0.602; rho 0.604593 / 0.604593; total 0.012927 / 0.012927
+tau=1.0    n=10 T=4000: floor stored 0.491226 rerun 0.491226; gamma 0.665 / 0.665; rho 0.531962 / 0.531962; total 0.006348 / 0.006348
+tau=1.0    n=10 T=8760: floor stored 0.534058 rerun 0.534058; gamma 0.719 / 0.719; rho 0.481634 / 0.481634; total 0.005583 / 0.005583
+tau=1.0    n=15 T=2000: floor stored 0.424214 rerun 0.424214; gamma 0.512 / 0.512; rho 0.404177 / 0.404177; total 0.012868 / 0.012868
+tau=1.0    n=15 T=4000: floor stored 0.511172 rerun 0.511172; gamma 0.626 / 0.626; rho 0.358843 / 0.358843; total 0.011376 / 0.011376
+tau=1.0    n=15 T=8760: floor stored 0.561849 rerun 0.561849; gamma 0.688 / 0.688; rho 0.326351 / 0.326351; total 0.004346 / 0.004346
+tau=1.0    n=20 T=2000: floor stored 0.375834 rerun 0.375834; gamma 0.422 / 0.422; rho 0.291080 / 0.291080; total 0.010599 / 0.010599
+tau=1.0    n=20 T=4000: floor stored 0.491677 rerun 0.491677; gamma 0.563 / 0.563; rho 0.257658 / 0.257658; total 0.012451 / 0.012451
+tau=1.0    n=20 T=8760: floor stored 0.575636 rerun 0.575636; gamma 0.665 / 0.665; rho 0.233451 / 0.233451; total 0.004668 / 0.004668
+tau=1.0    n=25 T=2000: floor stored 0.316842 rerun 0.316842; gamma 0.343 / 0.343; rho 0.240694 / 0.240694; total 0.009529 / 0.009529
+tau=1.0    n=25 T=4000: floor stored 0.451950 rerun 0.451950; gamma 0.500 / 0.500; rho 0.212633 / 0.212633; total 0.010343 / 0.010343
+tau=1.0    n=25 T=8760: floor stored 0.565170 rerun 0.565170; gamma 0.634 / 0.634; rho 0.192092 / 0.192092; total 0.010695 / 0.010695
+tau=1.0    n=30 T=2000: floor stored 0.258951 rerun 0.258951; gamma 0.273 / 0.273; rho 0.198726 / 0.198726; total 0.009124 / 0.009124
+tau=1.0    n=30 T=4000: floor stored 0.412050 rerun 0.412050; gamma 0.444 / 0.444; rho 0.174636 / 0.174636; total 0.009695 / 0.009695
+tau=1.0    n=30 T=8760: floor stored 0.539962 rerun 0.539962; gamma 0.590 / 0.590; rho 0.157067 / 0.157067; total 0.009296 / 0.009296
+tau=1.0    n=40 T=2000: floor stored 0.148525 rerun 0.148525; gamma 0.152 / 0.152; rho 0.153943 / 0.153943; total 0.007958 / 0.007958
+tau=1.0    n=40 T=4000: floor stored 0.329738 rerun 0.329738; gamma 0.345 / 0.345; rho 0.134163 / 0.134163; total 0.008203 / 0.008203
+tau=1.0    n=40 T=8760: floor stored 0.482430 rerun 0.482430; gamma 0.512 / 0.512; rho 0.119716 / 0.119716; total 0.008528 / 0.008528

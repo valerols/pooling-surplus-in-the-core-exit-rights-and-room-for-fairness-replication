@@ -1,0 +1,187 @@
+{
+ "script": "recheck_anyshape_sim.py",
+ "master_seed": 20261125,
+ "n": 18,
+ "rows": [
+  {
+   "model": "normal shock, normal noise",
+   "theta": 0.3,
+   "T": 23,
+   "games": 500,
+   "hits": 455,
+   "share": 0.91,
+   "se": 0.012798437404620923
+  },
+  {
+   "model": "normal shock, normal noise",
+   "theta": 0.5,
+   "T": 39,
+   "games": 500,
+   "hits": 270,
+   "share": 0.54,
+   "se": 0.022289010745208053
+  },
+  {
+   "model": "normal shock, normal noise",
+   "theta": 0.7,
+   "T": 54,
+   "games": 500,
+   "hits": 120,
+   "share": 0.24,
+   "se": 0.019099738218101316
+  },
+  {
+   "model": "normal shock, normal noise",
+   "theta": 0.9,
+   "T": 69,
+   "games": 500,
+   "hits": 29,
+   "share": 0.058,
+   "se": 0.010453324829928513
+  },
+  {
+   "model": "normal shock, uniform noise",
+   "theta": 0.3,
+   "T": 23,
+   "games": 500,
+   "hits": 448,
+   "share": 0.896,
+   "se": 0.013651666564928987
+  },
+  {
+   "model": "normal shock, uniform noise",
+   "theta": 0.5,
+   "T": 39,
+   "games": 500,
+   "hits": 286,
+   "share": 0.572,
+   "se": 0.022127629787213995
+  },
+  {
+   "model": "normal shock, uniform noise",
+   "theta": 0.7,
+   "T": 54,
+   "games": 500,
+   "hits": 106,
+   "share": 0.212,
+   "se": 0.018278730809331376
+  },
+  {
+   "model": "normal shock, uniform noise",
+   "theta": 0.9,
+   "T": 69,
+   "games": 500,
+   "hits": 36,
+   "share": 0.072,
+   "se": 0.011559930795640603
+  },
+  {
+   "model": "normal shock, centred exponential noise",
+   "theta": 0.3,
+   "T": 23,
+   "games": 500,
+   "hits": 439,
+   "share": 0.878,
+   "se": 0.014636666287102402
+  },
+  {
+   "model": "normal shock, centred exponential noise",
+   "theta": 0.5,
+   "T": 39,
+   "games": 500,
+   "hits": 248,
+   "share": 0.496,
+   "se": 0.022359964221796064
+  },
+  {
+   "model": "normal shock, centred exponential noise",
+   "theta": 0.7,
+   "T": 54,
+   "games": 500,
+   "hits": 93,
+   "share": 0.186,
+   "se": 0.017401379255679705
+  },
+  {
+   "model": "normal shock, centred exponential noise",
+   "theta": 0.9,
+   "T": 69,
+   "games": 500,
+   "hits": 28,
+   "share": 0.056,
+   "se": 0.010282412168358162
+  },
+  {
+   "model": "normal shock, Laplace noise",
+   "theta": 0.3,
+   "T": 23,
+   "games": 500,
+   "hits": 444,
+   "share": 0.888,
+   "se": 0.014103616557464968
+  },
+  {
+   "model": "normal shock, Laplace noise",
+   "theta": 0.5,
+   "T": 39,
+   "games": 500,
+   "hits": 272,
+   "share": 0.544,
+   "se": 0.022273930950777412
+  },
+  {
+   "model": "normal shock, Laplace noise",
+   "theta": 0.7,
+   "T": 54,
+   "games": 500,
+   "hits": 83,
+   "share": 0.166,
+   "se": 0.016639951923007473
+  },
+  {
+   "model": "normal shock, Laplace noise",
+   "theta": 0.9,
+   "T": 69,
+   "games": 500,
+   "hits": 30,
+   "share": 0.06,
+   "se": 0.010620734437881401
+  },
+  {
+   "model": "uniform shock (same s0), normal noise",
+   "theta": 0.3,
+   "T": 23,
+   "games": 500,
+   "hits": 439,
+   "share": 0.878,
+   "se": 0.014636666287102402
+  },
+  {
+   "model": "uniform shock (same s0), normal noise",
+   "theta": 0.5,
+   "T": 39,
+   "games": 500,
+   "hits": 263,
+   "share": 0.526,
+   "se": 0.022330427671677047
+  },
+  {
+   "model": "uniform shock (same s0), normal noise",
+   "theta": 0.7,
+   "T": 54,
+   "games": 500,
+   "hits": 100,
+   "share": 0.2,
+   "se": 0.01788854381999832
+  },
+  {
+   "model": "uniform shock (same s0), normal noise",
+   "theta": 0.9,
+   "T": 69,
+   "games": 500,
+   "hits": 25,
+   "share": 0.05,
+   "se": 0.009746794344808964
+  }
+ ]
+}

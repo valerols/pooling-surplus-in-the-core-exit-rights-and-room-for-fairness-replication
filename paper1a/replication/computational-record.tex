@@ -1,0 +1,85 @@
+\documentclass[a4paper,10pt]{article}
+\PassOptionsToPackage{table}{xcolor}
+\usepackage{research-style}
+\usepackage[section]{placeins}
+\usepackage{longtable}
+\usepackage{etoolbox}
+\usepackage{flafter}
+\renewcommand{\topfraction}{0.85}\renewcommand{\bottomfraction}{0.6}\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.7}\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\usepgfplotslibrary{groupplots}
+\input{shared-data}
+\input{index-fig-scatter-data} %
+\input{shared-macros}
+\frozenlabels{}{../replication/paper-labels.tex}
+\emergencystretch=3em
+\renewcommand{\thesection}{R\arabic{section}}
+\renewcommand{\thefigure}{R\arabic{figure}}
+\renewcommand{\thetable}{R\arabic{table}}
+\renewcommand{\theequation}{R.\arabic{equation}}
+\begin{document}
+\begin{center}
+{\fontsize{16}{20}\selectfont Part II\\[2pt] Computational record\par}
+\vspace{0.6em}
+{\large of ``Pooling Surplus in the Core: Exit Rights and Room for Fairness''\par}
+\vspace{0.3em}
+{\small Valer Olimpiu Șuteu. Replication package, release \pkgrelease.\par}
+\end{center}
+
+\noindent\textbf{How to read this part.} Part~I of this README says what the package holds and how to run it. This
+part says what was computed and why, how each number was obtained and checked, what is certified, and what the limits
+are. It is the text of four appendices of the paper and of passages of its proof appendices (Appendix~R5), moved
+here so that the paper keeps the theory and its proofs and this document can be read on its own. Appendix~R1 gives the algorithms and the numerical checks of the code.
+Appendix~R2 is the computational record, exercise by exercise, with the counts of planned, completed and failed
+instances. Appendix~R3 gives the scan of random games and the search of small games. Appendix~R4 gives the sources of
+the figures and of the tables. Appendix~R5 holds numerical checks of proofs and the registered comparisons, each as
+it stood in a proof appendix of the paper.
+
+\noindent\textbf{The paper in a few lines.} Members pool resources in a coalition and share its surplus $V$, and any
+coalition may leave if it would do better alone. A division that no coalition wants to leave is stable. The
+\emph{fairness budget} $F$ is the largest share of the surplus that can be divided by need, starting from some stable
+division, without any coalition preferring to leave. The paper bounds it by $F \le 2\Pi/L$, with $\Pi$ the pivotal
+surplus and $L$ the distance from the division by need to a stable division, and the \emph{tightness ratio}
+$r = FL/(2\Pi)$ says how close the budget comes to that bound. In a two-sided game the members trade in $T$ markets,
+$n$ is the number of members and $\theta = T/n^{3/2}$ is the normalized number of markets. A reader who knows these
+few objects can follow every appendix below.
+
+\noindent\textbf{References to the paper.} A number without the letter R is a number of the paper. ``Theorem~3'',
+``Section~5'' or ``Appendix~D.2'' mean that theorem, section or appendix of the paper, in the version named on the first
+page of Part~I. The paper in turn cites this part as ``Appendix~R2 of the replication package's README''. The words
+proved, certified, computed, estimated and fitted are used as in Appendix~A of the paper. A statement is proved when
+it has a written proof. A number is certified when it is enclosed with rigorous error control. It is computed when an
+exact formula or program gives it in floating point. It is estimated when it comes from simulations, with its Monte
+Carlo standard error. A form is fitted when it is fitted to computed or simulated values, and it describes only the
+range fitted.
+
+\noindent\textbf{Files, code and records.} The replication files are the files of the package that this README
+describes. A file name that starts with \fname{paper1a/} is given from the top folder of the package. Otherwise a
+script is named from \fname{paper1a/code/} (\fname{checks/certify\_bracket.py}, \fname{sims/verify\_tightness\_light.py}), a record from
+\fname{paper1a/results/}, and the folders \fname{code/} and \fname{theory/} from \fname{paper1a/}. The solver
+classes named in Appendix~R2.2 (\texttt{nbcore.ExactOracle}, \texttt{nbfast.TableOracle}, \texttt{nbbb.LPBBOracle})
+are in the modules of the same names in \fname{lib/}. A short hexadecimal code such as \texttt{62cac47} is a version
+of the author's research repository, which is not public. It dates a file or a plan and shows the order of events,
+for example that a prediction was saved before the games it predicts were run. The files themselves are in the
+package. Several figures are followed by notes in a fixed order (Purpose, What the figure shows, How to read it, Data
+and computation, Connection to the paper, Insight, Caveats and robustness, Source). Page numbers in this part start
+at 1, and Part~I is numbered in roman.
+
+\begin{singlespace}
+\setcounter{tocdepth}{2}
+\tableofcontents
+\end{singlespace}
+\clearpage
+
+\input{app-alg}
+\input{app-comp}
+\input{app-scan}
+\input{c-data}
+\input{app-numchecks}
+
+\FloatBarrier
+\begin{singlespace}
+\bibliographystyle{chicago}
+\bibliography{../cited/references}
+\end{singlespace}
+\end{document}

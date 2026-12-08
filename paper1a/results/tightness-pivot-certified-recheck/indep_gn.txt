@@ -1,0 +1,67 @@
+Independent mpmath (80 digits) evaluation of g(n) from Lemma 134 (lem:gn), against the enclosures of gn_certified.json.
+Columns: tau, n, g(n) here (25 digits), inside the stored ends widened by 1e-38 relative (the stored ends are
+40-digit decimals rounded to nearest, not outward; see the independent check, finding on decimal strings), |here - stored|.
+
+tau=1/16 n=   2 g=0.9166666666666666666666667 inside True  |diff| 3.33e-41
+tau=1/16 n=   3 g=0.7766834280640054678048389 inside True  |diff| 4.86e-41
+tau=1/16 n=   4 g=0.6417791733606299852185395 inside True  |diff| 5.49e-42
+tau=1/16 n=   5 g=0.5321369548478371856305095 inside True  |diff| 4.08e-41
+tau=1/16 n=   6 g=0.4483638591013253067148746 inside True  |diff| 3.68e-41
+tau=1/16 n=  10 g=0.2720839607491627381757338 inside True  |diff| 4.85e-41
+tau=1/16 n=  15 g=0.1865569548468599075824014 inside True  |diff| 3.86e-41
+tau=1/16 n=  20 g=0.1429135391314447443223772 inside True  |diff| 1.06e-41
+tau=1/16 n=  25 g=0.1158833546123308876497248 inside True  |diff| 2.44e-41
+tau=1/16 n=  30 g=0.09745153925506073833988622 inside True  |diff| 2.27e-43
+tau=1/16 n=  40 g=0.0739293577283952470597949 inside True  |diff| 4.12e-42
+tau=1/16 n=  60 g=0.04985690474444122141889859 inside True  |diff| 2.92e-42
+tau=1/16 n= 100 g=0.03019256561401405425256777 inside True  |diff| 9.62e-43
+tau=1/16 n=1000 g=0.003057494072874263628857208 inside True  |diff| 2.2e-43
+tau= 1/4 n=   2 g=0.9166666666666666666666667 inside True  |diff| 3.33e-41
+tau= 1/4 n=   3 g=0.7809795758085762383050508 inside True  |diff| 2.54e-41
+tau= 1/4 n=   4 g=0.6505423845943772673867254 inside True  |diff| 5.52e-42
+tau= 1/4 n=   5 g=0.5435598607986530312986769 inside True  |diff| 3.9e-41
+tau= 1/4 n=   6 g=0.4608428701892861057582712 inside True  |diff| 3.85e-41
+tau= 1/4 n=  10 g=0.2829983483170068714744712 inside True  |diff| 2.23e-41
+tau= 1/4 n=  15 g=0.1949563072071325088847438 inside True  |diff| 3.0e-41
+tau= 1/4 n=  20 g=0.1497510346005765016324689 inside True  |diff| 4.11e-41
+tau= 1/4 n=  25 g=0.1216437704782962515507884 inside True  |diff| 2.66e-41
+tau= 1/4 n=  30 g=0.1024221708907525434523011 inside True  |diff| 4.55e-41
+tau= 1/4 n=  40 g=0.07782404966665713375861051 inside True  |diff| 4.91e-42
+tau= 1/4 n=  60 g=0.05256984536413956111510025 inside True  |diff| 4.98e-42
+tau= 1/4 n= 100 g=0.0318786205910875949895933 inside True  |diff| 4.87e-42
+tau= 1/4 n=1000 g=0.003234317033749392757412082 inside True  |diff| 4.65e-44
+tau=   1 n=   2 g=0.9166666666666666666666667 inside True  |diff| 3.33e-41
+tau=   1 n=   3 g=0.7915947376202084203106679 inside True  |diff| 2.93e-41
+tau=   1 n=   4 g=0.6730495898946988999544971 inside True  |diff| 7.3e-42
+tau=   1 n=   5 g=0.5739580916848065587713743 inside True  |diff| 3.48e-41
+tau=   1 n=   6 g=0.4951523420646107659843486 inside True  |diff| 2.99e-41
+tau=   1 n=  10 g=0.3161007954062973738772695 inside True  |diff| 2.9e-41
+tau=   1 n=  15 g=0.2219486876213238127224494 inside True  |diff| 3.92e-41
+tau=   1 n=  20 g=0.1722947714429089764271057 inside True  |diff| 1.62e-42
+tau=   1 n=  25 g=0.1409179873957509111129732 inside True  |diff| 9.77e-42
+tau=   1 n=  30 g=0.1192177107640385319604832 inside True  |diff| 2.39e-41
+tau=   1 n=  40 g=0.09114770690355688784028526 inside True  |diff| 5.18e-43
+tau=   1 n=  60 g=0.06196766375168202858904704 inside True  |diff| 4.08e-42
+tau=   1 n= 100 g=0.03777882144271096858749631 inside True  |diff| 6.94e-43
+tau=   1 n=1000 g=0.003861769174148353697119541 inside True  |diff| 3.82e-43
+
+note's table n=4: printed 0.64177917; truncated 0.64177917; rounded 0.64177917; agrees
+note's table n=5: printed 0.53213695; truncated 0.53213695; rounded 0.53213695; agrees
+note's table n=6: printed 0.44836385; truncated 0.44836385; rounded 0.44836386; agrees (truncation and rounding differ here)
+note's table n=10: printed 0.27208396; truncated 0.27208396; rounded 0.27208396; agrees
+note's table n=15: printed 0.18655695; truncated 0.18655695; rounded 0.18655695; agrees
+note's table n=20: printed 0.14291353; truncated 0.14291353; rounded 0.14291354; agrees (truncation and rounding differ here)
+note's table n=25: printed 0.11588335; truncated 0.11588335; rounded 0.11588335; agrees
+note's table n=30: printed 0.09745153; truncated 0.09745153; rounded 0.09745154; agrees (truncation and rounding differ here)
+note's table n=40: printed 0.07392935; truncated 0.07392935; rounded 0.07392936; agrees (truncation and rounding differ here)
+
+\gnClosedTen = 0.272: value 0.272083960749163; correct rounding True; distance to a rounding boundary 4.16e-4
+\gnClosedFifteen = 0.187: value 0.18655695484686; correct rounding True; distance to a rounding boundary 5.70e-5
+\gnClosedTwenty = 0.143: value 0.142913539131445; correct rounding True; distance to a rounding boundary 4.14e-4
+\gnClosedTwentyFive = 0.116: value 0.115883354612331; correct rounding True; distance to a rounding boundary 3.83e-4
+\gnClosedThirty = 0.097: value 0.0974515392550607; correct rounding True; distance to a rounding boundary 4.85e-5
+\gnConst = 3.06: value 3.06178960960662; correct rounding True; distance to a rounding boundary 3.21e-3
+\gnCstar = 6.09: value 6.09232921921325; correct rounding True; distance to a rounding boundary 2.67e-3
+\gnNgThousand = 3.06: value 3.05749407287426; correct rounding True; distance to a rounding boundary 2.49e-3
+
+failures: 0

@@ -1,0 +1,47 @@
+\begin{table}[!htbp]
+\centering
+\caption[The models of Sections 4 to 6]{The models of Sections~\ref{sec:large} to~\ref{sec:divide}. Each row names a
+model, where it is stated, its primitives, and the results whose statements work in it. The last row collects
+two-sided markets whose shocks or noise follow other laws, which each result states.}
+\label{tab:models}
+\begin{singlespace}\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{2.7cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.9cm}@{}}
+\toprule
+Model & Primitives & Results that use it \\
+\midrule
+Random production games (Thm.~\ref{thm:law}, App.~\ref{app:large:complements}) & $T$ separate production markets. Members'
+resource vectors are independent and identically distributed across members, with any dependence across markets, and a
+member's resources are bounded & Thms.~\ref{thm:law} and~\ref{thm:G} \\
+\addlinespace
+Many two-sided markets (Ass.~\ref{ass:markets}) & Price gap one, no storage. Positions $z_{it} = a_t + b_i +
+\varepsilon_{it}$ with fixed bounded types, independent shocks with a density bounded above and bounded below on a wide interval, noises with variances in $[\sigma_0^2, \sigma_1^2]$ and a bounded fourth moment, needs weights within a ratio
+$\omega$ & Thm.~\ref{thm:floor}, Cor.~\ref{cor:rate}, Props.~\ref{prop:pi-limit}, \ref{prop:blocks}
+and~\ref{prop:mixing} \\
+\addlinespace
+Gaussian noise (Ass.~\ref{ass:gauss}) & Condition~\ref{cond:B1}, fixed bounded types, shocks with a bounded density,
+normal noise of one variance $\sigma^2$, fixed needs weights & Thms.~\ref{thm:few-markets}, \ref{thm:turns-positive}
+and~\ref{thm:shape}, Props.~\ref{prop:bracket}, \ref{prop:linear}, \ref{prop:linear-floor}, \ref{prop:mirror}
+and~\ref{prop:threeway} \\
+\addlinespace
+The benchmark (Ass.~\ref{ass:benchmark}) & The model of Ass.~\ref{ass:gauss} with all types equal, shocks $N(0, 1)$,
+noise variance $\tau$, needs weights within a ratio $\omega$ and with a mean absolute deviation at least
+$\mathrm{MAD}_{\min}$, $T = \theta_nn^{3/2}$ & Thm.~\ref{thm:divide}, Props.~\ref{prop:welfare-cost}
+and~\ref{prop:tight}, Cors.~\ref{cor:welfare-share} and~\ref{cor:joint} \\
+\addlinespace
+Fixed membership (Lem.~\ref{lem:fixedn}) & Positions as in the benchmark, with $n$ fixed, $T$ growing and fixed
+needs weights & Lem.~\ref{lem:fixedn}, Prop.~\ref{prop:gnw}, Thms.~\ref{thm:approach} and~\ref{thm:approach-mean} \\
+\addlinespace
+Production markets (Ass.~\ref{ass:general}, \ref{ass:gen-one-type}) & $T$ independent production markets, each with
+an active pair of price systems whose comparison for a member is $a_t + b_{it} + \varepsilon_{it}$ and whose tie is a
+real tie, needs weights within a ratio $\omega$ & Thms.~\ref{thm:gen-floor} and~\ref{thm:gen-exact},
+Cor.~\ref{cor:gen-rate} \\
+\addlinespace
+Other laws (stated in each result) & Condition~\ref{cond:B1}, positions $a_t + b_i + \varepsilon_{it}$, and the laws
+of the shocks and of the noise as each result states, with noise of any shape or variances that differ across members &
+Thms.~\ref{thm:few-markets}(a) and~(c), \ref{thm:turns-positive}(c) and~\ref{thm:beyond},
+Props.~\ref{prop:variances-inexact}, \ref{prop:variances-sharp}, \ref{prop:upper-anyshape}, \ref{prop:universal}
+and~\ref{prop:isolation-exact} \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}

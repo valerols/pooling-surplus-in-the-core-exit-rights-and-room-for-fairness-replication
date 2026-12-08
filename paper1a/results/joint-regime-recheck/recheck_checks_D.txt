@@ -1,0 +1,57 @@
+  D model n 4 k 1 T 1000 (S) True exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 4 k 1 T 10000 (S) True exact 6 / 6 viol 0 max gap 5.55e-16
+  D model n 4 k 1 T 100000 (S) True exact 6 / 6 viol 0 max gap 5.55e-16
+  D model n 4 k 2 T 1000 (S) False exact 4 / 6 viol 0 max gap 1.03e-01
+  D model n 4 k 2 T 10000 (S) False exact 4 / 6 viol 0 max gap 1.51e-02
+  D model n 4 k 2 T 100000 (S) False exact 5 / 6 viol 0 max gap 1.74e-02
+  D model n 4 k 3 T 1000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 4 k 3 T 10000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 4 k 3 T 100000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 5 k 1 T 1000 (S) True exact 6 / 6 viol 0 max gap 2.22e-16
+  D model n 5 k 1 T 10000 (S) True exact 6 / 6 viol 0 max gap 6.66e-16
+  D model n 5 k 1 T 100000 (S) True exact 6 / 6 viol 0 max gap 4.44e-16
+  D model n 5 k 2 T 1000 (S) True exact 5 / 6 viol 0 max gap 4.68e-02
+  D model n 5 k 2 T 10000 (S) True exact 6 / 6 viol 0 max gap 5.55e-16
+  D model n 5 k 2 T 100000 (S) True exact 6 / 6 viol 0 max gap 6.66e-16
+  D model n 5 k 3 T 1000 (S) False exact 1 / 6 viol 0 max gap 7.45e-02
+  D model n 5 k 3 T 10000 (S) False exact 0 / 6 viol 0 max gap 3.51e-02
+  D model n 5 k 3 T 100000 (S) False exact 1 / 6 viol 0 max gap 1.73e-02
+  D model n 5 k 4 T 1000 (S) False exact 3 / 6 viol 0 max gap 9.55e-02
+  D model n 5 k 4 T 10000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 5 k 4 T 100000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 6 k 1 T 1000 (S) True exact 6 / 6 viol 0 max gap 4.44e-16
+  D model n 6 k 1 T 10000 (S) True exact 6 / 6 viol 0 max gap 6.66e-16
+  D model n 6 k 1 T 100000 (S) True exact 6 / 6 viol 0 max gap 4.44e-16
+  D model n 6 k 2 T 1000 (S) True exact 6 / 6 viol 0 max gap 1.11e-15
+  D model n 6 k 2 T 10000 (S) True exact 6 / 6 viol 0 max gap 1.33e-15
+  D model n 6 k 2 T 100000 (S) True exact 6 / 6 viol 0 max gap 1.11e-16
+  D model n 6 k 3 T 1000 (S) True exact 3 / 6 viol 0 max gap 1.06e-01
+  D model n 6 k 3 T 10000 (S) True exact 6 / 6 viol 0 max gap 8.88e-16
+  D model n 6 k 3 T 100000 (S) True exact 6 / 6 viol 0 max gap 1.78e-15
+  D model n 6 k 4 T 1000 (S) False exact 1 / 6 viol 0 max gap 2.16e-01
+  D model n 6 k 4 T 10000 (S) False exact 0 / 6 viol 0 max gap 5.44e-02
+  D model n 6 k 4 T 100000 (S) False exact 0 / 6 viol 0 max gap 2.50e-02
+  D model n 6 k 5 T 1000 (S) False exact 1 / 6 viol 0 max gap 9.38e-02
+  D model n 6 k 5 T 10000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D model n 6 k 5 T 100000 (S) False exact 6 / 6 viol 0 max gap 0.00e+00
+  D tied n 4 k 1 ['eps 1e-01: F-Fhat -2.2e-16', 'eps 1e-02: F-Fhat -3.3e-16', 'eps 1e-03: F-Fhat -3.3e-16']
+  D tied n 4 k 1 ['eps 1e-01: F-Fhat -2.2e-16', 'eps 1e-02: F-Fhat -1.1e-16', 'eps 1e-03: F-Fhat -1.1e-16']
+  D tied n 4 k 1 ['eps 1e-01: F-Fhat 0.0e+00', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat 2.2e-16']
+  D tied n 4 k 2 ['eps 1e-01: F-Fhat -1.1e-16', 'eps 1e-02: F-Fhat -2.2e-16', 'eps 1e-03: F-Fhat -5.6e-17']
+  D tied n 4 k 2 ['eps 1e-01: F-Fhat 0.0e+00', 'eps 1e-02: F-Fhat 2.2e-16', 'eps 1e-03: F-Fhat 2.2e-16']
+  D tied n 4 k 2 ['eps 1e-01: F-Fhat 1.1e-16', 'eps 1e-02: F-Fhat 2.2e-16', 'eps 1e-03: F-Fhat 0.0e+00']
+  D tied n 4 k 3 ['eps 1e-01: F-Fhat -5.6e-17', 'eps 1e-02: F-Fhat -1.1e-16', 'eps 1e-03: F-Fhat -2.8e-16']
+  D tied n 4 k 3 ['eps 1e-01: F-Fhat -1.1e-16', 'eps 1e-02: F-Fhat 1.7e-16', 'eps 1e-03: F-Fhat 1.7e-16']
+  D tied n 4 k 3 ['eps 1e-01: F-Fhat -2.2e-16', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat -1.1e-16']
+  D tied n 5 k 1 ['eps 1e-01: F-Fhat 0.0e+00', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat 2.2e-16']
+  D tied n 5 k 1 ['eps 1e-01: F-Fhat 3.3e-16', 'eps 1e-02: F-Fhat 6.7e-16', 'eps 1e-03: F-Fhat 3.3e-16']
+  D tied n 5 k 1 ['eps 1e-01: F-Fhat 4.4e-16', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat -1.1e-16']
+  D tied n 5 k 2 ['eps 1e-01: F-Fhat -1.1e-16', 'eps 1e-02: F-Fhat -3.3e-16', 'eps 1e-03: F-Fhat 0.0e+00']
+  D tied n 5 k 2 ['eps 1e-01: F-Fhat -1.1e-16', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat -3.3e-16']
+  D tied n 5 k 2 ['eps 1e-01: F-Fhat -2.2e-16', 'eps 1e-02: F-Fhat 6.7e-16', 'eps 1e-03: F-Fhat 4.4e-16']
+  D tied n 5 k 3 ['eps 1e-01: F-Fhat 1.1e-16', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat 4.4e-16']
+  D tied n 5 k 3 ['eps 1e-01: F-Fhat 4.4e-16', 'eps 1e-02: F-Fhat -2.2e-16', 'eps 1e-03: F-Fhat -1.1e-16']
+  D tied n 5 k 3 ['eps 1e-01: F-Fhat 1.7e-16', 'eps 1e-02: F-Fhat 2.8e-16', 'eps 1e-03: F-Fhat 5.6e-17']
+  D tied n 5 k 4 ['eps 1e-01: F-Fhat 5.6e-17', 'eps 1e-02: F-Fhat -1.1e-16', 'eps 1e-03: F-Fhat 0.0e+00']
+  D tied n 5 k 4 ['eps 1e-01: F-Fhat 1.1e-16', 'eps 1e-02: F-Fhat 1.1e-16', 'eps 1e-03: F-Fhat 1.7e-16']
+  D tied n 5 k 4 ['eps 1e-01: F-Fhat 1.1e-16', 'eps 1e-02: F-Fhat 0.0e+00', 'eps 1e-03: F-Fhat -4.4e-16']

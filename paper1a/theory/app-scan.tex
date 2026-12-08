@@ -1,0 +1,120 @@
+\section{A scan of small random two-sided games}\label{app:scan}
+
+This appendix gives the scan of random two-sided games behind Section~\ref{sec:large:threshold} and the exact search of
+small two-sided games behind Figure~\ref{fig:zero}.
+The scan computes the fairness budget of 1{,}920 random games, by the algorithm and with the checks of
+Appendix~\ref{app:comp:cert}. It is the numerical counterpart of the core-thickening threshold
+results of Section~\ref{sec:large:threshold}: whether the budget tracks its upper bound $2\Pi/L$, and when it is zero
+(Figures~\ref{fig:threshold} and~\ref{fig:phase}). Code: \fname{code/glove\_scan.py} and
+\fname{code/glove\_rerun.py}. Results: \fname{results/glove\_scan.jsonl}. Summary tables:
+\fname{code/glove\_scan\_summary.py}. Table~\ref{tab:scan} is written by \fname{code/scan\_appendix\_table.py}.
+
+\paragraph*{Games.} A game has $n$ members and $T$ separate two-sided markets, as in an energy community without
+batteries, with a price gap of one in every market. Member $i$ has a persistent type $q_i$, drawn uniformly from
+$[-\frac12, \frac12]$, and each market $t$ has a common level $a_t$. The heterogeneity parameter
+$\mathrm{het} \in \{0.6, 0.9\}$ sets how much types matter. At $\mathrm{het} = 0$ all members would be alike and who
+sells in a market would be pure chance. Larger values make some members habitual sellers and others habitual buyers.
+Two generators are used:
+\begin{itemize}[leftmargin=1.2em]
+\item \emph{glove markets}. Member $i$ owns one unit of supply in market $t$ with probability
+$\min\{1, \max\{0, a_t + \mathrm{het}\, q_i\}\}$ and one unit of demand otherwise, with $a_t$ uniform on $[0, 1]$.
+Positions are $+1$ or $-1$, as in the glove game of Theorem~\ref{thm:G}(d).
+\item \emph{smooth positions}: $z_{it} = a_t + 2\,\mathrm{het}\, q_i + \varepsilon_{it}$, with $a_t$ and
+$\varepsilon_{it}$ independent standard normal, the setting of Proposition~\ref{prop:lower}(b).
+\end{itemize}
+Markets in which no coalition can trade are dropped. Needs weights are equal, so $p_i = V/n$.
+
+\paragraph*{Grid.} Both generators, both values of het, $T \in \{40, 160, 640, 2560\}$ and
+$n \in \{4, 6, 8, 12, 16, 24, 32\}$, all even because a glove game with an odd number of members has no room for
+fairness at all%
+\space (Proposition~\ref{prop:glove})%
+, with 20 random games per cell for $n \le 12$, 16 for $n = 16$ and 12 for
+$n = 24$ and 32. Each game is drawn from its own fixed seed, so every instance can be reproduced.
+
+\paragraph*{Solver and checks.} $F$ is computed by constraint generation on Program~\ref{prog:budget}, with each
+separation problem solved as a mixed-integer program by HiGHS (Appendix~\ref{app:alg}), to solver-reported
+optimality under the tolerances of Appendix~\ref{app:comp:cert}. The result file holds
+\crScanAttempts{} attempts on the 1{,}920 games. \crScanFailAtt{} attempts, on \crScanFailVent{} games with
+$T = 2{,}560$ (\crScanSmoothThirtyTwo{} smooth and \crScanGloveThirtyTwo{} glove games of 32 members, and
+\crScanSmoothTwentyFour{} smooth game of 24), are recorded as failed, because a separation problem reached its time limit,
+the run stopped without a budget, and no value was saved. Of these games, \crScanSecond{} were solved at the second
+attempt and \crScanThird{} at the third, so every one of the 1{,}920 games has a successful record and none is
+counted twice. The scan script sets 1{,}800 seconds per separation problem and its rerun script
+(\fname{glove\_rerun.py}) a longer limit chosen on the command line, but the records do not store the limit used by
+each attempt. The slowest successful solve took about \crScanSlowHours{} hours. For the 960
+instances with $n \le 10$, $F$ agrees with a brute-force solution over all coalitions to within $10^{-14}$. In every
+instance $F \le 2\Pi/L$, as Theorem~\ref{thm:pivot} requires.
+
+\paragraph*{Results.} Table~\ref{tab:scan} reports, for each generator, size and number of markets, the share of
+games with a zero budget and the median budget, pooled over the two values of het. A zero budget is common when
+there are few markets relative to the number of members and disappears as markets are added.
+
+\begin{table}[!htbp]
+\centering\small
+\caption[The scan of random games]{The scan of random games. Share of games with $F = 0$ and median $F$, by generator, number of members
+$n$ and number of markets $T$, pooled over $\mathrm{het} \in \{0.6, 0.9\}$. \scancellmin{} to \scancellmax{} games per cell, so a share has a binomial standard error of at most \scansharesemax, and a median has a bootstrap standard error of at most \scanmedsemax{} (\scanboot{} resamples of the cell's games). The table reports simulations of the model. \emph{Source:} author's computation on random games, no data, script \fname{glove\_scan.py}, seeds derived from master seed 20261012. \pkgsource{tab-scan}}\label{tab:scan}
+\rowcolors{3}{white}{gray!12}%
+\tabinput{scan-table}
+\end{table}
+
+In the scan the zero-budget outcome is concentrated in cells with few markets relative to membership, consistent with the core-thickening scale developed in Section~\ref{sec:large:threshold}. The next search examines small games exactly, to show which structures account for those zero budgets.
+
+\subsection{Small two-sided games}\label{app:small}
+
+Figure~\ref{fig:zero}, and the figure of the Shapley path in \citet[Figure~\ref{B-fig:scatter}]{suteu2026choosing}, come from a search of small two-sided games, with integer net
+positions, buying price one and selling price zero in every market, and no storage except in the last family. (In an
+energy community, these are households, hours, kWh, a price gap of one euro and a battery.) Table~\ref{tab:small} lists the five
+families. Games that differ only by the order of their members are counted once, and games with no surplus are
+dropped. Each game is paired with every ordering of the needs weights of its family:
+$(1,1,2)$, $(1,2,3)$, $(1,1,1)$ and $(1,1,4)$ in one market, $(1,1,2)$ and $(1,1,1)$ in two markets, $(1,1,2)$ in
+three markets and $(1,1,1,2)$ with four members.
+
+The last family adds storage, which \citet[Section~\ref{B-sec:storage}]{suteu2026choosing} treats, and we restate what
+its games use. The first member owns a store of capacity 2. Units put into it in one market can be taken out in a later
+one, at most 2 units are held at a time, only the share 0.9 of a unit put in reaches the stock, and the stock is not
+lost from one market to the next. A coalition that includes the first member pools the store with its positions. Its
+cost is the least amount it must pay the outside market when, in each market, it also chooses how much to put into and
+take out of the store. This cost is a linear program in the purchases, the sales, the units put in and taken out and
+the stock, and it is \citet[Program~\ref{B-prog:cost-storage}]{suteu2026choosing} with capacity 2, efficiency 0.9 and
+retention 1.
+Each member goes alone with what it owns, the first member with its store, and a coalition's value is its members'
+stand-alone costs minus its cost, as in \citet[Definition~\ref{B-def:storage}]{suteu2026choosing}. An earlier run of
+the search took the first member's stand-alone cost without the store. It differs from this one in the last family only,
+and its record is kept beside this one (\fname{small\_communities\_alone\_without\_battery.json}).
+
+For each of the \smallpairs{} pairs the script computes the budget by solving Program~\ref{prog:budget} in floating point over all
+coalitions, and checks $F \le U$. A zero budget is attributed to a dispensable member when some member with a positive
+needs weight adds nothing, $M_j = 0$ (\smalldisp{} pairs). Otherwise it is attributed to a split into two coalitions
+that do not trade with each other when $U = 0$ (\smallsplit{} pairs), and otherwise to a balanced collection of
+overlapping coalitions (\smallpinned{} pairs). In the \smallconvexpairs{} convex pairs the script also computes the
+secession threshold of the Shapley value, which \citet[Figure~\ref{B-fig:scatter}]{suteu2026choosing} plots against
+the budget and uses to check the bound of its theorem on the Shapley path
+\citep[Theorem~\ref{B-thm:shapley} and Appendix~\ref{B-app:alg:checks}]{suteu2026choosing}.
+The random families are drawn from recorded seeds (script
+\fname{small\_communities.py}). Table~\ref{tab:small} summarizes the family sizes and the number of exact game--target pairs, including how often the budget is zero.
+
+\begin{table}[!htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption[The search of small two-sided games]{The search of small two-sided games. A pair is a game together with one ordering of the needs weights. The table reports computations on small model games. \emph{Source:} author's computation on small model games with integer positions, no data, script \fname{small\_communities.py} (enumeration, and random profiles from master seed 20261018). \pkgsource{tab-small}}\label{tab:small}
+\begin{tabular}{@{}cclrrrr@{}}
+\toprule
+Members & Markets & Profiles, positions & Games & Pairs & Convex pairs & $F = 0$ \\
+\midrule
+\smallrows
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table shows the coverage of the exact search and how frequently zero budgets arise across the different small-game families. These cases underlie the energy-application breakdown in Figure~\ref{fig:zero} and the convex-game comparison in the figure of the Shapley path in \citet[Figure~\ref{B-fig:scatter}]{suteu2026choosing}.
+
+In small communities a dispensable household is by
+far the most common reason for a zero budget. Figure~\ref{fig:zero} sorts the zero budgets of the search of
+Appendix~\ref{app:small} by their cause. A dispensable member accounts for \smalldispofzero~percent of them. The rest
+come from a split into two coalitions that do not trade with each other, or from overlapping coalitions that leave no gains
+from trade. So in a small community the first thing to check is whether a member with a positive needs weight adds
+nothing, and the remedy is whatever moves spare power into that member's hours.
+
+\input{fig-zero}
+
+The breakdown separates zero budgets caused by a dispensable member from those caused by a split or overlapping coalitions with no gains from trade. Each points to the same structural issue. A needs claim cannot be supported when the relevant coalitions have no trade across their boundary.
+

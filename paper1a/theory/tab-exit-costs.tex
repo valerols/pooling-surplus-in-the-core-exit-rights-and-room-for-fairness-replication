@@ -1,0 +1,42 @@
+\begin{table}[!htbp]
+\centering
+\caption[The results on exit costs]{The results on exit costs. Each row is a cost game with a form of the cost. The
+columns are every game, the limit game of the benchmark with the number of members fixed and many markets, and large
+games of the benchmark, as the number of members and the number of markets per member grow. Each cell names
+the result that proves it.}
+\label{tab:exit-costs}
+\begin{singlespace}\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{1.9cm}>{\raggedright}X>{\raggedright}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Game and form & Every game & The limit game & Large games \\
+\midrule
+Without the floor, a cost $k$ per coalition (form G) & The budget rises with the cost and is one exactly when
+$k \ge \max_S(v(S) - p(S))$ (Lem.~\ref{lem:ec-core}). A cut into two blocs bounds it, with the cost paid twice
+(Prop.~\ref{prop:ec-cut}) & The smallest ratio over the sizes of a cut, with the cost paid twice
+(Thm.~\ref{thm:ec-limit}). With many members it is close to a closed form, and it reaches one at a cost between $\bar L/2 - c_0$ and
+$\bar L/2$ (Thm.~\ref{thm:ec-closed}) & $\min\{1,\ 2(\Pi + 2k)/(L + 2k)\}$ to leading order. It reaches one at a cost of
+about $L/2$ (Cor.~\ref{cor:ec-large}) \\
+Without the floor, a fee $k$ per member (form M) & A fee per member is a bond posted by every member, and
+the budget is one exactly when $k \ge \max_S(v(S) - p(S))/|S|$ (Lem.~\ref{lem:ec-core}). A cut into two blocs bounds
+it, with the fee paid $n$ times (Prop.~\ref{prop:ec-cut}) & The smallest ratio over
+the sizes of a cut, with the fee paid $n$ times (Thm.~\ref{thm:ec-limit}). With many members it is close to a closed form
+(Thm.~\ref{thm:ec-closed}) & $\min\{1,\ (\Pi + nk)/\sum_i\pos{p_i - x^*_i + k}\}$ to leading order
+(Cor.~\ref{cor:ec-large}) \\
+The floored game, a cost $k$ per coalition (form G) & Its budget lies between the budgets without costs and without the floor
+(Prop.~\ref{prop:ec-floor}) and is at most what the grand coalition can spare (Prop.~\ref{prop:ec-spare}). The floor
+lowers it by at most $3 - 2\sqrt2$, a sharp constant (Thm.~\ref{thm:ec-floor-gap}) & The smaller of
+the limit without the floor and what the grand coalition can spare (Thm.~\ref{thm:ec-floor-limit}), at most
+$3 - 2\sqrt2$ below the former (Thm.~\ref{thm:ec-floor-gap}). Equal to it for small costs, and for every cost when
+every need is below twice the average by a fixed margin (Thm.~\ref{thm:ec-coincide},
+Cor.~\ref{cor:ec-floor-closed}) & Close to the floored limit and to the smaller of one, the closed form and what the
+grand coalition can spare. The same as without the floor when every need is below twice the average by a fixed margin
+(Cor.~\ref{cor:ec-floor-large}) \\
+The floored game, a fee $k$ per member (form M) & Propositions~\ref{prop:ec-floor} and~\ref{prop:ec-spare} as for a
+cost per coalition. The floor can take almost the whole budget. In some two-sided game the budget is near one without
+the floor and near zero with it (Prop.~\ref{prop:ec-fee-floor}) & Equal to the limit without the floor once the number
+of members is large enough (Thm.~\ref{thm:ec-coincide}(c) and~(d)) & Close to the budget without the floor
+(Cor.~\ref{cor:ec-floor-large}(f)) \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}

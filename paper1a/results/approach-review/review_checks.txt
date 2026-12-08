@@ -1,0 +1,44 @@
+1. The fitted term of Figure R12 (fig:tightsim) against the mean of the main term of Theorem 26 (thm:approach-mean)
+  n=10: fit g=0.2764 (record 0.2764), b=0.6985 (record 0.6985); b n^(3/4) = 3.93, 90% bootstrap [2.49, 5.33]; mean main term, stored central theta>=100 = 4.25 (se 0.15); fresh theta=100 = 4.10 (se 0.17); mean of sqrt(T)(r_inf - r), stored = 3.96; main term inside the bootstrap interval: True
+  n=15: fit g=0.1690 (record 0.1690), b=1.4308 (record 1.4308); b n^(3/4) = 10.91, 90% bootstrap [9.74, 12.15]; mean main term, stored central theta>=100 = 8.09 (se 0.21); fresh theta=100 = 9.00 (se 0.24); mean of sqrt(T)(r_inf - r), stored = 8.54; main term inside the bootstrap interval: False
+  n=20: fit g=0.1460 (record 0.1460), b=1.3040 (record 1.3040); b n^(3/4) = 12.33, 90% bootstrap [10.63, 13.94]; mean main term, stored central theta>=100 = 12.32 (se 0.38); fresh theta=100 = 12.25 (se 0.40); mean of sqrt(T)(r_inf - r), stored = 12.95; main term inside the bootstrap interval: True
+  n=25: fit g=0.1038 (record 0.1038), b=1.6666 (record 1.6666); b n^(3/4) = 18.63, 90% bootstrap [14.86, 22.04]; mean main term, stored central theta>=100 = 16.47 (se 0.63); fresh theta=100 = 16.84 (se 0.52); mean of sqrt(T)(r_inf - r), stored = 16.88; main term inside the bootstrap interval: True
+
+2. Exactness and pooled ratios in the stored ventures
+  computed 753, central theta>=100 702, exact to 1e-5 691, largest |F_hat - F| among them 2.703e-14
+  all computed ventures with theta>=100: 708, exact 692
+  n=10: pooled mean lin / mean m = 1.073
+  n=15: pooled mean lin / mean m = 0.947
+  n=20: pooled mean lin / mean m = 0.951
+  n=25: pooled mean lin / mean m = 0.976
+  n=30: pooled mean lin / mean m = 0.976
+  n=40: pooled mean lin / mean m = 1.163
+
+3. Condition (S) and Pr(k not in S), weights uniform on {1, 2}, tau = 1/16
+  n=10: (S) holds for k = 1..7 (contiguous: True), smallest d_hi/f(1) = 1.5669, Pr(k not in S) = 0.05566
+  n=15: (S) holds for k = 1..12 (contiguous: True), smallest d_hi/f(1) = 1.5337, Pr(k not in S) = 0.003723
+  n=20: (S) holds for k = 1..17 (contiguous: True), smallest d_hi/f(1) = 1.5185, Pr(k not in S) = 0.0002022
+  n=25: (S) holds for k = 1..22 (contiguous: True), smallest d_hi/f(1) = 1.5097, Pr(k not in S) = 9.745e-06
+  n=30: (S) holds for k = 1..27 (contiguous: True), smallest d_hi/f(1) = 1.5040, Pr(k not in S) = 4.349e-07
+  n=40: (S) holds for k = 1..37 (contiguous: True), smallest d_hi/f(1) = 1.4971, Pr(k not in S) = 7.476e-10
+
+4. The coefficient b_inf of Remark 24 (rem:approach-sim) against 2^(-n) and n 2^(-n) (values from predict.txt and boundary_recheck.txt)
+  n=4: b = -0.6144, b 2^n = -9.830, b 2^n / n = -2.458
+  n=5: b = -0.4102, b 2^n = -13.126, b 2^n / n = -2.625
+  n=6: b = -0.2563, b 2^n = -16.403, b 2^n / n = -2.734
+  n=10: b = -0.02876, b 2^n = -29.450, b 2^n / n = -2.945
+  n=15: b = -0.001396, b 2^n = -45.744, b 2^n / n = -3.050
+  n=20: b = -5.918e-05, b 2^n = -62.055, b 2^n / n = -3.103
+  n=25: b = -2.335e-06, b 2^n = -78.350, b 2^n / n = -3.134
+
+5. b_inf T^(-1/2) in Table R6 (tab:approach-long)
+  n=4, T=1e+07: |b| T^(-1/2) = 1.94e-04
+  n=4, T=1e+08: |b| T^(-1/2) = 6.14e-05
+  n=5, T=1e+07: |b| T^(-1/2) = 1.30e-04
+  n=5, T=1e+08: |b| T^(-1/2) = 4.10e-05
+  n=6, T=1e+07: |b| T^(-1/2) = 8.10e-05
+  n=6, T=1e+08: |b| T^(-1/2) = 2.56e-05
+
+6. Constants
+  C(1/16) = 5.6137; bound at n = 10: 112.3
+  ratio 27.18/4.10 = 6.629, delta-method standard error 0.361

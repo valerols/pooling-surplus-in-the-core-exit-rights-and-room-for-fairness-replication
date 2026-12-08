@@ -1,0 +1,2 @@
+n=10 T=8760 tau=0.0625 size j=4 lam=1.4582 gamma=0.644: T log M of the bound -10.870; simulated T log E exp(-lam U) -12.280 (se 0.086), 20,000,000 markets, seed 8
+n=20 T=8760 tau=0.0625 size j=5 lam=2.4731 gamma=0.450: T log M of the bound -15.963; simulated T log E exp(-lam U) -17.317 (se 0.102), 20,000,000 markets, seed 8

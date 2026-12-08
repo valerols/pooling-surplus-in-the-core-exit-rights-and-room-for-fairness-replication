@@ -1,0 +1,13 @@
+PASS QSA holds on 1020 random pairs (n = 3, 4, 5); equality with the min in 40 of them
+PASS (S1) F(sum) >= max fails: exact counterexample found {"n": 3, "Fv": "5/6", "Fw": "0", "Fsum": "1/16"}
+PASS (S2) F(sum) >= worth-weighted average fails: exact counterexample found {"n": 3, "Fv": "5/6", "Fw": "0", "Fsum": "1/16", "avg": "5/24"}
+PASS four-member venture added to itself: F = 10/17 = 10/17 (scale invariance, QSA tight)
+  (11.2s)
+PASS four-member venture: no decomposition into a stable-target piece and a two-bloc piece of room >= 10/17 (exact LPs over all 14 blocs)
+three-member example decomposable at room 1/2: False None None
+3 {'used': 213, 'decomposable': 41, 'not_decomposable': 172, 'first_failure': {'k': 1, 'F': '3/13'}, 'seconds': 1.6}
+4 {'used': 128, 'decomposable': 3, 'not_decomposable': 125, 'first_failure': {'k': 0, 'F': '2/15'}, 'seconds': 5.3}
+5 {'used': 29, 'decomposable': 0, 'not_decomposable': 29, 'first_failure': {'k': 1, 'F': '4/15'}, 'seconds': 8.4}
+PASS decomposition fails on a positive share of random ventures at every n
+RESULT {"qsa_tested": 1020, "qsa_violations": 0, "eq_cases": 40, "S1": {"n": 3, "Fv": "5/6", "Fw": "0", "Fsum": "1/16"}, "S2": {"n": 3, "Fv": "5/6", "Fw": "0", "Fsum": "1/16", "avg": "5/24"}, "four_member_decomposable": false, "decomposition": {"3": {"used": 213, "decomposable": 41, "not_decomposable": 172, "first_failure": {"k": 1, "F": "3/13"}, "seconds": 1.6}, "4": {"used": 128, "decomposable": 3, "not_decomposable": 125, "first_failure": {"k": 0, "F": "2/15"}, "seconds": 5.3}, "5": {"used": 29, "decomposable": 0, "not_decomposable": 29, "first_failure": {"k": 1, "F": "4/15"}, "seconds": 8.4}}, "fails": []}
+all checks passed

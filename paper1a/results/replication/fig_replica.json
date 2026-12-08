@@ -1,0 +1,433 @@
+{
+ "what": "Figure fig:replica: the sets C_k of the k-fold production replica, their limit D, the target and the budgets, for Example C of a working note",
+ "words": "every budget certified (exact primal and dual solutions checked on every coalition of the replica); the vertices of C_k and D computed in exact rational arithmetic",
+ "blocks": [
+  {
+   "A": [
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "Psi": [
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "A": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "Psi": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "A": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "Psi": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  }
+ ],
+ "V": 15,
+ "weights": [
+  60,
+  1,
+  1
+ ],
+ "p": [
+  "450/31",
+  "15/62",
+  "15/62"
+ ],
+ "z": [
+  [
+   3,
+   -1,
+   1
+  ],
+  [
+   -4,
+   1,
+   -1
+  ],
+  [
+   1,
+   4,
+   0
+  ]
+ ],
+ "g": [
+  3,
+  1,
+  2
+ ],
+ "D_generators": [
+  [
+   1,
+   14,
+   0
+  ],
+  [
+   3,
+   12,
+   0
+  ],
+  [
+   10,
+   2,
+   3
+  ],
+  [
+   12,
+   0,
+   3
+  ]
+ ],
+ "F_D": "124/793",
+ "first_size_with_C_k_equal_D": 5,
+ "per_k": [
+  {
+   "k": 1,
+   "F": "62/75",
+   "anchor": [
+    "0",
+    "12",
+    "3"
+   ],
+   "mix": [
+    "12",
+    "57/25",
+    "18/25"
+   ],
+   "C_k_vertices": [
+    [
+     "0",
+     "14",
+     "1"
+    ],
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "12",
+     "3",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "0",
+     "12",
+     "3"
+    ]
+   ],
+   "profile_constraints": 6,
+   "coalitions_checked": 6
+  },
+  {
+   "k": 2,
+   "F": "186/295",
+   "anchor": [
+    "3",
+    "9",
+    "3"
+   ],
+   "mix": [
+    "3027/295",
+    "1026/295",
+    "372/295"
+   ],
+   "C_k_vertices": [
+    [
+     "1",
+     "13",
+     "1"
+    ],
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "9",
+     "6",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "3",
+     "9",
+     "3"
+    ]
+   ],
+   "profile_constraints": 24,
+   "coalitions_checked": 62
+  },
+  {
+   "k": 3,
+   "F": "62/145",
+   "anchor": [
+    "2",
+    "12",
+    "1"
+   ],
+   "mix": [
+    "1066/145",
+    "1011/145",
+    "98/145"
+   ],
+   "C_k_vertices": [
+    [
+     "2",
+     "12",
+     "1"
+    ],
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "6",
+     "9",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "6",
+     "6",
+     "3"
+    ]
+   ],
+   "profile_constraints": 60,
+   "coalitions_checked": 510
+  },
+  {
+   "k": 4,
+   "F": "62/285",
+   "anchor": [
+    "3",
+    "11",
+    "1"
+   ],
+   "mix": [
+    "523/95",
+    "2468/285",
+    "238/285"
+   ],
+   "C_k_vertices": [
+    [
+     "3",
+     "11",
+     "1"
+    ],
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "3",
+     "12",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "9",
+     "3",
+     "3"
+    ]
+   ],
+   "profile_constraints": 120,
+   "coalitions_checked": 4094
+  },
+  {
+   "k": 5,
+   "F": "124/793",
+   "anchor": [
+    "1",
+    "14",
+    "0"
+   ],
+   "mix": [
+    "2469/793",
+    "9396/793",
+    "30/793"
+   ],
+   "C_k_vertices": [
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "3",
+     "12",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "10",
+     "2",
+     "3"
+    ]
+   ],
+   "profile_constraints": 210,
+   "coalitions_checked": 32766
+  },
+  {
+   "k": 6,
+   "F": "124/793",
+   "anchor": [
+    "1",
+    "14",
+    "0"
+   ],
+   "mix": [
+    "2469/793",
+    "9396/793",
+    "30/793"
+   ],
+   "C_k_vertices": [
+    [
+     "1",
+     "14",
+     "0"
+    ],
+    [
+     "3",
+     "12",
+     "0"
+    ],
+    [
+     "12",
+     "0",
+     "3"
+    ],
+    [
+     "10",
+     "2",
+     "3"
+    ]
+   ],
+   "profile_constraints": 336,
+   "coalitions_checked": 262142
+  }
+ ],
+ "checks": [
+  "C_k+1 inside C_k for k = 1..K-1",
+  "anchor and mix in C_k",
+  "x_k = (1 - F_k) r_k + F_k p",
+  "vertices of C_k equal the generators of D for k >= KD",
+  "budgets and D agree with examples.json, Example C"
+ ],
+ "outputs": [
+  "theory/fig-replica-data.tex",
+  "results/replication/fig_replica.json"
+ ],
+ "run": {
+  "script": "paper1a/code/make_fig_replica.py",
+  "version": 1,
+  "script_commit": "6154b5d",
+  "repo_commit": "6154b5d",
+  "dirty": [],
+  "command": "make_fig_replica.py",
+  "master_seed": null,
+  "seeds": null,
+  "repetitions": null,
+  "settings": {
+   "arithmetic": "exact rationals (fractions.Fraction)",
+   "draws": "none",
+   "sizes": "1 to 6"
+  },
+  "python": "3.13.18",
+  "libraries": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "pandas": "3.0.5",
+   "highspy": "1.16.0",
+   "mpmath": "1.4.1",
+   "python-flint": "0.9.0"
+  },
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "started": "2026-11-23T04:53:43Z",
+  "run_id": "2026-11-23T04:53:43Z",
+  "ended": "2026-11-23T04:53:57Z",
+  "seconds": 14.0
+ }
+}

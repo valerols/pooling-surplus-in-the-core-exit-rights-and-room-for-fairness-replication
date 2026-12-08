@@ -1,0 +1,574 @@
+{
+ "script": "code/checks/three_member_budget_checks.py",
+ "master_seed": 20261203,
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "K1_n3_collections": 5,
+ "K1_n3_classes": 3,
+ "K1_n3_class_list": [
+  {
+   "representative": "{1, 23}",
+   "weights": [
+    "1",
+    "1"
+   ],
+   "members_of_class": 3
+  },
+  {
+   "representative": "{1, 2, 3}",
+   "weights": [
+    "1",
+    "1",
+    "1"
+   ],
+   "members_of_class": 1
+  },
+  {
+   "representative": "{12, 13, 23}",
+   "weights": [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "members_of_class": 1
+  }
+ ],
+ "K1_n4_collections": 41,
+ "K1_n4_classes": 9,
+ "K1_n4_class_list": [
+  {
+   "representative": "{1, 234}",
+   "weights": [
+    "1",
+    "1"
+   ],
+   "members_of_class": 4
+  },
+  {
+   "representative": "{12, 34}",
+   "weights": [
+    "1",
+    "1"
+   ],
+   "members_of_class": 3
+  },
+  {
+   "representative": "{1, 2, 34}",
+   "weights": [
+    "1",
+    "1",
+    "1"
+   ],
+   "members_of_class": 6
+  },
+  {
+   "representative": "{12, 134, 234}",
+   "weights": [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "members_of_class": 6
+  },
+  {
+   "representative": "{1, 2, 3, 4}",
+   "weights": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "members_of_class": 1
+  },
+  {
+   "representative": "{1, 23, 24, 34}",
+   "weights": [
+    "1",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "members_of_class": 4
+  },
+  {
+   "representative": "{1, 23, 24, 134}",
+   "weights": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "members_of_class": 12
+  },
+  {
+   "representative": "{12, 13, 14, 234}",
+   "weights": [
+    "1/3",
+    "1/3",
+    "1/3",
+    "2/3"
+   ],
+   "members_of_class": 4
+  },
+  {
+   "representative": "{123, 124, 134, 234}",
+   "weights": [
+    "1/3",
+    "1/3",
+    "1/3",
+    "1/3"
+   ],
+   "members_of_class": 1
+  }
+ ],
+ "K2_two_sided": {
+  "planned": 4000,
+  "no_surplus": 408,
+  "no_core": 0,
+  "compared": 3592,
+  "closed_form_differs_from_duality": 0,
+  "printed_zero_normalized_form_differs": 0,
+  "lp_failed": 0,
+  "max_abs_lp_minus_exact": 1.522591576628786e-15,
+  "minimizing_term": {
+   "one": 688,
+   "single member": 2659,
+   "member below its own value": 0,
+   "three singletons": 0,
+   "three pairs": 245
+  }
+ },
+ "K3_two_sided": {
+  "games_with_exactly_one_over_claimed_member": 2189,
+  "binds_alone_iff_cap_at_most_pivotal_surplus": 2189,
+  "of_which_cap_equals_pivotal_surplus": 245
+ },
+ "K2_general": {
+  "planned": 12000,
+  "no_surplus": 0,
+  "no_core": 5094,
+  "compared": 6906,
+  "closed_form_differs_from_duality": 0,
+  "printed_zero_normalized_form_differs": 0,
+  "lp_failed": 0,
+  "max_abs_lp_minus_exact": 1.9984014443252818e-15,
+  "minimizing_term": {
+   "one": 3258,
+   "single member": 2084,
+   "member below its own value": 1035,
+   "three singletons": 329,
+   "three pairs": 200
+  }
+ },
+ "K3_general": {
+  "games_with_exactly_one_over_claimed_member": 45,
+  "binds_alone_iff_cap_at_most_pivotal_surplus": 45,
+  "of_which_cap_equals_pivotal_surplus": 2
+ },
+ "K4_n4_two_sided": {
+  "planned": 3000,
+  "no_surplus": 142,
+  "no_core": 0,
+  "compared": 2858,
+  "lp_failed": 0,
+  "max_abs_lp_minus_exact": 1.435135751605852e-15,
+  "budget_above_box_bound": 0,
+  "budget_equals_box_bound": 1855,
+  "pair_criterion_holds": 1036,
+  "pair_criterion_holds_and_budget_equals_box_bound": 1036,
+  "pair_criterion_fails": 1822,
+  "pair_criterion_fails_but_budget_equals_box_bound_at_this_p": 819,
+  "members_binding_alone": 2727,
+  "of_which_cap_minus_own_value_at_most_pivotal_surplus": 2727,
+  "zero_normalized_one_over_claimed_member_with_cap_at_most_pivotal_surplus": 1009,
+  "of_which_that_member_binds_alone": 564,
+  "pair_criterion_fails_and_a_box_claims_split_has_budget_below_box_bound_one": {
+   "tested": 1822,
+   "confirmed": 1822
+  },
+  "first_minimizing_collection_by_class": {
+   "{1, 234}": 1570,
+   "{12, 34}": 914,
+   "{12, 134, 234}": 267,
+   "F = 1": 83,
+   "{123, 124, 134, 234}": 21,
+   "{12, 13, 14, 234}": 3
+  },
+  "games_with_F_below_1_where_class_attains_minimum": {
+   "{1, 234}": 1694,
+   "{12, 34}": 1690,
+   "{12, 134, 234}": 1521,
+   "{123, 124, 134, 234}": 734,
+   "{12, 13, 14, 234}": 640,
+   "{1, 23, 24, 134}": 616,
+   "{1, 2, 34}": 581,
+   "{1, 23, 24, 34}": 358
+  },
+  "games_with_F_below_1_where_class_is_the_only_minimizing_class": {
+   "{12, 34}": 671,
+   "{1, 234}": 552,
+   "{12, 134, 234}": 219,
+   "{123, 124, 134, 234}": 21,
+   "{12, 13, 14, 234}": 3
+  }
+ },
+ "K4_n4_general": {
+  "planned": 20000,
+  "no_surplus": 0,
+  "no_core": 13589,
+  "compared": 6411,
+  "lp_failed": 0,
+  "max_abs_lp_minus_exact": 3.848773152033876e-15,
+  "budget_above_box_bound": 0,
+  "budget_equals_box_bound": 1406,
+  "pair_criterion_holds": 20,
+  "pair_criterion_holds_and_budget_equals_box_bound": 20,
+  "pair_criterion_fails": 6391,
+  "pair_criterion_fails_but_budget_equals_box_bound_at_this_p": 1386,
+  "members_binding_alone": 178,
+  "of_which_cap_minus_own_value_at_most_pivotal_surplus": 178,
+  "zero_normalized_one_over_claimed_member_with_cap_at_most_pivotal_surplus": 3,
+  "of_which_that_member_binds_alone": 1,
+  "pair_criterion_fails_and_a_box_claims_split_has_budget_below_box_bound_one": {
+   "tested": 6391,
+   "confirmed": 6391
+  },
+  "first_minimizing_collection_by_class": {
+   "{12, 34}": 2990,
+   "{1, 2, 34}": 1479,
+   "F = 1": 1035,
+   "{1, 234}": 347,
+   "{1, 23, 24, 34}": 270,
+   "{1, 23, 24, 134}": 171,
+   "{12, 134, 234}": 68,
+   "{12, 13, 14, 234}": 37,
+   "{1, 2, 3, 4}": 14
+  },
+  "games_with_F_below_1_where_class_attains_minimum": {
+   "{12, 34}": 2998,
+   "{1, 2, 34}": 1851,
+   "{1, 234}": 348,
+   "{1, 23, 24, 34}": 342,
+   "{1, 23, 24, 134}": 266,
+   "{12, 134, 234}": 101,
+   "{12, 13, 14, 234}": 62,
+   "{1, 2, 3, 4}": 25,
+   "{123, 124, 134, 234}": 1
+  },
+  "games_with_F_below_1_where_class_is_the_only_minimizing_class": {
+   "{12, 34}": 2641,
+   "{1, 2, 34}": 1384,
+   "{1, 234}": 263,
+   "{1, 23, 24, 34}": 262,
+   "{1, 23, 24, 134}": 162,
+   "{12, 134, 234}": 55,
+   "{12, 13, 14, 234}": 37,
+   "{1, 2, 3, 4}": 14
+  }
+ },
+ "K4_n4_box_classes": [
+  "{1, 2, 3, 4}",
+  "{1, 234}",
+  "{123, 124, 134, 234}"
+ ],
+ "K4_n5_two_sided": {
+  "planned": 1500,
+  "no_surplus": 38,
+  "no_core": 0,
+  "compared": 1462,
+  "lp_failed": 0,
+  "budget_above_box_bound_by_more_than_tolerance": 0,
+  "max_budget_minus_box_bound": 2.220446049250313e-16,
+  "budget_equals_box_bound_within_tolerance": 847,
+  "members_binding_alone": 1578,
+  "of_which_cap_minus_own_value_at_most_pivotal_surplus": 1578,
+  "tolerance": 1e-08
+ },
+ "K4_n5_general": {
+  "planned": 6000,
+  "no_surplus": 0,
+  "no_core": 5409,
+  "compared": 591,
+  "lp_failed": 0,
+  "budget_above_box_bound_by_more_than_tolerance": 0,
+  "max_budget_minus_box_bound": 0.0,
+  "budget_equals_box_bound_within_tolerance": 11,
+  "members_binding_alone": 0,
+  "of_which_cap_minus_own_value_at_most_pivotal_surplus": 0,
+  "tolerance": 1e-08
+ },
+ "K5_c_game_A": {
+  "V": "2",
+  "caps": [
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "pivotal_surplus": "2",
+  "p": [
+   "4/5",
+   "1/5",
+   "4/5",
+   "1/5"
+  ],
+  "pair_values": {
+   "12": "1",
+   "13": "0",
+   "23": "0",
+   "14": "0",
+   "24": "0",
+   "34": "1"
+  },
+  "F": "1",
+  "box_bound": "1",
+  "lp": 1.0,
+  "first_minimizing_collection": null,
+  "its_weights": null
+ },
+ "K5_c_game_A_relabelled": {
+  "V": "2",
+  "caps": [
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "pivotal_surplus": "2",
+  "p": [
+   "4/5",
+   "1/5",
+   "4/5",
+   "1/5"
+  ],
+  "pair_values": {
+   "12": "0",
+   "13": "1",
+   "23": "0",
+   "14": "0",
+   "24": "1",
+   "34": "0"
+  },
+  "F": "0",
+  "box_bound": "1",
+  "lp": -0.0,
+  "first_minimizing_collection": "{13, 24}",
+  "its_weights": [
+   "1",
+   "1"
+  ]
+ },
+ "K5_d_game_B1": {
+  "V": "3",
+  "caps": [
+   "1",
+   "1",
+   "2",
+   "2"
+  ],
+  "pivotal_surplus": "3",
+  "p": [
+   "3/2",
+   "1/2",
+   "1/2",
+   "1/2"
+  ],
+  "pair_values": {
+   "12": "0",
+   "13": "1",
+   "23": "1",
+   "14": "1",
+   "24": "1",
+   "34": "1"
+  },
+  "F": "2/3",
+  "box_bound": "2/3",
+  "lp": 0.6666666666666666,
+  "first_minimizing_collection": "{1, 234}",
+  "its_weights": [
+   "1",
+   "1"
+  ]
+ },
+ "K5_d_game_B2": {
+  "V": "3",
+  "caps": [
+   "1",
+   "1",
+   "2",
+   "2"
+  ],
+  "pivotal_surplus": "3",
+  "p": [
+   "3/2",
+   "1/2",
+   "1/2",
+   "1/2"
+  ],
+  "pair_values": {
+   "12": "1",
+   "13": "0",
+   "23": "1",
+   "14": "1",
+   "24": "0",
+   "34": "2"
+  },
+  "F": "0",
+  "box_bound": "2/3",
+  "lp": -0.0,
+  "first_minimizing_collection": "{12, 34}",
+  "its_weights": [
+   "1",
+   "1"
+  ]
+ },
+ "K5_d_game_A_one_over_claimed": {
+  "V": "2",
+  "caps": [
+   "1",
+   "1",
+   "1",
+   "1"
+  ],
+  "pivotal_surplus": "2",
+  "p": [
+   "7/5",
+   "1/5",
+   "1/5",
+   "1/5"
+  ],
+  "pair_values": {
+   "12": "1",
+   "13": "0",
+   "23": "0",
+   "14": "0",
+   "24": "0",
+   "34": "1"
+  },
+  "F": "0",
+  "box_bound": "5/7",
+  "lp": -0.0,
+  "first_minimizing_collection": "{12, 34}",
+  "its_weights": [
+   "1",
+   "1"
+  ]
+ },
+ "K5_c_same_caps_surplus_claims": true,
+ "K5_c_budgets": [
+  "1",
+  "0"
+ ],
+ "K5_c_over_claimed_members": [],
+ "K5_d_same_caps_surplus_claims": true,
+ "K5_d_budgets": [
+  "2/3",
+  "0"
+ ],
+ "K5_d_single_member_ratio": "2/3",
+ "K6_two_market_example": {
+  "V": "5",
+  "caps": [
+   "1",
+   "1",
+   "4"
+  ],
+  "pivotal_surplus": "1",
+  "p": [
+   "5/3",
+   "5/3",
+   "5/3"
+  ],
+  "pair_values": {
+   "12": "1",
+   "13": "4",
+   "23": "4"
+  },
+  "F": "3/7",
+  "box_bound": "3/7",
+  "lp": 0.42857142857142866,
+  "first_minimizing_collection": "{12, 13, 23}",
+  "its_weights": [
+   "1/2",
+   "1/2",
+   "1/2"
+  ],
+  "closed_form": "3/7",
+  "over_claimed_members": [
+   1,
+   2
+  ],
+  "single_member_ratios": [
+   "3/5",
+   "3/5"
+  ]
+ },
+ "K6_own_value_example": {
+  "V": "3",
+  "caps": [
+   "2",
+   "2",
+   "2"
+  ],
+  "pivotal_surplus": "3",
+  "p": [
+   "1/2",
+   "5/4",
+   "5/4"
+  ],
+  "pair_values": {
+   "12": "1",
+   "13": "1",
+   "23": "1"
+  },
+  "F": "2/3",
+  "box_bound": "2/3",
+  "lp": 0.6666666666666667,
+  "first_minimizing_collection": "{1, 23}",
+  "its_weights": [
+   "1",
+   "1"
+  ],
+  "own_values": [
+   "1",
+   "0",
+   "0"
+  ],
+  "form_with_zero_own_values": "1",
+  "core_nonempty": true
+ },
+ "K7_two_sided": {
+  "planned": 3000,
+  "no_surplus": 138,
+  "no_core": 0,
+  "compared": 2862,
+  "seven_class_formula_differs_from_duality": 0,
+  "games_where_class_attains_the_minimum": {
+   "{i, jkl}": 1803,
+   "{ij, kl}": 1744,
+   "{ij, ikl, jkl}": 1562,
+   "{ijk, ijl, ikl, jkl}": 819,
+   "{ij, ik, il, jkl}": 722,
+   "{i, jk, jl, ikl}": 710,
+   "{i, jk, jl, kl}": 428
+  }
+ },
+ "K7_zero_normalized": {
+  "planned": 6000,
+  "no_surplus": 0,
+  "no_core": 3913,
+  "compared": 2087,
+  "seven_class_formula_differs_from_duality": 0,
+  "games_where_class_attains_the_minimum": {
+   "{ij, kl}": 1305,
+   "{i, jkl}": 890,
+   "{ij, ikl, jkl}": 781,
+   "{ij, ik, il, jkl}": 599,
+   "{i, jk, jl, ikl}": 576,
+   "{i, jk, jl, kl}": 488,
+   "{ijk, ijl, ikl, jkl}": 485
+  }
+ },
+ "seconds": 117.0
+}

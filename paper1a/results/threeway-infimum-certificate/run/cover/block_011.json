@@ -1,0 +1,534 @@
+{
+ "block": 11,
+ "results": [
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  },
+  {
+   "top": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "counts": {
+    "E": 1,
+    "S": 0,
+    "R": 0,
+    "U": 0,
+    "C": 0,
+    "stuck": 0
+   },
+   "volume": "1/256",
+   "boxes": 1,
+   "minC": null,
+   "minStuck": null,
+   "stuck_examples": []
+  }
+ ],
+ "seconds": 0.0
+}

@@ -1,0 +1,42 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=0.5cm, y=0.75cm]
+  \foreach \xo/\title in {0/{a mirroring cut}, 14/{an ordinary cut}} {
+    \draw[black!60] (\xo-0.3,0) -- (\xo+12.3,0);
+    \node[lbl] at (\xo+6,2.0) {\title};
+  }
+  \foreach \t/\s/\r in {0/1.0/0.6, 2/-0.8/-1.1, 4/0.4/0.9, 6/-0.5/-0.3, 8/1.2/0.2, 10/-0.9/-0.7} {
+    \fill[tblue!65] (\t,0) rectangle (\t+0.8,\s);
+    \fill[orange!80] (\t+0.9,0) rectangle (\t+1.7,\r);
+  }
+  \foreach \t/\s/\r in {0/1.0/0.6, 2/-0.8/0.5, 4/0.4/0.9, 6/-0.5/-0.3, 8/1.2/-0.4, 10/-0.9/-0.7} {
+    \fill[tblue!65] (14+\t,0) rectangle (14+\t+0.8,\s);
+    \fill[orange!80] (14+\t+0.9,0) rectangle (14+\t+1.7,\r);
+  }
+  \draw[thick, tred] (14+1.8,-1.25) rectangle (14+3.8,1.25);
+  \draw[thick, tred] (14+7.8,-1.25) rectangle (14+9.8,1.4);
+  \node[lbl, tred] at (14+6,-1.75) {the two sides trade in these markets};
+  \node[lbl] at (6,-1.75) {six markets: net position of each side};
+  \fill[tblue!65] (2,-2.55) rectangle (2.5,-2.25); \node[lbl, right] at (2.5,-2.4) {coalition $S$};
+  \fill[orange!80] (7,-2.55) rectangle (7.5,-2.25); \node[lbl, right] at (7.5,-2.4) {the rest, $N \setminus S$};
+\end{tikzpicture}
+
+\medskip
+{\small
+\rowcolors{2}{white}{gray!12}%
+\begin{tabular}{l|cccccc}
+market & 1 & 2 & 3 & 4 & 5 & 6\\\hline
+$S$ & $+$ & $-$ & $+$ & $-$ & $+$ & $-$\\
+$N \setminus S$ & $+$ & $-$ & $+$ & $-$ & $+$ & $-$
+\end{tabular}
+\hspace{2.2cm}
+\begin{tabular}{l|cccccc}
+market & 1 & 2 & 3 & 4 & 5 & 6\\\hline
+$S$ & $+$ & $-$ & $+$ & $-$ & $+$ & $-$\\
+$N \setminus S$ & $+$ & \textcolor{tred}{$+$} & $+$ & $-$ & \textcolor{tred}{$-$} & $-$
+\end{tabular}}
+\caption[Mirroring cuts]{Mirroring cuts. Top. The net positions of a coalition $S$ (blue) and of the rest (orange) in six
+markets. No trade crosses a mirroring cut (left). Across an ordinary cut (right) it does, and that trade is the slack
+that pays for sharing by need. Bottom. The signs, $+$ to spare and $-$ short, mismatched markets in red.}
+\label{fig:mirror}
+\end{figure}

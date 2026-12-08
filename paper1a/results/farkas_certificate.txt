@@ -1,0 +1,6 @@
+farkas_certificate: theta_up (w = 0, check) = 2.6440; best theta_cert = 1.2264 (gauss)
+  check_w0: theta 2.6440, binding x 0.84
+  box: theta 1.4161, binding x 0.83
+  gauss: theta 1.2264, binding x 0.84
+  tent: theta 1.2522, binding x 0.83
+  piecewise_linear: theta 1.4292, binding x 0.83

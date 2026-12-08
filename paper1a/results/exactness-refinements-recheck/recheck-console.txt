@@ -1,0 +1,79 @@
+R1 tau=0.0625 {1,2,4} equal {"d_Q": 2.866524, "mean": 2.333333, "MAD": 0.47619}
+R2 tau=0.0625 {1,2,4} equal n=   100 n g(n)=2.848392 mass=1.000000000000 sqrt(n)(ng-lim)=-0.1813 n*resid=-1.813
+R2 tau=0.0625 {1,2,4} equal n=   400 n g(n)=2.863023 mass=1.000000000000 sqrt(n)(ng-lim)=-0.0700 n*resid=-1.401
+R2 tau=0.0625 {1,2,4} equal n=  1600 n g(n)=2.865647 mass=0.999999999999 sqrt(n)(ng-lim)=-0.0351 n*resid=-1.405
+R2 tau=0.0625 {1,2,4} equal n=  6400 n g(n)=2.866305 mass=1.000000000003 sqrt(n)(ng-lim)=-0.0176 n*resid=-1.406
+R2 tau=0.0625 {1,2,4} equal n= 25600 n g(n)=2.866470 mass=0.999999999996 sqrt(n)(ng-lim)=-0.0088 n*resid=-1.403
+R1 tau=0.0625 {1,2,3} equal {"d_A": 4.08499, "d_B": 2.054214, "limit": 3.069602, "K_Q": 0.318949, "K_lattice": 1.014799, "K_skew": 0.0, "K_gradient": -0.69585, "c": 1.0, "h": 1.0, "sigma": 0.816497, "lambda3": 0.0, "mean": 2.0}
+R2 tau=0.0625 {1,2,3} equal n=   100 n g(n)=3.064408 mass=1.000000000000 sqrt(n)(ng-lim)=-0.0519 n*resid=-3.709
+R2 tau=0.0625 {1,2,3} equal n=   400 n g(n)=3.076574 mass=1.000000000000 sqrt(n)(ng-lim)=+0.1394 n*resid=-3.590
+R2 tau=0.0625 {1,2,3} equal n=  1600 n g(n)=3.075368 mass=0.999999999999 sqrt(n)(ng-lim)=+0.2306 n*resid=-3.532
+R2 tau=0.0625 {1,2,3} equal n=  6400 n g(n)=3.073041 mass=1.000000000003 sqrt(n)(ng-lim)=+0.2752 n*resid=-3.504
+R2 tau=0.0625 {1,2,3} equal n= 25600 n g(n)=3.071459 mass=0.999999999996 sqrt(n)(ng-lim)=+0.2972 n*resid=-3.487
+R1 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 {"d_A": 3.082623, "d_B": 2.046401, "limit": 2.564512, "K_Q": -0.398712, "K_lattice": 0.355232, "K_skew": -0.056256, "K_gradient": -0.697688, "c": 0.5, "h": 1.0, "sigma": 1.224745, "lambda3": 0.816497, "mean": 2.0}
+R2 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 n=   100 n g(n)=2.519830 mass=1.000000000000 sqrt(n)(ng-lim)=-0.4468 n*resid=-0.481
+R2 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 n=   400 n g(n)=2.543551 mass=1.000000000000 sqrt(n)(ng-lim)=-0.4192 n*resid=-0.410
+R2 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 n=  1600 n g(n)=2.554315 mass=0.999999999999 sqrt(n)(ng-lim)=-0.4079 n*resid=-0.367
+R2 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 n=  6400 n g(n)=2.559475 mass=1.000000000005 sqrt(n)(ng-lim)=-0.4030 n*resid=-0.344
+R2 tau=0.0625 {1,2,4} P(4)=P(2)=1/4 n= 25600 n g(n)=2.562008 mass=0.999999999987 sqrt(n)(ng-lim)=-0.4007 n*resid=-0.323
+R1 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 {"d_A": 3.581388, "d_B": 1.550612, "limit": 2.566, "K_Q": 0.210819, "K_lattice": 0.882163, "K_skew": 0.0, "K_gradient": -0.671344, "c": 0.666667, "h": 2.0, "sigma": 1.549193, "lambda3": 0.0, "mean": 3.0}
+R2 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 n=   100 n g(n)=2.570476 mass=1.000000000000 sqrt(n)(ng-lim)=+0.0448 n*resid=-1.661
+R2 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 n=   400 n g(n)=2.572749 mass=1.000000000000 sqrt(n)(ng-lim)=+0.1350 n*resid=-1.517
+R2 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 n=  1600 n g(n)=2.570365 mass=0.999999999999 sqrt(n)(ng-lim)=+0.1746 n*resid=-1.449
+R2 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 n=  6400 n g(n)=2.568414 mass=1.000000000006 sqrt(n)(ng-lim)=+0.1931 n*resid=-1.416
+R2 tau=0.0625 {1,3,5} (0.3,0.4,0.3), span 2 n= 25600 n g(n)=2.567264 mass=0.999999999983 sqrt(n)(ng-lim)=+0.2021 n*resid=-1.388
+R1 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed {"d_A": 2.758483, "d_B": 2.049006, "limit": 2.403744, "K_Q": -0.502548, "K_lattice": 0.199239, "K_skew": -0.060901, "K_gradient": -0.640886, "c": 0.333333, "h": 1.0, "sigma": 1.549193, "lambda3": 1.290994, "mean": 2.0}
+R2 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed n=   100 n g(n)=2.363734 mass=1.000000000000 sqrt(n)(ng-lim)=-0.4001 n*resid=+1.024
+R2 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed n=   400 n g(n)=2.381374 mass=1.000000000000 sqrt(n)(ng-lim)=-0.4474 n*resid=+1.103
+R2 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed n=  1600 n g(n)=2.391908 mass=0.999999999999 sqrt(n)(ng-lim)=-0.4734 n*resid=+1.164
+R2 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed n=  6400 n g(n)=2.397650 mass=1.000000000006 sqrt(n)(ng-lim)=-0.4875 n*resid=+1.201
+R2 tau=0.0625 {1,2,5} P(5)=P(2)=0.2, skewed n= 25600 n g(n)=2.400652 mass=0.999999999985 sqrt(n)(ng-lim)=-0.4949 n*resid=+1.232
+R1 tau=1 {1,2,4} equal {"d_Q": 3.754899, "mean": 2.333333, "MAD": 0.47619}
+R2 tau=1 {1,2,4} equal n=   100 n g(n)=3.684718 mass=1.000000000000 sqrt(n)(ng-lim)=-0.7018 n*resid=-7.018
+R2 tau=1 {1,2,4} equal n=   400 n g(n)=3.738523 mass=1.000000000000 sqrt(n)(ng-lim)=-0.3275 n*resid=-6.551
+R2 tau=1 {1,2,4} equal n=  1600 n g(n)=3.750791 mass=0.999999999999 sqrt(n)(ng-lim)=-0.1643 n*resid=-6.572
+R2 tau=1 {1,2,4} equal n=  6400 n g(n)=3.753871 mass=1.000000000003 sqrt(n)(ng-lim)=-0.0822 n*resid=-6.578
+R2 tau=1 {1,2,4} equal n= 25600 n g(n)=3.754642 mass=0.999999999996 sqrt(n)(ng-lim)=-0.0411 n*resid=-6.576
+R1 tau=1 {1,2,3} equal {"d_A": 5.203427, "d_B": 2.789214, "limit": 3.99632, "K_Q": 0.147098, "K_lattice": 1.483169, "K_skew": 0.0, "K_gradient": -1.336072, "c": 1.0, "h": 1.0, "sigma": 0.816497, "lambda3": 0.0, "mean": 2.0}
+R2 tau=1 {1,2,3} equal n=   100 n g(n)=3.916570 mass=1.000000000000 sqrt(n)(ng-lim)=-0.7975 n*resid=-9.446
+R2 tau=1 {1,2,3} equal n=   400 n g(n)=3.980038 mass=1.000000000000 sqrt(n)(ng-lim)=-0.3257 n*resid=-9.455
+R2 tau=1 {1,2,3} equal n=  1600 n g(n)=3.994105 mass=0.999999999999 sqrt(n)(ng-lim)=-0.0886 n*resid=-9.428
+R2 tau=1 {1,2,3} equal n=  6400 n g(n)=3.996689 mass=1.000000000003 sqrt(n)(ng-lim)=+0.0295 n*resid=-9.407
+R2 tau=1 {1,2,3} equal n= 25600 n g(n)=3.996873 mass=0.999999999996 sqrt(n)(ng-lim)=+0.0884 n*resid=-9.391
+R1 tau=1 {1,2,4} P(4)=P(2)=1/4 {"d_A": 4.204654, "d_B": 2.664214, "limit": 3.434434, "K_Q": -0.670099, "K_lattice": 0.779008, "K_skew": -0.083629, "K_gradient": -1.365478, "c": 0.5, "h": 1.0, "sigma": 1.224745, "lambda3": 0.816497, "mean": 2.0}
+R2 tau=1 {1,2,4} P(4)=P(2)=1/4 n=   100 n g(n)=3.320661 mass=1.000000000000 sqrt(n)(ng-lim)=-1.1377 n*resid=-4.676
+R2 tau=1 {1,2,4} P(4)=P(2)=1/4 n=   400 n g(n)=3.389047 mass=1.000000000000 sqrt(n)(ng-lim)=-0.9077 n*resid=-4.753
+R2 tau=1 {1,2,4} P(4)=P(2)=1/4 n=  1600 n g(n)=3.414700 mass=0.999999999999 sqrt(n)(ng-lim)=-0.7894 n*resid=-4.770
+R2 tau=1 {1,2,4} P(4)=P(2)=1/4 n=  6400 n g(n)=3.425311 mass=1.000000000005 sqrt(n)(ng-lim)=-0.7298 n*resid=-4.775
+R2 tau=1 {1,2,4} P(4)=P(2)=1/4 n= 25600 n g(n)=3.430059 mass=0.999999999987 sqrt(n)(ng-lim)=-0.6999 n*resid=-4.767
+R1 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 {"d_A": 4.66535, "d_B": 2.251136, "limit": 3.458243, "K_Q": -0.268376, "K_lattice": 1.178387, "K_skew": 0.0, "K_gradient": -1.446763, "c": 0.666667, "h": 2.0, "sigma": 1.549193, "lambda3": 0.0, "mean": 3.0}
+R2 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 n=   100 n g(n)=3.371935 mass=1.000000000000 sqrt(n)(ng-lim)=-0.8631 n*resid=-5.947
+R2 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 n=   400 n g(n)=3.430017 mass=1.000000000000 sqrt(n)(ng-lim)=-0.5645 n*resid=-5.923
+R2 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 n=  1600 n g(n)=3.447849 mass=0.999999999999 sqrt(n)(ng-lim)=-0.4158 n*resid=-5.896
+R2 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 n=  6400 n g(n)=3.453970 mass=1.000000000006 sqrt(n)(ng-lim)=-0.3419 n*resid=-5.879
+R2 tau=1 {1,3,5} (0.3,0.4,0.3), span 2 n= 25600 n g(n)=3.456337 mass=0.999999999983 sqrt(n)(ng-lim)=-0.3050 n*resid=-5.859
+R1 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed {"d_A": 4.031451, "d_B": 2.70588, "limit": 3.368666, "K_Q": -0.909871, "K_lattice": 0.679714, "K_skew": -0.113785, "K_gradient": -1.475799, "c": 0.333333, "h": 1.0, "sigma": 1.549193, "lambda3": 1.290994, "mean": 2.0}
+R2 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed n=   100 n g(n)=3.249880 mass=1.000000000000 sqrt(n)(ng-lim)=-1.1879 n*resid=-2.780
+R2 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed n=   400 n g(n)=3.316083 mass=1.000000000000 sqrt(n)(ng-lim)=-1.0516 n*resid=-2.836
+R2 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed n=  1600 n g(n)=3.344142 mass=0.999999999999 sqrt(n)(ng-lim)=-0.9810 n*resid=-2.844
+R2 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed n=  6400 n g(n)=3.356848 mass=1.000000000006 sqrt(n)(ng-lim)=-0.9455 n*resid=-2.847
+R2 tau=1 {1,2,5} P(5)=P(2)=0.2, skewed n= 25600 n g(n)=3.362868 mass=0.999999999985 sqrt(n)(ng-lim)=-0.9276 n*resid=-2.835
+R2 cross-checks: upper sets vs every size 6.47e-14; n|float - 40 digits| 1.67e-12
+Index T=    10 sqrt(T)(E|A| - sqrt(2T/pi)) = -0.066192   E[A|A|]/sqrt(T) = +0.525189
+Index T=   100 sqrt(T)(E|A| - sqrt(2T/pi)) = -0.066462   E[A|A|]/sqrt(T) = +0.531244
+Index T=  1000 sqrt(T)(E|A| - sqrt(2T/pi)) = -0.066488   E[A|A|]/sqrt(T) = +0.531855
+Index T= 10000 sqrt(T)(E|A| - sqrt(2T/pi)) = -0.066490   E[A|A|]/sqrt(T) = +0.531916
+Index T=100000 sqrt(T)(E|A| - sqrt(2T/pi)) = -0.066490   E[A|A|]/sqrt(T) = +0.531922
+R4 n=4 k=1 tau=0.0625: F_inf=0.8354 r_inf=0.3722 c_r=-2.650 (se 0.033) c_F=-0.500 (se 0.013)
+R4 n=4 k=2 tau=0.0625: F_inf=1.0000 r_inf=0.4950 c_r=+6.608 (se 0.038) c_F=+0.000 (se 0.000)
+R4 n=4 k=3 tau=0.0625: F_inf=1.0000 r_inf=0.3182 c_r=+4.247 (se 0.029) c_F=+0.000 (se 0.000)
+R4 n=3 k=2 tau=1: F_inf=1.0000 r_inf=0.2470 c_r=+0.519 (se 0.004) c_F=+0.000 (se 0.000)
+R4 n=4 k=3 tau=1: F_inf=1.0000 r_inf=0.2885 c_r=+0.994 (se 0.004) c_F=+0.000 (se 0.000)
+R4 n=4 k=1 tau=1: F_inf=0.8571 r_inf=0.3462 c_r=-0.902 (se 0.003) c_F=-0.157 (se 0.002)
+R4 (16e6 markets) n=4 k=2 tau=0.0625: c_r=+6.539 (se 0.022)
+R4 (16e6 markets) n=4 k=3 tau=0.0625: c_r=+4.209 (se 0.018)
+R4 cbar_4 (tau=1/16, weights 1,2 uniform) = 2.877 (se 0.018)
+R4 equal weights n=4 tau=1: s_n=0.27491, n s_n/(sqrt(2pi) Pibar) = 2.4992
+R4 equal weights n=5 tau=0.0625: s_n=0.04063, n s_n/(sqrt(2pi) Pibar) = 6.5466
+R4 equal weights n=4 tau=0.0625: s_n=0.03801, n s_n/(sqrt(2pi) Pibar) = 4.9091; b_inf(n=4) = -2^(1-n) * that = -0.6136
+done in 36.6 s

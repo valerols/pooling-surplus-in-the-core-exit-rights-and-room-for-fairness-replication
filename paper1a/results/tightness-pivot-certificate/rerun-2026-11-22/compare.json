@@ -1,0 +1,36 @@
+{
+ "cells_compared": 36,
+ "same_verdict_floor_or_none": 36,
+ "floors_equal_printed": 36,
+ "max_abs_gamma_diff": 0.0,
+ "max_abs_gamma_part_i_diff": 0.0,
+ "max_abs_rho_diff": 0.0,
+ "max_abs_fail_total_diff": 0.0,
+ "max_abs_floor_diff": 0.0,
+ "run": {
+  "script": "paper1a/code/checks/pivotfloor_rerun_compare.py",
+  "version": 1,
+  "script_commit": "unknown (modified)",
+  "repo_commit": "af78b5c",
+  "dirty": [],
+  "command": "pivotfloor_rerun_compare.py",
+  "master_seed": null,
+  "seeds": null,
+  "repetitions": null,
+  "settings": {
+   "compares": "stored table against the rerun"
+  },
+  "python": "3.13.18",
+  "libraries": {
+   "numpy": "2.5.5",
+   "scipy": "1.18.1",
+   "highspy": "1.16.0"
+  },
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "started": "2026-11-22T18:19:36Z",
+  "run_id": "2026-11-22T18:19:36Z",
+  "ended": "2026-11-22T18:19:36Z",
+  "seconds": 0.0
+ }
+}

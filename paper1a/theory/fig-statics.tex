@@ -1,0 +1,21 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=2.2cm}, thesis, width=0.45\textwidth,
+  height=5.4cm, title style={yshift=2pt}]
+\nextgroupplot[xlabel={$\lambda$}, ymin=0, ymax=0.6, xmin=1, xmax=1.75,
+  title={\small (a) needs spread by $\lambda$}]
+  \addplot[tblue, thick, mark=*, mark size=1.4pt] coordinates {\stdispF};
+  \addplot[tred, thick, densely dashed, mark=square*, mark size=1.4pt] coordinates {\stdispLF};
+  \node[lbl, tblue, anchor=north east] at (axis cs:1.72,0.235) {$F(p_\lambda)$};
+  \node[lbl, tred, anchor=south east] at (axis cs:1.72,0.46) {$\lambda F(p_\lambda)$};
+\nextgroupplot[xlabel={$\sigma$}, xmode=log, ymin=0, ymax=1, xmin=0.08, xmax=5,
+  xtick={0.1,0.25,0.5,1,2,4}, xticklabels={0.1,0.25,0.5,1,2,4}, title={\small (b) members' own noise $\sigma$}]
+  \addplot[forget plot, fill=tblue!15, draw=none] coordinates {\sthetband} -- cycle;
+  \addplot[tblue, thick, mark=*, mark size=1.4pt] coordinates {\sthetF};
+  \node[lbl, tblue, anchor=north west] at (axis cs:0.5,0.62) {mean $F$};
+\end{groupplot}
+\end{tikzpicture}
+\caption[Comparative statics of the budget in random games]{Comparative statics of the budget in random games of \stn{} members and \stT{} markets. Means over \stventures{} games per point. (a) Needs spread away from the market split $x^*$, $p_\lambda = x^* + \lambda(p - x^*)$, with $p$ the needs-based split, so that $\lambda = 0$ is the market split and $\lambda = 1$ the needs-based split, for every $\lambda$ of the figure. Where $p_\lambda$ has a negative entry the budget is not defined. This happens for \stdispundef{} of the \stventures{} games, and at each $\lambda$ the mean is over the games where the budget is defined, at least \stdispdefmin. The mean budget falls from \stFlamone{} (standard error \stFlamonese) to \stFlamlast{} (\stFlamlastse), while $\lambda F$ rises to \stLFlamlast{} (\stLFlamlastse). (b) The members' own noise grows against the common shock, which has standard deviation one, and the band runs from the first to the ninth decile. Every plotted mean has a Monte Carlo standard error of at most \stsemax. Panel~(a) compares computed budgets with a proposition, and panel~(b) illustrates the constant of Theorem~\ref{thm:floor}. See the notes below. \emph{Source:} author's simulation, no data, script \fname{make\_statics\_tex.py}, seeds derived from master seed 20261019. \pkgsource{fig-statics}}
+\label{fig:statics}
+\end{figure}

@@ -1,0 +1,40 @@
+\begin{table}[!htbp]
+\centering
+\caption[What the threshold results cover]{What the threshold results cover. Each cell names the part of
+Theorem~\ref{thm:few-markets} or~\ref{thm:turns-positive}, or the proposition, that proves the conclusion of its column
+under the assumption of its row, for every number of members (from a size on in the first column of rows three to six). Halves are cuts into two nearly equal sides, three parts are partitions into nearly
+equal thirds, and $\theta_{\mathrm{low}}$ and $\theta_{\mathrm{var}}$ are lower constants, times $n^{3/2}$ markets.}
+\label{tab:coverage-threshold}
+\begin{singlespace}\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{2.3cm}*{5}{>{\raggedright\arraybackslash}X}@{}}
+\toprule
+Members, noise & Zero budget with probability bounded below & Zero budget with probability tending to one & Exact
+threshold of halves and three parts & Positive budget above the upper constant & Rate \\
+\midrule
+One type, normal, one variance & Thm.~\ref{thm:few-markets}(a) & Thm.~\ref{thm:few-markets}(b)(i), (ii) &
+Thm.~\ref{thm:few-markets}(b)(iii), (iv) & Thm.~\ref{thm:turns-positive}(a), (b) & Prop.~\ref{prop:rates} \\
+\addlinespace
+Bounded types, normal, one variance & Thm.~\ref{thm:few-markets}(a) & Thm.~\ref{thm:few-markets}(b)(i), (ii) &
+Thm.~\ref{thm:few-markets}(b)(iii), (iv) & open & Thm.~\ref{thm:few-markets}(a), at the scale, open near
+$\theta_{\mathrm{low}}$ \\
+\addlinespace
+Bounded types, normal, variances differ across members & Thm.~\ref{thm:few-markets}(a) &
+Thm.~\ref{thm:few-markets}(c)(ii), halves below $\theta_{\mathrm{var}}$ & Thm.~\ref{thm:few-markets}(c)(ii), halves\textsuperscript{a} & open & open \\
+\addlinespace
+Variances differ across markets, or normal mixtures & Thm.~\ref{thm:few-markets}(a) & Thm.~\ref{thm:few-markets}(c)(iii)\textsuperscript{b} & Thm.~\ref{thm:few-markets}(c)(iii)\textsuperscript{b} & open & open \\
+\addlinespace
+One type, any shape & Thm.~\ref{thm:few-markets}(a) & Thm.~\ref{thm:few-markets}(c)(i) & Thm.~\ref{thm:few-markets}(c)(i)
+& Thm.~\ref{thm:turns-positive}(c) & open \\
+\addlinespace
+Bounded types, any shape & Thm.~\ref{thm:few-markets}(a) & Thm.~\ref{thm:few-markets}(c)(i), halves and three parts &
+Thm.~\ref{thm:few-markets}(c)(i), halves & open & open \\
+\addlinespace
+One type, noise on a lattice & open & open & open & Thm.~\ref{thm:turns-positive}(c), Prop.~\ref{prop:universal}(d) &
+open \\
+\bottomrule
+\end{tabularx}
+
+\smallskip\noindent\textsuperscript{a}\,Halves if $\theta_{\mathrm{var}} = \theta_{\mathrm{low}}$, proved (computer-assisted) when the largest variance is at most \vinfKzero{} times the smallest.\quad
+\textsuperscript{b}\,With variances drawn afresh in every market, for halves, and for three parts with one type.
+\end{singlespace}
+\end{table}

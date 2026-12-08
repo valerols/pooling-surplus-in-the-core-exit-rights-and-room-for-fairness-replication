@@ -1,0 +1,12 @@
+four-member {'n': 4, 'F': '10/17', 'k': 25, 'profiles': [[1, 0, 2, 1], [25, 0, 14, 17]], 'rank_ok': True, 'section_ok': True, 'f1_ok': True, 'pin_ok': True, 'tlo': '0', 'thi': '10/17'}
+PASS four-member venture: profiles m_j . d = 0, rank n-1, section carries F = 10/17, pinned polytope = sigma
+PASS four-member venture, k = 25: exact game of sigma^k >= v^k on all 456974 profiles (min gap 0)
+PASS profile [1, 0, 2, 1]: lower bound 1 and complement bound 24 sum to k V = 25
+PASS profile [25, 0, 14, 17]: lower bound 17 and complement bound 8 sum to k V = 25
+  (17.6s)
+PASS n = 3: construction verified on 361 random ventures with 0 < F < 1 (139 skipped), k up to 19737
+PASS n = 4: construction verified on 320 random ventures with 0 < F < 1 (180 skipped), k up to 726527
+PASS n = 5: construction verified on 68 random ventures with 0 < F < 1 (82 skipped), k up to 58864
+PASS n = 6: construction verified on 21 random ventures with 0 < F < 1 (39 skipped), k up to 242957
+RESULT {"summary": {"3": {"tested": 361, "skipped_F_0_or_1": 139, "failures": 0, "k_max": 19737, "k_median": 57, "seconds": 2.2}, "4": {"tested": 320, "skipped_F_0_or_1": 180, "failures": 0, "k_max": 726527, "k_median": 231, "seconds": 19.1}, "5": {"tested": 68, "skipped_F_0_or_1": 82, "failures": 0, "k_max": 58864, "k_median": 421, "seconds": 50.6}, "6": {"tested": 21, "skipped_F_0_or_1": 39, "failures": 0, "k_max": 242957, "k_median": 3040, "seconds": 195.5}}, "four_member": {"n": 4, "F": "10/17", "k": 25, "profiles": [[1, 0, 2, 1], [25, 0, 14, 17]], "rank_ok": true, "section_ok": true, "f1_ok": true, "pin_ok": true, "tlo": "0", "thi": "10/17"}, "fails": []}
+all checks passed

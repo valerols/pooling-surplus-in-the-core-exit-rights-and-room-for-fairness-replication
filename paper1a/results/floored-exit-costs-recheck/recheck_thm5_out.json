@@ -1,0 +1,13 @@
+{
+ "master": 20261117,
+ "stats": {
+  "a_tested": 648,
+  "a_nontrivial": 619,
+  "a_fail": 0,
+  "a2_tested": 2299,
+  "a2_fail": 0,
+  "b_tested": 3025,
+  "b_nontrivial": 2475,
+  "b_fail": 0
+ }
+}

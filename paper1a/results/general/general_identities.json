@@ -1,0 +1,39 @@
+{
+ "run": {
+  "script": "check_general.py",
+  "version": "1.0",
+  "command": "check_general.py identities out",
+  "master_seed": 20261123,
+  "seed_rule": "numpy.random.default_rng([MASTER, part, ...]); each record carries its seed list",
+  "quick": false,
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "platform": "Linux-6.18.44-fc-v819-x86_64-with-glibc2.39",
+  "started": "2026-11-23T22:10:08Z",
+  "solver": "scipy.optimize.linprog, method highs, feasibility tolerances 1e-10 (budget part only)",
+  "part": "identities",
+  "seconds": 1.5,
+  "ended": "2026-11-23T22:10:10Z"
+ },
+ "records": {
+  "part": "identities",
+  "seed": [
+   20261123,
+   1
+  ],
+  "planned_games": 3000,
+  "games": 2679,
+  "skipped_ties": 321,
+  "coalitions": 131618,
+  "pair_bound_fail": 0,
+  "lower_fail": 0,
+  "upper_fail": 0,
+  "excess_cases": 9300,
+  "excess_condition_fail": 0,
+  "pi_sum_fail": 0,
+  "vertex_formula_fail": 0,
+  "core_fail": 0,
+  "strict_excess_K2": 0
+ }
+}

@@ -1,0 +1,29 @@
+verify_tightness_light --ext: out-of-sample test of the two theta-models of 1 - r. Simulation only.
+Model A: 1 - r = g + b theta^-1/2 (positive limit). Model B: log(1 - r) = alpha + s log theta (power law, limit 0).
+Fitted on theta <= 200 (core and pilot), predicting theta > 200 (ext). Observed: mean of 1 - r (for A) and geometric mean (for B), 90% bootstrap CI.
+
+n = 10: instances 260; fitted on theta <= 200 (110 instances, thetas [20, 50, 100, 200])
+   model A: g = 0.2492, b = 1.020;   model B: alpha = -0.322, s = -0.159
+   theta   400 (k= 50): observed mean 1-r 0.3156 [0.3014, 0.3303], A predicts 0.3002 (z -1.7); geometric mean 0.3102 [0.2982, 0.3233], B predicts 0.2801 (z -3.9);  closer: A
+   theta   800 (k= 50): observed mean 1-r 0.3069 [0.2916, 0.3246], A predicts 0.2853 (z -2.1); geometric mean 0.3004 [0.2865, 0.3148], B predicts 0.2509 (z -5.8);  closer: A
+   theta  1600 (k= 50): observed mean 1-r 0.2866 [0.2739, 0.3010], A predicts 0.2747 (z -1.5); geometric mean 0.2814 [0.2694, 0.2940], B predicts 0.2247 (z -7.7);  closer: A
+   all theta, in sample: A g = 0.2687 b = 0.855; B s = -0.079; residual sum of squares of 1-r in levels: A 1.1376, B 1.1819 (lower is better; both have two parameters)
+
+n = 15: instances 260; fitted on theta <= 200 (110 instances, thetas [20, 50, 100, 200])
+   model A: g = 0.1730, b = 1.351;   model B: alpha = -0.028, s = -0.248
+   theta   400 (k= 50): observed mean 1-r 0.2384 [0.2293, 0.2479], A predicts 0.2405 (z +0.4); geometric mean 0.2354 [0.2268, 0.2444], B predicts 0.2198 (z -3.0);  closer: A
+   theta   800 (k= 50): observed mean 1-r 0.2225 [0.2158, 0.2300], A predicts 0.2207 (z -0.4); geometric mean 0.2205 [0.2142, 0.2276], B predicts 0.1851 (z -8.6);  closer: A
+   theta  1600 (k= 50): observed mean 1-r 0.2073 [0.2028, 0.2124], A predicts 0.2068 (z -0.2); geometric mean 0.2063 [0.2014, 0.2111], B predicts 0.1558 (z -16.9);  closer: A
+   all theta, in sample: A g = 0.1734 b = 1.345; B s = -0.156; residual sum of squares of 1-r in levels: A 0.3521, B 0.3917 (lower is better; both have two parameters)
+
+n = 20: instances 110; fitted on theta <= 200 (70 instances, thetas [20, 50, 100, 200])
+   model A: g = 0.1473, b = 1.308;   model B: alpha = -0.125, s = -0.249
+   theta   400 (k= 20): observed mean 1-r 0.2082 [0.1966, 0.2196], A predicts 0.2127 (z +0.7); geometric mean 0.2059 [0.1947, 0.2168], B predicts 0.1989 (z -1.0);  closer: A
+   theta   800 (k= 20): observed mean 1-r 0.1922 [0.1852, 0.1994], A predicts 0.1936 (z +0.3); geometric mean 0.1912 [0.1846, 0.1984], B predicts 0.1674 (z -5.6);  closer: A
+   all theta, in sample: A g = 0.1447 b = 1.328; B s = -0.207; residual sum of squares of 1-r in levels: A 0.0910, B 0.1058 (lower is better; both have two parameters)
+
+n = 25: instances 60; fitted on theta <= 200 (40 instances, thetas [100, 200])
+   model A: g = 0.1130, b = 1.566;   model B: alpha = -0.111, s = -0.263
+   theta   400 (k= 20): observed mean 1-r 0.1859 [0.1772, 0.1945], A predicts 0.1913 (z +1.0); geometric mean 0.1845 [0.1766, 0.1928], B predicts 0.1854 (z +0.2);  closer: B
+   all theta, in sample: A g = 0.1038 b = 1.667; B s = -0.266; residual sum of squares of 1-r in levels: A 0.0526, B 0.0527 (lower is better; both have two parameters)
+

@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\caption[The programs and how they are solved]{The programs. What each computes, its size for $n$ members and $T$ markets, and how it is solved. The table is a construction.}
+\label{tab:programs}
+\begin{singlespace}\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+Program & Computes & Size & Solved by \\
+\midrule
+\ref{prog:budget}, budget & $F$, best anchor, certificate $\lambda$ & $n + 1$ variables, $2^{n+1}$ constraints & LP with constraint generation \\
+\ref{prog:cost}, cost (two-sided) & $c(S)$, $v(S)$, internal prices, market split & $2T$ variables & LP, in closed form \\
+\ref{prog:sep}, separation (two-sided) & most short-changed coalition, stability check & $n$ binaries, $T$ continuous & MILP to a zero optimality gap \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}

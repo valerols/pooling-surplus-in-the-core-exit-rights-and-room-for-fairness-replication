@@ -1,0 +1,13 @@
+{
+ "J31": [
+  "[3.72283342024194 +/- 2.24e-15]",
+  "[3.72283342290861 +/- 1.10e-15]"
+ ],
+ "theta_first_lower": 0.7397087951039816,
+ "theta_first_upper": 0.7397087956338352,
+ "p3_at_1": "[0.764985120142546 +/- 3.66e-16]",
+ "eps": "[0.0010000000000000000000000 +/- 3.64e-28]",
+ "Y": "8.0000000000000000000000",
+ "precision_bits": 80,
+ "reading": "theta_three <= theta_first_upper (Proposition 40 (prop:threeway), Step 6). The infimum away from the relabellings is not certified by this script."
+}

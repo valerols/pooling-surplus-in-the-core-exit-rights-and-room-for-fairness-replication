@@ -1,0 +1,5 @@
+PASS equal treatment holds on the 2-fold replica of the three-member example (6 members, exact LPs)
+PASS equal treatment holds on the 2-fold replica of the four-member venture (8 members, exact LPs)
+  (110.9s)
+RESULT {"fails": []}
+all checks passed

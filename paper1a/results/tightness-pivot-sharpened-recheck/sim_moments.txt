@@ -1,0 +1,18 @@
+Lemma S4 (exact moment of two members): estimate against M2; master seed 20261122
+  S4 case 1: n 6 tau 1.0 lam 0.5 gamma 1.0, 4000000 draws: estimate 1.004363 (SE 0.000048); M2 1.004395 (z = -0.66); Mt_2 1.005321 (z = -19.84)
+  S4 case 2: n 6 tau 1.0 lam 1.0 gamma 0.8, 4000000 draws: estimate 1.002230 (SE 0.000089); M2 1.002212 (z = +0.20); Mt_2 1.004914 (z = -30.29)
+  S4 case 3: n 4 tau 1.0 lam 0.8 gamma 1.0, 4000000 draws: estimate 1.019038 (SE 0.000110); M2 1.019209 (z = -1.55); Mt_2 1.023915 (z = -44.17)
+  S4 case 4: n 10 tau 0.0625 lam 3.3018643539447257 gamma 0.662, 4000000 draws: estimate 0.998733 (SE 0.000025); M2 0.998709 (z = +0.96); Mt_2 0.998862 (z = -5.23)
+  S4 case 5: n 10 tau 1.0 lam 1.5 gamma 0.74, 4000000 draws: estimate 1.003203 (SE 0.000109); M2 1.003120 (z = +0.77); Mt_2 1.006737 (z = -32.48)
+  largest |z| against M2: 1.55
+
+Lemma S3 (two-sided moment with the Hoelder factor): bound against estimate
+  S3 case 11: n 6 k 3 tau 1.0 lam 0.5 cK 0.4 bK 0.5 b1 -0.2 b2 1.0 m 1, 4000000 draws: estimate 1.168880 (SE 0.000264); bound 1.217631; (bound - estimate)/SE = +184.9
+  S3 case 12: n 6 k 3 tau 1.0 lam 0.5 cK 0.4 bK 0.5 b1 -0.2 b2 1.0 m 2, 4000000 draws: estimate 1.169169 (SE 0.000264); bound 1.207643; (bound - estimate)/SE = +145.8
+  S3 case 13: n 6 k 3 tau 1.0 lam 0.5 cK 0.4 bK 0.0 b1 -0.2 b2 1.0 m 1, 4000000 draws: estimate 1.131614 (SE 0.000228); bound 1.155684; (bound - estimate)/SE = +105.5
+  S3 case 14: n 4 k 2 tau 1.0 lam 0.6 cK 0.5 bK 1.0 b1 -0.3 b2 1.0 m 1, 4000000 draws: estimate 1.225051 (SE 0.000341); bound 1.295124; (bound - estimate)/SE = +205.4
+  S3 case 15: n 10 k 5 tau 1.0 lam 0.4 cK 0.6 bK 0.75 b1 -0.3 b2 1.0 m 1, 4000000 draws: estimate 1.273414 (SE 0.000448); bound 1.527102; (bound - estimate)/SE = +566.6
+  S3 case 16: n 10 k 5 tau 0.0625 lam 1.2 cK 0.8 bK 0.5 b1 -0.6 b2 1.0 m 1, 4000000 draws: estimate 1.042643 (SE 0.000141); bound 1.100301; (bound - estimate)/SE = +408.7
+  S3 case 17: n 10 k 8 tau 0.0625 lam 0.36029159031418173 cK 0.15912222222222228 bK 1.0 b1 -1.2729777777777778 b2 1.0 m 1, 4000000 draws: estimate 1.000303 (SE 0.000022); bound 1.000837; (bound - estimate)/SE = +24.4
+  S3 case 18: n 10 k 5 tau 0.0625 lam 0.36029159031418173 cK 0.9547333333333333 bK 1.0 b1 -0.47736666666666666 b2 1.0 m 1, 4000000 draws: estimate 1.016035 (SE 0.000036); bound 1.019969; (bound - estimate)/SE = +110.6
+  smallest (bound - estimate)/SE: +24.4

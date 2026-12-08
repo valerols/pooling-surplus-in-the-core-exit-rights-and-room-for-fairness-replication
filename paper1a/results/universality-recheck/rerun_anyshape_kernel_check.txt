@@ -1,0 +1,25 @@
+K. n (psi_n - psi) for the unconditional pair kernel (bounded in n and in kappa if the claim holds)
+  uniform  rho=0.0 n=  32    -0.3037    -0.2584    -0.0622    -0.0001
+  uniform  rho=0.0 n= 128    -0.3006    -0.2548    -0.0608    -0.0002
+  uniform  rho=0.0 n= 512    -0.2998    -0.2539    -0.0604    -0.0002
+  uniform  rho=0.5 n=  32    -0.5090    -0.3681    -0.0444    -0.0016
+  uniform  rho=0.5 n= 128    -0.5011    -0.3585    -0.0439    -0.0017
+  uniform  rho=0.5 n= 512    -0.4990    -0.3560    -0.0438    -0.0017
+  laplace  rho=0.0 n=  32     0.7726     0.6421     0.1429     0.0010
+  laplace  rho=0.0 n= 128     0.7546     0.6361     0.1488     0.0006
+  laplace  rho=0.0 n= 512     0.7502     0.6345     0.1503     0.0006
+  laplace  rho=0.5 n=  32     1.3093     0.8839     0.1074     0.0046
+  laplace  rho=0.5 n= 128     1.2611     0.8880     0.1090     0.0043
+  laplace  rho=0.5 n= 512     1.2495     0.8882     0.1094     0.0042
+  cexp     rho=0.0 n=  32     1.5957     1.2968     0.2722     0.0027
+  cexp     rho=0.0 n= 128     1.5211     1.2764     0.2935     0.0015
+  cexp     rho=0.0 n= 512     1.5033     1.2702     0.2996     0.0012
+  cexp     rho=0.5 n=  32     2.7578     1.7422     0.2101     0.0099
+  cexp     rho=0.5 n= 128     2.5535     1.7744     0.2170     0.0088
+  cexp     rho=0.5 n= 512     2.5067     1.7764     0.2185     0.0085
+  (columns: kappa = 0.05, 0.5, 1.5, 3.0)
+Z. E[E | |W_u| <= sqrt(n) kappa], centred exponential noise (estimated; 400,000 draws per n)
+  n=  50   -1.024 (0.039)   -0.930 (0.018)   -0.710 (0.013)   -0.224 (0.011)   [sd(E) = sqrt(n) = 7.1]
+  n= 200   -1.014 (0.079)   -0.953 (0.036)   -0.686 (0.027)   -0.209 (0.023)   [sd(E) = sqrt(n) = 14.1]
+  n= 800   -1.252 (0.159)   -0.970 (0.072)   -0.756 (0.054)   -0.254 (0.046)   [sd(E) = sqrt(n) = 28.3]
+  (columns: kappa = 0.1, 0.5, 1.0, 2.0; Monte Carlo standard errors in brackets)

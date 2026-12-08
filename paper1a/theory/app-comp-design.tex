@@ -1,0 +1,23 @@
+\subsection{Computational design and simulations}\label{sec:large:comp}
+
+Computation enters the paper in two roles. It simulates random games to illustrate the theorems, to
+locate the core-thickening threshold and to estimate how tight the pivotal bound becomes (this section,
+\xref{Appendix}{app:scan} and Appendices~\ref{app:threshold:summary}, \ref{app:thresh:more} and~\ref{app:exact:more}). And it checks steps of proofs and the code itself
+(\xref{Appendix}{app:checks}). \xref{Appendix}{app:comp} documents every exercise.
+
+Every budget is computed by one algorithm, drawn in \xref{Figure}{fig:comp-pipeline}. Program~\ref{prog:budget} has one
+constraint for each coalition, too many to write down, so a master linear program is solved on a small working set
+of coalitions, and a separation problem then asks which coalition the current solution short-changes most. That
+coalition joins the working set, and the loop stops when the separation problem, solved to solver-reported optimality under the stated tolerances, finds
+none short-changed by more than $10^{-7}V$. Three facts support each reported budget, and they are kept apart in
+\xref{Appendix}{app:comp:cert}. The reported split is stable up to that tolerance. A balanced collection read from the
+final dual solution gives the upper bound $E/D \ge F$ of Theorem~\ref{thm:duality}. The simulations of this paper do not record it. \citet{suteu2026energy} reports its agreement with the
+budgets of the observed energy communities. Where all coalitions can be
+enumerated, a direct solution over all of them agrees to within $\crBruteMax$ (\crBruteCount{} solves, some of them the same game solved twice). These agreements are consistency checks between numerical solutions, and neither they nor the tolerance bound the
+error in $F$ rigorously. \xref{Figure}{fig:comp-pipeline} appears in \xref{Appendix}{app:comp:cert}.
+
+Every random draw comes from a seed derived from a documented master seed and stored with its result, every number
+in the text is written by the script that computes it, and the counts in \xref{Appendix}{app:comp} are read from the
+saved result files by \fname{code/checks/computational\_inventory.py}. One simulation cell of the tightness
+study at thirty members is incomplete in those files (\rthirtycdone{} of \rthirtycplan{} games at $\theta = 400$),
+and it is reported as such and enters no estimate.

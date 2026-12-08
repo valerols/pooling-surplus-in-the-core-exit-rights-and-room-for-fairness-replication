@@ -1,0 +1,39 @@
+Exhaustive search over small two-sided games (price gap one, no storage, needs-based target), exact.
+Each game: F, F_pure (sign-pure coalitions only), F_copure (co-pure coalitions only) solved by an exact
+simplex and certified in rationals (primal feasibility on every constraint, dual feasibility, zero gap,
+the balanced collection with E/D recomputed); all partitions of N enumerated. Games with an exactly
+balanced market (market split not unique) or V = 0 are skipped and counted.
+
+  p1_fail: F < F_pure (no need-sign-pure balanced collection attains F)
+  p1_fail_F_positive: 0 < F < F_pure (the same, outside the degenerate case F = 0)
+  no_partition_attains: F < min E/D over all partitions (every minimizing collection overlaps)
+  p1_fail_copure_attains: F < F_pure and F_copure = F (co-pure finite form fails, co-pure' finite form holds)
+  mechanism: F < F_pure, F_copure = F and no partition attains F
+  copure_fail: F < F_copure (co-pure' finite form fails)
+
+S1: n = 3, T = 1, positions in [-3, 3], weights in [1, 2, 3]; 23.1 s
+  counts: p1_fail 4662, p1_fail_F_positive 126, no_partition_attains 0, p1_fail_copure_attains 2286, mechanism 0, copure_fail 2376, games 4860, skipped_balanced_or_zero 4401, F_is_1 198, certified 4860, not_certified 0
+  smallest p1_fail: Z = [[-1], [-1], [1]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest p1_fail_copure_attains: Z = [[-1], [-1], [1]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest copure_fail: Z = [[-2], [0], [1]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 3/4, best partition 0
+  smallest p1_fail_F_positive: Z = [[-3], [1], [1]], w = [1, 1, 3]; F = 5/6, F_pure = 1, F_copure = 10/11, best partition 5/6
+
+S2: n = 3, T = 2, positions in [-2, 2], weights in [1, 2]; 246.0 s
+  counts: p1_fail 54840, p1_fail_F_positive 1464, no_partition_attains 240, p1_fail_copure_attains 28824, mechanism 240, copure_fail 26016, games 68256, skipped_balanced_or_zero 56744, F_is_1 4296, certified 68256, not_certified 0
+  smallest p1_fail: Z = [[-1, -1], [-1, 0], [1, 0]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest p1_fail_copure_attains: Z = [[-1, -1], [-1, 0], [1, 0]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest copure_fail: Z = [[-2, -1], [0, 0], [1, 0]], w = [1, 1, 1]; F = 0, F_pure = 1, F_copure = 3/4, best partition 0
+  smallest p1_fail_F_positive: Z = [[-2, -2], [-1, 1], [2, 0]], w = [1, 2, 1]; F = 2/3, F_pure = 1, F_copure = 4/5, best partition 2/3
+  smallest no_partition_attains: Z = [[-2, -1], [-1, 1], [2, -1]], w = [2, 2, 1]; F = 5/7, F_pure = 1, F_copure = 5/7, best partition 5/6
+  smallest mechanism: Z = [[-2, -1], [-1, 1], [2, -1]], w = [2, 2, 1]; F = 5/7, F_pure = 1, F_copure = 5/7, best partition 5/6
+
+S3: n = 4, T = 1, positions in [-2, 2], weights in [1, 2]; 33.0 s
+  counts: p1_fail 6080, p1_fail_F_positive 0, no_partition_attains 0, p1_fail_copure_attains 4160, mechanism 0, copure_fail 1920, games 6080, skipped_balanced_or_zero 3920, F_is_1 0, certified 6080, not_certified 0
+  smallest p1_fail: Z = [[-1], [-1], [0], [1]], w = [1, 1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest p1_fail_copure_attains: Z = [[-1], [-1], [0], [1]], w = [1, 1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest copure_fail: Z = [[-2], [0], [0], [1]], w = [1, 1, 1, 1]; F = 0, F_pure = 1, F_copure = 2/3, best partition 0
+
+S4: n = 4, T = 2, positions in [-1, 1], weights in [1, 2]; 252.3 s
+  counts: p1_fail 40192, p1_fail_F_positive 0, no_partition_attains 0, p1_fail_copure_attains 40192, mechanism 0, copure_fail 0, games 47104, skipped_balanced_or_zero 57872, F_is_1 0, certified 47104, not_certified 0
+  smallest p1_fail: Z = [[-1, -1], [-1, 0], [0, 0], [1, 0]], w = [1, 1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0
+  smallest p1_fail_copure_attains: Z = [[-1, -1], [-1, 0], [0, 0], [1, 0]], w = [1, 1, 1, 1]; F = 0, F_pure = 1, F_copure = 0, best partition 0

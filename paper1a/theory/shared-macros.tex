@@ -1,0 +1,45 @@
+\theoremstyle{plainbreak}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{definitionbreak}
+\newtheorem{program}{Program}
+\theoremstyle{plainbreak}
+\newtheorem{conjecture}{Conjecture}
+\theoremstyle{definition}
+\newcommand{\pos}[1]{\bigl(#1\bigr)^{+}}
+\newcommand{\dist}{\operatorname{dist}_1}
+\tikzset{leader/.style={thin, dashed, -{Stealth[length=1.5mm]}}}
+\newcommand{\E}{\mathbb{E}}
+\DeclareMathOperator{\Var}{Var}
+\makeatletter
+\newcommand\frozenlabels[2]{\begingroup\def\frozen@prefix{#1}\let\newlabel\frozen@newlabel\makeatletter
+  \InputIfFileExists{#2}{}{\PackageWarning{shared-macros}{No frozen labels in #2}}\endgroup}
+\def\frozen@newlabel#1#2{\frozen@store{#1}#2\@nil}
+\def\frozen@store#1#2#3#4\@nil{\expandafter\xdef\csname r@\frozen@prefix#1\endcsname{\unexpanded{{#2}{#3}{}{}{}}}}
+\makeatother
+\frozenlabels{B-}{../cited/1b-labels.tex} %
+\frozenlabels{C-}{../cited/1c-labels.tex} %
+\frozenlabels{H-}{../cited/1h-labels.tex} %
+\frozenlabels{I-}{../cited/1i-labels.tex} %
+\frozenlabels{J-}{../cited/1j-labels.tex} %
+\frozenlabels{R-}{../cited/readme-labels.tex}
+\makeatletter
+\DeclareRobustCommand{\xref}[2]{\@ifundefined{r@#2}{#1~\ref{R-#2} of the replication package's README}{#1~\ref{#2}}}
+\makeatother
+\newcommand{\paperD}{the companion paper on village risk sharing} %
+\newcommand{\PaperD}{The companion paper on village risk sharing}
+\newcommand{\paperF}{the companion paper on cooperatives} %
+\newcommand{\PaperF}{The companion paper on cooperatives}
+\newcommand{\figurenote}[9]{\begingroup\small\paragraph*{Notes to Figure~\ref{#1}.}%
+ \emph{Purpose.} #2\par\smallskip \emph{What the figure shows.} #3\par\smallskip \emph{How to read it.} #4\par\smallskip
+ \emph{Data and computation.} #5\par\smallskip \emph{Connection to the paper.} #6\par\smallskip \emph{Insight.} #7\par\smallskip
+ \emph{Caveats and robustness.} #8\par\smallskip \emph{Source.} #9\par\endgroup\medskip}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\proofstep}[2]{\emph{Step #1: #2.}}
+\makeatletter\newcommand{\alsolabel}[1]{\ltx@label{#1}}\makeatother
+
+\makeatletter\newcommand{\tabinput}[1]{\@@input #1.tex }%
+\DeclareRobustCommand{\xrefp}[3]{\@ifundefined{r@#2}{#1~\ref{R-#2}#3 of the replication package's README}{#1~\ref{#2}#3}}
+\makeatother %
+\AtBeginEnvironment{table}{\rowcolors{2}{white}{gray!12}}
+\defcitealias{ammr2024}{Regulation 2024/1351}

@@ -1,0 +1,62 @@
+{
+ "script": "paper1a/code/checks/replica_summary.py",
+ "plans": {
+  "main": {
+   "planned_games": 1800,
+   "completed_games": 1800,
+   "games": 1800,
+   "budgets": 10800,
+   "pairs_of_sizes_compared": 27000,
+   "violations_recomputed": 0,
+   "below_limit_recomputed": 0,
+   "games_with_strict_drop_between_nondividing_sizes": 318,
+   "targets_with_a_zero_entry": 31,
+   "aff_targets_planned": 600,
+   "aff_targets_replaced_by_needs": 440,
+   "games_by_number_of_distinct_budgets": {
+    "1": 1100,
+    "2": 465,
+    "3": 146,
+    "4": 59,
+    "5": 19,
+    "6": 11
+   },
+   "games_FK_differs_from_FD": 55,
+   "games_FD_strictly_between_0_and_1": 274,
+   "by_n": {
+    "2": 900,
+    "3": 900
+   }
+  },
+  "wide": {
+   "planned_games": 4750,
+   "completed_games": 4750,
+   "games": 4750,
+   "budgets": 38000,
+   "pairs_of_sizes_compared": 133000,
+   "violations_recomputed": 0,
+   "below_limit_recomputed": 0,
+   "games_with_strict_drop_between_nondividing_sizes": 886,
+   "targets_with_a_zero_entry": 101,
+   "aff_targets_planned": 1625,
+   "aff_targets_replaced_by_needs": 1187,
+   "games_by_number_of_distinct_budgets": {
+    "1": 2887,
+    "2": 1177,
+    "3": 409,
+    "4": 166,
+    "5": 60,
+    "6": 25,
+    "7": 13,
+    "8": 13
+   },
+   "games_FK_differs_from_FD": 57,
+   "games_FD_strictly_between_0_and_1": 781,
+   "by_n": {
+    "2": 2250,
+    "3": 2250,
+    "4": 250
+   }
+  }
+ }
+}

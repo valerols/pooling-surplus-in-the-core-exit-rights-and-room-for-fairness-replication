@@ -1,0 +1,27 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=0.88\textwidth, height=0.6\textwidth, xmin=0, xmax=1.02, ymin=0, ymax=1.02,
+  xlabel={budget $F$}, ylabel={ends of the band},
+  clip=false, legend to name=bandlegend, legend columns=1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[black!50, dashed, thin, domain=0:1, forget plot] {x};
+  \addplot[black!60, densely dotted, thin, domain=0:1, forget plot] {0.5*x};
+  \addplot[only marks, mark=triangle*, mark size=1.7pt, tred] coordinates {\bandupper};
+  \addlegendentry{upper end, $\min\{1, 2\Pi/L\}$ (Theorem~\ref{thm:pivot})}
+  \addplot[only marks, mark=*, mark size=1.3pt, tblue] coordinates {\bandanchor};
+  \addlegendentry{market split as anchor, $\bar\alpha(x^*)$}
+  \addplot[only marks, mark=o, mark size=1.5pt, tgreen] coordinates {\bandlow};
+  \addlegendentry{weakest cut, $\min\{1, \varrho(x^*)/\bar d(x^*)\}$}
+  \node[lbl, black!60, anchor=west] at (axis cs:1.03,0.51) {$y = F/2$};
+  \node[lbl, black!60, anchor=east, rotate=45] at (axis cs:0.55,0.6) {$y = F$};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{bandlegend} %
+\caption[The band of Theorem~\ref{thm:band} in small random games, with the market split as the starting split]{The band of Theorem~\ref{thm:band} in small random games with a positive budget, from the market split. Each game gives
+three points. They are the upper end (triangles) above its budget $F$ (dashed diagonal), the secession threshold (dots) and the
+weakest-cut bound (circles) below it. The order that the theorem predicts holds in every game. The dotted line is
+$F/2$.}
+\label{fig:band}
+\end{figure}

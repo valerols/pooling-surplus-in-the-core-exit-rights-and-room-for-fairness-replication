@@ -1,0 +1,15 @@
+ok  table cell 0 (kappa 0.0001-0.000101)
+ok  table cell 650 (kappa 0.0644-0.06505)
+ok  table cell 800 (kappa 0.205-0.206)
+ok  table cell 1300 (kappa 0.5025-0.503)
+ok  table cell 2295 (kappa 1-1)
+ok  table cell 3100 (kappa 1.403-1.403)
+ok  table cell 3700 (kappa 2.01-2.012)
+ok  table cell 4200 (kappa 3.01-3.012)
+ok  table cell 4434 (kappa 5.98-6)
+2026-11-13T22:01:52Z local: (N1) True (ratio >= 1.0425); (N2) True (ratio <= 0.8221)
+ok  local checks (N1), (N2)
+ok  node rows [0, 1, 37, 128, 200, 255, 256] (0 differences)
+ok  cover: 256 top boxes recomputed, 0 differ
+recheck passed in 74 s
+exit 0, 74 s

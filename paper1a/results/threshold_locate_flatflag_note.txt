@@ -1,0 +1,19 @@
+Note on the one changed flat flag in the HiGHS cut recheck (threshold_locate, enumeration oracle)
+
+Instance: threshold_locate, n = 20, theta = 0.3, rep = 26 (seed [20261019, 13, 20, 30, 26], T = 27, V = 88.6115).
+
+Quantity checked: the fatness t*/V of the core, not the fairness budget F. The core is called flat when t*/V <= TOL = 1e-9.
+  stored   t*/V = 0 (flat)
+  default recheck (HiGHS default feasibility tolerance 1e-7)   t*/V = 3.10e-08 (not flat)
+  recheck with HiGHS feasibility tolerance 1e-10, exact enumeration   t*/V = 0 (flat)
+
+Conclusion: numerical noise. The default linear-program tolerance (1e-7) is larger than the flatness cutoff (1e-9), so a fatness
+below about 1e-7 is not resolved by the default solver; with tolerance 1e-10 the instance is flat, as stored. No classification
+changed. The stored file threshold_locate.jsonl and every threshold constant built from it (make_locate_tex.py, theory/locate-data.tex)
+are unchanged.
+
+Other near-zero cases rechecked with tolerance 1e-10 (10 instances with stored t*/V below 1e-5): all keep their stored class.
+Stored fatness values are either at most 3e-14 (flat) or at least 9.8e-7 (not flat), so the cutoff is not close to any genuine value;
+the 3.1e-08 above was the only default-tolerance value inside that gap.
+
+Remaining max |diff| of 3.1e-08 in the recheck table is this instance.

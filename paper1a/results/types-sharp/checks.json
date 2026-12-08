@@ -1,0 +1,2247 @@
+{
+ "script": "paper1a/code/checks/types_sharp_checks.py",
+ "master_seed": 20261202,
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "mpmath": "1.3.0"
+ },
+ "C1": {
+  "what": "Lemmas O1 and O2 in 40-digit arithmetic, M in [1, 2, 3, 4, 5, 7, 10, 20, 50, 100, 200, 400], s on a grid of [-2, 2] (identity, O2 first bound) and of [-1/4, 1/4] plus tanh^2 s = 1/16 (bounds)",
+  "largest relative error of the identity E e^{s<u,u'>} = cosh(s)^N E[w_J]": 1.400491316409366e-38,
+  "smallest slack of ln mgf <= N ln cosh s + 5 tanh^2 s": 0.0,
+  "smallest slack of ln mgf <= N s^2/2 + 5 s^2": 0.0,
+  "largest E[w_J]/exp(5 tanh^2 s)": 1.0,
+  "smallest slack of Lemma O2, first bound (all s)": 0.0006462801525595366,
+  "smallest slack of Lemma O2, second bound (|s| <= 1/4)": 0.0012476607981552741,
+  "pass": true,
+  "seconds": 5.9
+ },
+ "C2": {
+  "what": "exact law of the overlap X = <u,u'> by convolution of the block laws",
+  "rows": [
+   {
+    "n": 64,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.0,
+    "kap": 0.13044960218423865,
+    "mean of X": -4.0916660975428834e-16,
+    "variance of X over n": 1.0158730158730154,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0158730158730158,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 2.220446049250313e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.5575969372540374,
+      "bound of Lemma O3": 1.5558119435763091,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.5689458630991814,
+      "bound of Lemma O3": 1.9074801590104444,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.5831530134039721,
+      "bound of Lemma O3": 4.019363157872551,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.5880083625269341,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 19.301746961005122
+   },
+   {
+    "n": 64,
+    "structure": "two blocks",
+    "K": 2,
+    "gamma": 0.0,
+    "kap": 0.21853172259165501,
+    "mean of X": 1.7713927177252215e-16,
+    "variance of X over n": 1.0322580645161292,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.032258064516129,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -4.440892098500625e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.5538705570130892,
+      "bound of Lemma O3": 1.5902582435465806,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.5651511848803316,
+      "bound of Lemma O3": 2.0734851720163254,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.579272836376618,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.5840989659477362,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 23.315200584576026
+   },
+   {
+    "n": 64,
+    "structure": "three blocks",
+    "K": 3,
+    "gamma": 0.0,
+    "kap": 0.2911950310052678,
+    "mean of X": 6.933477806312242e-16,
+    "variance of X over n": 1.049199084668192,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0491990846681922,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 2.220446049250313e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.5500971430699654,
+      "bound of Lemma O3": 1.627886024723041,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.5613084074496172,
+      "bound of Lemma O3": 2.308164441462106,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.5753432262793314,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.5801396804473996,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 26.601056871133316
+   },
+   {
+    "n": 64,
+    "structure": "blocks of about sqrt n",
+    "K": 8,
+    "gamma": 0.0,
+    "kap": 0.5493061443340549,
+    "mean of X": 4.4036310408970437e-16,
+    "variance of X over n": 1.1428571428571417,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.1428571428571428,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 8.881784197001256e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.53059206419856,
+      "bound of Lemma O3": 1.8875731018053545,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.5414415955367681,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.5550235789386961,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.5596652748301236,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 38.04424702457711
+   },
+   {
+    "n": 64,
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 32,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean of X": 0.0,
+    "variance of X over n": 2.0,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 2.0,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.0,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.41181539196786954,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.4203752128984498,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.4310908228338941,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.4347529243944386,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 61.392588103479994
+   },
+   {
+    "n": 64,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 16,
+    "gamma": 0.0,
+    "kap": 0.8047189562170501,
+    "mean of X": -1.9071739869427797e-16,
+    "variance of X over n": 1.333333333333332,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.3333333333333333,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 7.771561172376099e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.49756741693579887,
+      "bound of Lemma O3": 3.2789919898693523,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.5077915087803824,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.5205905358907881,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.5249646534106345,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 49.070856556342804
+   },
+   {
+    "n": 256,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.0,
+    "kap": 0.04335215691324391,
+    "mean of X": 0.0,
+    "variance of X over n": 1.003921568627451,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.003921568627451,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 2.220446049250313e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.7739004450478512,
+      "bound of Lemma O3": 1.1822429245119366,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.8109153993607574,
+      "bound of Lemma O3": 1.460987054356626,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.8603073014182452,
+      "bound of Lemma O3": 2.4526381166894726,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.8780021012142432,
+      "bound of Lemma O3": 3.945361188279263,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 25.45082147021421
+   },
+   {
+    "n": 256,
+    "structure": "two blocks",
+    "K": 2,
+    "gamma": 0.0,
+    "kap": 0.07593456881815112,
+    "mean of X": 0.0,
+    "variance of X over n": 1.0078740157480315,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0078740157480315,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 1.1102230246251565e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.7729380805264106,
+      "bound of Lemma O3": 1.1900822479810975,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.8099313492124541,
+      "bound of Lemma O3": 1.4912350275260517,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.8592955889524834,
+      "bound of Lemma O3": 2.715115088741703,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.8769808010628982,
+      "bound of Lemma O3": 5.82212563976883,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 31.483756373295932
+   },
+   {
+    "n": 256,
+    "structure": "three blocks",
+    "K": 3,
+    "gamma": 0.0,
+    "kap": 0.1044894321804241,
+    "mean of X": 0.0,
+    "variance of X over n": 1.0118577759313117,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0118577759313114,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -4.440892098500625e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.7719713088577553,
+      "bound of Lemma O3": 1.1980821345925214,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.8089426316017051,
+      "bound of Lemma O3": 1.5234690283024899,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.8582788597338218,
+      "bound of Lemma O3": 3.0861755942782163,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.8759543585395125,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 36.74566822116083
+   },
+   {
+    "n": 256,
+    "structure": "blocks of about sqrt n",
+    "K": 16,
+    "gamma": 0.0,
+    "kap": 0.354151668007027,
+    "mean of X": 0.0,
+    "variance of X over n": 1.0666666666666667,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0666666666666667,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.0,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.7589917491004214,
+      "bound of Lemma O3": 1.3196534511453388,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.795653296325713,
+      "bound of Lemma O3": 2.3277167156472376,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.8445925184438523,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.8621299256582414,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 81.97164353122048
+   },
+   {
+    "n": 256,
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 128,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean of X": 0.0,
+    "variance of X over n": 1.9999999999999996,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 2.0,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.0,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.6026307328470902,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.6339569958281311,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.6758933440649935,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.6909514247287843,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 209.87393272268787
+   },
+   {
+    "n": 256,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 64,
+    "gamma": 0.0,
+    "kap": 0.8047189562170501,
+    "mean of X": 8.881784197001252e-16,
+    "variance of X over n": 1.3333333333333286,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.3333333333333333,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 3.330669073875475e-15,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.7036205084794208,
+      "bound of Lemma O3": 2.929428187586644,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.7386810606913734,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.7855399093987576,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.802346179593095,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 160.58700653413916
+   },
+   {
+    "n": 1024,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.0,
+    "kap": 0.013539937288227557,
+    "mean of X": -1.7763568394002505e-15,
+    "variance of X over n": 1.0009775171065485,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0009775171065494,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 7.771561172376099e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0703261277117495,
+      "bound of Lemma O3": 1.1581500775294027,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.2098558202257261,
+      "bound of Lemma O3": 1.421170005925023,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4397897728461,
+      "bound of Lemma O3": 2.2810639065839786,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.5365999329357924,
+      "bound of Lemma O3": 3.311132461204864,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 31.666540644866473
+   },
+   {
+    "n": 1024,
+    "structure": "two blocks",
+    "K": 2,
+    "gamma": 0.0,
+    "kap": 0.024376077520198318,
+    "mean of X": 0.0,
+    "variance of X over n": 1.0019569471624248,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0019569471624266,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 1.6653345369377362e-15,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0702829267443148,
+      "bound of Lemma O3": 1.1600662816964138,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.2098910799411404,
+      "bound of Lemma O3": 1.4282300091030204,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4399744595451012,
+      "bound of Lemma O3": 2.328890151493503,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.536853332621267,
+      "bound of Lemma O3": 3.4832028660080403,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 39.76363574622712
+   },
+   {
+    "n": 1024,
+    "structure": "three blocks",
+    "K": 3,
+    "gamma": 0.0,
+    "kap": 0.03419405227301044,
+    "mean of X": 0.0,
+    "variance of X over n": 1.002938296051669,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0029382960516697,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 5.551115123125785e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0702394845886145,
+      "bound of Lemma O3": 1.1619920287489376,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.2099261185970882,
+      "bound of Lemma O3": 1.4353962853871958,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4401589821192673,
+      "bound of Lemma O3": 2.379856581770093,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.5371065993410182,
+      "bound of Lemma O3": 3.685227630174205,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 47.07928795180612
+   },
+   {
+    "n": 1024,
+    "structure": "blocks of about sqrt n",
+    "K": 32,
+    "gamma": 0.0,
+    "kap": 0.21853172259165501,
+    "mean of X": 5.329070518200751e-15,
+    "variance of X over n": 1.0322580645161337,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.032258064516129,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -4.440892098500617e-15,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0688710766920757,
+      "bound of Lemma O3": 1.222378914910313,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.2108417105469078,
+      "bound of Lemma O3": 1.705605843380058,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4454332296413555,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.5443875044827549,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 182.342843104741
+   },
+   {
+    "n": 1024,
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 512,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean of X": 0.0,
+    "variance of X over n": 2.0000000000000004,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 2.0,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -2.2204460492503128e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.9878375088132741,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.163706783838574,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4664913954903132,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.597764717002369,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 791.5810434072046
+   },
+   {
+    "n": 1024,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 170,
+    "gamma": 0.0,
+    "kap": 0.647217179049587,
+    "mean of X": 1.7763568394002505e-15,
+    "variance of X over n": 1.1991319444444755,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.1991319444444444,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -2.57571741713033e-14,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0588679226851934,
+      "bound of Lemma O3": 1.7417253130001285,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.2118010343698122,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4675613601871025,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.57632765229586,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 486.26927802928105
+   },
+   {
+    "n": 4096,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.0,
+    "kap": 0.0040615284558334335,
+    "mean of X": -3.552713678800501e-15,
+    "variance of X over n": 1.0002442002441998,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0002442002442002,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 1.1102230246251565e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.1557194787503495,
+      "bound of Lemma O3": 1.1567190270974752,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.4081544690003795,
+      "bound of Lemma O3": 1.415943064746607,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 2.0766263985099345,
+      "bound of Lemma O3": 2.247066902585297,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 2.5225583845367145,
+      "bound of Lemma O3": 3.1976026966294238,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 45.563666590083926
+   },
+   {
+    "n": 4096,
+    "structure": "two blocks",
+    "K": 2,
+    "gamma": 0.0,
+    "kap": 0.007446393699452051,
+    "mean of X": -3.552713678800501e-15,
+    "variance of X over n": 1.0004885197850468,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0004885197850513,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 3.9968028886505714e-15,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.1557658441905851,
+      "bound of Lemma O3": 1.157195416908782,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.4083130073891414,
+      "bound of Lemma O3": 1.4176789279272337,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 2.077254474749531,
+      "bound of Lemma O3": 2.2582297477505473,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 2.5235884740463805,
+      "bound of Lemma O3": 3.2341386344502485,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 59.22593074752592
+   },
+   {
+    "n": 4096,
+    "structure": "three blocks",
+    "K": 3,
+    "gamma": 0.0,
+    "kap": 0.010576004929447599,
+    "mean of X": 0.0,
+    "variance of X over n": 1.0007329587110128,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.000732958711017,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 4.32986979603812e-15,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.1558122360665193,
+      "bound of Lemma O3": 1.1576723958026804,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.4084716595072546,
+      "bound of Lemma O3": 1.4194211910007117,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 2.0778831525264083,
+      "bound of Lemma O3": 2.2695606254505685,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 2.5246196415469875,
+      "bound of Lemma O3": 3.271956273664041,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 71.84016412837423
+   },
+   {
+    "n": 4096,
+    "structure": "blocks of about sqrt n",
+    "K": 64,
+    "gamma": 0.0,
+    "kap": 0.13044960218423865,
+    "mean of X": -1.4210854715202004e-14,
+    "variance of X over n": 1.0158730158730016,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.0158730158730158,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 1.3766765505352036e-14,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.1586929688501044,
+      "bound of Lemma O3": 1.1879325024048668,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.4183688834952166,
+      "bound of Lemma O3": 1.539600717839002,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 2.117398457527039,
+      "bound of Lemma O3": 3.6514837167011085,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 2.589613319646305,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 549.9908445252096
+   },
+   {
+    "n": 4096,
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 2048,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean of X": 0.0,
+    "variance of X over n": 2.000000000000001,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 2.0,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -4.440892098500625e-16,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.3564914774629675,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 2.274393667964992,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 6.848024174444083,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 11.256108348843206,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 3789.451800801004
+   },
+   {
+    "n": 4096,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 682,
+    "gamma": 0.0,
+    "kap": 0.6482821830902556,
+    "mean of X": 1.7763568394002505e-14,
+    "variance of X over n": 1.199782986111235,
+    "sum n_k^2/(n_k-1) over n (even blocks)": 1.1997829861111111,
+    "smallest slack of Lemma O on [-1/4, 1/4]": -1.0302869668520923e-13,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.1947068658378863,
+      "bound of Lemma O3": 1.7449850490014764,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.5494108112838514,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 2.6901912464288196,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 3.5627532162036744,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 2498.8400096060577
+   },
+   {
+    "n": 65,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.01538461538461533,
+    "kap": 0.12891245360081308,
+    "mean of X": 0.015384615384615347,
+    "variance of X over n": 1.0151442876649972,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.015267472130788825,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.38075240315574155,
+      "bound of Lemma O3": 1.567869151853018,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.3843466033049474,
+      "bound of Lemma O3": 1.9232407244920038,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.3887700482704036,
+      "bound of Lemma O3": 4.0231972941673355,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.3902632033703578,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 19.362128065229527
+   },
+   {
+    "n": 65,
+    "structure": "two blocks, one odd",
+    "K": 2,
+    "gamma": 0.030303030303030276,
+    "kap": 0.21609510392806283,
+    "mean of X": 0.03030303030303037,
+    "variance of X over n": 1.0307851809318085,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.029852963149680906,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.37800512586115564,
+      "bound of Lemma O3": 1.6204581687482085,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.38157347336261904,
+      "bound of Lemma O3": 2.1133544178904686,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.38596510140179974,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.38744751663766097,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 23.39061276297813
+   },
+   {
+    "n": 65,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 16,
+    "gamma": 0.19999999999999996,
+    "kap": 0.7984543667360776,
+    "mean of X": 0.19999999999999982,
+    "variance of X over n": 1.3193846153846147,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.18232155679395515,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 0.3372952531446907,
+      "bound of Lemma O3": 3.720316620575843,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 0.34048556683550746,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 0.3444119713850572,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 0.3457373553287626,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 49.33116927159632
+   },
+   {
+    "n": 1025,
+    "structure": "one block",
+    "K": 1,
+    "gamma": 0.0009756097560975618,
+    "kap": 0.013528630294108711,
+    "mean of X": 0.0009756097561002264,
+    "variance of X over n": 1.0009746570131015,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.0009751341582067355,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.059350587536227,
+      "bound of Lemma O3": 1.159278111536699,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.1916185652342306,
+      "bound of Lemma O3": 1.4225496679521263,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.406088121749968,
+      "bound of Lemma O3": 2.2832440578703643,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.4952448781891419,
+      "bound of Lemma O3": 3.3142070526666623,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 31.670438331618357
+   },
+   {
+    "n": 1025,
+    "structure": "two blocks, one odd",
+    "K": 2,
+    "gamma": 0.0019493177387914784,
+    "kap": 0.02435609767558483,
+    "mean of X": 0.0019493177387914784,
+    "variance of X over n": 1.0019512232483727,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.0019474202843970721,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0592906240413298,
+      "bound of Lemma O3": 1.1623238620057685,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.1916256762108675,
+      "bound of Lemma O3": 1.4310001759435105,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.4062204787823989,
+      "bound of Lemma O3": 2.333333439815604,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.495434001359603,
+      "bound of Lemma O3": 3.489629711182316,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 39.76850761532762
+   },
+   {
+    "n": 1025,
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 170,
+    "gamma": 0.09090909090909083,
+    "kap": 0.6468634432070427,
+    "mean of X": 0.09090909090909349,
+    "variance of X over n": 1.1987325136061588,
+    "sum n_k^2/(n_k-1) over n (even blocks)": null,
+    "smallest slack of Lemma O on [-1/4, 1/4]": 0.08701137698960394,
+    "Lemma O3 (varrho = 1/16)": [
+     {
+      "lam": 0.126,
+      "truncated Laplace transform": 1.0448074497347264,
+      "bound of Lemma O3": 1.8988887435027009,
+      "normal limit (1-2 lam)^(-1/2)": 1.1562432251572008
+     },
+     {
+      "lam": 0.25,
+      "truncated Laplace transform": 1.1884009040679944,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 1.414213562373095
+     },
+     {
+      "lam": 0.4,
+      "truncated Laplace transform": 1.424278181651673,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 2.2360679774997902
+     },
+     {
+      "lam": 0.45,
+      "truncated Laplace transform": 1.5232063466392565,
+      "bound of Lemma O3": null,
+      "normal limit (1-2 lam)^(-1/2)": 3.16227766016838
+     }
+    ],
+    "smallest slack of Lemma O4 (logs)": 486.4698271453267
+   }
+  ],
+  "pass": true,
+  "seconds": 0.1
+ },
+ "C3": {
+  "what": "Lemma W on a grid: kappa in [0.001, 9] (57 values), d, d' in [-0.5, -0.3, -0.1, -0.02, 0.0, 0.02, 0.1, 0.3, 0.5], r in [-1.0, -0.95, -0.7, -0.4, -0.15, -0.05, -0.01, 0.01, 0.05, 0.15, 0.4, 0.7, 0.95, 1.0]; smallest value of (right side - left side) for each bound",
+  "smallest slack": {
+   "W1": -6.217247605633242e-15,
+   "W2": 0.0,
+   "W3a": 0.0,
+   "W3b": 3.357703678848063e-15,
+   "W4a": 0.0,
+   "W5": 0.0,
+   "W6": 0.0,
+   "W4b": 2.8030555941905344e-08
+  },
+  "largest |w(kappa;d) - w(kappa)| / bound of (W3)": 0.9999973335811375,
+  "Cbar_3": 16.115159832618996,
+  "tolerance": 1e-10,
+  "pass": true,
+  "seconds": 0.6
+ },
+ "C4": {
+  "theta": 0.3,
+  "J_2 (quadrature)": 1.0543840767964279,
+  "limit (1 - 2 theta s0 J_2)^(-1/2)": 1.1565393810760605,
+  "a": [
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "one block",
+    "K": 1,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 1.0101010101010097,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1045775916755343,
+    "Q": 1.1057495243980489,
+    "part of Q from |r| <= 1/2": 1.1057447708409525
+   },
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "two blocks",
+    "K": 2,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 1.020408163265306,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.105820033332586,
+    "Q": 1.1070251208031205,
+    "part of Q from |r| <= 1/2": 1.1070195760448303
+   },
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "three blocks",
+    "K": 3,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 1.030930875576037,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.107092793752556,
+    "Q": 1.1083325434163322,
+    "part of Q from |r| <= 1/2": 1.1083260749467416
+   },
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "blocks of about sqrt n",
+    "K": 10,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 1.1111111111111134,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1169374075409924,
+    "Q": 1.1184713492661258,
+    "part of Q from |r| <= 1/2": 1.1184522204346536
+   },
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 50,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 2.0,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2472465271197186,
+    "Q": 1.2551055521627785,
+    "part of Q from |r| <= 1/2": 1.2494709755638975
+   },
+   {
+    "n": 100,
+    "T": 300,
+    "markets with kappa' <= 8.5": 161,
+    "seed": [
+     20261202,
+     4,
+     0
+    ],
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 25,
+    "A/n": 0.08929277501170824,
+    "variance of X over n": 1.3333333333333315,
+    "(1 - 2A/n)^(-1/2)": 1.1033640529248496,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1456580798875424,
+    "Q": 1.1484832983716218,
+    "part of Q from |r| <= 1/2": 1.1482766601646948
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "one block",
+    "K": 1,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 1.00250626566416,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.203496542856417,
+    "Q": 1.2043832555294478,
+    "part of Q from |r| <= 1/2": 1.2043832555294478
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "two blocks",
+    "K": 2,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 1.0050251256281404,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.204175071755114,
+    "Q": 1.205069221900153,
+    "part of Q from |r| <= 1/2": 1.2050692219001529
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "three blocks",
+    "K": 3,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 1.0075566864574497,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2048581796702793,
+    "Q": 1.2057598635078715,
+    "part of Q from |r| <= 1/2": 1.2057598635078712
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "blocks of about sqrt n",
+    "K": 20,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 1.052631578947367,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.217219039117036,
+    "Q": 1.2182653693763936,
+    "part of Q from |r| <= 1/2": 1.2182653693763932
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 200,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 2.0,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.6171616592793445,
+    "Q": 3583605378562.539,
+    "part of Q from |r| <= 1/2": 1.6306233156660739
+   },
+   {
+    "n": 400,
+    "T": 2400,
+    "markets with kappa' <= 8.5": 816,
+    "seed": [
+     20261202,
+     4,
+     1
+    ],
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 66,
+    "A/n": 0.15440544933388065,
+    "variance of X over n": 1.1977777777777898,
+    "(1 - 2A/n)^(-1/2)": 1.20282254375078,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2597684345362739,
+    "Q": 1.2614629569742561,
+    "part of Q from |r| <= 1/2": 1.2614629569736158
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "one block",
+    "K": 1,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 1.0006253908692921,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1730192812535252,
+    "Q": 1.1731930768008598,
+    "part of Q from |r| <= 1/2": 1.1731930768008598
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "two blocks",
+    "K": 2,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 1.0012515644555693,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.173157298419932,
+    "Q": 1.1733314309809226,
+    "part of Q from |r| <= 1/2": 1.1733314309809226
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "three blocks",
+    "K": 3,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 1.0018785222732602,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1732955372618583,
+    "Q": 1.1734700078415217,
+    "part of Q from |r| <= 1/2": 1.1734700078415217
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "blocks of about sqrt n",
+    "K": 40,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 1.0256410256410238,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1785712636734522,
+    "Q": 1.1787589875854436,
+    "part of Q from |r| <= 1/2": 1.1787589875854436
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "pairs (K = n/2, violates S1)",
+    "K": 800,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 2.0000000000000013,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.48436399996716,
+    "Q": 4.225887142805975e+37,
+    "part of Q from |r| <= 1/2": 1.4862965276757227
+   },
+   {
+    "n": 1600,
+    "T": 19200,
+    "markets with kappa' <= 8.5": 3269,
+    "seed": [
+     20261202,
+     4,
+     2
+    ],
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 266,
+    "A/n": 0.13653571446294632,
+    "variance of X over n": 1.199444444444493,
+    "(1 - 2A/n)^(-1/2)": 1.1728814852173237,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2194523559752903,
+    "Q": 1.2197711520467793,
+    "part of Q from |r| <= 1/2": 1.2197711520467793
+   },
+   {
+    "n": 101,
+    "T": 305,
+    "markets with kappa' <= 8.5": 196,
+    "seed": [
+     20261202,
+     4,
+     3
+    ],
+    "structure": "one block",
+    "K": 1,
+    "A/n": 0.15881324410035697,
+    "variance of X over n": 1.009801989903921,
+    "(1 - 2A/n)^(-1/2)": 1.210567248171521,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2133383785949219,
+    "Q": 1.2171019775642886,
+    "part of Q from |r| <= 1/2": 1.217052010959963
+   },
+   {
+    "n": 101,
+    "T": 305,
+    "markets with kappa' <= 8.5": 196,
+    "seed": [
+     20261202,
+     4,
+     3
+    ],
+    "structure": "two blocks, one odd",
+    "K": 2,
+    "A/n": 0.15881324410035697,
+    "variance of X over n": 1.0198060975506493,
+    "(1 - 2A/n)^(-1/2)": 1.210567248171521,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.2161863647404054,
+    "Q": 1.220081871007672,
+    "part of Q from |r| <= 1/2": 1.2200240380981429
+   },
+   {
+    "n": 101,
+    "T": 305,
+    "markets with kappa' <= 8.5": 196,
+    "seed": [
+     20261202,
+     4,
+     3
+    ],
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 25,
+    "A/n": 0.15881324410035697,
+    "variance of X over n": 1.324356435643563,
+    "(1 - 2A/n)^(-1/2)": 1.210567248171521,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.3138014917157255,
+    "Q": 1.3292570486629665,
+    "part of Q from |r| <= 1/2": 1.3239640561614086
+   },
+   {
+    "n": 401,
+    "T": 2410,
+    "markets with kappa' <= 8.5": 808,
+    "seed": [
+     20261202,
+     4,
+     4
+    ],
+    "structure": "one block",
+    "K": 1,
+    "A/n": 0.13339537133025514,
+    "variance of X over n": 1.0024875312108406,
+    "(1 - 2A/n)^(-1/2)": 1.16784721710623,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1683761034236646,
+    "Q": 1.1690262883242755,
+    "part of Q from |r| <= 1/2": 1.1690262883242755
+   },
+   {
+    "n": 401,
+    "T": 2410,
+    "markets with kappa' <= 8.5": 808,
+    "seed": [
+     20261202,
+     4,
+     4
+    ],
+    "structure": "two blocks, one odd",
+    "K": 2,
+    "A/n": 0.13339537133025514,
+    "variance of X over n": 1.004987594138123,
+    "(1 - 2A/n)^(-1/2)": 1.16784721710623,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.1689083788242864,
+    "Q": 1.1695635809152947,
+    "part of Q from |r| <= 1/2": 1.1695635809152947
+   },
+   {
+    "n": 401,
+    "T": 2410,
+    "markets with kappa' <= 8.5": 808,
+    "seed": [
+     20261202,
+     4,
+     4
+    ],
+    "structure": "blocks of 2L, L = ceil(n^(1/8)) (Theorem 2)",
+    "K": 66,
+    "A/n": 0.13339537133025514,
+    "variance of X over n": 1.1967601657014608,
+    "(1 - 2A/n)^(-1/2)": 1.16784721710623,
+    "(1 - 2 (A/n) Var(X)/n)^(-1/2)": 1.212040664417325,
+    "Q": 1.2132196093761274,
+    "part of Q from |r| <= 1/2": 1.2132196093760317
+   }
+  ],
+  "b": [
+   {
+    "n": 100,
+    "D/sigma": 1.0,
+    "d": 0.1,
+    "Q with the common shift": 1.1463841924041611,
+    "Q without shift": 1.1484832983716218,
+    "Q shift / Q no shift": 0.9981722799361237,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0002791078282702,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 7.817521177717649
+   },
+   {
+    "n": 100,
+    "D/sigma": 2.0,
+    "d": 0.2,
+    "Q with the common shift": 1.144205445833969,
+    "Q without shift": 1.1484832983716218,
+    "Q shift / Q no shift": 0.9962752157182275,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.004475085580937,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 3734.8766718663114
+   },
+   {
+    "n": 100,
+    "D/sigma": 4.0,
+    "d": 0.4,
+    "Q with the common shift": 1.1953011750389382,
+    "Q without shift": 1.1484832983716218,
+    "Q shift / Q no shift": 1.0407649608258973,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0740554611320847,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 194583075222786.2
+   },
+   {
+    "n": 400,
+    "D/sigma": 1.0,
+    "d": 0.05,
+    "Q with the common shift": 1.2603136242147839,
+    "Q without shift": 1.2614629569742561,
+    "Q shift / Q no shift": 0.9990888890132541,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0002266220443594,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 11.76327453186178
+   },
+   {
+    "n": 400,
+    "D/sigma": 2.0,
+    "d": 0.1,
+    "Q with the common shift": 1.2603614314712508,
+    "Q without shift": 1.2614629569742561,
+    "Q shift / Q no shift": 0.9991267872774897,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0036321221383737,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 19147.537594420206
+   },
+   {
+    "n": 400,
+    "D/sigma": 4.0,
+    "d": 0.2,
+    "Q with the common shift": 1.312329831330186,
+    "Q without shift": 1.2614629569742561,
+    "Q shift / Q no shift": 1.0403237162650731,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0597241840963958,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 1.3441623405069224e+17
+   },
+   {
+    "n": 1600,
+    "D/sigma": 1.0,
+    "d": 0.025,
+    "Q with the common shift": 1.219537805830223,
+    "Q without shift": 1.2197711520467793,
+    "Q shift / Q no shift": 0.9998086967246563,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0000415643874316,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 9.537408381762637
+   },
+   {
+    "n": 1600,
+    "D/sigma": 2.0,
+    "d": 0.05,
+    "Q with the common shift": 1.2194489157514203,
+    "Q without shift": 1.2197711520467793,
+    "Q shift / Q no shift": 0.9997358223345271,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.00066523755092,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 8274.114304542438
+   },
+   {
+    "n": 1600,
+    "D/sigma": 4.0,
+    "d": 0.1,
+    "Q with the common shift": 1.2282307567395354,
+    "Q without shift": 1.2197711520467793,
+    "Q shift / Q no shift": 1.0069354031521083,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0106970709527585,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 4686904074408962.0
+   },
+   {
+    "n": 401,
+    "D/sigma": 1.0,
+    "d": 0.049937772222310474,
+    "Q with the common shift": 1.212440304986373,
+    "Q without shift": 1.2132196093761274,
+    "Q shift / Q no shift": 0.9993576559563234,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0001560423680784,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 9.223002169727481
+   },
+   {
+    "n": 401,
+    "D/sigma": 2.0,
+    "d": 0.09987554444462095,
+    "Q with the common shift": 1.2124115270550981,
+    "Q without shift": 1.2132196093761274,
+    "Q shift / Q no shift": 0.999333935657828,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0024996019245345,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 7235.8448003639
+   },
+   {
+    "n": 401,
+    "D/sigma": 4.0,
+    "d": 0.1997510888892419,
+    "Q with the common shift": 1.2465562073720855,
+    "Q without shift": 1.2132196093761274,
+    "Q shift / Q no shift": 1.0274777935819062,
+    "heuristic exp(x^2 D^4 v/(2 n (1 - x v))), x = 2A/n, v = Var(X)/n": 1.0407522092638228,
+    "factor exp(2 d^2 Omega) that Anderson's inequality and the tilt bound cost": 2741302567879735.5
+   }
+  ],
+  "c": [
+   {
+    "n": 400,
+    "types": "uniform types on [-1, 1]",
+    "seed": [
+     20261202,
+     4,
+     100,
+     0
+    ],
+    "L": 3,
+    "K": 66,
+    "pairs of cuts": 3000,
+    "largest |delta_u| drawn": 0.8541634311833066,
+    "bound (2L+1)(b_n - b_1)": 13.882548617065282,
+    "root mean square of delta_u": 0.21609185037843287,
+    "Q without shifts (exact, same family)": 1.2614629569742561,
+    "mean of exp(Psi) without shifts over the pairs": 1.265488452894588,
+    "its standard error": 0.011724063012799673,
+    "estimated Q with shifts minus Q without (paired)": 2.0071795954207753e-06,
+    "standard error": 5.965280146543751e-05
+   },
+   {
+    "n": 400,
+    "types": "two types -1 and +1, the change in the middle of a block",
+    "seed": [
+     20261202,
+     4,
+     100,
+     1
+    ],
+    "L": 3,
+    "K": 66,
+    "pairs of cuts": 3000,
+    "largest |delta_u| drawn": 6.0,
+    "bound (2L+1)(b_n - b_1)": 14.0,
+    "root mean square of delta_u": 2.6852684533704756,
+    "Q without shifts (exact, same family)": 1.2614629569742561,
+    "mean of exp(Psi) without shifts over the pairs": 1.2603076984432693,
+    "its standard error": 0.009408511930415458,
+    "estimated Q with shifts minus Q without (paired)": 0.017526270723392245,
+    "standard error": 0.0047338421864221766
+   },
+   {
+    "n": 400,
+    "types": "five types -1, -1/2, 0, 1/2, 1, the changes in the middle of blocks",
+    "seed": [
+     20261202,
+     4,
+     100,
+     2
+    ],
+    "L": 3,
+    "K": 66,
+    "pairs of cuts": 3000,
+    "largest |delta_u| drawn": 5.0,
+    "bound (2L+1)(b_n - b_1)": 14.0,
+    "root mean square of delta_u": 1.3456720749622968,
+    "Q without shifts (exact, same family)": 1.2614629569742561,
+    "mean of exp(Psi) without shifts over the pairs": 1.2532353316805203,
+    "its standard error": 0.010043792352153401,
+    "estimated Q with shifts minus Q without (paired)": 0.0007874363666205779,
+    "standard error": 0.0011284887484090027
+   },
+   {
+    "n": 1600,
+    "types": "uniform types on [-1, 1]",
+    "seed": [
+     20261202,
+     4,
+     101,
+     0
+    ],
+    "L": 3,
+    "K": 266,
+    "pairs of cuts": 1500,
+    "largest |delta_u| drawn": 0.44782000131678146,
+    "bound (2L+1)(b_n - b_1)": 13.971692701424082,
+    "root mean square of delta_u": 0.11067143612117687,
+    "Q without shifts (exact, same family)": 1.2197711520467793,
+    "mean of exp(Psi) without shifts over the pairs": 1.227392809962838,
+    "its standard error": 0.012826400345062335,
+    "estimated Q with shifts minus Q without (paired)": 8.339857821060134e-06,
+    "standard error": 3.925459440036393e-06
+   },
+   {
+    "n": 1600,
+    "types": "two types -1 and +1, the change in the middle of a block",
+    "seed": [
+     20261202,
+     4,
+     101,
+     1
+    ],
+    "L": 3,
+    "K": 266,
+    "pairs of cuts": 1500,
+    "largest |delta_u| drawn": 6.0,
+    "bound (2L+1)(b_n - b_1)": 14.0,
+    "root mean square of delta_u": 2.714897174234536,
+    "Q without shifts (exact, same family)": 1.2197711520467793,
+    "mean of exp(Psi) without shifts over the pairs": 1.2396407496617952,
+    "its standard error": 0.02038968105408847,
+    "estimated Q with shifts minus Q without (paired)": 0.002214606846072107,
+    "standard error": 0.0036440245739351434
+   },
+   {
+    "n": 1600,
+    "types": "five types -1, -1/2, 0, 1/2, 1, the changes in the middle of blocks",
+    "seed": [
+     20261202,
+     4,
+     101,
+     2
+    ],
+    "L": 3,
+    "K": 266,
+    "pairs of cuts": 1500,
+    "largest |delta_u| drawn": 5.0,
+    "bound (2L+1)(b_n - b_1)": 14.0,
+    "root mean square of delta_u": 1.339527279801846,
+    "Q without shifts (exact, same family)": 1.2197711520467793,
+    "mean of exp(Psi) without shifts over the pairs": 1.2376582369379139,
+    "its standard error": 0.010848303488558832,
+    "estimated Q with shifts minus Q without (paired)": 0.0007179115475123313,
+    "standard error": 0.0006457877163013752
+   }
+  ],
+  "what": "one draw of the margins per n (an illustration of the model at that n, not an estimate over games); markets with kappa' <= 8.5 enter Psi (each of the others adds less than 1e-15)",
+  "pass": true,
+  "seconds": 104.6
+ },
+ "C5": {
+  "what": "Lemma M' at n = 120 with 150 active rows, margins uniform on [0.05, 2.5], one halving u, windows [-kappa - d, kappa - d], 4000 draws of the planted law for each d; cycle statistics with the reference weights w(kappa)",
+  "seed": [
+   20261202,
+   5
+  ],
+  "rows": [
+   {
+    "shift d": 0.0,
+    "largest |E[xi | window]| over the rows": 0.0,
+    "planted mean of C_1": 0.2689685704539221,
+    "prediction (1/2n) sum w_a w_{a,V}": 0.26701136165152967,
+    "z": 0.24694819897275194,
+    "planted mean of C_2": 0.07321498732735762,
+    "prediction e_2(V) t_2(V)/(4 n^2)": 0.069935183989377,
+    "z of C_2": 0.791880190176748,
+    "s_1^2(x) = x/2": 0.26701136165152967,
+    "s_2^2(x) = x^2/4": 0.07129506725100397,
+    "variance of C_1 under the planted law": 0.25125955463837946,
+    "variance of C_2 under the planted law": 0.0686177764942481
+   },
+   {
+    "shift d": 0.2,
+    "largest |E[xi | window]| over the rows": 0.19981680617155748,
+    "planted mean of C_1": 0.2666143185985693,
+    "prediction (1/2n) sum w_a w_{a,V}": 0.2590621916384071,
+    "z": 0.9403391725026357,
+    "planted mean of C_2": 0.06335874913095506,
+    "prediction e_2(V) t_2(V)/(4 n^2)": 0.06583973955165713,
+    "z of C_2": -0.6040381286369934,
+    "s_1^2(x) = x/2": 0.26701136165152967,
+    "s_2^2(x) = x^2/4": 0.07129506725100397,
+    "variance of C_1 under the planted law": 0.25800581809485396,
+    "variance of C_2 under the planted law": 0.06748099216807152
+   },
+   {
+    "shift d": 0.5,
+    "largest |E[xi | window]| over the rows": 0.49954203304126915,
+    "planted mean of C_1": 0.2199781211903743,
+    "prediction (1/2n) sum w_a w_{a,V}": 0.21688151531178818,
+    "z": 0.37933367110306826,
+    "planted mean of C_2": 0.04519471777947393,
+    "prediction e_2(V) t_2(V)/(4 n^2)": 0.04617219644624998,
+    "z of C_2": -0.22974562759544548,
+    "s_1^2(x) = x/2": 0.26701136165152967,
+    "s_2^2(x) = x^2/4": 0.07129506725100397,
+    "variance of C_1 under the planted law": 0.26655637342480265,
+    "variance of C_2 under the planted law": 0.072406917180453
+   }
+  ],
+  "pass": true,
+  "seconds": 10.4
+ },
+ "C6": {
+  "rows": [
+   {
+    "n": 20,
+    "theta": 0.2,
+    "T": 18,
+    "games": 400,
+    "seed": [
+     20261202,
+     6,
+     0
+    ],
+    "cuts": {
+     "all halvings": 92378,
+     "halve two classes of 10": 31752,
+     "halve classes of 6, 8, 6": 14000
+    },
+    "share of games with a mirroring cut of the family (and 95 percent Wilson interval)": {
+     "one type, all halvings": [
+      0.9875,
+      0.9710758472688621,
+      0.9946493281464495
+     ],
+     "one type, halvings that halve the two classes": [
+      0.975,
+      0.9545979351700657,
+      0.9863650562602375
+     ],
+     "two types, halvings that halve the two classes": [
+      0.975,
+      0.9545979351700657,
+      0.9863650562602375
+     ],
+     "two types, all halvings": [
+      0.9775,
+      0.9577968763972683,
+      0.9881185518300367
+     ],
+     "one type, halvings that halve the three classes": [
+      0.95,
+      0.9240357990869275,
+      0.9674028243733599
+     ],
+     "three types, halvings that halve the three classes": [
+      0.95,
+      0.9240357990869275,
+      0.9674028243733599
+     ],
+     "three types, all halvings": [
+      0.9775,
+      0.9577968763972683,
+      0.9881185518300367
+     ],
+     "uniform types, all halvings": [
+      0.9875,
+      0.9710758472688621,
+      0.9946493281464495
+     ]
+    },
+    "games in which the set of mirroring class-halvings is the same with one type and with two types (same shocks and noise)": 400,
+    "the same for three types": 400
+   },
+   {
+    "n": 20,
+    "theta": 0.3,
+    "T": 27,
+    "games": 400,
+    "seed": [
+     20261202,
+     6,
+     1
+    ],
+    "cuts": {
+     "all halvings": 92378,
+     "halve two classes of 10": 31752,
+     "halve classes of 6, 8, 6": 14000
+    },
+    "share of games with a mirroring cut of the family (and 95 percent Wilson interval)": {
+     "one type, all halvings": [
+      0.8975,
+      0.8638958898314886,
+      0.9235415608917652
+     ],
+     "one type, halvings that halve the two classes": [
+      0.8475,
+      0.8089753764784815,
+      0.8794133383047404
+     ],
+     "two types, halvings that halve the two classes": [
+      0.8475,
+      0.8089753764784815,
+      0.8794133383047404
+     ],
+     "two types, all halvings": [
+      0.8475,
+      0.8089753764784815,
+      0.8794133383047404
+     ],
+     "one type, halvings that halve the three classes": [
+      0.785,
+      0.7421286435160355,
+      0.8224491513421466
+     ],
+     "three types, halvings that halve the three classes": [
+      0.785,
+      0.7421286435160355,
+      0.8224491513421466
+     ],
+     "three types, all halvings": [
+      0.85,
+      0.8116856255682138,
+      0.8816555260120097
+     ],
+     "uniform types, all halvings": [
+      0.8625,
+      0.825287326885749,
+      0.8928160086794825
+     ]
+    },
+    "games in which the set of mirroring class-halvings is the same with one type and with two types (same shocks and noise)": 400,
+    "the same for three types": 400
+   }
+  ],
+  "what": "n = 20, standard normal shocks and noise, all 92378 halvings enumerated; the games with one, two (-1, +1; classes of 10) and three types (-1, 0, 1; classes of 6, 8, 6) and with uniform types on [-1, 1] (centred) share the shocks and the noise, and the mean type is zero in each",
+  "pass": true,
+  "seconds": 18.2
+ },
+ "C7": {
+  "seed": [
+   20261202,
+   7
+  ],
+  "TO": {
+   "what": "Lemma TO: exact law of the overlap table of one block of 3M elements, M = 1..15; 16 directions A = Q G Q^T (4 fixed, 12 random) at |A|_F = 0.01, 0.05, 0.2",
+   "largest |Var/(M^2 |A|^2/(3M-1)) - 1| or |mean| (Lemma TO(a))": 1.1102230246251565e-15,
+   "largest ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01 (Lemma TO(b) says <= 1.1)": 0.751767744783078,
+   "smallest (two-stage bound - ln MGF)": 6.546099290362974e-07,
+   "rows": [
+    {
+     "M": 1,
+     "tables": 6,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.751767744783078,
+      0.7588360274252892,
+      0.7851673509999267
+     ]
+    },
+    {
+     "M": 2,
+     "tables": 21,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.6007063550285864,
+      0.6035165716066052,
+      0.6138302565646401
+     ]
+    },
+    {
+     "M": 3,
+     "tables": 55,
+     "total probability - 1": -1.1102230246251565e-16,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.563067455330748,
+      0.565321955558073,
+      0.5735462588409889
+     ]
+    },
+    {
+     "M": 4,
+     "tables": 120,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.545968059085754,
+      0.5480069931000995,
+      0.5554261197091575
+     ]
+    },
+    {
+     "M": 5,
+     "tables": 231,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5361991981350046,
+      0.5381238946624556,
+      0.5451173965974437
+     ]
+    },
+    {
+     "M": 6,
+     "tables": 406,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.52987897121378,
+      0.5317329701700153,
+      0.5384634423466949
+     ]
+    },
+    {
+     "M": 7,
+     "tables": 666,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5254551705871022,
+      0.5272611217687441,
+      0.5338129982636785
+     ]
+    },
+    {
+     "M": 8,
+     "tables": 1035,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.522185588969043,
+      0.5239567666425197,
+      0.5303794731924193
+     ]
+    },
+    {
+     "M": 9,
+     "tables": 1540,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.519670630390923,
+      0.5214154781524454,
+      0.5277404272216188
+     ]
+    },
+    {
+     "M": 10,
+     "tables": 2211,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5176760714646067,
+      0.5194002917319066,
+      0.5256486842456836
+     ]
+    },
+    {
+     "M": 11,
+     "tables": 3081,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.516055533109386,
+      0.5177631574300323,
+      0.5239499746656834
+     ]
+    },
+    {
+     "M": 12,
+     "tables": 4186,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5147128287378859,
+      0.5164068123059328,
+      0.5225430313275854
+     ]
+    },
+    {
+     "M": 13,
+     "tables": 5565,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5135821494249059,
+      0.5152647228316567,
+      0.5213586263939762
+     ]
+    },
+    {
+     "M": 14,
+     "tables": 7260,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5126169490993847,
+      0.5142898372795827,
+      0.5203478286992876
+     ]
+    },
+    {
+     "M": 15,
+     "tables": 9316,
+     "total probability - 1": 0.0,
+     "max ln MGF/((M/3)|A|_F^2) at |A|_F = 0.01, 0.05, 0.2": [
+      0.5117833771110114,
+      0.5134479414127585,
+      0.5194750730891254
+     ]
+    }
+   ],
+   "pass": true
+  },
+  "WT": {
+   "what": "Lemma WT: triangle s T(kappa) - sh by collapsed Gauss-Legendre rules (40 x 40 nodes), kappa in [0.02, 4] (26 values), s = +-1, |sh| in {0.02, 0.1, 0.25, 0.5}, 4 random directions each; (T1) and (T6) at 30 random points with p_2 by a product rule (28 x 28 nodes per triangle)",
+   "smallest slack": {
+    "T2": 1.1190512278099314e-06,
+    "T3a": 0.019667910258873145,
+    "T3b": 5.286854201283173e-05,
+    "T4a": 5.2880996131467184e-11,
+    "T4b": 1.775360309895484e-06,
+    "T1": 2.36138448685871e-06,
+    "T6": 0.006347936643324946
+   },
+   "largest ||W(A) - w_3 I||/|sh|": 0.49960352817331194,
+   "tolerance": 1e-08,
+   "pass": true
+  },
+  "arithmetic": {
+   "c_T": 2.25,
+   "x_three upper end": 0.3824436229881211,
+   "c_T x_three": 0.8604981517232725,
+   "Lemma TO(b) constant": "e^0.02 ((21/20)/3 + 42e-4 e^0.08) = 0.361712 <= 0.362; 3 x 0.362 = 1.086 <= 1.1"
+  },
+  "pass": true,
+  "seconds": 1.6
+ },
+ "seconds": 141.4
+}

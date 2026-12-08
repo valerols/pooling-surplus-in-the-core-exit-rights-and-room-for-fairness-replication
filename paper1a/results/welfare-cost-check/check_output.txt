@@ -1,0 +1,10 @@
+1. max rel diff Pibar vs c0*kappa_{n-1}: 5.164575475540522e-09
+2. h(n)/n bounds OK
+3. min g - lb: 0.0
+4. Lemma 23 (lem:welfare-gap) violations (b),(a): 0 0  min U_r seen: 1.0005042874465335
+5. tau=0.0625 om=2 m0=0.3: C two forms 4.48623e+13 4.48623e+13, direct 4.48623e+13
+5. tau=1 om=3 m0=0.5: C two forms 8.26629e+09 8.26629e+09, direct 8.26629e+09
+5. tau=4 om=1.5 m0=0.1: C two forms 3.19616e+08 3.19616e+08, direct 3.19616e+08
+5b. Step 1 bounds OK at eta = eta0
+6. Corollary 11 (cor:joint) requirement failures over 200000 draws: 0 []
+7. product rule max excess: -0.029968007706348

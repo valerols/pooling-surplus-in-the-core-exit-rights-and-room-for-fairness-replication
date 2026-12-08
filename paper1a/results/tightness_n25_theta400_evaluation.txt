@@ -1,0 +1,8 @@
+Held-out evaluation of the saved prediction for tightness, n = 25, theta = 400 (prediction saved at 2f2c3c1, evaluated at 58d0a92).
+Instances: 20 successful of 20 planned, 0 failed, 0 incomplete.
+Runtime per instance (s): min 5949, median 14407, mean 16860, max 42788 (rep 14), sd 11121.
+Instances over 600 minutes: rep 14 42788 s (713.1 min), rep 16 39301 s (655.0 min).
+Model A, against the observed arithmetic mean of 1 - r: observed 0.1859, predicted 0.1913, saved 90% predictive interval [0.1703, 0.2115], inside, z -0.43.
+Model B, against the observed geometric mean of 1 - r: observed 0.1845, predicted 0.1854, saved 90% predictive interval [0.1663, 0.2057], inside, z -0.07.
+A and B are evaluated against different statistics and their predictive intervals overlap; they are not ranked. Inclusion in a 90% interval does not show that a model is correct.
+Script: predict_tightness_n25_theta400.py --evaluate (blob 31f0d4593d313d9cc1d9c95769b119c29597aab8), amended after the prediction (metadata and report only). Python 3.13.16, numpy 2.5.3, scipy 1.18.1. Command: python checks/predict_tightness_n25_theta400.py --evaluate.

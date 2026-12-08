@@ -1,0 +1,16 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, xbar, width=\dimexpr\textwidth-70pt\relax, height=5.0cm,
+  xmin=0, xmax=78, ymin=0.4, ymax=4.6, ytick={1,2,3,4},
+  yticklabels={{overlapping coalitions},{split into two coalitions},{dispensable member},{positive budget}},
+  xlabel={percent of the \smallpairs{} pairs}, bar width=11pt,
+  nodes near coords, nodes near coords style={font=\footnotesize, /pgf/number format/fixed},
+  every axis y label/.style={}, y axis line style={-}, ytick style={draw=none}]
+  \addplot[fill=tblue!45, draw=tblue] coordinates {(\smallpinnedshare,1) (\smallsplitshare,2) (\smalldispshare,3)
+    (\smallpos,4)};
+\end{axis}
+\end{tikzpicture}
+\caption[Why budgets are zero in small communities]{Why budgets are zero in small communities. Of the \smallpairs{} pairs of a small community and a needs profile in the search of Appendix~\ref{app:small}, \smallpos~percent have a positive budget. Most zero budgets (\smalldispofzero~percent of them) come from a dispensable member (Theorem~\ref{thm:trade}(c)). The rest come from a split into two coalitions that do not trade with each other, or from a balanced collection of overlapping coalitions that leaves no gains from trade (Theorem~\ref{thm:duality}(b)). The figure reports computations on small model games. \emph{Source:} author's computation on small model games with integer positions, no data, script \fname{small\_communities.py} (enumeration, and random profiles from master seed 20261018). \pkgsource{fig-zero}}
+\label{fig:zero}
+\end{figure}

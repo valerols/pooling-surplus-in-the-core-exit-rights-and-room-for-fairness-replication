@@ -1,0 +1,8 @@
+# Run log: double-counting decay (|I^-|/Pi)
+
+- 2026-11-05T09:57:04Z to 2026-11-05T09:57:26Z (22.0 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].
+- 2026-11-05T09:58:05Z to 2026-11-05T09:58:29Z (23.8 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].
+- 2026-11-05T10:03:45Z to 2026-11-05T10:04:09Z (24.6 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].
+- 2026-11-05T10:04:11Z to 2026-11-05T10:04:33Z (22.8 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].
+- 2026-11-05T10:05:50Z to 2026-11-05T10:06:13Z (22.6 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].
+- 2026-11-05T10:06:14Z to 2026-11-05T10:06:36Z (21.7 s): `python checks/make_idecay.py`, inputs at 69b9d7c870d9, 600 ventures, max validation error 8.12e-16, exit 0. Slopes: n = 10: -0.493 [-0.664, -0.360], n = 15: -0.610 [-0.756, -0.461], n = 20: -0.426 [-0.657, -0.094].

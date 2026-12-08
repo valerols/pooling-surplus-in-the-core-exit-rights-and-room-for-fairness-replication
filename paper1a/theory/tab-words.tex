@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\caption[What supports a statement or a number]{What supports a statement or a number. Each word is used in this
+meaning only, and each example is a value printed in the paper. The table is a construction.}\label{tab:words}
+\begin{singlespace}\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Word & Meaning & Example \\
+\midrule
+Proved & A statement with a proof in the appendices. & $FL \le 2\Pi$ in every game (Theorem~\ref{thm:pivot}). \\
+Certified & A number enclosed with rigorous error control, in interval or ball arithmetic. & $\theta_{\mathrm{lin}} < \thrlin$ (Proposition~\ref{prop:linear}, \xref{Appendix}{app:comp:theory}). \\
+Computed & A number from an exact formula or program, in floating point. & $r_\infty = \maLimInfA$ at ten members, five of them of weight two, and noise variance $1/16$, from the closed form of Lemma~\ref{lem:gn}. \\
+Estimated & A number from simulations of the model, with its standard error or interval and the number of simulated games. & The mean of $r = FL/(2\Pi)$ at ten members, five of them of weight two, noise variance $1/16$ and $8{,}760$ markets, \pvTenMeanA{} with standard error \pvTenSeA, over \pvTenReps{} simulated games (Appendix~\ref{app:pivot-floor}). \\
+Fitted & A form or a statistic fitted to computed or simulated values. It describes the range fitted. & The limit of $1 - r$ at ten members fitted to 50 simulated games in each cell, \rsimgTen{}, with 90\% interval from \rsimgloTen{} to \rsimghiTen{} (\xref{Figure}{fig:tightsim}). The closed form of Lemma~\ref{lem:gn} gives the certified $g(10) = \gnClosedTen$. \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}

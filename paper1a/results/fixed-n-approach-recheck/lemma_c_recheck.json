@@ -1,0 +1,26 @@
+{
+ "2": {
+  "collections": 1,
+  "two_chain": 1,
+  "partitions": 1,
+  "counterexamples": 0
+ },
+ "3": {
+  "collections": 5,
+  "two_chain": 3,
+  "partitions": 3,
+  "counterexamples": 0
+ },
+ "4": {
+  "collections": 41,
+  "two_chain": 7,
+  "partitions": 7,
+  "counterexamples": 0
+ },
+ "5": {
+  "collections": 1291,
+  "two_chain": 15,
+  "partitions": 15,
+  "counterexamples": 0
+ }
+}

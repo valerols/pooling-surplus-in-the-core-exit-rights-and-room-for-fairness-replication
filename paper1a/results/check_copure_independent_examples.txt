@@ -1,0 +1,59 @@
+Counterexamples to the finite form of co-pure (some need-sign-pure balanced collection attains F), exact.
+F, F_pure and F_copure each certified: an exact optimal primal solution checked against every constraint
+(anchor r and mix m stable for F), exact dual multipliers with zero gap, and the balanced collection
+lambda = (mu^a + mu^m)/mu_N with E/D recomputed. F_pure = 1 needs no collection (cap at one).
+
+Example 0 (smallest failure found by the search; degenerate: F = 0, the core is a point)
+n = 3, T = 1; positions z_it (rows = members): (-1); (-1); (1)
+needs weights w = (1, 1, 1); V = 1
+v(S): {1} 0, {2} 0, {1,2} 0, {3} 0, {1,3} 1, {2,3} 1
+market split x* = (0, 0, 1); p = (1/3, 1/3, 1/3); d = p - x* = (1/3, 1/3, -2/3)
+  [all] family size 6: F_all = 0  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {1,2} x 1/2, {1,3} x 1/2, {2,3} x 1/2;  E = 0, D = 1/3, E/D = 0
+      anchor r = (0, 0, 1); mix m = (0, 0, 1); r in core True, m in core True
+      groups: {1,2} pure=True copure=True, {1,3} pure=False copure=True, {2,3} pure=False copure=True
+  [pure] family size 4: F_pure = 1  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+  [copure] family size 4: F_copure = 0  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {1,2} x 1/2, {1,3} x 1/2, {2,3} x 1/2;  E = 0, D = 1/3, E/D = 0
+      anchor r = (0, 0, 1); mix m = (0, 0, 1)
+      groups: {1,2} pure=True copure=True, {1,3} pure=False copure=True, {2,3} pure=False copure=True
+  best partition ratio = 0 at {1} | {2,3}
+  leave-one-out collection evaluated directly: E = 0, D = 1/3, E/D = 0; identities E = Pi/(n-1), D = sum (M_i - p_i)^+/(n-1), E/D <= 2 Pi/L hold: True
+  M = (0, 0, 1), Pi = 0, leave-one-out ratio Pi / sum (M_i - p_i)^+ = 0; L = 4/3, 2 Pi / L = 0
+
+Example A (one market, 0 < F < 1; a single member against the rest binds)
+n = 3, T = 1; positions z_it (rows = members): (3); (-1); (-1)
+needs weights w = (1, 3, 1); V = 2
+v(S): {1} 0, {2} 0, {1,2} 1, {3} 0, {1,3} 1, {2,3} 0
+market split x* = (0, 1, 1); p = (2/5, 6/5, 2/5); d = p - x* = (2/5, 1/5, -3/5)
+  [all] family size 6: F_all = 5/6  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {2} x 1, {1,3} x 1;  E = 1, D = 6/5, E/D = 5/6
+      anchor r = (2, 0, 0); mix m = (2/3, 1, 1/3); r in core True, m in core True
+      groups: {2} pure=True copure=False, {1,3} pure=False copure=True
+  [pure] family size 4: F_pure = 1  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+  [copure] family size 4: F_copure = 10/11  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {1,2} x 1/2, {1,3} x 1/2, {2,3} x 1/2;  E = 1, D = 11/10, E/D = 10/11
+      anchor r = (2, -1, 1); mix m = (6/11, 1, 5/11)
+      groups: {1,2} pure=True copure=True, {1,3} pure=False copure=True, {2,3} pure=False copure=True
+  best partition ratio = 5/6 at {2} | {1,3}
+  leave-one-out collection evaluated directly: E = 1, D = 11/10, E/D = 10/11; identities E = Pi/(n-1), D = sum (M_i - p_i)^+/(n-1), E/D <= 2 Pi/L hold: True
+  M = (2, 1, 1), Pi = 2, leave-one-out ratio Pi / sum (M_i - p_i)^+ = 10/11; L = 6/5, 2 Pi / L = 10/3
+
+Example B (smallest failure found with an overlapping binding collection; co-pure attains F)
+n = 3, T = 2; positions z_it (rows = members): (-2, -1); (-1, 1); (2, -1)
+needs weights w = (2, 2, 1); V = 3
+v(S): {1} 0, {2} 0, {1,2} 1, {3} 0, {1,3} 2, {2,3} 2
+market split x* = (0, 1, 2); p = (6/5, 6/5, 3/5); d = p - x* = (6/5, 1/5, -7/5)
+  [all] family size 6: F_all = 5/7  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {1,2} x 1/2, {1,3} x 1/2, {2,3} x 1/2;  E = 1/2, D = 7/10, E/D = 5/7
+      anchor r = (1/2, 1/2, 2); mix m = (1, 1, 1); r in core True, m in core True
+      groups: {1,2} pure=True copure=True, {1,3} pure=False copure=True, {2,3} pure=False copure=True
+  [pure] family size 4: F_pure = 1  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+  [copure] family size 4: F_copure = 5/7  (certified: True; primal feasible True, dual feasible True, zero gap True, collection True)
+      collection: {1,2} x 1/2, {1,3} x 1/2, {2,3} x 1/2;  E = 1/2, D = 7/10, E/D = 5/7
+      anchor r = (1/2, 1/2, 2); mix m = (1, 1, 1)
+      groups: {1,2} pure=True copure=True, {1,3} pure=False copure=True, {2,3} pure=False copure=True
+  best partition ratio = 5/6 at {1} | {2,3}
+  leave-one-out collection evaluated directly: E = 1/2, D = 7/10, E/D = 5/7; identities E = Pi/(n-1), D = sum (M_i - p_i)^+/(n-1), E/D <= 2 Pi/L hold: True
+  M = (1, 1, 2), Pi = 1, leave-one-out ratio Pi / sum (M_i - p_i)^+ = 5/7; L = 14/5, 2 Pi / L = 5/7
+

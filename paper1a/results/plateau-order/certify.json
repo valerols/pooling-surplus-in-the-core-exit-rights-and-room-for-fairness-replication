@@ -1,0 +1,213 @@
+{
+ "claims": {
+  "every mpmath value (60 digits) lies within 1e-40 of the midpoint of its Arb ball": true,
+  "|c_e = 2/sqrt(e) - 1.2131| < half a unit of the last digit  (\\plGammaZero)": true,
+  "mu = 2.95^2/4 - c_e > 0.9625  (\\plMuA)": true,
+  "|B(2, 2.95, 2) - 3.2534| < half a unit of the last digit  (\\plKAval)": true,
+  "B(2, 2.95, 2) < 3.26  (\\plKA)": true,
+  "3.26 sqrt(2/(3 pi)) < 1.51  (\\plA)": true,
+  "2 sqrt(c_e) < 2.203  (\\plTwoSqrtGamma)": true,
+  "2 sqrt(c_e) sqrt(2/(3 pi)) < 1.015  (\\plAlim)": true,
+  "mu > 0 at lambda_0 = 2.95, c = 2": true,
+  "|c_0 = 8/(3 pi sqrt 2) - 0.60021| < half a unit of the last digit  (\\plCzero)": true,
+  "|varpi(1/3) - 0.26322| < half a unit of the last digit  (\\plGthird)": true,
+  "sqrt(c_0 varpi(1/3)) 2^(-3/4)/sqrt(2 pi) > 0.09428  (\\plPair)": true,
+  "the pair constant / sqrt(34) > 0.01616  (\\plBeven)": true,
+  "varpi(1/2 - 8^(-1/2)) > 0.15537  (\\plGband)": true,
+  "N L/(1 + L)^2 >= 2 pi at N = 40, L = ln 40 (Step 6(ii))": true,
+  "e^(36/8)/2 > 45, so the code has at least 46 words at q = 36": true,
+  "the code bound / q^(5/4) at q = 36 > 0.01785  (\\plBlarge)": true,
+  "at q = 36 the code bound exceeds the pair bound": true,
+  "the same times (36/37)^(5/4) > 0.01725  (\\plBoddlarge)": true,
+  "the smallest explicit bound / q^(5/4), 4 <= q <= 2000 > 0.01559  (\\plBoddsmall)": true,
+  "explicit bound / q^(5/4) > 0.01559 for every 4 <= q <= 2000 (each ball)": true,
+  "explicit bound / q^(5/4) > 0.015 for every 4 <= q <= 2000 (each ball)  (\\plB)": true,
+  "check: the code bound / q^(5/4) increases along even q, 36 <= q <= 2000": true,
+  "varsigma sqrt(c_0 2^(-3/2) varpi(1/2 - varsigma)) at varsigma = 0.360 > 0.064  (\\plBasym)": true,
+  "3.26 sqrt(4/3) < 3.77  (\\plCup)": true,
+  "0.015 sqrt(2 pi) > 0.0375  (\\plClo)": true,
+  "C_up(1/16) 16^(1/4) < 15.6  (\\plCupSixteen)": true,
+  "C_lo(1/16) 16^(1/4) 2^(-9/4), with 0.015 sqrt(2 pi) in the numerator > 0.031  (\\plCloSixteen)": true,
+  "|R(1) - 1.7912| < half a unit of the last digit  (\\plRone)": true,
+  "|c_R = (1 + sqrt R(1))^2 - 5.468| < half a unit of the last digit  (\\plcR)": true,
+  "mu = 4.9^2/(2 c_R) - c_e > 0.982  (\\plMuD)": true,
+  "|4.9^2 (3 pi/2)/(R(1) c_R) - 11.552| < half a unit of the last digit  (\\plDthrVal)": true,
+  "4.9^2 (3 pi/2)/(R(1) c_R) < 11.6  (\\plDthr)": true,
+  "|B(c_R, 4.9, 2) - 5.3797| < half a unit of the last digit  (\\plKDval)": true,
+  "B(c_R, 4.9, 2) < 5.39  (\\plKD)": true,
+  "5.39 sqrt(2/(3 pi)) < 2.49  (\\plD)": true,
+  "5.39 sqrt(4/3) < 6.23  (\\plCD)": true,
+  "C_D(1/16) 16^(1/4) < 25.8  (\\plCDSixteen)": true,
+  "11.6 * 4 * sqrt(1 + 1/48) < 47  (\\plThetaZero)": true,
+  "|11.6 * 4 - 46.4| < half a unit of the last digit  (\\plThetaZeroVal)": true
+ },
+ "printed": {
+  "plGammaZero": "1.2131",
+  "plMuA": "0.9625",
+  "plKAval": "3.2534",
+  "plKA": "3.26",
+  "plA": "1.51",
+  "plTwoSqrtGamma": "2.203",
+  "plAlim": "1.015",
+  "plCzero": "0.60021",
+  "plGthird": "0.26322",
+  "plPair": "0.09428",
+  "plBeven": "0.01616",
+  "plGband": "0.15537",
+  "plBlarge": "0.01785",
+  "plBoddlarge": "0.01725",
+  "plBoddsmall": "0.01559",
+  "plB": "0.015",
+  "plBasymS": "0.360",
+  "plBasym": "0.064",
+  "plCup": "3.77",
+  "plClo": "0.0375",
+  "plCupSixteen": "15.6",
+  "plCloSixteen": "0.031",
+  "plRone": "1.7912",
+  "plcR": "5.468",
+  "plMuD": "0.982",
+  "plDthrVal": "11.552",
+  "plDthr": "11.6",
+  "plKDval": "5.3797",
+  "plKD": "5.39",
+  "plD": "2.49",
+  "plCD": "6.23",
+  "plCDSixteen": "25.8",
+  "plThetaZero": "47",
+  "plThetaZeroVal": "46.4"
+ },
+ "gamma0": {
+  "mid": 1.2130613194252668,
+  "rad": 3.771911070035588e-77,
+  "ball": "[1.2130613194253 +/- 3.32e-14]"
+ },
+ "s2": {
+  "mid": 0.46065886596178063,
+  "rad": 1.1304940538445677e-77,
+  "ball": "[0.46065886596178 +/- 6.40e-16]"
+ },
+ "mu_A": {
+  "mid": 0.9625636805747332,
+  "rad": 8.251417503079786e-77,
+  "ball": "[0.96256368057473 +/- 3.16e-15]"
+ },
+ "K_A": {
+  "mid": 3.2534308100479645,
+  "rad": 1.0327800651099691e-76,
+  "ball": "[3.2534308100480 +/- 3.55e-14]"
+ },
+ "two_sqrt_gamma0": {
+  "mid": 2.202781259612735,
+  "rad": 6.879200260775661e-77,
+  "ball": "[2.2027812596127 +/- 3.50e-14]"
+ },
+ "A_limit": {
+  "mid": 1.0147307170150652,
+  "rad": 7.386429428310765e-77,
+  "ball": "[1.0147307170151 +/- 3.48e-14]"
+ },
+ "c0": {
+  "mid": 0.6002108774380707,
+  "rad": 3.4289334258954047e-77,
+  "ball": "[0.60021087743807 +/- 7.14e-16]"
+ },
+ "g_third": {
+  "mid": 0.2632188563183074,
+  "rad": 2.9226470142294705e-77,
+  "ball": "[0.26321885631831 +/- 2.62e-15]"
+ },
+ "pair": {
+  "mid": 0.09428617091803256,
+  "rad": 1.4547210888893089e-77,
+  "ball": "[0.094286170918033 +/- 4.47e-16]"
+ },
+ "pair_over_sqrt34": {
+  "mid": 0.016169944910947347,
+  "rad": 2.9563405937230954e-78,
+  "ball": "[0.016169944910947 +/- 3.47e-16]"
+ },
+ "g_band": {
+  "mid": 0.15537680137926685,
+  "rad": 3.95655074998076e-77,
+  "ball": "[0.15537680137927 +/- 3.15e-15]"
+ },
+ "ratio_36": {
+  "mid": 0.017855811488212255,
+  "rad": 7.224562604268647e-78,
+  "ball": "[0.017855811488212 +/- 2.54e-16]"
+ },
+ "code_words_36": {
+  "mid": 45.008565650260905,
+  "rad": 5.548738317238411e-76,
+  "ball": "[45.008565650261 +/- 9.33e-14]"
+ },
+ "lemma_N40": {
+  "mid": 0.4282640818297832,
+  "rad": 3.497412712577956e-76,
+  "ball": "[0.42826408182978 +/- 3.23e-15]"
+ },
+ "ratio_36_odd": {
+  "mid": 0.017254626511324096,
+  "rad": 7.61258954102129e-78,
+  "ball": "[0.017254626511324 +/- 9.68e-17]"
+ },
+ "B_asym_at_0.360": {
+  "mid": 0.0642467933689071,
+  "rad": 9.334177589431954e-78,
+  "ball": "[0.064246793368907 +/- 9.46e-17]"
+ },
+ "R_1": {
+  "mid": 1.7912418171913322,
+  "rad": 5.022493055325188e-76,
+  "ball": "[1.7912418171913 +/- 3.23e-14]"
+ },
+ "c_R": {
+  "mid": 5.467987466065227,
+  "rad": 1.0273989849671645e-75,
+  "ball": "[5.4679874660652 +/- 2.73e-14]"
+ },
+ "mu_D": {
+  "mid": 0.9824448104815776,
+  "rad": 5.2251743879885663e-76,
+  "ball": "[0.98244481048158 +/- 2.41e-15]"
+ },
+ "K_D": {
+  "mid": 5.379746033399592,
+  "rad": 7.360151993589755e-76,
+  "ball": "[5.3797460333996 +/- 7.96e-15]"
+ },
+ "threshold_D": {
+  "mid": 11.551850558248697,
+  "rad": 6.255037704380998e-75,
+  "ball": "[11.551850558249 +/- 3.03e-13]"
+ },
+ "sqrt_4_3": {
+  "mid": 1.1547005383792515,
+  "rad": 2.4751592611806153e-77,
+  "ball": "[1.1547005383793 +/- 4.85e-14]"
+ },
+ "sqrt_2pi": {
+  "mid": 2.5066282746310007,
+  "rad": 4.143544498093853e-77,
+  "ball": "[2.5066282746310 +/- 5.04e-16]"
+ },
+ "smallest explicit bound / q^(5/4) over 4 <= q <= 2000 (at q = 35)": {
+  "mid": 0.015594524290577175,
+  "rad": 5.794428840291549e-78,
+  "ball": "[0.015594524290577 +/- 1.75e-16]"
+ },
+ "theta_0 at tau = 1/16, n = 3: 11.6 * 4 * sqrt(1 + 1/48)": {
+  "mid": 46.88084185819761,
+  "rad": 1.9811030893641383e-75,
+  "ball": "[46.880841858198 +/- 3.88e-13]"
+ },
+ "all_claims": true,
+ "versions": {
+  "python": "3.13.18",
+  "python_flint": "0.9.0",
+  "mpmath": "1.3.0",
+  "precision_bits": 256,
+  "mpmath_digits": 60
+ }
+}

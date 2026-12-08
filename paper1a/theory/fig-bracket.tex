@@ -1,0 +1,30 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.9cm}, thesis, width=0.45\textwidth,
+  height=5.4cm, xmin=0, xmax=1, xtick={0,0.25,0.5,0.75,1}, xticklabels={0,0.25,0.5,0.75,1},
+  title style={yshift=2pt}]
+\nextgroupplot[xlabel={$r$}, ylabel={$T/n^{3/2}$}, ymin=0.25, ymax=1.35,
+  title={\small (a) second moment over overlaps}]
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(0,\thrlow) (1,\thrlow)};
+  \addplot[tblue, thick] coordinates {\brexact};
+  \addplot[tred, densely dashed, thick] coordinates {\brcrude};
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, forget plot] coordinates {(1,\thrlow)};
+  \node[lbl, tblue, anchor=south west] at (axis cs:0.45,1.15) {exact};
+  \node[lbl, tred, anchor=west] at (axis cs:0.05,0.36) {bound of Step 3};
+  \node[lbl, tgray, anchor=south east] at (axis cs:0.97,\thrlow) {$\theta_{\mathrm{low}}$};
+\nextgroupplot[xlabel={$x$}, ylabel={$T/n^{3/2}$}, ymin=0, ymax=3,
+  title={\small (b) first moment over coalition sizes}]
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(0,\thrlow) (1,\thrlow)};
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(0,\thrzeroslack) (1,\thrzeroslack)};
+  \addplot[tblue, thick] coordinates {\brmirror};
+  \addplot[tgreen, thick, densely dashed] coordinates {\brzeroslack};
+  \node[lbl, tblue, anchor=north] at (axis cs:0.5,0.55) {mirroring cuts};
+  \node[lbl, tgreen, anchor=west, align=left] at (axis cs:0.08,1.9) {coalitions with\\zero slack};
+  \node[lbl, tgray, anchor=south west] at (axis cs:0.02,\thrlow) {$\theta_{\mathrm{mir}}$};
+  \node[lbl, tgray, anchor=north west] at (axis cs:0.02,\thrzeroslack) {$\theta_{\mathrm{up}}$};
+\end{groupplot}
+\end{tikzpicture}
+\caption[Where the constants of Proposition~\ref{prop:bracket} come from]{Where the constants of Proposition~\ref{prop:bracket} come from, in the smooth model with standard normal shocks and noise and all types zero. (a) For each overlap $r$ of two halvings, the largest number of markets per $n^{3/2}$ at which pairs with that overlap do not dominate the second moment of the number of mirroring cuts (solid, and dashed for the bound of Step~3 of the proof of Proposition~\ref{prop:mirror}). Its smallest value $\theta_{\mathrm{low}}$ is reached at $r = 1$. (b) For each share $x$ of the members, the number of markets per $n^{3/2}$ above which the expected number of mirroring cuts (solid) and of zero-slack coalitions at the market split (dashed) falls below one. Their largest values are $\theta_{\mathrm{mir}}$ and $\theta_{\mathrm{up}} = \thrzeroslack$. The figure illustrates the argument. See the notes below. \emph{Source:} author's numerical computation, no data and no random draws, script \fname{make\_threshold\_tex.py}. \pkgsource{fig-bracket}}
+\label{fig:bracket}
+\end{figure}

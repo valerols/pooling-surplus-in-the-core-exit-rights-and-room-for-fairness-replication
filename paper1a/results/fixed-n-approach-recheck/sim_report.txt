@@ -1,0 +1,236 @@
+=== n = 2, tau = 0.0625, T = 10000, 40000 ventures;  s_n = 0.02399, Pibar = 0.01218
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.5735 (se 0.0059), Theorem 1 predicts +1.5707, z = +0.5; Prop 3 ceiling +1.9686 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.166667 | sqrtT(r-r_inf): mean -0.0012 (se 0.0099), Theorem 1 predicts +0.0000, z = -0.1; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.500
+  k=2: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.5735 (se 0.0059), Theorem 1 predicts +1.5707, z = +0.5; Prop 3 ceiling +1.9686 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.916667; sqrtT(mean(1-r) - g) = -0.7862 (se 0.0058); Corollary 2(e) b(n) = -0.7854; z = -0.1; z against zero = -136.5; Proposition 3 floor coefficient -0.9843 (the estimate must lie above it up to C/sqrtT)
+=== n = 2, tau = 0.0625, T = 100000, 8000 ventures;  s_n = 0.02399, Pibar = 0.01218
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.5656 (se 0.0133), Theorem 1 predicts +1.5707, z = -0.4; Prop 3 ceiling +1.9686 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.166667 | sqrtT(r-r_inf): mean +0.0220 (se 0.0220), Theorem 1 predicts +0.0000, z = +1.0; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.499
+  k=2: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.5656 (se 0.0133), Theorem 1 predicts +1.5707, z = -0.4; Prop 3 ceiling +1.9686 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.916667; sqrtT(mean(1-r) - g) = -0.7938 (se 0.0130); Corollary 2(e) b(n) = -0.7854; z = -0.6; z against zero = -60.9; Proposition 3 floor coefficient -0.9843 (the estimate must lie above it up to C/sqrtT)
+=== n = 2, tau = 1, T = 100, 40000 ventures;  s_n = 0.16970, Pibar = 0.15117
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8987 (se 0.0034), Theorem 1 predicts +0.8957, z = +0.9; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.166667 | sqrtT(r-r_inf): mean +0.0775 (se 0.0051), Theorem 1 predicts +0.0000, z = +15.2; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.495
+  k=2: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8987 (se 0.0034), Theorem 1 predicts +0.8957, z = +0.9; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.916667; sqrtT(mean(1-r) - g) = -0.4881 (se 0.0033); Corollary 2(e) b(n) = -0.4478; z = -12.3; z against zero = -148.9; Proposition 3 floor coefficient -0.5613 (the estimate must lie above it up to C/sqrtT)
+=== n = 2, tau = 1, T = 10000, 40000 ventures;  s_n = 0.16970, Pibar = 0.15117
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8925 (se 0.0034), Theorem 1 predicts +0.8957, z = -0.9; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.166667 | sqrtT(r-r_inf): mean +0.0071 (se 0.0056), Theorem 1 predicts +0.0000, z = +1.3; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.497
+  k=2: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8925 (se 0.0034), Theorem 1 predicts +0.8957, z = -0.9; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.916667; sqrtT(mean(1-r) - g) = -0.4498 (se 0.0033); Corollary 2(e) b(n) = -0.4478; z = -0.6; z against zero = -137.2; Proposition 3 floor coefficient -0.5613 (the estimate must lie above it up to C/sqrtT)
+=== n = 2, tau = 1, T = 100000, 8000 ventures;  s_n = 0.16970, Pibar = 0.15117
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8945 (se 0.0075), Theorem 1 predicts +0.8957, z = -0.2; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.166667 | sqrtT(r-r_inf): mean -0.0039 (se 0.0125), Theorem 1 predicts +0.0000, z = -0.3; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.498
+  k=2: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.8945 (se 0.0075), Theorem 1 predicts +0.8957, z = -0.2; Prop 3 ceiling +1.1226 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.916667; sqrtT(mean(1-r) - g) = -0.4453 (se 0.0073); Corollary 2(e) b(n) = -0.4478; z = +0.4; z against zero = -61.3; Proposition 3 floor coefficient -0.5613 (the estimate must lie above it up to C/sqrtT)
+=== n = 3, tau = 0.0625, T = 10000, 40000 ventures;  s_n = 0.03346, Pibar = 0.01231
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +3.2593 (se 0.0085), Theorem 1 predicts +3.2534, z = +0.7; Prop 3 ceiling +4.0776 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.330839 | sqrtT(r-r_inf): mean -0.2868 (se 0.0126), Theorem 1 predicts +0.0000, z = -22.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.9269 (se 0.0072) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.527
+  k=2: F_inf=1.000000 r_inf=0.264671 | sqrtT(r-r_inf): mean +0.0200 (se 0.0140), Theorem 1 predicts +0.0000, z = +1.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.503
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +3.2593 (se 0.0085), Theorem 1 predicts +3.2534, z = +0.7; Prop 3 ceiling +4.0776 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.776683; sqrtT(mean(1-r) - g) = -0.7147 (se 0.0090); Corollary 2(e) b(n) = -0.8134; z = +11.0; z against zero = -79.7; Proposition 3 floor coefficient -1.0194 (the estimate must lie above it up to C/sqrtT)
+=== n = 3, tau = 0.0625, T = 100000, 8000 ventures;  s_n = 0.03346, Pibar = 0.01231
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +3.2444 (se 0.0191), Theorem 1 predicts +3.2534, z = -0.5; Prop 3 ceiling +4.0776 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.330839 | sqrtT(r-r_inf): mean -0.2398 (se 0.0287), Theorem 1 predicts +0.0000, z = -8.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.6866 (se 0.0139) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.520
+  k=2: F_inf=1.000000 r_inf=0.264671 | sqrtT(r-r_inf): mean +0.0123 (se 0.0313), Theorem 1 predicts +0.0000, z = +0.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.497
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +3.2444 (se 0.0191), Theorem 1 predicts +3.2534, z = -0.5; Prop 3 ceiling +4.0776 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.776683; sqrtT(mean(1-r) - g) = -0.7258 (se 0.0201); Corollary 2(e) b(n) = -0.8134; z = +4.4; z against zero = -36.2; Proposition 3 floor coefficient -1.0194 (the estimate must lie above it up to C/sqrtT)
+=== n = 3, tau = 1, T = 1, 40000 ventures;  s_n = 0.24069, Pibar = 0.16766
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.0463 (se 0.0007), Theorem 1 predicts +1.7182, z = -2392.8; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean -0.4155 (se 0.0024) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.308749 | sqrtT(r-r_inf): mean -0.2620 (se 0.0007), Theorem 1 predicts +0.0000, z = -369.6; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.4160 (se 0.0024) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.945
+  k=2: F_inf=1.000000 r_inf=0.246999 | sqrtT(r-r_inf): mean -0.2004 (se 0.0007), Theorem 1 predicts +0.0000, z = -283.6; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.4155 (se 0.0024) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.920
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.0463 (se 0.0007), Theorem 1 predicts +1.7182, z = -2392.8; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean -0.4155 (se 0.0024) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.791595; sqrtT(mean(1-r) - g) = +0.1618 (se 0.0007); Corollary 2(e) b(n) = -0.4295; z = +848.2; z against zero = +232.1; Proposition 3 floor coefficient -0.5383 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, ladder (3,2,1): w = [3.0, 2.0, 1.0], F_inf = 1.000000, r_inf = 0.308749, binding = cap, Z = [], K = [1]
+      F: simulated mean -0.4157 (se 0.0024), sd 0.4760; Phi'(G): mean +0.0000 (se 0.0000), sd 0.0000; z = -174.7, sd ratio nan
+      r: simulated mean -0.2616 (se 0.0007), sd 0.1433; R'(G):   mean +0.5710 (se 0.0022), sd 1.3717; z = -364.5, sd ratio 0.104
+  SPECIAL regular (3,1,1): w = [3.0, 1.0, 1.0], F_inf = 0.855452, r_inf = 0.422591, binding = [[[0], [1, 2]]], Z = [], K = []
+      F: simulated mean -0.2716 (se 0.0024), sd 0.4759; Phi'(G): mean +0.0008 (se 0.0019), sd 1.2215; z = -88.9, sd ratio 0.390
+      r: simulated mean -0.3748 (se 0.0007), sd 0.1471; R'(G):   mean -0.0003 (se 0.0015), sd 0.9768; z = -218.9, sd ratio 0.151
+=== n = 3, tau = 1, T = 100, 40000 ventures;  s_n = 0.24069, Pibar = 0.16766
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7581 (se 0.0048), Theorem 1 predicts +1.7182, z = +8.3; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean -0.0155 (se 0.0007) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.308749 | sqrtT(r-r_inf): mean +0.0421 (se 0.0059), Theorem 1 predicts +0.0000, z = +7.2; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.4768 (se 0.0039) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.480
+  k=2: F_inf=1.000000 r_inf=0.246999 | sqrtT(r-r_inf): mean +0.3644 (se 0.0063), Theorem 1 predicts +0.0000, z = +57.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.1006 (se 0.0018) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.415
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7581 (se 0.0048), Theorem 1 predicts +1.7182, z = +8.3; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean -0.0155 (se 0.0007) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.791595; sqrtT(mean(1-r) - g) = -0.5920 (se 0.0045); Corollary 2(e) b(n) = -0.4295; z = -35.8; z against zero = -130.5; Proposition 3 floor coefficient -0.5383 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, ladder (3,2,1): w = [3.0, 2.0, 1.0], F_inf = 1.000000, r_inf = 0.308749, binding = cap, Z = [], K = [1]
+      F: simulated mean -0.4818 (se 0.0039), sd 0.7790; Phi'(G): mean +0.0000 (se 0.0000), sd 0.0000; z = -123.7, sd ratio nan
+      r: simulated mean +0.4282 (se 0.0060), sd 1.1949; R'(G):   mean +0.5710 (se 0.0022), sd 1.3717; z = -22.5, sd ratio 0.871
+  SPECIAL regular (3,1,1): w = [3.0, 1.0, 1.0], F_inf = 0.855452, r_inf = 0.422591, binding = [[[0], [1, 2]]], Z = [], K = []
+      F: simulated mean -0.1122 (se 0.0055), sd 1.1092; Phi'(G): mean +0.0008 (se 0.0019), sd 1.2215; z = -19.2, sd ratio 0.908
+      r: simulated mean -0.0626 (se 0.0050), sd 1.0096; R'(G):   mean -0.0003 (se 0.0015), sd 0.9768; z = -11.8, sd ratio 1.034
+=== n = 3, tau = 1, T = 10000, 40000 ventures;  s_n = 0.24069, Pibar = 0.16766
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7247 (se 0.0045), Theorem 1 predicts +1.7182, z = +1.4; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.308749 | sqrtT(r-r_inf): mean +0.0087 (se 0.0074), Theorem 1 predicts +0.0000, z = +1.2; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0212 (se 0.0007) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.494
+  k=2: F_inf=1.000000 r_inf=0.246999 | sqrtT(r-r_inf): mean +0.0126 (se 0.0073), Theorem 1 predicts +0.0000, z = +1.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.498
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7247 (se 0.0045), Theorem 1 predicts +1.7182, z = +1.4; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.791595; sqrtT(mean(1-r) - g) = -0.4392 (se 0.0050); Corollary 2(e) b(n) = -0.4295; z = -1.9; z against zero = -88.3; Proposition 3 floor coefficient -0.5383 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, ladder (3,2,1): w = [3.0, 2.0, 1.0], F_inf = 1.000000, r_inf = 0.308749, binding = cap, Z = [], K = [1]
+      F: simulated mean -0.0212 (se 0.0007), sd 0.1461; Phi'(G): mean +0.0000 (se 0.0000), sd 0.0000; z = -29.0, sd ratio nan
+      r: simulated mean +0.5844 (se 0.0068), sd 1.3644; R'(G):   mean +0.5710 (se 0.0022), sd 1.3717; z = +1.9, sd ratio 0.995
+  SPECIAL regular (3,1,1): w = [3.0, 1.0, 1.0], F_inf = 0.855452, r_inf = 0.422591, binding = [[[0], [1, 2]]], Z = [], K = []
+      F: simulated mean -0.0133 (se 0.0061), sd 1.2243; Phi'(G): mean +0.0008 (se 0.0019), sd 1.2215; z = -2.2, sd ratio 1.002
+      r: simulated mean -0.0037 (se 0.0049), sd 0.9841; R'(G):   mean -0.0003 (se 0.0015), sd 0.9768; z = -0.7, sd ratio 1.007
+=== n = 3, tau = 1, T = 100000, 8000 ventures;  s_n = 0.24069, Pibar = 0.16766
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7119 (se 0.0102), Theorem 1 predicts +1.7182, z = -0.6; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.308749 | sqrtT(r-r_inf): mean +0.0091 (se 0.0167), Theorem 1 predicts +0.0000, z = +0.5; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.492
+  k=2: F_inf=1.000000 r_inf=0.246999 | sqrtT(r-r_inf): mean -0.0063 (se 0.0162), Theorem 1 predicts +0.0000, z = -0.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.502
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.7119 (se 0.0102), Theorem 1 predicts +1.7182, z = -0.6; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.791595; sqrtT(mean(1-r) - g) = -0.4290 (se 0.0111); Corollary 2(e) b(n) = -0.4295; z = +0.0; z against zero = -38.8; Proposition 3 floor coefficient -0.5383 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, ladder (3,2,1): w = [3.0, 2.0, 1.0], F_inf = 1.000000, r_inf = 0.308749, binding = cap, Z = [], K = [1]
+      F: simulated mean +0.0000 (se 0.0000), sd 0.0000; Phi'(G): mean +0.0000 (se 0.0000), sd 0.0000; z = +2.4, sd ratio nan
+      r: simulated mean +0.5722 (se 0.0152), sd 1.3636; R'(G):   mean +0.5710 (se 0.0022), sd 1.3717; z = +0.1, sd ratio 0.994
+  SPECIAL regular (3,1,1): w = [3.0, 1.0, 1.0], F_inf = 0.855452, r_inf = 0.422591, binding = [[[0], [1, 2]]], Z = [], K = []
+      F: simulated mean +0.0071 (se 0.0137), sd 1.2229; Phi'(G): mean +0.0008 (se 0.0019), sd 1.2215; z = +0.5, sd ratio 1.001
+      r: simulated mean +0.0073 (se 0.0110), sd 0.9854; R'(G):   mean -0.0003 (se 0.0015), sd 0.9768; z = +0.7, sd ratio 1.009
+=== n = 3, tau = 1, T = 1000000, 2000 ventures;  s_n = 0.24069, Pibar = 0.16766
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.6829 (se 0.0204), Theorem 1 predicts +1.7182, z = -1.7; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=1.000000 r_inf=0.308749 | sqrtT(r-r_inf): mean +0.0116 (se 0.0330), Theorem 1 predicts +0.0000, z = +0.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.495
+  k=2: F_inf=1.000000 r_inf=0.246999 | sqrtT(r-r_inf): mean +0.0008 (se 0.0325), Theorem 1 predicts +0.0000, z = +0.0; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.509
+  k=3: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +1.6829 (se 0.0204), Theorem 1 predicts +1.7182, z = -1.7; Prop 3 ceiling +2.1534 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.791595; sqrtT(mean(1-r) - g) = -0.4254 (se 0.0221); Corollary 2(e) b(n) = -0.4295; z = +0.2; z against zero = -19.2; Proposition 3 floor coefficient -0.5383 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, ladder (3,2,1): w = [3.0, 2.0, 1.0], F_inf = 1.000000, r_inf = 0.308749, binding = cap, Z = [], K = [1]
+      F: simulated mean +0.0000 (se 0.0000), sd 0.0000; Phi'(G): mean +0.0000 (se 0.0000), sd 0.0000; z = +4.3, sd ratio nan
+      r: simulated mean +0.5711 (se 0.0308), sd 1.3789; R'(G):   mean +0.5710 (se 0.0022), sd 1.3717; z = +0.0, sd ratio 1.005
+  SPECIAL regular (3,1,1): w = [3.0, 1.0, 1.0], F_inf = 0.855452, r_inf = 0.422591, binding = [[[0], [1, 2]]], Z = [], K = []
+      F: simulated mean -0.0288 (se 0.0270), sd 1.2071; Phi'(G): mean +0.0008 (se 0.0019), sd 1.2215; z = -1.1, sd ratio 0.988
+      r: simulated mean +0.0031 (se 0.0216), sd 0.9660; R'(G):   mean -0.0003 (se 0.0015), sd 0.9768; z = +0.2, sd ratio 0.989
+=== n = 4, tau = 0.0625, T = 100000, 8000 ventures;  s_n = 0.03810, Pibar = 0.01235
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +4.9208 (se 0.0237), Theorem 1 predicts +4.9210, z = -0.0; Prop 3 ceiling +6.1675 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.835441 r_inf=0.372184 | sqrtT(r-r_inf): mean -0.0984 (se 0.0223), Theorem 1 predicts +0.0000, z = -4.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.1565 (se 0.0280) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.524
+  k=2: F_inf=1.000000 r_inf=0.494993 | sqrtT(r-r_inf): mean -0.9471 (se 0.0363), Theorem 1 predicts +0.0000, z = -26.1; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -1.8855 (se 0.0229) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.594
+  k=3: F_inf=1.000000 r_inf=0.318210 | sqrtT(r-r_inf): mean -0.0258 (se 0.0359), Theorem 1 predicts +0.0000, z = -0.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.509
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +4.9208 (se 0.0237), Theorem 1 predicts +4.9210, z = -0.0; Prop 3 ceiling +6.1675 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.641779; sqrtT(mean(1-r) - g) = -0.2289 (se 0.0240); Corollary 2(e) b(n) = -0.6151; z = +16.1; z against zero = -9.5; Proposition 3 floor coefficient -0.7709 (the estimate must lie above it up to C/sqrtT)
+=== n = 4, tau = 1, T = 10, 40000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.9727 (se 0.0040), Theorem 1 predicts +2.5017, z = -384.3; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -1.8047 (se 0.0055) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.034
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean -0.1063 (se 0.0040), Theorem 1 predicts +0.0000, z = -26.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -1.4432 (se 0.0052) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.585
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean -0.4293 (se 0.0040), Theorem 1 predicts +0.0000, z = -106.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -1.8929 (se 0.0052) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.722
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean +0.0687 (se 0.0040), Theorem 1 predicts +0.0000, z = +17.2; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -1.8574 (se 0.0053) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.501
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +0.9727 (se 0.0040), Theorem 1 predicts +2.5017, z = -384.3; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -1.8047 (se 0.0055) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.034
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = +0.0488 (se 0.0039); Corollary 2(e) b(n) = -0.3127; z = +93.0; z against zero = +12.6; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -1.6301 (se 0.0052), sd 1.0428; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -283.2, sd ratio 0.673
+      r: simulated mean +0.0189 (se 0.0040), sd 0.8062; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = -253.3, sd ratio 0.681
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -1.5494 (se 0.0050), sd 0.9928; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -181.2, sd ratio 0.802
+      r: simulated mean -0.7325 (se 0.0041), sd 0.8130; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = -77.9, sd ratio 0.552
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -1.9065 (se 0.0052), sd 1.0387; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -242.4, sd ratio 1.177
+      r: simulated mean -0.5410 (se 0.0040), sd 0.8060; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = -51.1, sd ratio 0.451
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -1.0283 (se 0.0048), sd 0.9623; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -199.8, sd ratio 0.828
+      r: simulated mean -0.4496 (se 0.0041), sd 0.8121; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = -105.5, sd ratio 0.952
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -1.0546 (se 0.0047), sd 0.9424; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -208.7, sd ratio 0.811
+      r: simulated mean -0.4418 (se 0.0041), sd 0.8156; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = -200.3, sd ratio 0.834
+=== n = 4, tau = 1, T = 100, 40000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5270 (se 0.0057), Theorem 1 predicts +2.5017, z = +4.5; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.2050 (se 0.0028) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean +0.2813 (se 0.0052), Theorem 1 predicts +0.0000, z = +54.2; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.2488 (se 0.0064) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.392
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean -0.3383 (se 0.0064), Theorem 1 predicts +0.0000, z = -52.5; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -1.2012 (se 0.0057) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.610
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean +0.6868 (se 0.0065), Theorem 1 predicts +0.0000, z = +105.8; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.5310 (se 0.0043) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.316
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5270 (se 0.0057), Theorem 1 predicts +2.5017, z = +4.5; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.2050 (se 0.0028) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = -0.4310 (se 0.0048); Corollary 2(e) b(n) = -0.3127; z = -24.6; z against zero = -89.5; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -0.4672 (se 0.0060), sd 1.2033; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -72.1, sd ratio 0.777
+      r: simulated mean +0.9663 (se 0.0058), sd 1.1664; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = -29.1, sd ratio 0.985
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -0.9121 (se 0.0060), sd 1.2009; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -52.2, sd ratio 0.971
+      r: simulated mean -0.5196 (se 0.0059), sd 1.1781; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = -24.0, sd ratio 0.800
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -1.3748 (se 0.0059), sd 1.1755; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -127.8, sd ratio 1.332
+      r: simulated mean -0.5176 (se 0.0064), sd 1.2764; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = -32.7, sd ratio 0.714
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -0.2102 (se 0.0057), sd 1.1350; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -35.4, sd ratio 0.977
+      r: simulated mean -0.0620 (se 0.0042), sd 0.8445; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = -14.4, sd ratio 0.990
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -0.2659 (se 0.0055), sd 1.1040; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -45.9, sd ratio 0.950
+      r: simulated mean +0.2561 (se 0.0047), sd 0.9329; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = -35.7, sd ratio 0.954
+=== n = 4, tau = 1, T = 1000, 40000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5234 (se 0.0055), Theorem 1 predicts +2.5017, z = +4.0; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean -0.0244 (se 0.0052), Theorem 1 predicts +0.0000, z = -4.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0393 (se 0.0072) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.504
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean -0.2875 (se 0.0085), Theorem 1 predicts +0.0000, z = -33.9; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.7119 (se 0.0047) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.559
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean +0.0950 (se 0.0081), Theorem 1 predicts +0.0000, z = +11.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0011 (se 0.0002) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.489
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5234 (se 0.0055), Theorem 1 predicts +2.5017, z = +4.0; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = -0.2253 (se 0.0056); Corollary 2(e) b(n) = -0.3127; z = +15.6; z against zero = -40.2; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -0.0511 (se 0.0075), sd 1.4942; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -6.7, sd ratio 0.964
+      r: simulated mean +1.1355 (se 0.0060), sd 1.1958; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = -1.5, sd ratio 1.010
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -0.7172 (se 0.0063), sd 1.2584; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -20.4, sd ratio 1.017
+      r: simulated mean -0.4366 (se 0.0068), sd 1.3521; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = -9.6, sd ratio 0.919
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -1.2298 (se 0.0057), sd 1.1464; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -106.3, sd ratio 1.299
+      r: simulated mean -0.5751 (se 0.0079), sd 1.5856; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = -33.9, sd ratio 0.887
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -0.0690 (se 0.0056), sd 1.1203; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -11.9, sd ratio 0.964
+      r: simulated mean -0.0375 (se 0.0042), sd 0.8455; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = -8.8, sd ratio 0.991
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -0.0690 (se 0.0056), sd 1.1203; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -11.9, sd ratio 0.964
+      r: simulated mean +0.4030 (se 0.0049), sd 0.9721; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = -5.6, sd ratio 0.995
+=== n = 4, tau = 1, T = 10000, 40000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5076 (se 0.0054), Theorem 1 predicts +2.5017, z = +1.1; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean -0.0142 (se 0.0052), Theorem 1 predicts +0.0000, z = -2.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0032 (se 0.0073) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.502
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean -0.0287 (se 0.0096), Theorem 1 predicts +0.0000, z = -3.0; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0726 (se 0.0015) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.503
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean +0.0108 (se 0.0082), Theorem 1 predicts +0.0000, z = +1.3; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.497
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5076 (se 0.0054), Theorem 1 predicts +2.5017, z = +1.1; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean -0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = -0.3018 (se 0.0060); Corollary 2(e) b(n) = -0.3127; z = +1.8; z against zero = -50.2; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -0.0035 (se 0.0077), sd 1.5477; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -0.6, sd ratio 0.999
+      r: simulated mean +1.1334 (se 0.0059), sd 1.1834; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = -1.8, sd ratio 1.000
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -0.6022 (se 0.0062), sd 1.2375; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -3.0, sd ratio 1.000
+      r: simulated mean -0.3899 (se 0.0072), sd 1.4395; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = -2.9, sd ratio 0.978
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -0.9228 (se 0.0051), sd 1.0188; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -60.6, sd ratio 1.155
+      r: simulated mean -0.4538 (se 0.0085), sd 1.6900; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = -18.4, sd ratio 0.946
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -0.0026 (se 0.0058), sd 1.1607; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -0.6, sd ratio 0.999
+      r: simulated mean -0.0085 (se 0.0043), sd 0.8560; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = -2.3, sd ratio 1.003
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -0.0026 (se 0.0058), sd 1.1607; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -0.6, sd ratio 0.999
+      r: simulated mean +0.4206 (se 0.0049), sd 0.9843; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = -2.1, sd ratio 1.007
+=== n = 4, tau = 1, T = 100000, 8000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5040 (se 0.0121), Theorem 1 predicts +2.5017, z = +0.2; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean +0.0078 (se 0.0115), Theorem 1 predicts +0.0000, z = +0.7; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0030 (se 0.0162) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.494
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean +0.0194 (se 0.0218), Theorem 1 predicts +0.0000, z = +0.9; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.493
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean -0.0068 (se 0.0183), Theorem 1 predicts +0.0000, z = -0.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.503
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.5040 (se 0.0121), Theorem 1 predicts +2.5017, z = +0.2; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = -0.3205 (se 0.0135); Corollary 2(e) b(n) = -0.3127; z = -0.6; z against zero = -23.8; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -0.0032 (se 0.0172), sd 1.5412; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -0.3, sd ratio 0.995
+      r: simulated mean +1.1540 (se 0.0133), sd 1.1868; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = +0.7, sd ratio 1.002
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -0.5935 (se 0.0136), sd 1.2161; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -0.8, sd ratio 0.983
+      r: simulated mean -0.3618 (se 0.0164), sd 1.4702; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = +0.4, sd ratio 0.999
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -0.6235 (se 0.0097), sd 0.8691; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -2.1, sd ratio 0.985
+      r: simulated mean -0.2853 (se 0.0198), sd 1.7680; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = +0.2, sd ratio 0.989
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -0.0024 (se 0.0129), sd 1.1559; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -0.3, sd ratio 0.995
+      r: simulated mean +0.0092 (se 0.0095), sd 0.8480; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = +0.8, sd ratio 0.994
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -0.0024 (se 0.0129), sd 1.1559; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -0.3, sd ratio 0.995
+      r: simulated mean +0.4407 (se 0.0110), sd 0.9825; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = +0.8, sd ratio 1.005
+=== n = 4, tau = 1, T = 1000000, 4000 ventures;  s_n = 0.27518, Pibar = 0.17553
+  k=0: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.4688 (se 0.0167), Theorem 1 predicts +2.5017, z = -2.0; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  k=1: F_inf=0.857122 r_inf=0.346177 | sqrtT(r-r_inf): mean +0.0211 (se 0.0162), Theorem 1 predicts +0.0000, z = +1.3; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean -0.0384 (se 0.0228) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.495
+  k=2: F_inf=1.000000 r_inf=0.448758 | sqrtT(r-r_inf): mean +0.0106 (se 0.0304), Theorem 1 predicts +0.0000, z = +0.3; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.499
+  k=3: F_inf=1.000000 r_inf=0.288488 | sqrtT(r-r_inf): mean +0.0101 (se 0.0255), Theorem 1 predicts +0.0000, z = +0.4; Prop 3 ceiling +0.0000 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.501
+  k=4: F_inf=1.000000 r_inf=0.000000 | sqrtT(r-r_inf): mean +2.4688 (se 0.0167), Theorem 1 predicts +2.5017, z = -2.0; Prop 3 ceiling +3.1354 + C/sqrtT | sqrtT(F-F_inf): mean +0.0000 (se 0.0000) [Prop 3(a): <= C/sqrtT] | share r<r_inf 0.000
+  UNIFORM ON {1,2}: g(n) = 0.673050; sqrtT(mean(1-r) - g) = -0.3204 (se 0.0189); Corollary 2(e) b(n) = -0.3127; z = -0.4; z against zero = -16.9; Proposition 3 floor coefficient -0.3919 (the estimate must lie above it up to C/sqrtT)
+  SPECIAL kink, one member at the mean: w = [3.0, 2.0, 1.0, 2.0], F_inf = 0.914263, r_inf = 0.307713, binding = [[[0], [1, 2, 3]]], Z = [], K = [1, 3]
+      F: simulated mean -0.0409 (se 0.0243), sd 1.5376; Phi'(G): mean +0.0013 (se 0.0025), sd 1.5495; z = -1.7, sd ratio 0.992
+      r: simulated mean +1.1317 (se 0.0185), sd 1.1688; R'(G):   mean +1.1447 (se 0.0019), sd 1.1840; z = -0.7, sd ratio 0.987
+  SPECIAL tie of two cuts: w = [3.0, 2.575767, 1.0, 1.0], F_inf = 0.865781, r_inf = 0.550154, binding = [[[0], [1, 2, 3]], [[0, 1], [2, 3]]], Z = [], K = []
+      F: simulated mean -0.6117 (se 0.0196), sd 1.2385; Phi'(G): mean -0.5825 (se 0.0020), sd 1.2374; z = -1.5, sd ratio 1.001
+      r: simulated mean -0.3745 (se 0.0226), sd 1.4299; R'(G):   mean -0.3677 (se 0.0023), sd 1.4718; z = -0.3, sd ratio 0.972
+  SPECIAL boundary, two values: w = [2.126422, 2.126422, 1.0, 1.0], F_inf = 1.000000, r_inf = 0.485051, binding = cap, Z = [[2, 3]], K = []
+      F: simulated mean -0.6163 (se 0.0141), sd 0.8949; Phi'(G): mean -0.6029 (se 0.0014), sd 0.8823; z = -0.9, sd ratio 1.014
+      r: simulated mean -0.2878 (se 0.0276), sd 1.7433; R'(G):   mean -0.2895 (se 0.0028), sd 1.7870; z = +0.1, sd ratio 0.976
+  SPECIAL regular, F<1: w = [3.0, 1.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = []
+      F: simulated mean -0.0307 (se 0.0182), sd 1.1532; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -1.7, sd ratio 0.992
+      r: simulated mean +0.0160 (se 0.0133), sd 0.8434; R'(G):   mean +0.0016 (se 0.0013), sd 0.8531; z = +1.1, sd ratio 0.989
+  SPECIAL three values, one member at the mean: w = [4.0, 2.0, 1.0, 1.0], F_inf = 0.685698, r_inf = 0.461569, binding = [[[0], [1, 2, 3]]], Z = [], K = [1]
+      F: simulated mean -0.0307 (se 0.0182), sd 1.1532; Phi'(G): mean +0.0010 (se 0.0018), sd 1.1621; z = -1.7, sd ratio 0.992
+      r: simulated mean +0.4247 (se 0.0151), sd 0.9577; R'(G):   mean +0.4315 (se 0.0015), sd 0.9775; z = -0.4, sd ratio 0.980

@@ -1,0 +1,60 @@
+approach_structure.py. Deterministic evaluation, not a proof.
+
+Check 1. Optimal dual face at the limit game by linear programs, n = 6..11.
+  profiles x tau: 1485; with F_inf < 1 and one active size: 1385
+  largest strong-duality error (relative): 8.30e-15
+  smallest uniqueness gap (relative to h(n)): 6.229e-07  at n = 11, tau = 0.0625, kind two-level
+  by n: 6: 237 tested, min gap 6.49e-06, 7: 267 tested, min gap 2.53e-06, 8: 281 tested, min gap 1.00e-06, 9: 288 tested, min gap 1.09e-06, 10: 288 tested, min gap 9.51e-07, 11: 24 tested, min gap 6.23e-07
+  verdict: a unique binding collection in every tested profile: True
+
+Check 2. Proposition 58(a) (prop:gnw(a)), the minimizing size over all t.
+  weights (1.0, 2.0): 7080 profiles x tau, 6612 with F_inf < 1; binding cut splits a class: 0; several active sizes: 0; smallest gap to the second-best size 2.40e-03 at {'n': 60, 'composition': [44, 16], 'tau': 0.0625, 'F_inf': 0.10297345390210366}; smallest relative distance to a boundary case among the profiles with F_inf = 1: 4.27e-06; profiles with F_inf < 1 in which some top-t complement is worth exactly its target (no effect on Theorem 1): 5, for example {'n': 16, 'composition': [12, 4], 'tau': 4.0, 'F_inf': 0.4200405754145776, 'size_t': 11}
+  weights (1.0, 2.0, 3.0): 11396 profiles x tau, 10784 with F_inf < 1; binding cut splits a class: 0; several active sizes: 0; smallest gap to the second-best size 1.09e-05 at {'n': 18, 'composition': [4, 13, 1], 'tau': 4.0, 'F_inf': 0.6652943916997012}; smallest relative distance to a boundary case among the profiles with F_inf = 1: 2.66e-05; profiles with F_inf < 1 in which some top-t complement is worth exactly its target (no effect on Theorem 1): 9, for example {'n': 16, 'composition': [0, 4, 12], 'tau': 4.0, 'F_inf': 0.9789385209950134, 'size_t': 11}
+  weights (1.0, 2.0, 5.0): 3668 profiles x tau, 3444 with F_inf < 1; binding cut splits a class: 0; several active sizes: 0; smallest gap to the second-best size 2.05e-04 at {'n': 15, 'composition': [11, 1, 3], 'tau': 0.0625, 'F_inf': 0.18353391060617058}; smallest relative distance to a boundary case among the profiles with F_inf = 1: 5.97e-05; profiles with F_inf < 1 in which some top-t complement is worth exactly its target (no effect on Theorem 1): 2, for example {'n': 16, 'composition': [12, 4, 0], 'tau': 4.0, 'F_inf': 0.4200405754145776, 'size_t': 11}
+  weights (1.0, 3.0, 4.0): 3668 profiles x tau, 3277 with F_inf < 1; binding cut splits a class: 0; several active sizes: 0; smallest gap to the second-best size 1.21e-07 at {'n': 16, 'composition': [6, 1, 9], 'tau': 0.0625, 'F_inf': 0.25295745176780904}; smallest relative distance to a boundary case among the profiles with F_inf = 1: 5.97e-05; profiles with F_inf < 1 in which some top-t complement is worth exactly its target (no effect on Theorem 1): 3, for example {'n': 16, 'composition': [1, 9, 6], 'tau': 4.0, 'F_inf': 0.653405530725185, 'size_t': 11}
+  verdict: no binding cut splits a class of equal weights: True
+
+Check 3. Weights uniform on {1, 2}, tau = 1/16 (the stored simulations), n = 2..40.
+  n: regimes over k = 0..n | interior k with F_inf = 1 | smallest boundary margin |p_H - psi|/h(n) | smallest gap to the second-best size
+   2: {'kink': 2, 'regular': 1} | 1 | 3.333e-01 | inf
+   3: {'kink': 2, 'regular': 2} | 2 | 1.256e-03 | inf
+   4: {'kink': 2, 'regular': 3} | 2 | 6.290e-04 | inf
+   5: {'kink': 2, 'regular': 4} | 2 | 3.777e-04 | 9.530e-02
+   6: {'kink': 2, 'regular': 5} | 2 | 2.519e-04 | 6.730e-02
+   7: {'kink': 2, 'regular': 6} | 2 | 1.800e-04 | 5.200e-02
+   8: {'kink': 2, 'regular': 7} | 2 | 1.350e-04 | 4.238e-02
+   9: {'kink': 2, 'regular': 8} | 2 | 1.051e-04 | 3.580e-02
+  10: {'kink': 2, 'regular': 9} | 2 | 8.406e-05 | 3.100e-02
+  11: {'kink': 2, 'regular': 10} | 2 | 6.879e-05 | 2.736e-02
+  12: {'kink': 2, 'regular': 11} | 2 | 5.733e-05 | 2.451e-02
+  13: {'kink': 2, 'regular': 12} | 2 | 4.851e-05 | 2.220e-02
+  14: {'kink': 2, 'regular': 13} | 2 | 4.159e-05 | 2.031e-02
+  15: {'kink': 2, 'regular': 14} | 2 | 3.604e-05 | 1.872e-02
+  16: {'kink': 2, 'regular': 15} | 2 | 3.154e-05 | 1.737e-02
+  17: {'kink': 2, 'regular': 16} | 2 | 2.783e-05 | 1.622e-02
+  18: {'kink': 2, 'regular': 17} | 2 | 2.474e-05 | 1.521e-02
+  19: {'kink': 2, 'regular': 18} | 2 | 2.214e-05 | 1.433e-02
+  20: {'kink': 2, 'regular': 19} | 2 | 1.992e-05 | 1.354e-02
+  21: {'kink': 2, 'regular': 20} | 2 | 1.803e-05 | 1.285e-02
+  22: {'kink': 2, 'regular': 21} | 2 | 1.639e-05 | 1.223e-02
+  23: {'kink': 2, 'regular': 22} | 2 | 1.496e-05 | 1.166e-02
+  24: {'kink': 2, 'regular': 23} | 2 | 1.372e-05 | 1.116e-02
+  25: {'kink': 2, 'regular': 24} | 2 | 1.262e-05 | 1.069e-02
+  26: {'kink': 2, 'regular': 25} | 2 | 1.165e-05 | 1.027e-02
+  27: {'kink': 2, 'regular': 26} | 2 | 1.079e-05 | 9.882e-03
+  28: {'kink': 2, 'regular': 27} | 2 | 1.002e-05 | 9.524e-03
+  29: {'kink': 2, 'regular': 28} | 2 | 9.326e-06 | 9.194e-03
+  30: {'kink': 2, 'regular': 29} | 2 | 8.705e-06 | 8.888e-03
+  31: {'kink': 2, 'regular': 30} | 2 | 8.143e-06 | 8.604e-03
+  32: {'kink': 2, 'regular': 31} | 2 | 7.634e-06 | 8.178e-03
+  33: {'kink': 2, 'regular': 32} | 2 | 7.172e-06 | 7.713e-03
+  34: {'kink': 2, 'regular': 33} | 2 | 6.750e-06 | 7.277e-03
+  35: {'kink': 2, 'regular': 34} | 2 | 6.364e-06 | 6.874e-03
+  36: {'kink': 2, 'regular': 35} | 2 | 6.011e-06 | 6.511e-03
+  37: {'kink': 2, 'regular': 36} | 2 | 5.686e-06 | 6.179e-03
+  38: {'kink': 2, 'regular': 37} | 2 | 5.387e-06 | 5.861e-03
+  39: {'kink': 2, 'regular': 38} | 2 | 5.111e-06 | 5.571e-03
+  40: {'kink': 2, 'regular': 39} | 2 | 4.855e-06 | 5.307e-03
+  verdict: every profile with 1 <= k <= n-1 is regular and the two equal-weight profiles are kinks: True
+
+Runtime 10.16 s.

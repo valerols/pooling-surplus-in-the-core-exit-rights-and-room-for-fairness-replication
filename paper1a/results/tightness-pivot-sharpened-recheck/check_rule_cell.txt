@@ -1,0 +1,5 @@
+theta 1.0: min over lam of T log Mmem = -7.5345 at lam 1.193; q_K = k exp(.) = 2.672e-03 (share 0.001, rule threshold 0.98 x 0.001)
+theta 0.75: min over lam of T log Mmem = -8.3442 at lam 1.254; q_K = k exp(.) = 1.189e-03 (share 0.001, rule threshold 0.98 x 0.001)
+theta 0.5: min over lam of T log Mmem = -9.1535 at lam 1.319; q_K = k exp(.) = 5.292e-04 (share 0.001, rule threshold 0.98 x 0.001)
+Cross-check against the record at theta = 1/2: q_K certified upper bound in fixed.jsonl is read below.
+record: theta 1/2, q_K <= 5.292e-04 at lam_K 1.320

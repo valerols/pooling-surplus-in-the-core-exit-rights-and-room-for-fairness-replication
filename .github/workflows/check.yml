@@ -1,0 +1,22 @@
+# Runs on every push to the public repository of the package: the checks of the package and the smoke mode of the
+# master script (the items that format saved records, under a minute). It fails if a generated file is not
+# reproduced byte for byte.
+# The repository uses SHA-256 object names. The step "checkout" clones it with git itself, which reads the object
+# format from the server, instead of the action actions/checkout, which initialises a SHA-1 repository first.
+name: check
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        run: |
+          git clone --no-tags "https://github.com/${{ github.repository }}.git" .
+          git checkout --detach "${{ github.sha }}"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python paper1a/replication/check_package.py --manifest
+      - run: python paper1a/replication/check_package.py
+      - run: python run_all.py --mode smoke

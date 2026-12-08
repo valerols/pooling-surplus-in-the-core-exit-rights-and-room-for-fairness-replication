@@ -1,0 +1,65 @@
+parsed 36 rows of Table 1 and 12 rows of Table 2 from the note
+
+Table 1 (fixed k = floor(n/2)): recomputed total from stored enclosures, against record and note
+  (10, 8760, '1/16'): total recomputed <= 0.047561874 (record 0.047561874, rel. diff 5.8e-15), <= 1/20: True; floor 0.500783 printed 0.5007; note row checks all agree
+  (10, 2000, '1/16'): total recomputed <= 0.047653214 (record 0.047653214, rel. diff 1.7e-15), <= 1/20: True; floor 0.243552 printed 0.2435; note row checks all agree
+  (10, 4000, '1/16'): total recomputed <= 0.048479280 (record 0.048479280, rel. diff 2.9e-15), <= 1/20: True; floor 0.364015 printed 0.3640; note row checks all agree
+  (15, 8760, '1/16'): total recomputed <= 0.047419737 (record 0.047419737, rel. diff 1.2e-14), <= 1/20: True; floor 0.472811 printed 0.4728; note row checks all agree
+  (15, 2000, '1/16'): total recomputed <= 0.048662905 (record 0.048662905, rel. diff 1.7e-15), <= 1/20: True; floor 0.164803 printed 0.1648; note row checks all agree
+  (15, 4000, '1/16'): total recomputed <= 0.046963515 (record 0.046963515, rel. diff 1.5e-15), <= 1/20: True; floor 0.341527 printed 0.3415; note row checks all agree
+  (20, 4000, '1/16'): total recomputed <= 0.046681155 (record 0.046681155, rel. diff 5.9e-15), <= 1/20: True; floor 0.257274 printed 0.2572; note row checks all agree
+  (20, 8760, '1/16'): total recomputed <= 0.046114299 (record 0.046114299, rel. diff 1.2e-14), <= 1/20: True; floor 0.424171 printed 0.4241; note row checks all agree
+  (25, 2000, '1/16'): no floor in record; note row agrees; before None
+  (20, 2000, '1/16'): total recomputed <= 0.047782257 (record 0.047782257, rel. diff 3.5e-15), <= 1/20: True; floor 0.052084 printed 0.0520; note row checks all agree
+  (30, 2000, '1/16'): no floor in record; note row agrees; before None
+  (25, 4000, '1/16'): total recomputed <= 0.047103372 (record 0.047103372, rel. diff 5.9e-15), <= 1/20: True; floor 0.171017 printed 0.1710; note row checks all agree
+  (25, 8760, '1/16'): total recomputed <= 0.045264695 (record 0.045264695, rel. diff 1.2e-14), <= 1/20: True; floor 0.366063 printed 0.3660; note row checks all agree
+  (40, 2000, '1/16'): no floor in record; note row agrees; before None
+  (40, 4000, '1/16'): no floor in record; note row agrees; before None
+  (30, 4000, '1/16'): total recomputed <= 0.047860174 (record 0.047860174, rel. diff 0.0e+00), <= 1/20: True; floor 0.093314 printed 0.0933; note row checks all agree
+  (30, 8760, '1/16'): total recomputed <= 0.046706536 (record 0.046706536, rel. diff 3.0e-15), <= 1/20: True; floor 0.309887 printed 0.3098; note row checks all agree
+  (40, 8760, '1/16'): total recomputed <= 0.045533807 (record 0.045533807, rel. diff 5.9e-15), <= 1/20: True; floor 0.202803 printed 0.2028; note row checks all agree
+  (10, 2000, '1'): total recomputed <= 0.048124799 (record 0.048124799, rel. diff 0.0e+00), <= 1/20: True; floor 0.455538 printed 0.4555; note row checks all agree
+  (10, 4000, '1'): total recomputed <= 0.045454874 (record 0.045454874, rel. diff 0.0e+00), <= 1/20: True; floor 0.507827 printed 0.5078; note row checks all agree
+  (10, 8760, '1'): total recomputed <= 0.047601875 (record 0.047601875, rel. diff 0.0e+00), <= 1/20: True; floor 0.547840 printed 0.5478; note row checks all agree
+  (15, 2000, '1'): total recomputed <= 0.046734755 (record 0.046734755, rel. diff 0.0e+00), <= 1/20: True; floor 0.439495 printed 0.4394; note row checks all agree
+  (15, 4000, '1'): total recomputed <= 0.044713244 (record 0.044713244, rel. diff 0.0e+00), <= 1/20: True; floor 0.523242 printed 0.5232; note row checks all agree
+  (15, 8760, '1'): total recomputed <= 0.046217908 (record 0.046217908, rel. diff 0.0e+00), <= 1/20: True; floor 0.580072 printed 0.5800; note row checks all agree
+  (20, 2000, '1'): total recomputed <= 0.046184170 (record 0.046184170, rel. diff 0.0e+00), <= 1/20: True; floor 0.394563 printed 0.3945; note row checks all agree
+  (20, 4000, '1'): total recomputed <= 0.046376066 (record 0.046376066, rel. diff 6.0e-15), <= 1/20: True; floor 0.503778 printed 0.5037; note row checks all agree
+  (20, 8760, '1'): total recomputed <= 0.047297572 (record 0.047297572, rel. diff 5.9e-15), <= 1/20: True; floor 0.593330 printed 0.5933; note row checks all agree
+  (25, 2000, '1'): total recomputed <= 0.046810657 (record 0.046810657, rel. diff 0.0e+00), <= 1/20: True; floor 0.338055 printed 0.3380; note row checks all agree
+  (25, 4000, '1'): total recomputed <= 0.047434217 (record 0.047434217, rel. diff 0.0e+00), <= 1/20: True; floor 0.466030 printed 0.4660; note row checks all agree
+  (25, 8760, '1'): total recomputed <= 0.045672397 (record 0.045672397, rel. diff 0.0e+00), <= 1/20: True; floor 0.574915 printed 0.5749; note row checks all agree
+  (30, 2000, '1'): total recomputed <= 0.047460536 (record 0.047460536, rel. diff 0.0e+00), <= 1/20: True; floor 0.281841 printed 0.2818; note row checks all agree
+  (30, 4000, '1'): total recomputed <= 0.046346930 (record 0.046346930, rel. diff 0.0e+00), <= 1/20: True; floor 0.426546 printed 0.4265; note row checks all agree
+  (30, 8760, '1'): total recomputed <= 0.047293217 (record 0.047293217, rel. diff 0.0e+00), <= 1/20: True; floor 0.550803 printed 0.5508; note row checks all agree
+  (40, 2000, '1'): total recomputed <= 0.046845227 (record 0.046845227, rel. diff 0.0e+00), <= 1/20: True; floor 0.174356 printed 0.1743; note row checks all agree
+  (40, 4000, '1'): total recomputed <= 0.046065659 (record 0.046065659, rel. diff 5.9e-15), <= 1/20: True; floor 0.345634 printed 0.3456; note row checks all agree
+  (40, 8760, '1'): total recomputed <= 0.042809698 (record 0.042809698, rel. diff 1.3e-14), <= 1/20: True; floor 0.492721 printed 0.4927; note row checks all agree
+  largest relative difference of a recomputed group term from its stored term_upper: 0.0e+00
+  rows with a disagreement or a total above 1/20: none
+  printed floor against 'before': higher in 29, lower in 1
+  certified totals between 0.042810 and 0.048663 (rounded up); cells with a floor: 32
+  'before' (certification record): 30 cells, groups' certified share between 0.0023 and 0.0122
+  Section 1, T = 8760, tau = 1/16: now 0.5007, 0.4728, 0.4241, 0.3660, 0.3098, 0.2028; before 0.4869, 0.4572, 0.4059, 0.3471, 0.2877, 0.1788
+  Section 1, T = 8760, tau = 1: now 0.5478, 0.5800, 0.5933, 0.5749, 0.5508, 0.4927; before 0.5340, 0.5618, 0.5756, 0.5651, 0.5399, 0.4824
+
+Table 2 (weights uniform on {1, 2}, T = 8760): KK, weights, totals, floors
+  (10, '1/16'): KK 2..8, Pr out 0.021484; total recomputed <= 0.045062577 (record 0.045062577); <= 1/20: True; uniform floor 0.3066 at k = [8]; f(k): 0.4102, 0.4908, 0.3066; theta<1: ['7 (0)', '8 (0)']; note row all agree
+  (15, '1/16'): KK 3..12, Pr out 0.007385; total recomputed <= 0.041126318 (record 0.041126318); <= 1/20: True; uniform floor 0.3509 at k = [12]; f(k): 0.4217, 0.4658, 0.3509; theta<1: ['10 (1/2)', '11 (0)', '12 (0)']; note row all agree
+  (20, '1/16'): KK 5..15, Pr out 0.011818; total recomputed <= 0.041147643 (record 0.041147643); <= 1/20: True; uniform floor 0.3553 at k = [15]; f(k): 0.3966, 0.4152, 0.3553; theta<1: ['14 (1/4)', '15 (0)']; note row all agree
+  (25, '1/16'): KK 7..18, Pr out 0.014633; total recomputed <= 0.040835079 (record 0.040835079); <= 1/20: True; uniform floor 0.3311 at k = [18]; f(k): 0.3478, 0.3556, 0.3311; theta<1: ['18 (1/4)']; note row all agree
+  (30, '1/16'): KK 9..21, Pr out 0.016125; total recomputed <= 0.040490846 (record 0.040490846); <= 1/20: True; uniform floor 0.2940 at k = [9]; f(k): 0.2940, 0.2980, 0.3015; theta<1: []; note row all agree
+  (10, '1'): KK 2..8, Pr out 0.021484; total recomputed <= 0.042081177 (record 0.042081177); <= 1/20: True; uniform floor 0.3609 at k = [8]; f(k): 0.4395, 0.5413, 0.3609; theta<1: ['7 (3/4)', '8 (1/4)']; note row all agree
+  (40, '1/16'): KK 13..27, Pr out 0.016589; total recomputed <= 0.040725385 (record 0.040725385); <= 1/20: True; uniform floor 0.1904 at k = [13]; f(k): 0.1904, 0.1913, 0.1924; theta<1: []; note row all agree
+  (15, '1'): KK 3..12, Pr out 0.007385; total recomputed <= 0.038910780 (record 0.038910780); <= 1/20: True; uniform floor 0.4814 at k = [12]; f(k): 0.5025, 0.5755, 0.4814; theta<1: ['12 (1/2)']; note row all agree
+  (20, '1'): KK 5..15, Pr out 0.011818; total recomputed <= 0.039332948 (record 0.039332948); <= 1/20: True; uniform floor 0.5465 at k = [5]; f(k): 0.5465, 0.5881, 0.6075; theta<1: []; note row all agree
+  (25, '1'): KK 7..18, Pr out 0.014633; total recomputed <= 0.038557501 (record 0.038557501); <= 1/20: True; uniform floor 0.5460 at k = [7]; f(k): 0.5460, 0.5692, 0.5846; theta<1: []; note row all agree
+  (30, '1'): KK 9..21, Pr out 0.016125; total recomputed <= 0.039624534 (record 0.039624534); <= 1/20: True; uniform floor 0.5289 at k = [9]; f(k): 0.5289, 0.5448, 0.5550; theta<1: []; note row all agree
+  (40, '1'): KK 13..27, Pr out 0.016589; total recomputed <= 0.039208357 (record 0.039208357); <= 1/20: True; uniform floor 0.4798 at k = [13]; f(k): 0.4798, 0.4873, 0.4932; theta<1: []; note row all agree
+  rows with a disagreement or a total above 1/20: none
+  floor at floor(n/2) minus uniform floor (truncated values): smallest 0.0009 at (40, '1/16'), largest 0.1842 at (10, '1/16'); all: [(0.0009, (40, '1/16')), (0.004, (30, '1/16')), (0.0075, (40, '1')), (0.0159, (30, '1')), (0.0232, (25, '1')), (0.0245, (25, '1/16')), (0.0416, (20, '1')), (0.0599, (20, '1/16')), (0.0941, (15, '1')), (0.1149, (15, '1/16')), (0.1804, (10, '1')), (0.1842, (10, '1/16'))]
+  Pr(k in {1, n - 1}) at n = 10: 0.01953
+
+Chernoff parameters in the two records: 1225, smallest 0.0255 (group 0.0537, rho 0.0255, member 0.0949)

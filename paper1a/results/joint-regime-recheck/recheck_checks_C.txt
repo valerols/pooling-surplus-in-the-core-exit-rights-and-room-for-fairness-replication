@@ -1,0 +1,1 @@
+Part C {'lemmaG_viol': 0, 'prop6_viol': 0, 'trials': 240, 'max_lemmaG_excess': np.float64(1.7763568394002505e-15)}

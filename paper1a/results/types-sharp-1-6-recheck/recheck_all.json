@@ -1,0 +1,1601 @@
+{
+ "script": "paper1a/results/types-sharp-1-6-recheck/recheck.py",
+ "master_seed": [
+  2026,
+  12,
+  2,
+  1,
+  6
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "mpmath": "1.3.0"
+ },
+ "R1_R2": {
+  "identity rel err": 5.441253147360979e-39,
+  "O1 slack cosh form": 0.0,
+  "O1 slack s^2 form": 0.0,
+  "E[w_J] <= exp(5p) slack": 0.0,
+  "O2 first bound slack (all s)": 0.0013091751991620901,
+  "O2 second bound slack": 0.0024906613124518746,
+  "largest E[w_J] / (e^p (1+4p))": 1.0,
+  "M values": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   40,
+   50,
+   75,
+   100,
+   150,
+   200
+  ],
+  "what": "identity on s in [-2, 2]; bounds on |s| <= 1/4 and at tanh^2 s = 1/16; slacks are right side minus left side of the logarithmic forms; zero slack occurs at s = 0",
+  "pass": true,
+  "seconds": 7.3
+ },
+ "R3": {
+  "rows": [
+   {
+    "n": 12,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.4274915595769228,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0909090909090908,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4329004329004329,
+      2.085590843055487
+     ],
+     [
+      0.25,
+      0.4329004329004329,
+      4.293130733318155
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 12.251163789251136,
+    "sum n_k^2/(n_k-1) / n": 1.0909090909090908
+   },
+   {
+    "n": 12,
+    "structure": "Theorem 2 blocks",
+    "K": 3,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.8047189562170501,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.3333333333333333,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4074074074074074,
+      2.654770976530954
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 15.324458884975146,
+    "sum n_k^2/(n_k-1) / n": 1.3333333333333333
+   },
+   {
+    "n": 12,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 6,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 2.0,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 17.634783550063364,
+    "sum n_k^2/(n_k-1) / n": 2.0
+   },
+   {
+    "n": 12,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 4,
+    "odd blocks": 2,
+    "gamma": 0.7777777777777778,
+    "kap": 0.9241962407465938,
+    "mean X": 0.6666666666666666,
+    "sum over odd blocks of 1/n_k": 0.6666666666666666,
+    "Var X / n": 1.3703703703703705,
+    "smallest slack Lemma O (log)": 0.5697850564687038,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.37962962962962965,
+      5.697674073781877
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 16.06503911876972
+   },
+   {
+    "n": 12,
+    "structure": "random sizes 2..12",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.4274915595769228,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0909090909090908,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4329004329004329,
+      2.085590843055487
+     ],
+     [
+      0.25,
+      0.4329004329004329,
+      4.293130733318155
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 12.251163789251136,
+    "sum n_k^2/(n_k-1) / n": 1.0909090909090908
+   },
+   {
+    "n": 13,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.07692307692307693,
+    "kap": 0.406008819940809,
+    "mean X": 0.07692307692307693,
+    "sum over odd blocks of 1/n_k": 0.07692307692307693,
+    "Var X / n": 1.070550751024124,
+    "smallest slack Lemma O (log)": 0.07385593285315904,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.0,
+      2.1559044671365073
+     ],
+     [
+      0.25,
+      0.0,
+      3.986551908627208
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 12.532250375865711
+   },
+   {
+    "n": 13,
+    "structure": "Theorem 2 blocks",
+    "K": 3,
+    "odd blocks": 1,
+    "gamma": 0.2,
+    "kap": 0.7726045078023099,
+    "mean X": 0.2,
+    "sum over odd blocks of 1/n_k": 0.2,
+    "Var X / n": 1.2635897435897436,
+    "smallest slack Lemma O (log)": 0.1818971133032117,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.0,
+      2.8788311658793257
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 15.736347069467472
+   },
+   {
+    "n": 13,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 6,
+    "odd blocks": 1,
+    "gamma": 0.3333333333333333,
+    "kap": 1.0640118553277405,
+    "mean X": 0.3333333333333333,
+    "sum over odd blocks of 1/n_k": 0.3333333333333333,
+    "Var X / n": 1.811965811965812,
+    "smallest slack Lemma O (log)": 0.2873768921410676,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 18.20288674731575
+   },
+   {
+    "n": 13,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 4,
+    "odd blocks": 3,
+    "gamma": 1.1333333333333333,
+    "kap": 0.8904116818069695,
+    "mean X": 0.8666666666666667,
+    "sum over odd blocks of 1/n_k": 0.8666666666666667,
+    "Var X / n": 1.2977777777777777,
+    "smallest slack Lemma O (log)": 0.7472820142942076,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.0,
+      5.781239339695741
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 16.574693150968102
+   },
+   {
+    "n": 13,
+    "structure": "random sizes 2..12",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.07692307692307693,
+    "kap": 0.406008819940809,
+    "mean X": 0.07692307692307693,
+    "sum over odd blocks of 1/n_k": 0.07692307692307693,
+    "Var X / n": 1.070550751024124,
+    "smallest slack Lemma O (log)": 0.07385593285315904,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.0,
+      2.1559044671365073
+     ],
+     [
+      0.25,
+      0.0,
+      3.986551908627208
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 12.532250375865711
+   },
+   {
+    "n": 40,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.18567860333521538,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0256410256410255,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.24762886543609086,
+      1.6899619668982417
+     ],
+     [
+      0.25,
+      0.24762886543609086,
+      2.1682545903744423
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 17.25681973967128,
+    "sum n_k^2/(n_k-1) / n": 1.0256410256410255
+   },
+   {
+    "n": 40,
+    "structure": "Theorem 2 blocks",
+    "K": 10,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.8047189562170501,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.3333333333333333,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.21886001191806803,
+      2.361003286869544
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 34.28662175397479,
+    "sum n_k^2/(n_k-1) / n": 1.3333333333333333
+   },
+   {
+    "n": 40,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 20,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 2.0,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 41.987703970935534,
+    "sum n_k^2/(n_k-1) / n": 2.0
+   },
+   {
+    "n": 40,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 15,
+    "odd blocks": 8,
+    "gamma": 7.989849108367627,
+    "kap": 0.9744622380976956,
+    "mean X": 2.533333333333333,
+    "sum over odd blocks of 1/n_k": 2.533333333333333,
+    "Var X / n": 1.4662222222222223,
+    "smallest slack Lemma O (log)": 2.173725643064028,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.19731009945130315,
+      40.739088856070765
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 38.00365971451049
+   },
+   {
+    "n": 40,
+    "structure": "random sizes 2..12",
+    "K": 6,
+    "odd blocks": 4,
+    "gamma": 1.438095238095238,
+    "kap": 0.611064578178312,
+    "mean X": 1.0095238095238095,
+    "sum over odd blocks of 1/n_k": 1.0095238095238095,
+    "Var X / n": 1.1227466501752217,
+    "smallest slack Lemma O (log)": 0.8828982045227817,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.2344549206567347,
+      3.9832487805905363
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 29.036150831117503
+   },
+   {
+    "n": 41,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.024390243902439025,
+    "kap": 0.18232534723333504,
+    "mean X": 0.024390243902439025,
+    "sum over odd blocks of 1/n_k": 0.024390243902439025,
+    "Var X / n": 1.023780850539023,
+    "smallest slack Lemma O (log)": 0.024097551579060503,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.24272950502140453,
+      1.7088664285579165
+     ],
+     [
+      0.25,
+      0.24361916623258337,
+      2.1930263271352115
+     ],
+     [
+      0.4,
+      0.2445120882631282,
+      15.193999180404512
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 17.35150878348092
+   },
+   {
+    "n": 41,
+    "structure": "Theorem 2 blocks",
+    "K": 10,
+    "odd blocks": 1,
+    "gamma": 0.2,
+    "kap": 0.7947514827952585,
+    "mean X": 0.2,
+    "sum over odd blocks of 1/n_k": 0.2,
+    "Var X / n": 1.311219512195122,
+    "smallest slack Lemma O (log)": 0.18232155679395462,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.2169997685899575,
+      2.674636128734824
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 34.57094423533502
+   },
+   {
+    "n": 41,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 20,
+    "odd blocks": 1,
+    "gamma": 0.3333333333333333,
+    "kap": 1.0879430152383611,
+    "mean X": 0.3333333333333333,
+    "sum over odd blocks of 1/n_k": 0.3333333333333333,
+    "Var X / n": 1.9403794037940378,
+    "smallest slack Lemma O (log)": 0.2876820724517809,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 42.431785468762754
+   },
+   {
+    "n": 41,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 16,
+    "odd blocks": 9,
+    "gamma": 12.318294975359446,
+    "kap": 0.9915805233910392,
+    "mean X": 3.0,
+    "sum over odd blocks of 1/n_k": 3.0,
+    "Var X / n": 1.4634146341463414,
+    "smallest slack Lemma O (log)": 2.558096553937454,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.1992864680593779,
+      95.87144513180793
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 38.952055445648085
+   },
+   {
+    "n": 41,
+    "structure": "random sizes 2..12",
+    "K": 7,
+    "odd blocks": 5,
+    "gamma": 1.7847707847707848,
+    "kap": 0.6574163918520997,
+    "mean X": 1.167832167832168,
+    "sum over odd blocks of 1/n_k": 1.167832167832168,
+    "Var X / n": 1.1630403140551528,
+    "smallest slack Lemma O (log)": 1.0145094201689655,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.22962460831340856,
+      4.639430270233652
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 31.079817681866874
+   },
+   {
+    "n": 100,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.0923024103368252,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0101010101010102,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.45597933115828393,
+      1.3418884212956936
+     ],
+     [
+      0.25,
+      0.46320800029506454,
+      1.7003233721509576
+     ],
+     [
+      0.4,
+      0.47061225610310364,
+      3.0963627330992267
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 21.267430250118174,
+    "sum n_k^2/(n_k-1) / n": 1.0101010101010102
+   },
+   {
+    "n": 100,
+    "structure": "Theorem 2 blocks",
+    "K": 25,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.8047189562170501,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.3333333333333333,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.40276222271161777,
+      2.0353532455016516
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 70.51922991682463,
+    "sum n_k^2/(n_k-1) / n": 1.3333333333333333
+   },
+   {
+    "n": 100,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 50,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 2.0,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 89.77193545922646,
+    "sum n_k^2/(n_k-1) / n": 2.0
+   },
+   {
+    "n": 100,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 39,
+    "odd blocks": 20,
+    "gamma": 282.80316968109554,
+    "kap": 0.9913115838608153,
+    "mean X": 6.533333333333333,
+    "sum over odd blocks of 1/n_k": 6.533333333333333,
+    "Var X / n": 1.4931555555555556,
+    "smallest slack Lemma O (log)": 5.591189102944298,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.3372493681671948,
+      2007.0010694245414
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 80.73052095882686
+   },
+   {
+    "n": 100,
+    "structure": "random sizes 2..12",
+    "K": 14,
+    "odd blocks": 6,
+    "gamma": 1.6113813459268005,
+    "kap": 0.5871995132581863,
+    "mean X": 1.058008658008658,
+    "sum over odd blocks of 1/n_k": 1.058008658008658,
+    "Var X / n": 1.1505333708138903,
+    "smallest slack Lemma O (log)": 0.9564127851890943,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4282306844492821,
+      3.830945749662346
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 56.25782608959504
+   },
+   {
+    "n": 101,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.009900990099009901,
+    "kap": 0.09158362006503507,
+    "mean X": 0.009900990099009901,
+    "sum over odd blocks of 1/n_k": 0.009900990099009901,
+    "Var X / n": 1.0098019899039212,
+    "smallest slack Lemma O (log)": 0.00985229644301163,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4523952835840976,
+      1.3497042397941792
+     ],
+     [
+      0.25,
+      0.4600922223341749,
+      1.7110057638889118
+     ],
+     [
+      0.4,
+      0.46802191966307066,
+      3.1121205160484333
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 21.30655107139728
+   },
+   {
+    "n": 101,
+    "structure": "Theorem 2 blocks",
+    "K": 25,
+    "odd blocks": 1,
+    "gamma": 0.2,
+    "kap": 0.8006960802392462,
+    "mean X": 0.2,
+    "sum over odd blocks of 1/n_k": 0.2,
+    "Var X / n": 1.3243564356435644,
+    "smallest slack Lemma O (log)": 0.18232155679395462,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4015485803971489,
+      2.3793959300056833
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 70.76458536732561
+   },
+   {
+    "n": 101,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 50,
+    "odd blocks": 1,
+    "gamma": 0.3333333333333333,
+    "kap": 1.0943136944423548,
+    "mean X": 0.3333333333333333,
+    "sum over odd blocks of 1/n_k": 0.3333333333333333,
+    "Var X / n": 1.9757975797579759,
+    "smallest slack Lemma O (log)": 0.2876820724517809,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 90.17797618347764
+   },
+   {
+    "n": 101,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 40,
+    "odd blocks": 21,
+    "gamma": 419.4491402682897,
+    "kap": 0.9979250980310749,
+    "mean X": 7.0,
+    "sum over odd blocks of 1/n_k": 7.0,
+    "Var X / n": 1.4917491749174918,
+    "smallest slack Lemma O (log)": 5.9755600138177245,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.3436301045069637,
+      4724.416009158656
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 81.6205583025022
+   },
+   {
+    "n": 101,
+    "structure": "random sizes 2..12",
+    "K": 13,
+    "odd blocks": 7,
+    "gamma": 1.3685998602510663,
+    "kap": 0.5589354095470983,
+    "mean X": 0.9215007215007215,
+    "sum over odd blocks of 1/n_k": 0.9215007215007215,
+    "Var X / n": 1.136582820104315,
+    "smallest slack Lemma O (log)": 0.8598571319946534,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.43077751011792087,
+      3.421962307815466
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 54.48619540953507
+   },
+   {
+    "n": 300,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.0380474017649925,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0033444816053512,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.7236667904421763,
+      1.1319314644516478
+     ],
+     [
+      0.25,
+      0.7598340207297539,
+      1.4475995860601205
+     ],
+     [
+      0.4,
+      0.7994808370221852,
+      2.411131988680275
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 26.160132840419333,
+    "sum n_k^2/(n_k-1) / n": 1.0033444816053512
+   },
+   {
+    "n": 300,
+    "structure": "Theorem 2 blocks",
+    "K": 50,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.6486367163517711,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.2,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.6793934494418316,
+      1.473059791026768
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 154.25790264793184,
+    "sum n_k^2/(n_k-1) / n": 1.2
+   },
+   {
+    "n": 300,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 150,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 2.0,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 243.43603774912566,
+    "sum n_k^2/(n_k-1) / n": 2.0
+   },
+   {
+    "n": 300,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 119,
+    "odd blocks": 60,
+    "gamma": 28220629.076669518,
+    "kap": 0.9986062919364159,
+    "mean X": 19.866666666666667,
+    "sum over odd blocks of 1/n_k": 19.866666666666667,
+    "Var X / n": 1.505125925925926,
+    "smallest slack Lemma O (log)": 16.982733969211868,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.4461806852690669,
+      345630719.54761183
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 217.47855542307505
+   },
+   {
+    "n": 300,
+    "structure": "random sizes 2..12",
+    "K": 44,
+    "odd blocks": 16,
+    "gamma": 9.266439182633192,
+    "kap": 0.6032259268801736,
+    "mean X": 2.531024531024531,
+    "sum over odd blocks of 1/n_k": 2.531024531024531,
+    "Var X / n": 1.1718775940536403,
+    "smallest slack Lemma O (log)": 2.3275835799759896,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.680740716487886,
+      14.432311592484886
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 146.53387516261503
+   },
+   {
+    "n": 301,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.0033222591362126247,
+    "kap": 0.037943036660298135,
+    "mean X": 0.0033222591362126247,
+    "sum over odd blocks of 1/n_k": 0.0033222591362126247,
+    "Var X / n": 1.0033111850613223,
+    "smallest slack Lemma O (log)": 0.0033167526259939096,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.7220687974774315,
+      1.1355029303813056
+     ],
+     [
+      0.25,
+      0.7582724874009001,
+      1.4521528491106397
+     ],
+     [
+      0.4,
+      0.798017737759518,
+      2.4183533793994667
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 26.173366957448827
+   },
+   {
+    "n": 301,
+    "structure": "Theorem 2 blocks",
+    "K": 50,
+    "odd blocks": 1,
+    "gamma": 0.14285714285714285,
+    "kap": 0.6474296405440929,
+    "mean X": 0.14285714285714285,
+    "sum over odd blocks of 1/n_k": 0.14285714285714285,
+    "Var X / n": 1.1981286866906231,
+    "smallest slack Lemma O (log)": 0.13353139262452263,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.678511967243036,
+      1.6800569621927621
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 154.41959551795145
+   },
+   {
+    "n": 301,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 150,
+    "odd blocks": 1,
+    "gamma": 0.3333333333333333,
+    "kap": 1.0971747960861356,
+    "mean X": 0.3333333333333333,
+    "sum over odd blocks of 1/n_k": 0.3333333333333333,
+    "Var X / n": 1.9918789221114803,
+    "smallest slack Lemma O (log)": 0.2876820724517809,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 243.82420006257126
+   },
+   {
+    "n": 301,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 120,
+    "odd blocks": 61,
+    "gamma": 41808339.85432521,
+    "kap": 1.0007769495550847,
+    "mean X": 20.333333333333332,
+    "sum over odd blocks of 1/n_k": 20.333333333333332,
+    "Var X / n": 1.5046142488002954,
+    "smallest slack Lemma O (log)": 17.367104880085293,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.45552258273566426,
+      810963275.1196164
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 218.34193932641648
+   },
+   {
+    "n": 301,
+    "structure": "random sizes 2..12",
+    "K": 44,
+    "odd blocks": 23,
+    "gamma": 45.32696766763189,
+    "kap": 0.6020705013752581,
+    "mean X": 4.233477633477634,
+    "sum over odd blocks of 1/n_k": 4.233477633477634,
+    "Var X / n": 1.1545895859988855,
+    "smallest slack Lemma O (log)": 3.8135337007257006,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.6813574622563743,
+      65.03033647135433
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 146.23064709934647
+   },
+   {
+    "n": 700,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.018721451105813115,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.0014306151645207,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9441185007293492,
+      1.1200536205883576
+     ],
+     [
+      0.25,
+      1.0443172413545734,
+      1.4244424020917852
+     ],
+     [
+      0.4,
+      1.1678750117323353,
+      2.302848711227137
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 29.958274503804464,
+    "sum n_k^2/(n_k-1) / n": 1.0014306151645207
+   },
+   {
+    "n": 700,
+    "structure": "Theorem 2 blocks",
+    "K": 116,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 0.6465588657357089,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 1.1987301587301586,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9107461033170358,
+      1.4608895533448896
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 337.78176756189225,
+    "sum n_k^2/(n_k-1) / n": 1.1987301587301586
+   },
+   {
+    "n": 700,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 350,
+    "odd blocks": 0,
+    "gamma": 0.0,
+    "kap": 1.0986122886681098,
+    "mean X": 0.0,
+    "sum over odd blocks of 1/n_k": 0.0,
+    "Var X / n": 2.0,
+    "smallest slack Lemma O (log)": 0.0,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 546.7820362643333,
+    "sum n_k^2/(n_k-1) / n": 2.0
+   },
+   {
+    "n": 700,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 279,
+    "odd blocks": 140,
+    "gamma": 2.790394675810831e+17,
+    "kap": 1.0006692603938612,
+    "mean X": 46.53333333333333,
+    "sum over odd blocks of 1/n_k": 46.53333333333333,
+    "Var X / n": 1.5085460317460317,
+    "smallest slack Lemma O (log)": 39.765823701747,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.48706417406006,
+      5.220350425381137e+18
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 486.9775545920721
+   },
+   {
+    "n": 700,
+    "structure": "random sizes 2..12",
+    "K": 87,
+    "odd blocks": 30,
+    "gamma": 63.95261462515244,
+    "kap": 0.547433860826758,
+    "mean X": 4.554689754689755,
+    "sum over odd blocks of 1/n_k": 4.554689754689755,
+    "Var X / n": 1.1380919724083607,
+    "smallest slack Lemma O (log)": 4.173657998274834,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9159025633016109,
+      87.4685836003479
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 292.9768500210306
+   },
+   {
+    "n": 701,
+    "structure": "one block",
+    "K": 1,
+    "odd blocks": 1,
+    "gamma": 0.0014265335235378032,
+    "kap": 0.018698811423754097,
+    "mean X": 0.0014265335235378032,
+    "sum over odd blocks of 1/n_k": 0.0014265335235378032,
+    "Var X / n": 1.0014244956226512,
+    "smallest slack Lemma O (log)": 0.0014255169912210292,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9645474975887778,
+      1.1216482461698944
+     ],
+     [
+      0.25,
+      1.0748211856415029,
+      1.426459370594899
+     ],
+     [
+      0.4,
+      1.2134138599112088,
+      2.3060338181311457
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 29.963970484150245
+   },
+   {
+    "n": 701,
+    "structure": "Theorem 2 blocks",
+    "K": 116,
+    "odd blocks": 1,
+    "gamma": 0.09090909090909091,
+    "kap": 0.6460418625832298,
+    "mean X": 0.09090909090909091,
+    "sum over odd blocks of 1/n_k": 0.09090909090909091,
+    "Var X / n": 1.198146685372726,
+    "smallest slack Lemma O (log)": 0.08701137698962977,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9340327022171568,
+      1.5928923907203905
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 337.98316630410505
+   },
+   {
+    "n": 701,
+    "structure": "pairs (+ one triple if odd)",
+    "K": 350,
+    "odd blocks": 1,
+    "gamma": 0.3333333333333333,
+    "kap": 1.097995651177524,
+    "mean X": 0.3333333333333333,
+    "sum over odd blocks of 1/n_k": 0.3333333333333333,
+    "Var X / n": 1.9965129180535743,
+    "smallest slack Lemma O (log)": 0.2876820724517809,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [],
+    "smallest slack Lemma O4 (log)": 547.1649740630036
+   },
+   {
+    "n": 701,
+    "structure": "triples and pairs, many odd blocks",
+    "K": 280,
+    "odd blocks": 141,
+    "gamma": 4.133918038238268e+17,
+    "kap": 1.001595434496182,
+    "mean X": 47.0,
+    "sum over odd blocks of 1/n_k": 47.0,
+    "Var X / n": 1.5083214455539704,
+    "smallest slack Lemma O (log)": 40.150194612620425,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.49782149380555785,
+      1.223702584431624e+19
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 487.8332346653297
+   },
+   {
+    "n": 701,
+    "structure": "random sizes 2..12",
+    "K": 98,
+    "odd blocks": 43,
+    "gamma": 1088.4080516314853,
+    "kap": 0.586712010771409,
+    "mean X": 7.768253968253968,
+    "sum over odd blocks of 1/n_k": 7.768253968253968,
+    "Var X / n": 1.147971064427827,
+    "smallest slack Lemma O (log)": 6.964721172621785,
+    "Lemma O3 [lam, lhs, rhs] (varrho = 1/16)": [
+     [
+      0.1,
+      0.9238457629749093,
+      1510.157277720959
+     ]
+    ],
+    "smallest slack Lemma O4 (log)": 311.58860208570854
+   }
+  ],
+  "pass": true,
+  "seconds": 2.3
+ },
+ "R4": {
+  "points": 24632,
+  "smallest slack": {
+   "W1": -7.105427357601002e-15,
+   "W2 (|d| e_1)": 0.0,
+   "W3a": 0.0,
+   "W3b": 4.290973084680376e-15,
+   "W4a (relative)": -3.238390300208566e-17,
+   "W5": 0.0,
+   "W6": -1.1102230246251565e-16
+  },
+  "extra": {
+   "W2: |m1| <= |d| for |d| up to 5": 0.0,
+   "W3a for |d| up to 3": 0.0
+  },
+  "Cbar_3": 16.115159832618996,
+  "smallest ratio (Cbar_3 r^3 (1 + ln 1/r))/Jbar_3(r) on r in (0, 1/2]": 1.281985674349496,
+  "gam at r = 1/2 (must be <= 1)": 0.2926873838040421,
+  "tolerance": -1e-10,
+  "pass": true,
+  "seconds": 1.7
+ },
+ "R5": {
+  "checks": {
+   "n/nu^2 <= 9/8 for n >= 3 (worst n = 3, s = 1)": true,
+   "(1 - 1/n^2)^-2 <= 1 + 3/n^2, n = 3..1999": true,
+   "(1 + 3/n^2)(2 + 1/n^2) <= 3, n = 3..1999": true,
+   "c_n >= 1/sqrt 2 for odd n >= 3": true,
+   "sqrt(M) 2^-(M-1) <= 1, M = 1..199": true,
+   "C(2M,M) >= 4^M/(2 sqrt M), M = 1..399 (exact integers)": true,
+   "M (e^y - 1) <= 1 with y = 1/(M+1), M = 1..9999": true,
+   "2 C(2M,M)/C(2M+1,M+1) = 1 + 1/(2M+1)": true,
+   "1 + ln(1/r_j) <= 2(j+1)": true,
+   "r_j^3 = 2^(-j+1) r_{j+1}^2": true,
+   "16 = 2 (Markov level) * 2 (tau_n) * 2 (1 + ln) * 2 (2^(-j+1))": true,
+   "C_E: 2 * 9/8 = 9/4; C_Om: 2 * 9/8 * 2 = 9/2": true,
+   "|F''| <= 5 gives |F(th) - F(0)| <= (5/2) th^2 <= 3 th^2": true,
+   "Theorem 2: last block has 2L..4L-1 members and ceil(n_K/2) <= 2L, n = 4..4999": true,
+   "Theorem 2: (2L+1)^4 * 16 b^4 / n -> 0, value at n = 10^6, 10^9 with b_max = 1": true
+  },
+  "D_n^4/n with b_max = sigma = 1": {
+   "1000": 38.416,
+   "1000000": 0.456976,
+   "1000000000": 0.011316496,
+   "1000000000000": 0.00028561
+  },
+  "pass": true
+ },
+ "R6": {
+  "rows": [
+   {
+    "n": 16,
+    "L": 2,
+    "K": 4,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.26891982917103663
+   },
+   {
+    "n": 16,
+    "L": 2,
+    "K": 4,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 16,
+    "L": 2,
+    "K": 4,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 16,
+    "L": 2,
+    "K": 4,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.2
+   },
+   {
+    "n": 17,
+    "L": 2,
+    "K": 4,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.37089901112291074
+   },
+   {
+    "n": 17,
+    "L": 2,
+    "K": 4,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5647058823529412
+   },
+   {
+    "n": 17,
+    "L": 2,
+    "K": 4,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5176470588235295
+   },
+   {
+    "n": 17,
+    "L": 2,
+    "K": 4,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4235294117647059
+   },
+   {
+    "n": 64,
+    "L": 2,
+    "K": 16,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.237167637008112
+   },
+   {
+    "n": 64,
+    "L": 2,
+    "K": 16,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 64,
+    "L": 2,
+    "K": 16,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 64,
+    "L": 2,
+    "K": 16,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.39999999999999997
+   },
+   {
+    "n": 65,
+    "L": 2,
+    "K": 16,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.33025266145816456
+   },
+   {
+    "n": 65,
+    "L": 2,
+    "K": 16,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5661538461538462
+   },
+   {
+    "n": 65,
+    "L": 2,
+    "K": 16,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5169230769230769
+   },
+   {
+    "n": 65,
+    "L": 2,
+    "K": 16,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5251282051282051
+   },
+   {
+    "n": 256,
+    "L": 2,
+    "K": 64,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.21438432989851391
+   },
+   {
+    "n": 256,
+    "L": 2,
+    "K": 64,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 256,
+    "L": 2,
+    "K": 64,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.4
+   },
+   {
+    "n": 256,
+    "L": 2,
+    "K": 64,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.27368421052631586
+   },
+   {
+    "n": 257,
+    "L": 3,
+    "K": 42,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.3136192663852942
+   },
+   {
+    "n": 257,
+    "L": 3,
+    "K": 42,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.38465814341300725
+   },
+   {
+    "n": 257,
+    "L": 3,
+    "K": 42,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5069483046136742
+   },
+   {
+    "n": 257,
+    "L": 3,
+    "K": 42,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.36390587363350047
+   },
+   {
+    "n": 1024,
+    "L": 3,
+    "K": 170,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.2239669580473839
+   },
+   {
+    "n": 1024,
+    "L": 3,
+    "K": 170,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.42857142857142855
+   },
+   {
+    "n": 1024,
+    "L": 3,
+    "K": 170,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.42857142857142855
+   },
+   {
+    "n": 1024,
+    "L": 3,
+    "K": 170,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.24675324675324697
+   },
+   {
+    "n": 1025,
+    "L": 3,
+    "K": 170,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.29277465334620545
+   },
+   {
+    "n": 1025,
+    "L": 3,
+    "K": 170,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.7133101045296167
+   },
+   {
+    "n": 1025,
+    "L": 3,
+    "K": 170,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5034146341463415
+   },
+   {
+    "n": 1025,
+    "L": 3,
+    "K": 170,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.3401897614580541
+   },
+   {
+    "n": 4096,
+    "L": 3,
+    "K": 682,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.21837995261363244
+   },
+   {
+    "n": 4096,
+    "L": 3,
+    "K": 682,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.42857142857142855
+   },
+   {
+    "n": 4096,
+    "L": 3,
+    "K": 682,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.42857142857142855
+   },
+   {
+    "n": 4096,
+    "L": 3,
+    "K": 682,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.24022346368715208
+   },
+   {
+    "n": 4097,
+    "L": 3,
+    "K": 682,
+    "types": "uniform",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.290958274344564
+   },
+   {
+    "n": 4097,
+    "L": 3,
+    "K": 682,
+    "types": "two types, step at a random place",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.37372293315666516
+   },
+   {
+    "n": 4097,
+    "L": 3,
+    "K": 682,
+    "types": "two clusters at -1 and +1",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.5006450713065309
+   },
+   {
+    "n": 4097,
+    "L": 3,
+    "K": 682,
+    "types": "sparse jumps",
+    "largest max_u |D_u| / ((2L+1)(b_n - b_1)) over 20 draws": 0.29974207714017437
+   }
+  ],
+  "Theorem 1': alternating sums within the stated ranges (20000 draws)": true,
+  "pass": true
+ },
+ "R7": {
+  "rows": [
+   {
+    "n": 12,
+    "T": 6,
+    "|U|": 216,
+    "draws given F_R": 200000,
+    "margins kappa'": [
+     0.9857394572868265,
+     1.0159999495342678,
+     0.014601446614952893,
+     1.0470743594450829,
+     0.2491605728400559,
+     3.0002609612150417
+    ],
+    "cuts in the window that do not mirror (must be 0)": 0,
+    "even n: window and mirroring disagree (must be 0)": 0,
+    "mean of Zw/|U| (Lemma Q: 1)": 1.0084016039698243,
+    "se": 0.008512573540596622,
+    "z": 0.9869640396945589,
+    "mean of (Zw/|U|)^2": 15.509655451702054,
+    "se2": 0.1554459105367003,
+    "Q(kappa', d) by enumeration of pairs": 15.371459364193342,
+    "z2": 0.8890300621712681,
+    "largest |d_u|": 0.5034940219326771
+   },
+   {
+    "n": 13,
+    "T": 6,
+    "|U|": 360,
+    "draws given F_R": 200000,
+    "margins kappa'": [
+     0.5299495266047228,
+     1.0843572866303754,
+     0.6966998830352646,
+     2.3047877231282166,
+     1.3412481507692302,
+     2.12304342518485
+    ],
+    "cuts in the window that do not mirror (must be 0)": 0,
+    "even n: window and mirroring disagree (must be 0)": null,
+    "mean of Zw/|U| (Lemma Q: 1)": 1.0007088140432403,
+    "se": 0.0009457413463465158,
+    "z": 0.749479808595146,
+    "mean of (Zw/|U|)^2": 1.1803034693416927,
+    "se2": 0.0024124593362291674,
+    "Q(kappa', d) by enumeration of pairs": 1.1788226967464945,
+    "z2": 0.6138020952148908,
+    "largest |d_u|": 0.7553195734706456
+   }
+  ],
+  "pass": true,
+  "seconds": 33.3
+ },
+ "R8": {
+  "rows": [
+   {
+    "n": 24,
+    "theta": 0.2,
+    "T": 24,
+    "|U|": 46656,
+    "games": 300,
+    "share of games with a mirroring cut of U [estimate, standard error]": {
+     "equal types": [
+      0.93,
+      0.014730919862656231
+     ],
+     "uniform on [-1, 1]": [
+      0.9533333333333334,
+      0.012177696674506891
+     ],
+     "two types -1, +1, step inside a block": [
+      0.9466666666666667,
+      0.012972906239401267
+     ]
+    }
+   },
+   {
+    "n": 25,
+    "theta": 0.2,
+    "T": 25,
+    "|U|": 77760,
+    "games": 300,
+    "share of games with a mirroring cut of U [estimate, standard error]": {
+     "equal types": [
+      0.9533333333333334,
+      0.012177696674506891
+     ],
+     "uniform on [-1, 1]": [
+      0.9633333333333334,
+      0.010850840554571826
+     ],
+     "two types -1, +1, step inside a block": [
+      0.9366666666666666,
+      0.014062031885212777
+     ]
+    }
+   },
+   {
+    "n": 24,
+    "theta": 0.35,
+    "T": 42,
+    "|U|": 46656,
+    "games": 300,
+    "share of games with a mirroring cut of U [estimate, standard error]": {
+     "equal types": [
+      0.6,
+      0.0282842712474619
+     ],
+     "uniform on [-1, 1]": [
+      0.59,
+      0.028396009109262755
+     ],
+     "two types -1, +1, step inside a block": [
+      0.5266666666666666,
+      0.028826428203351226
+     ]
+    }
+   },
+   {
+    "n": 25,
+    "theta": 0.35,
+    "T": 44,
+    "|U|": 77760,
+    "games": 300,
+    "share of games with a mirroring cut of U [estimate, standard error]": {
+     "equal types": [
+      0.73,
+      0.025632011235952594
+     ],
+     "uniform on [-1, 1]": [
+      0.7066666666666667,
+      0.026286174369104437
+     ],
+     "two types -1, +1, step inside a block": [
+      0.68,
+      0.02693201316896554
+     ]
+    }
+   }
+  ],
+  "what": "standard normal shocks and noise; the same shocks and noise for the three type vectors; an illustration at small n, not evidence for a limit",
+  "seconds": 43.7
+ },
+ "seconds": 88.6
+}

@@ -1,0 +1,40 @@
+{
+ "script": "paper1a/code/checks/pivotfloor_certify.py",
+ "version": 2,
+ "script_commit": "bcc79a0",
+ "repo_commit": "f8e34eb",
+ "dirty": [],
+ "command": "pivotfloor_certify.py --procs 3",
+ "master_seed": null,
+ "seeds": "no random numbers are drawn",
+ "repetitions": {
+  "cells_in_record": 36,
+  "cells_with_floor": 30,
+  "cells_planned": 30
+ },
+ "settings": {
+  "precision_bits": 128,
+  "truncation_sd": 14,
+  "tail_tolerance": 1e-30,
+  "level": "1/20",
+  "integration": "acb.integral; one-dimensional moments rel_tol 2^-50, abs_tol 2^-60; two-sided moment outer rel_tol 2^-40, abs_tol 2^-45, inner tolerance max(2^-60, radius/100)",
+  "processes": 3
+ },
+ "python": "3.13.18",
+ "libraries": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "highspy": "1.16.0",
+  "mpmath": "1.4.1",
+  "python-flint": "0.9.0"
+ },
+ "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+ "cpus": 4,
+ "started": "2026-11-22T21:31:13Z",
+ "run_id": "2026-11-22T21:31:13Z",
+ "completed": 30,
+ "failed": 0,
+ "certified": 30,
+ "ended": "2026-11-22T21:36:47Z",
+ "seconds": 333.5
+}

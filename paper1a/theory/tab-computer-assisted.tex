@@ -1,0 +1,48 @@
+\begin{table}[!htbp]
+\centering
+\caption[The computer-assisted steps of the proofs]{The computer-assisted steps of the proofs. Each row names a result
+whose proof has a step that is a certified computation, what that computation certifies, the arithmetic of the
+enclosure, and the appendix where the step is proved. No other proof of a
+numbered statement depends on a computation.}
+\label{tab:computer-assisted}
+\begin{singlespace}\footnotesize
+\begin{tabularx}{\textwidth}{@{}>{\raggedright}p{2.6cm}>{\raggedright\arraybackslash}X>{\raggedright}p{1.7cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+Result & What the computation certifies & Arithmetic & Appendix \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{The constants of the threshold and the floor of the method behind its upper end}} \\
+\addlinespace
+Prop.~\ref{prop:bracket} & The equality $\theta_{\mathrm{low}} = \ln 2/(s_0J_1)$ and the bounds on $\theta_{\mathrm{low}}$ and
+$\theta_{\mathrm{mir}}$, at $s_0 = 1/\sqrt{2\pi}$ & interval & \ref{app:thresh:bracket} \\
+Prop.~\ref{prop:linear} & The bound on $\theta_{\mathrm{lin}}$ for the weight and the cells of the certificate & interval &
+\ref{app:thresh:upper} \\
+Prop.~\ref{prop:linear-floor} & The bounds on $\theta_\infty$, the floor of the linear test & interval &
+\ref{app:thresh:upper} \\
+Prop.~\ref{prop:threeway} & Through Prop.~\ref{prop:tw-main}, that the infimum that defines $\theta_{\mathrm{three}}$ is
+attained at the relabellings, and the bounds on $\theta_{\mathrm{three}}$ and on the local constant. For types that
+differ, also the enclosure of the constant $2\theta_{\mathrm{three}}s_0J_a$, which Prop.~\ref{prop:universal}(b)(ii) uses
+for types that differ & interval & \ref{app:thresh:threeway},
+\ref{app:thresh:sharp-types} \\
+Prop.~\ref{prop:variances-sharp}(d) & Where the infimum that defines $\theta_{\mathrm{var}}$ sits, for the intervals of
+relative variances of the statement, and the bounds on $m_{\mathrm{crit}}$, $K_{\mathrm{crit}}$ and
+$\theta_{\mathrm{var}}/\theta_{\mathrm{low}}$ & ball & \ref{app:thresh:sharp-variances} \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{Where in the bracket the threshold may lie}} \\
+\addlinespace
+Prop.~\ref{prop:cover-second-limit}(d) & The bound on the second moment over regular covers with many sets & ball &
+\ref{app:thresh:covers} \\
+Prop.~\ref{prop:c4-relab} & The inequality behind a lower end above $\theta_{\mathrm{three}}$, near a relabelling & ball &
+\ref{app:thresh:covers} \\
+Prop.~\ref{prop:c4-indep} & The same inequality near independence & ball & \ref{app:thresh:covers} \\
+Prop.~\ref{prop:two-level}(b) & The ceiling of two-level schemes & ball & \ref{app:thresh:covers} \\
+\addlinespace
+\multicolumn{4}{@{}l}{\emph{The tightness ratio at given sizes}} \\
+\addlinespace
+Prop.~\ref{prop:approach-plateau-order} & Constants of the proof that are closed forms, marked as such in the proof &
+ball & \ref{app:approach} \\
+Rem.~\ref{rem:approach-three-cuts}(b) & The inequalities of one instance, which show that profiles with three tied cuts
+exist & ball & \ref{app:approach} \\
+\bottomrule
+\end{tabularx}
+\end{singlespace}
+\end{table}

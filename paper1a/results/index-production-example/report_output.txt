@@ -1,0 +1,35 @@
+ts4T1 (two-sided, 4 members, 1 market(s), positions in {-2, ..., 2}, gap 1): chunks 232, ventures 232, distinct games 17, venture-target pairs 3825; U-tilde > F in 0, of which 0 with every needs weight positive
+ts4T2 (two-sided, 4 members, 2 market(s), positions in {-2, ..., 2}, gap 1): chunks 232, ventures 27028, distinct games 564, venture-target pairs 126900; U-tilde > F in 2, of which 0 with every needs weight positive
+ts4T3 (two-sided, 4 members, 3 market(s), positions in {-1, ..., 1}, gap 1): chunks 25, ventures 2925, distinct games 160, venture-target pairs 36000; U-tilde > F in 38, of which 12 with every needs weight positive
+ts5T1: not run
+ts5T2: not run
+pr4K2 (production, 4 members, minimum of 2 additive games with weights in {0, ..., 3}): chunks 255, ventures 32640, distinct games 737, venture-target pairs 165825; U-tilde > F in 0, of which 0 with every needs weight positive
+pr4K3 (production, 4 members, minimum of 3 additive games with weights in {0, ..., 2}): chunks 80, ventures 88560, distinct games 445, venture-target pairs 100125; U-tilde > F in 16, of which 2 with every needs weight positive
+
+best three with every needs weight positive (fewest markets or additive games, smallest data, smallest weights):
+
+1. ts4T3
+  data [[0, 1, -1, -1], [0, 1, -1, 1], [1, -1, -1, 1]], needs weights w = [2, 1, 1, 1], V = 4, p = (8/5, 4/5, 4/5, 4/5)
+  values: v{12} = 1, v{13} = 1, v{23} = 2, v{24} = 2, v{34} = 2, v{123} = 3, v{124} = 2, v{134} = 2, v{234} = 3, v{1234} = 4
+  F = 5/9, tight bound = 5/8, U = 5/8
+  binding balanced collection for F: 1/2 x {1}, 1/2 x {24}, 1/2 x {34}, 1/2 x {123}; E = 1/2, D = 9/10
+  bloc attaining the tight bound: {1} against {234}, core interval of x{1} = [0, 1], p{1} = 8/5
+  core vertices: (0, 1, 2, 1), (0, 2, 1, 1), (0, 2, 2, 0), (1, 1, 1, 1)
+
+2. ts4T3
+  data [[0, 1, -1, -1], [0, 1, -1, 1], [1, -1, -1, 1]], needs weights w = [3, 1, 1, 1], V = 4, p = (2, 2/3, 2/3, 2/3)
+  values: v{12} = 1, v{13} = 1, v{23} = 2, v{24} = 2, v{34} = 2, v{123} = 3, v{124} = 2, v{134} = 2, v{234} = 3, v{1234} = 4
+  F = 3/7, tight bound = 1/2, U = 1/2
+  binding balanced collection for F: 1/2 x {1}, 1/2 x {24}, 1/2 x {34}, 1/2 x {123}; E = 1/2, D = 7/6
+  bloc attaining the tight bound: {1} against {234}, core interval of x{1} = [0, 1], p{1} = 2
+  core vertices: (0, 1, 2, 1), (0, 2, 1, 1), (0, 2, 2, 0), (1, 1, 1, 1)
+
+3. ts4T3
+  data [[0, 1, -1, -1], [0, 1, -1, 1], [1, -1, -1, 1]], needs weights w = [2, 2, 2, 1], V = 4, p = (8/7, 8/7, 8/7, 4/7)
+  values: v{12} = 1, v{13} = 1, v{23} = 2, v{24} = 2, v{34} = 2, v{123} = 3, v{124} = 2, v{134} = 2, v{234} = 3, v{1234} = 4
+  F = 7/11, tight bound = 7/9, U = 7/9
+  binding balanced collection for F: 1/2 x {1}, 1/2 x {24}, 1/2 x {34}, 1/2 x {123}; E = 1/2, D = 11/14
+  bloc attaining the tight bound: {12} against {34}, core interval of x{12} = [1, 2], p{12} = 16/7
+  core vertices: (0, 1, 2, 1), (0, 2, 1, 1), (0, 2, 2, 0), (1, 1, 1, 1)
+
+report complete

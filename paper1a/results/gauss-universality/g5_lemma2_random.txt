@@ -1,0 +1,3 @@
+part 1: instances 20000, skipped (hypotheses not met) 10943, checked 9057, failures 0
+part 1: least U/lower 1.000104 (must be at least 1), largest U/upper 0.999918 (must be at most 1)
+part 2: instances 300, failures 0, largest |F - U| 3.59e-09

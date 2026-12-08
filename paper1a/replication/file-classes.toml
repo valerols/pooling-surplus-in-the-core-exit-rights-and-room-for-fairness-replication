@@ -1,0 +1,74 @@
+# file-classes.toml: the class of every tracked file under paper1a/ and lib/, by pattern. The first rule that matches
+# a path decides. check_package.py (check T8) fails when a tracked file under paper1a/code, paper1a/results,
+# paper1a/theory, paper1a/cited, paper1a/replication or lib matches no rule, so a new file cannot be left out or
+# taken in by accident. The export takes the classes listed in pkgtools.EXPORTED_CLASSES and nothing else.
+#
+# Classes that are exported:  item (a script named in manifest.toml), support (code that items or record scripts
+# import or that wrote a record), record (a saved output), figure-source (the files LaTeX draws the figures and
+# tables from), documentation.
+# Classes that are not exported:  housekeeping (checks of the repository's text and tools of the working process),
+# paper (the sections, appendices, masters, bibliography and style of the paper), notes, retired.
+
+[[rule]]
+class = "retired"
+note = "backups and drafts"
+patterns = ["paper1a/code/checks/check_highs_cuts.py.bak", "paper1a/code/checks/check_index_lp_DRAFT.py"]
+
+[[rule]]
+class = "housekeeping"
+note = "checks of the paper's text and layout, and tools of the working process; they compute no number of the paper"
+patterns = [
+  "paper1a/code/apply_patch.py", "paper1a/code/peek_datasets.py",
+  "paper1a/code/checks/check_captions.py", "paper1a/code/checks/check_floats.py", "paper1a/code/checks/float_hook.tex",
+  "paper1a/code/checks/check_masters.py", "paper1a/code/checks/check_reorg.py",
+  "paper1a/code/checks/check_words_same.py", "paper1a/code/checks/check_records_facts.py",
+  "paper1a/code/checks/words_recheck.py", "paper1a/code/checks/extract_statements.py",
+  "paper1a/code/checks/proof_dependencies.py", "paper1a/code/checks/number_inventory.py",
+  "paper1a/code/checks/make_inputs_table.py",
+]
+
+[[rule]]
+class = "support"
+note = "scripts and modules: the items of manifest.toml, the scripts that wrote the records, and what they import"
+patterns = ["paper1a/code/*", "lib/*", "tools/verify_rate.py", "tools/README_verify_rate.md"]
+
+[[rule]]
+class = "record"
+note = "saved outputs, as committed; results/INDEX.md grades each as authoritative, diagnostic, superseded or test"
+patterns = ["paper1a/results/*"]
+
+[[rule]]
+class = "notes"
+patterns = ["paper1a/theory/notes/*", "paper1a/notes/*"]
+
+[[rule]]
+class = "figure-source"
+note = "generated macro files and the files LaTeX draws the figures and tables from"
+patterns = [
+  "paper1a/theory/*-data.tex", "paper1a/theory/generated/*", "paper1a/theory/scan-table.tex",
+  "paper1a/theory/fig-*.tex", "paper1a/theory/tab-*.tex", "paper1a/theory/fignotes-*.tex",
+  "paper1a/theory/shared-macros.tex", "paper1a/theory/shared-data.tex", "paper1a/theory/research-style.sty",
+  # the text of Part II of the README (the appendices on computing, moved out of the paper)
+  "paper1a/theory/app-alg.tex", "paper1a/theory/app-comp.tex", "paper1a/theory/app-comp-design.tex",
+  "paper1a/theory/app-scan.tex", "paper1a/theory/c-data.tex", "paper1a/theory/app-numchecks.tex",
+  "paper1a/cited/research-style.sty", "paper1a/cited/energy-keyfig-data.tex",
+]
+
+[[rule]]
+class = "paper"
+note = "the text of the paper, its bibliography, the frozen labels of the unposted companions and the record of copies; they stay in the private repository"
+patterns = ["paper1a/theory/*", "paper1a/cited/references.bib", "paper1a/cited/*-labels.tex", "paper1a/cited/CITED.md",
+            "paper1a/README.md"]
+
+[[rule]]
+class = "housekeeping"
+note = "the file-access logs and other scratch of the package tools"
+patterns = ["paper1a/replication/accesslog/*.log", "paper1a/replication/README.pdf", "paper1a/replication/README.pdf.source-sha256",
+            "paper1a/replication/github-workflow-check.yml", "paper1a/replication/top-run_all.py",
+            "paper1a/replication/public_clean.py", "paper1a/replication/public_names.py",
+            "paper1a/replication/README.public.pdf", "paper1a/replication/README.public.pdf.source-sha256"]
+
+[[rule]]
+class = "documentation"
+note = "the package's own tools and documents"
+patterns = ["paper1a/replication/*"]

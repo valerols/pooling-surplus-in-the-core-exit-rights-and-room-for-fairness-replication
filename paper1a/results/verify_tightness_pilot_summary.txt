@@ -1,0 +1,79 @@
+verify_tightness pilot: 90 of 90 instances ok (90 records). Seeds [20261012, 13, n, theta, sigma index, rep]; bootstrap seeds [20261012, 13, 0, n, theta] and [20261012, 13, 1].
+constants sigma=0.25: f0=0.39894 c0=0.01247 vbar=0.01228 C*=6.0923
+
+Table 1. Per cell: median [5%, 95% of instances]; cap = share with 2 Pi / L >= 1; done = completion rate
+ sig   n  th  done  cap           r_uncapped             r_capped             Pi/(c0T)              nF/C*_i            rho_large              rho_phi    sec
+0.25  10   5  1.00 0.00 0.274 [0.117, 0.490] 0.274 [0.117, 0.490] 0.801 [0.272, 1.196] 0.184 [0.062, 0.369] -0.000 [-0.000, 0.000] -0.000 [-0.000, -0.000]    0.4
+0.25  10  10  1.00 0.20 0.353 [0.194, 0.473] 0.353 [0.194, 0.473] 0.881 [0.536, 1.639] 0.378 [0.116, 0.541] 0.000 [-0.000, 0.205] 0.000 [-0.000, 0.206]    0.8
+0.25  10  20  1.00 0.10 0.537 [0.410, 0.664] 0.537 [0.428, 0.664] 0.906 [0.394, 1.293] 0.506 [0.218, 0.616] 0.103 [0.004, 0.255] 0.103 [0.004, 0.256]    1.2
+0.25  15   5  1.00 0.10 0.179 [0.050, 0.316] 0.179 [0.050, 0.316] 0.913 [0.660, 1.731] 0.183 [0.032, 0.370] -0.000 [-0.000, 0.000] -0.000 [-0.000, -0.000]    1.3
+0.25  15  10  1.00 0.10 0.393 [0.330, 0.466] 0.393 [0.330, 0.499] 0.985 [0.530, 1.725] 0.325 [0.218, 0.657] 0.004 [-0.000, 0.126] 0.004 [-0.000, 0.126]    3.5
+0.25  15  20  1.00 0.00 0.540 [0.468, 0.631] 0.540 [0.468, 0.631] 0.913 [0.502, 1.471] 0.500 [0.296, 0.795] 0.233 [0.047, 0.392] 0.233 [0.047, 0.393]    7.4
+0.25  20   5  1.00 0.00 0.212 [0.018, 0.327] 0.212 [0.018, 0.327] 1.033 [0.459, 1.773] 0.213 [0.013, 0.567] 0.000 [-0.000, 0.014] -0.000 [-0.000, 0.014]   10.0
+0.25  20  10  1.00 0.00 0.426 [0.347, 0.479] 0.426 [0.347, 0.479] 1.116 [0.673, 1.281] 0.422 [0.281, 0.579] 0.000 [-0.000, 0.057] 0.000 [-0.000, 0.057]   22.8
+0.25  20  20  1.00 0.00 0.538 [0.490, 0.664] 0.538 [0.490, 0.664] 1.093 [0.658, 1.405] 0.544 [0.416, 0.741] 0.169 [0.081, 0.306] 0.170 [0.081, 0.306]   38.7
+
+Table 2. Means (sd) of F, Pi, L, nF, r_uncapped, nF/C*; median T_trade; runtime per instance in seconds (median, max; F, adversarial search, size profile)
+  sigma=0.25 n=10 theta= 5 T_trade     49: F 0.1291 (0.0798)  Pi 1.606 (0.661)  L 6.806 (1.64)  nF 1.291 (0.798)  r_uncapped 0.268 (0.143)  nF_over_Cstar 0.2119 (0.131); time 0.4 (max 0.5 at 95%): F 0.3, adv 0.1, profile 0.0
+  sigma=0.25 n=10 theta=10 T_trade     85: F 0.2547 (0.0976)  Pi 3.992 (1.66)  L 11.26 (2.49)  nF 2.547 (0.976)  r_uncapped 0.3576 (0.104)  nF_over_Cstar 0.4181 (0.16); time 0.8 (max 1.2 at 95%): F 0.5, adv 0.2, profile 0.0
+  sigma=0.25 n=10 theta=20 T_trade    182: F 0.3239 (0.106)  Pi 7.032 (2.48)  L 23.26 (4.34)  nF 3.239 (1.06)  r_uncapped 0.5389 (0.0941)  nF_over_Cstar 0.5316 (0.175); time 1.2 (max 1.7 at 95%): F 0.5, adv 0.7, profile 0.0
+  sigma=0.25 n=15 theta= 5 T_trade     98: F 0.08431 (0.0484)  Pi 3.674 (1.51)  L 15.87 (3.08)  nF 1.265 (0.726)  r_uncapped 0.1816 (0.0957)  nF_over_Cstar 0.2076 (0.119); time 1.3 (max 1.5 at 95%): F 1.0, adv 0.2, profile 0.0
+  sigma=0.25 n=15 theta=10 T_trade    192: F 0.217 (0.145)  Pi 7.375 (3.14)  L 29.9 (8.03)  nF 3.255 (2.17)  r_uncapped 0.3928 (0.0514)  nF_over_Cstar 0.5343 (0.356); time 3.5 (max 5.1 at 95%): F 1.3, adv 2.0, profile 0.2
+  sigma=0.25 n=15 theta=20 T_trade    385: F 0.2339 (0.0706)  Pi 14.02 (5.03)  L 64.85 (12.3)  nF 3.509 (1.06)  r_uncapped 0.5418 (0.0575)  nF_over_Cstar 0.5759 (0.174); time 7.4 (max 14.8 at 95%): F 2.0, adv 4.9, profile 0.5
+  sigma=0.25 n=20 theta= 5 T_trade    156: F 0.07495 (0.0571)  Pi 6.226 (2.72)  L 35.46 (6.65)  nF 1.499 (1.14)  r_uncapped 0.1902 (0.125)  nF_over_Cstar 0.246 (0.187); time 10.0 (max 15.4 at 95%): F 3.2, adv 1.3, profile 3.0
+  sigma=0.25 n=20 theta=10 T_trade    319: F 0.1424 (0.0416)  Pi 11.23 (2.66)  L 66.84 (7.22)  nF 2.848 (0.833)  r_uncapped 0.4175 (0.0502)  nF_over_Cstar 0.4674 (0.137); time 22.8 (max 24.5 at 95%): F 4.0, adv 10.0, profile 4.8
+  sigma=0.25 n=20 theta=20 T_trade    641: F 0.1885 (0.0369)  Pi 23.27 (5.96)  L 135.2 (10.7)  nF 3.771 (0.738)  r_uncapped 0.5579 (0.0655)  nF_over_Cstar 0.6189 (0.121); time 38.7 (max 93.0 at 95%): F 7.9, adv 21.7, profile 8.9
+
+Table 3. Size profile: for |S| = k the least isolation cost iota(S) (enumeration of all groups); means over instances of iota, iota / [c0 T (1 - k/n)] and iota / [T phi_n(k)]; worst instance: its minimizing group and how many of its members need favours (d_i > 0)
+  sigma=0.25 n=10 theta= 5 k= 1: mean iota    0.892  /linear 0.503 (min 0.337)  /phi 0.512  phi/linear 0.983;  worst rep 7: S = [1] (1 of 1 need-favoured)
+  sigma=0.25 n=10 theta= 5 k= 3: mean iota    0.151  /linear 0.110 (min -0.000)  /phi 0.110  phi/linear 0.993;  worst rep 9: S = [0, 1, 3] (1 of 3 need-favoured)
+  sigma=0.25 n=10 theta= 5 k= 5: mean iota    0.009  /linear 0.009 (min -0.000)  /phi 0.009  phi/linear 0.995;  worst rep 4: S = [0, 1, 7, 8, 9] (3 of 5 need-favoured)
+  sigma=0.25 n=10 theta= 5 k= 9: mean iota   -0.000  /linear -0.000 (min -0.000)  /phi -0.000  phi/linear 0.997;  worst rep 1: S = [0, 1, 2, 3, 4, 5, 6, 8, 9] (5 of 9 need-favoured)
+  sigma=0.25 n=10 theta=10 k= 1: mean iota    2.123  /linear 0.599 (min 0.295)  /phi 0.609  phi/linear 0.983;  worst rep 3: S = [8] (1 of 1 need-favoured)
+  sigma=0.25 n=10 theta=10 k= 3: mean iota    0.817  /linear 0.296 (min 0.029)  /phi 0.298  phi/linear 0.993;  worst rep 3: S = [2, 5, 8] (1 of 3 need-favoured)
+  sigma=0.25 n=10 theta=10 k= 5: mean iota    0.319  /linear 0.162 (min -0.000)  /phi 0.163  phi/linear 0.995;  worst rep 3: S = [0, 2, 5, 7, 8] (2 of 5 need-favoured)
+  sigma=0.25 n=10 theta=10 k= 9: mean iota    0.059  /linear 0.151 (min -0.000)  /phi 0.151  phi/linear 0.997;  worst rep 1: S = [1, 2, 3, 4, 5, 6, 7, 8, 9] (3 of 9 need-favoured)
+  sigma=0.25 n=10 theta=20 k= 1: mean iota    4.979  /linear 0.702 (min 0.630)  /phi 0.714  phi/linear 0.983;  worst rep 6: S = [2] (1 of 1 need-favoured)
+  sigma=0.25 n=10 theta=20 k= 3: mean iota    2.433  /linear 0.441 (min 0.301)  /phi 0.444  phi/linear 0.993;  worst rep 1: S = [1, 4, 5] (2 of 3 need-favoured)
+  sigma=0.25 n=10 theta=20 k= 5: mean iota    1.024  /linear 0.260 (min 0.090)  /phi 0.261  phi/linear 0.995;  worst rep 0: S = [0, 1, 3, 7, 8] (3 of 5 need-favoured)
+  sigma=0.25 n=10 theta=20 k= 9: mean iota    0.195  /linear 0.247 (min 0.000)  /phi 0.248  phi/linear 0.997;  worst rep 6: S = [0, 1, 2, 3, 4, 5, 6, 7, 8] (5 of 9 need-favoured)
+  sigma=0.25 n=15 theta= 5 k= 1: mean iota    2.136  /linear 0.633 (min 0.367)  /phi 0.643  phi/linear 0.984;  worst rep 3: S = [1] (1 of 1 need-favoured)
+  sigma=0.25 n=15 theta= 5 k= 4: mean iota    0.303  /linear 0.114 (min 0.045)  /phi 0.115  phi/linear 0.995;  worst rep 3: S = [1, 3, 9, 12] (3 of 4 need-favoured)
+  sigma=0.25 n=15 theta= 5 k= 7: mean iota   -0.000  /linear -0.000 (min -0.000)  /phi -0.000  phi/linear 0.997;  worst rep 4: S = [0, 1, 3, 6, 9, 10, 12] (3 of 7 need-favoured)
+  sigma=0.25 n=15 theta= 5 k=14: mean iota   -0.000  /linear -0.000 (min -0.000)  /phi -0.000  phi/linear 0.998;  worst rep 1: S = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14] (7 of 14 need-favoured)
+  sigma=0.25 n=15 theta=10 k= 1: mean iota    4.397  /linear 0.650 (min 0.456)  /phi 0.661  phi/linear 0.984;  worst rep 6: S = [9] (1 of 1 need-favoured)
+  sigma=0.25 n=15 theta=10 k= 4: mean iota    1.635  /linear 0.308 (min 0.111)  /phi 0.309  phi/linear 0.995;  worst rep 6: S = [1, 5, 6, 9] (3 of 4 need-favoured)
+  sigma=0.25 n=15 theta=10 k= 7: mean iota    0.511  /linear 0.132 (min 0.003)  /phi 0.133  phi/linear 0.997;  worst rep 3: S = [2, 6, 7, 9, 10, 11, 12] (4 of 7 need-favoured)
+  sigma=0.25 n=15 theta=10 k=14: mean iota    0.060  /linear 0.124 (min -0.000)  /phi 0.124  phi/linear 0.998;  worst rep 3: S = [0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (6 of 14 need-favoured)
+  sigma=0.25 n=15 theta=20 k= 1: mean iota   10.707  /linear 0.792 (min 0.708)  /phi 0.805  phi/linear 0.984;  worst rep 4: S = [2] (0 of 1 need-favoured)
+  sigma=0.25 n=15 theta=20 k= 4: mean iota    5.931  /linear 0.558 (min 0.421)  /phi 0.561  phi/linear 0.995;  worst rep 1: S = [3, 4, 6, 12] (2 of 4 need-favoured)
+  sigma=0.25 n=15 theta=20 k= 7: mean iota    2.874  /linear 0.372 (min 0.193)  /phi 0.373  phi/linear 0.997;  worst rep 1: S = [0, 4, 6, 9, 11, 12, 13] (3 of 7 need-favoured)
+  sigma=0.25 n=15 theta=20 k=14: mean iota    0.352  /linear 0.364 (min 0.069)  /phi 0.365  phi/linear 0.998;  worst rep 1: S = [0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (5 of 14 need-favoured)
+  sigma=0.25 n=20 theta= 5 k= 1: mean iota    3.524  /linear 0.666 (min 0.503)  /phi 0.676  phi/linear 0.984;  worst rep 0: S = [13] (1 of 1 need-favoured)
+  sigma=0.25 n=20 theta= 5 k= 5: mean iota    0.665  /linear 0.159 (min 0.033)  /phi 0.160  phi/linear 0.996;  worst rep 6: S = [7, 10, 14, 15, 16] (3 of 5 need-favoured)
+  sigma=0.25 n=20 theta= 5 k=10: mean iota    0.065  /linear 0.023 (min -0.000)  /phi 0.023  phi/linear 0.998;  worst rep 1: S = [1, 3, 4, 5, 8, 9, 13, 14, 16, 17] (4 of 10 need-favoured)
+  sigma=0.25 n=20 theta= 5 k=19: mean iota    0.012  /linear 0.041 (min -0.000)  /phi 0.041  phi/linear 0.998;  worst rep 1: S = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (10 of 19 need-favoured)
+  sigma=0.25 n=20 theta=10 k= 1: mean iota    7.914  /linear 0.747 (min 0.620)  /phi 0.760  phi/linear 0.984;  worst rep 7: S = [17] (1 of 1 need-favoured)
+  sigma=0.25 n=20 theta=10 k= 5: mean iota    2.803  /linear 0.335 (min 0.192)  /phi 0.337  phi/linear 0.996;  worst rep 4: S = [0, 1, 3, 4, 8] (3 of 5 need-favoured)
+  sigma=0.25 n=20 theta=10 k=10: mean iota    0.756  /linear 0.136 (min 0.059)  /phi 0.136  phi/linear 0.998;  worst rep 4: S = [0, 1, 2, 3, 5, 8, 13, 16, 17, 18] (9 of 10 need-favoured)
+  sigma=0.25 n=20 theta=10 k=19: mean iota    0.074  /linear 0.134 (min -0.000)  /phi 0.134  phi/linear 0.998;  worst rep 0: S = [0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (10 of 19 need-favoured)
+  sigma=0.25 n=20 theta=20 k= 1: mean iota   16.980  /linear 0.801 (min 0.753)  /phi 0.814  phi/linear 0.984;  worst rep 7: S = [19] (1 of 1 need-favoured)
+  sigma=0.25 n=20 theta=20 k= 5: mean iota    8.300  /linear 0.496 (min 0.400)  /phi 0.498  phi/linear 0.996;  worst rep 7: S = [0, 2, 5, 10, 19] (4 of 5 need-favoured)
+  sigma=0.25 n=20 theta=20 k=10: mean iota    3.402  /linear 0.305 (min 0.177)  /phi 0.306  phi/linear 0.998;  worst rep 7: S = [0, 1, 2, 5, 9, 10, 11, 16, 18, 19] (6 of 10 need-favoured)
+  sigma=0.25 n=20 theta=20 k=19: mean iota    0.437  /linear 0.392 (min 0.119)  /phi 0.393  phi/linear 0.998;  worst rep 0: S = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19] (7 of 19 need-favoured)
+
+Checks. F exact: the returned anchor and mix are stable against every group (enumeration for n <= 20, otherwise a second separation MIP with presolve on); Dinkelbach rho_large against enumeration; F against the brute-force LP over all groups (n = 10).
+  n=10: F proved exact 30 of 30 (enumeration); Dinkelbach vs enumeration max |rho_large diff| 3.6e-14 over 30; F vs brute-force LP max diff 5.8e-15 over 30
+  n=15: F proved exact 30 of 30 (enumeration); Dinkelbach vs enumeration max |rho_large diff| 8.8e-14 over 30
+  n=20: F proved exact 30 of 30 (enumeration); Dinkelbach vs enumeration max |rho_large diff| 1.5e-13 over 30
+
+Table 4. Convergence over theta >= 10 (instances with r_uncapped < 1), OLS with classical SE and 90% bootstrap CI. (i) log(1 - r) = a + slope log theta: slope -1/2 is a concentration error. (ii) 1 - r = g + b theta^(-1/2): g is the limiting gap.
+  sigma=0.25 n=10 theta [10, 20] (20 inst.), median 1 - r 10:0.647 20:0.463
+      (i)  slope -0.489 (se 0.120) [-0.678, -0.312], intercept +0.673 (se 0.320) [+0.208, +1.158]
+      (ii) g +0.023 (se 0.131) [-0.184, +0.221], b +1.957 (se 0.480) [+1.209, +2.763]
+  sigma=0.25 n=15 theta [10, 20] (20 inst.), median 1 - r 10:0.607 20:0.460
+      (i)  slope -0.412 (se 0.071) [-0.524, -0.304], intercept +0.446 (se 0.190) [+0.171, +0.722]
+      (ii) g +0.099 (se 0.072) [-0.019, +0.213], b +1.608 (se 0.263) [+1.191, +2.038]
+  sigma=0.25 n=20 theta [10, 20] (20 inst.), median 1 - r 10:0.574 20:0.462
+      (i)  slope -0.408 (se 0.082) [-0.541, -0.286], intercept +0.397 (se 0.219) [+0.095, +0.723]
+      (ii) g +0.103 (se 0.077) [-0.026, +0.228], b +1.515 (se 0.282) [+1.082, +1.970]

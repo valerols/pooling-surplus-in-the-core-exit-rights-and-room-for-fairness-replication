@@ -1,0 +1,23 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[node distance=5mm and 7mm, >={Stealth[length=2mm]},
+  st/.style={box, text width=3.6cm, minimum height=1.05cm, font=\footnotesize},
+  ck/.style={box, text width=3.6cm, minimum height=1.05cm, font=\footnotesize, fill=boxgray}]
+  \node[st] (prim) {Primitives: observed positions, or a random draw from a recorded seed};
+  \node[st, below=of prim] (game) {The game $v$: Lemma~\ref{lem:value}, Program~\ref{prog:cost}, and with storage Program~\ref{B-prog:cost-storage} of \citet{suteu2026choosing}};
+  \node[st, below=of game] (master) {Master LP: Program~\ref{prog:budget} on a working set of coalitions};
+  \node[st, right=20mm of master] (sep) {Separation: the most short-changed coalition, by MILP, exhaustive table or branch and bound};
+  \node[st, below=of master] (stop) {Stop when no coalition is short-changed by more than $10^{-7}V$};
+  \node[ck, below=of stop] (out) {Reported: $F = 1 - \beta$, the anchor and the mix};
+  \node[ck, right=20mm of out] (cert) {Checks: dual collection $E/D \ge F$, brute force, a second separation};
+  \draw[->] (prim) -- (game);
+  \draw[->] (game) -- (master);
+  \draw[->] ([yshift=2mm]master.east) -- node[above, lbl, font=\scriptsize] {$(\beta, y)$} ([yshift=2mm]sep.west);
+  \draw[->] ([yshift=-2mm]sep.west) -- node[below, lbl, font=\scriptsize] {new coalition} ([yshift=-2mm]master.west -| master.east);
+  \draw[->] (master) -- (stop);
+  \draw[->] (stop) -- (out);
+  \draw[->] (out) -- (cert);
+\end{tikzpicture}
+\caption[How every budget is computed and checked]{How every budget is computed and checked. The master linear program is solved on a growing set of coalitions. In each round a separation problem finds the coalition that the current anchor or mix short-changes most and adds it. The loop stops when no coalition is short-changed by more than $10^{-7}V$, with $V$ the surplus of the grand coalition (Appendix~\ref{app:alg:cg}). The shaded boxes are outputs and checks that do not enter the computation of $F$. \emph{Source:} author's construction, a schematic of the algorithm of Appendix~\ref{app:alg:cg}, no data. \pkgsource{fig-comp-pipeline}}
+\label{fig:comp-pipeline}
+\end{figure}

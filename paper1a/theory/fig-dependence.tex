@@ -1,0 +1,22 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5.6cm, xmode=log, xmin=30, xmax=7000, ymin=0, ymax=0.25,
+  xtick={40,160,640,2560}, xticklabels={40,160,640,2560}, ytick={0,0.05,0.1,0.15,0.2},
+  yticklabels={0,0.05,0.10,0.15,0.20},
+  xlabel={markets $T$}, ylabel={$\varrho(x^*)\,n/T$},
+  legend to name=dependencelegend, legend columns=1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tblue, thick, mark=*, mark size=1.5pt] coordinates {\depindep};
+  \addlegendentry{independent markets}
+  \addplot[tred, thick, mark=square*, mark size=1.4pt] coordinates {\depdays};
+  \addlegendentry{blocks of eight dependent markets}
+  \addplot[tgreen, thick, mark=triangle*, mark size=1.9pt] coordinates {\depar};
+  \addlegendentry{fading dependence, AR(1) with coefficient \depphi}
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{dependencelegend} %
+\caption[Dependence between markets delays the floor only a little]{Dependence between markets delays the floor only a little. The cut constant of the market split per market and per member, $\varrho(x^*)\,n/T$, in games of $\depn$ members (median over \depventures{} games per point, bootstrap standard errors at most \depsemax), for independent markets (Assumption~\ref{ass:markets}), blocks of eight markets (Proposition~\ref{prop:blocks}) and autoregressions with coefficient \depphi{} (Proposition~\ref{prop:mixing}). In all three it rises from zero to a floor of the same height as markets are added. The figure reports simulations of the model. See the notes below. \emph{Source:} author's simulation, no data, script \fname{checks/check\_blocks.py}, seeds derived from master seed 20261019. \pkgsource{fig-dependence}}
+\label{fig:dependence}
+\end{figure}

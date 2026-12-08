@@ -1,0 +1,6 @@
+D1 no failed check: True (0 failures in 324 records; evaluations {'pivot_bound': 324, 'divide_bounds_F': 324, 'xhat_stable': 324, 'B_a_upper': 322, 'B_c_gap': 324, 'share_anchor_at_least_F': 324, 'A_steps': 324, 'B_b_lower': 231, 'B_b_split_stable': 231})
+D2 least payoff of any best anchor over V/n >= 0.25 for n >= 12, theta >= 100: True (least 0.616 in 144 records)
+D3 median ratio from the market split in [0.7, 1.3] at theta = 400: True (range 0.910 to 1.014 over 18 cells)
+D4 median ratio from the best anchor in [0.7, 1.3] at theta = 400: True (range 0.930 to 0.999 over 18 cells)
+D5 no drift away from the limit game as theta grows: True (18 of 18 triples)
+Verdict: CONSISTENT

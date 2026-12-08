@@ -1,0 +1,13 @@
+J_Phi = 0.955070679616
+argmax x of H(x)c(x) = 0.8357390786  sup H c = 1.00751947996
+theta_up * s0 = 1.05491614543
+theta_up at s0 = 1/sqrt(2 pi): 2.64428263751
+theta_up at s0 = 0.25*phi(0) = 0.09973557 : 10.577131
+theta_low/2 at s0=1/sqrt(2pi) uses J1; J1 = 2.925769061  ln2/(s0 J1) = 0.5938480739
+rho3 normal 1.59577
+rho3 uniform 1.29904
+rho3 rademacher 1.0
+rho3 centred exponential 2.41455
+rho3 student5 2.20532
+Berry-Esseen term 0.56 rho3/sqrt(n x(1-x)) over the 45 law-size-share cells: from 0.056 to 0.7377
+sqrt(2/pi) = 0.797885

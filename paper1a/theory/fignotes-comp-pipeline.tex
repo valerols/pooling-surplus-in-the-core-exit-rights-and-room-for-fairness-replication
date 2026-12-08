@@ -1,0 +1,9 @@
+\figurenote{fig:comp-pipeline}
+{It answers how every budget is computed and checked. It supports the algorithm of Appendix~\ref{app:alg:cg}, which is behind every budget of the paper. It does not show the performance of the algorithm, or a rigorous bound on the error.}
+{Every budget in the paper is computed by one loop that adds the most short-changed coalition until none is left.}
+{Boxes are steps and arrows are the flow. The shaded boxes are outputs and checks that do not enter the computation of $F$.}
+{A schematic of the algorithm of Appendix~\ref{app:alg:cg}. The loop stops when the separation problem, solved to solver-reported optimality under the stated tolerances, finds no coalition short-changed by more than $10^{-7}V$.}
+{It describes the computation behind every budget of the paper, and \citet{suteu2026energy} uses the same computation for the observed energy communities.}
+{Technically, the master program is solved on a growing set of coalitions and separation is solved to solver-reported optimality. In plain terms, the computer keeps asking which coalition is treated worst until the answer is nobody.}
+{The figure shows the design and not the performance. The agreement checks of Appendix~\ref{app:comp:cert} are consistency checks between numerical solutions and do not bound the error in $F$ rigorously.}
+{author's construction, a schematic of the algorithm of Appendix~\ref{app:alg:cg}, no data.}

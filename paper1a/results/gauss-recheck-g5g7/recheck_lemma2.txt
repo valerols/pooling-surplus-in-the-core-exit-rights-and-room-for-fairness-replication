@@ -1,0 +1,5 @@
+instances: 20000 with n <= 400 and 600 with n <= 9 (exact LP of the budget over all coalitions against U, which tests Lemma 143 (lem:convexU) as applied, i.e. the convexity of the reference game; the condition of (c) needs n >= 16, so (c) and (d) are tested on the first set only); none skipped
+least U / lower bound of (c): 1.000407
+largest U / upper bound of (c) (where n a mu >= 2 c0): 0.999680
+least phibar / (c0 (1-eps) side/n), part (d): 1.000000
+failures: 0 []

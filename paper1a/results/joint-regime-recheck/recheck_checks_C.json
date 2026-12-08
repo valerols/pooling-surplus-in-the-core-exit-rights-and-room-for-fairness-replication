@@ -1,0 +1,15 @@
+{
+ "C": {
+  "lemmaG_viol": 0,
+  "prop6_viol": 0,
+  "trials": 240,
+  "max_lemmaG_excess": 1.7763568394002505e-15
+ },
+ "runtime_s": 0.6974833011627197,
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1"
+ },
+ "master_seed": 20261171
+}

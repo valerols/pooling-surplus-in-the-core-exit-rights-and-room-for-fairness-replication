@@ -1,0 +1,651 @@
+{
+ "script": "code/checks/nash_welfare_share_checks.py",
+ "master_seed": 20261204,
+ "tau": 0.0625,
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "mpmath": "1.3.0",
+ "N1_needs_one_two_equal": {
+  "kappa": [
+   0.9809747589527337,
+   0.9809747589527337
+  ],
+  "kappa_star": [
+   1.9619495179054673,
+   1.9619495179054673
+  ],
+  "one_over_18_Th": [
+   0.9809747589527337,
+   0.9809747589527337
+  ],
+  "kappa_equals_one_over_18_Th": true
+ },
+ "N2_two_levels": {
+  "grid_cells": 195,
+  "largest_kappa": 1.99786883005235,
+  "at_share_and_ratio": [
+   0.999,
+   1.0001
+  ],
+  "smallest_kappa_star": 1.0013230231136139,
+  "at": [
+   0.999,
+   10000.0
+  ],
+  "largest_kappa_star": 138.1535653948494,
+  "at_largest": [
+   0.001,
+   10000.0
+  ],
+  "cells_with_kappa_above_kappa_star": 0,
+  "kappa_and_kappa_star_at_selected_cells": {
+   "rho_H=0.01": {
+    "R=1.01": [
+     0.0201,
+     2.0065
+    ],
+    "R=2": [
+     0.0257,
+     2.5706
+    ],
+    "R=10": [
+     0.054,
+     5.3966
+    ],
+    "R=100": [
+     0.1507,
+     15.0686
+    ]
+   },
+   "rho_H=0.1": {
+    "R=1.01": [
+     0.2005,
+     2.0053
+    ],
+    "R=2": [
+     0.2421,
+     2.4215
+    ],
+    "R=10": [
+     0.3543,
+     3.5426
+    ],
+    "R=100": [
+     0.4043,
+     4.0434
+    ]
+   },
+   "rho_H=0.5": {
+    "R=1.01": [
+     1.0,
+     2.0
+    ],
+    "R=2": [
+     0.981,
+     1.9619
+    ],
+    "R=10": [
+     0.8615,
+     1.723
+    ],
+    "R=100": [
+     0.7534,
+     1.5069
+    ]
+   },
+   "rho_H=0.9": {
+    "R=1.01": [
+     1.7952,
+     1.9947
+    ],
+    "R=2": [
+     1.5148,
+     1.6832
+    ],
+    "R=10": [
+     1.1481,
+     1.2757
+    ],
+    "R=100": [
+     0.9864,
+     1.096
+    ]
+   },
+   "rho_H=0.99": {
+    "R=1.01": [
+     1.9736,
+     1.9935
+    ],
+    "R=2": [
+     1.6183,
+     1.6346
+    ],
+    "R=10": [
+     1.2034,
+     1.2156
+    ],
+    "R=100": [
+     1.0332,
+     1.0436
+    ]
+   }
+  }
+ },
+ "N3_certified_values": {
+  "levels_1_2_3_equal_shares": {
+   "kappa": [
+    0.9555695628515998,
+    0.9555695628515998
+   ],
+   "kappa_star": [
+    1.9111391257031995,
+    1.9111391257031995
+   ]
+  },
+  "levels_1_9_11_shares_001_050_049": {
+   "kappa": [
+    4.174611110102148,
+    4.174611110102148
+   ],
+   "kappa_star": [
+    4.6905742810136495,
+    4.6905742810136495
+   ]
+  },
+  "three_level_family": {
+   "t=0.1": {
+    "shares": [
+     0.010000000000000002,
+     0.5,
+     0.49
+    ],
+    "levels": [
+     0.5,
+     0.95,
+     1.0612244897959184
+    ],
+    "kappa": [
+     4.8857899246656515,
+     4.8857899246656515
+    ],
+    "kappa_star": [
+     5.484049915441038,
+     5.484049915441038
+    ]
+   },
+   "t=0.01": {
+    "shares": [
+     0.0001,
+     0.5,
+     0.4999
+    ],
+    "levels": [
+     0.5,
+     0.995,
+     1.005101020204041
+    ],
+    "kappa": [
+     45.38036115880465,
+     45.38036115880465
+    ],
+    "kappa_star": [
+     45.84333343708011,
+     45.84333343708011
+    ]
+   },
+   "t=0.001": {
+    "shares": [
+     1e-06,
+     0.5,
+     0.49999899999999997
+    ],
+    "levels": [
+     0.5,
+     0.9995,
+     1.000501001002002
+    ],
+    "kappa": [
+     449.4454954901033,
+     449.4454954901033
+    ],
+    "kappa_star": [
+     449.89584077727494,
+     449.89584077727494
+    ]
+   }
+  },
+  "two_levels_share_high_0001_ratio_2": {
+   "kappa": [
+    0.002586874427543957,
+    0.002586874427543957
+   ],
+   "kappa_star": [
+    2.586874427543957,
+    2.586874427543957
+   ]
+  },
+  "two_levels_share_high_0999_ratio_10000": {
+   "kappa": [
+    1.0003217000904747,
+    1.0003217000904747
+   ],
+   "kappa_star": [
+    1.0013230231135883,
+    1.0013230231135883
+   ]
+  },
+  "two_levels_share_high_001_ratio_100": {
+   "kappa": [
+    0.15068610888361475,
+    0.15068610888361475
+   ],
+   "kappa_star": [
+    15.068610888361475,
+    15.068610888361475
+   ]
+  },
+  "two_levels_equal_shares_ratio_1001": {
+   "kappa": [
+    0.9999999583749664,
+    0.9999999583749664
+   ],
+   "kappa_star": [
+    1.9999999167499327,
+    1.9999999167499327
+   ]
+  }
+ },
+ "N4_random_laws": {
+  "planned": 200000,
+  "all_levels_equal": 0,
+  "compared": 200000,
+  "arithmetic": "mpmath, 50 digits",
+  "smallest_relative_margin_of_theil_below_bound": 1.9415732024683254e-05,
+  "at": {
+   "shares": [
+    2.5921123821413927e-08,
+    0.9999999740788761
+   ],
+   "levels": [
+    0.00014407464312973236,
+    91.81594148561705
+   ]
+  },
+  "smallest_kappa_star": 1.0000194161090026,
+  "at_smallest": {
+   "shares": [
+    2.5921123821413927e-08,
+    0.9999999740788761
+   ],
+   "levels": [
+    0.00014407464312973236,
+    91.81594148561705
+   ]
+  },
+  "laws_with_kappa_above_kappa_star": 0
+ },
+ "N5_limit_game_fixed_shares": {
+  "1,2 in shares 1/2,1/2": {
+   "limits": {
+    "kappa": 0.9809747589527349,
+    "n_share_limit": 5.976421187278415,
+    "nF_limit": 6.092329219213244
+   },
+   "sizes": [
+    {
+     "n": 100,
+     "n_F_inf": 5.968347422421456,
+     "n_share": 5.942280806923956,
+     "share_over_F": 0.9956325237703867,
+     "kappa_at_realized_shares": 0.9809747589527349,
+     "largest_core_violation": 2.220446049250313e-16,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012028748698040832
+    },
+    {
+     "n": 1000,
+     "n_F_inf": 6.079697926591764,
+     "n_share": 5.973097054476413,
+     "share_over_F": 0.982466090683701,
+     "kappa_at_realized_shares": 0.9809747589527349,
+     "largest_core_violation": 7.105427357601002e-15,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012253076640148984
+    },
+    {
+     "n": 10000,
+     "n_F_inf": 6.091063710512219,
+     "n_share": 5.97608965682644,
+     "share_over_F": 0.9811241419971767,
+     "kappa_at_realized_shares": 0.9809747589527349,
+     "largest_core_violation": 2.9473312679328956e-11,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012275516372077709
+    },
+    {
+     "n": 100000,
+     "n_F_inf": 6.092202644495428,
+     "n_share": 5.97638791473555,
+     "share_over_F": 0.9809896786896081,
+     "kappa_at_realized_shares": 0.9809747589527349,
+     "largest_core_violation": 1.1416432244004682e-09,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012277760414693948
+    },
+    {
+     "n": 1000000,
+     "n_F_inf": 6.092316561493386,
+     "n_share": 5.9764146598771815,
+     "share_over_F": 0.9809757256625886,
+     "kappa_at_realized_shares": 0.9809747589527349,
+     "largest_core_violation": -3.5567609302233905e-08,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012277984819653608
+    }
+   ]
+  },
+  "1,2 in shares 0.9,0.1": {
+   "limits": {
+    "kappa": 0.2421498896325719,
+    "n_share_limit": 3.0051528385954773,
+    "nF_limit": 12.410300261360309
+   },
+   "sizes": [
+    {
+     "n": 100,
+     "n_F_inf": 11.25052439484416,
+     "n_share": 3.0023322250422297,
+     "share_over_F": 0.2668615363758622,
+     "kappa_at_realized_shares": 0.2421498896325719,
+     "largest_core_violation": 1.5543122344752192e-15,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012139512168945758
+    },
+    {
+     "n": 1000,
+     "n_F_inf": 12.2836369913173,
+     "n_share": 3.0048828654680246,
+     "share_over_F": 0.24462485073370605,
+     "kappa_at_realized_shares": 0.2421498896325719,
+     "largest_core_violation": -2.113864638886298e-13,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012264157831505279
+    },
+    {
+     "n": 10000,
+     "n_F_inf": 12.397516146305122,
+     "n_share": 3.005125959228159,
+     "share_over_F": 0.24239742249690782,
+     "kappa_at_realized_shares": 0.2421498896325719,
+     "largest_core_violation": -1.0047074283647817e-11,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.01227662453969221
+    },
+    {
+     "n": 100000,
+     "n_F_inf": 12.409020659911864,
+     "n_share": 3.0051503414746263,
+     "share_over_F": 0.24217465856777537,
+     "kappa_at_realized_shares": 0.2421498896325719,
+     "largest_core_violation": -5.977653927402571e-10,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012277871231936643
+    },
+    {
+     "n": 1000000,
+     "n_F_inf": 12.41017228931254,
+     "n_share": 3.0051135941987197,
+     "share_over_F": 0.24214922437351494,
+     "kappa_at_realized_shares": 0.2421498896325719,
+     "largest_core_violation": -4.8954461817629635e-08,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012277995901394341
+    }
+   ]
+  },
+  "1,2 in shares 0.1,0.9": {
+   "limits": {
+    "kappa": 1.514844680253983,
+    "n_share_limit": 32.47216993584086,
+    "nF_limit": 21.435973178713276
+   },
+   "sizes": [
+    {
+     "n": 100,
+     "n_F_inf": 21.163558631740397,
+     "n_share": 30.807131124893257,
+     "share_over_F": 1.455668758782833,
+     "kappa_at_realized_shares": 1.514844680253983,
+     "largest_core_violation": 0.0,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.01103325702393679
+    },
+    {
+     "n": 1000,
+     "n_F_inf": 21.408435623245467,
+     "n_share": 32.31704798200848,
+     "share_over_F": 1.5095473835985638,
+     "kappa_at_realized_shares": 1.514844680253983,
+     "largest_core_violation": 2.6645352591003757e-15,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.0121533597644317
+    },
+    {
+     "n": 10000,
+     "n_F_inf": 21.43321642734649,
+     "n_share": 32.456762890546344,
+     "share_over_F": 1.5143206807325003,
+     "kappa_at_realized_shares": 1.514844680253983,
+     "largest_core_violation": 2.291500322826323e-13,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012265543002066032
+    },
+    {
+     "n": 100000,
+     "n_F_inf": 21.43569747355612,
+     "n_share": 32.47063027220007,
+     "share_over_F": 1.5147923370469776,
+     "kappa_at_realized_shares": 1.514844680253983,
+     "largest_core_violation": 3.043965079996269e-11,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.01227676306086042
+    },
+    {
+     "n": 1000000,
+     "n_F_inf": 21.435945608151272,
+     "n_share": 32.4720147533117,
+     "share_over_F": 1.5148393892622973,
+     "kappa_at_realized_shares": 1.514844680253983,
+     "largest_core_violation": -1.80375536729116e-09,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.01227788508409975
+    }
+   ]
+  },
+  "1,2,3 in equal shares": {
+   "limits": {
+    "kappa": 0.9555695628515998,
+    "n_share_limit": 5.8216443687516275,
+    "nF_limit": 6.092329219213244
+   },
+   "sizes": [
+    {
+     "n": 100,
+     "n_F_inf": 5.8844970571309885,
+     "n_share": 5.831864718142028,
+     "share_over_F": 0.991055762543856,
+     "kappa_at_realized_shares": 0.9675445330259209,
+     "largest_core_violation": 1.1102230246251565e-16,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.011900402210033988
+    },
+    {
+     "n": 1000,
+     "n_F_inf": 6.070512282876283,
+     "n_share": 5.822779099515493,
+     "share_over_F": 0.9591907285881628,
+     "kappa_at_realized_shares": 0.956772334565373,
+     "largest_core_violation": 1.6342482922482304e-13,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012240573232985006
+    },
+    {
+     "n": 10000,
+     "n_F_inf": 6.090136673430654,
+     "n_share": 5.821758901294758,
+     "share_over_F": 0.9559323892833566,
+     "kappa_at_realized_shares": 0.9556898932659289,
+     "largest_core_violation": 2.6147972675971687e-12,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012274269313148576
+    },
+    {
+     "n": 100000,
+     "n_F_inf": 6.092109855572492,
+     "n_share": 5.821655511826893,
+     "share_over_F": 0.9556057999351057,
+     "kappa_at_realized_shares": 0.9555815964259644,
+     "largest_core_violation": 1.9883827917510644e-10,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012277635741588685
+    },
+    {
+     "n": 1000000,
+     "n_F_inf": 6.092307281798994,
+     "n_share": 5.821632069126481,
+     "share_over_F": 0.955570984825213,
+     "kappa_at_realized_shares": 0.9555707662143668,
+     "largest_core_violation": -3.4653112379601225e-08,
+     "smallest_step_in_weight_order_over_largest_payment": -9.556230537311593e-12,
+     "smallest_payment": 0.012277972352682503
+    }
+   ]
+  },
+  "1,9,11 in shares 0.01,0.50,0.49": {
+   "limits": {
+    "kappa": 4.174611110102146,
+    "n_share_limit": 77.85644462732917,
+    "nF_limit": 18.64998740575482
+   },
+   "sizes": [
+    {
+     "n": 100,
+     "n_F_inf": 17.182179525760617,
+     "n_share": 58.29236144607095,
+     "share_over_F": 3.39260577266553,
+     "kappa_at_realized_shares": 4.174611110102146,
+     "largest_core_violation": 5.551115123125783e-16,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.0013607879564510432
+    },
+    {
+     "n": 1000,
+     "n_F_inf": 18.49201077572859,
+     "n_share": 77.31590251957006,
+     "share_over_F": 4.181043557526468,
+     "kappa_at_realized_shares": 4.174611110102146,
+     "largest_core_violation": -2.7755575615628914e-17,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.011033257023936824
+    },
+    {
+     "n": 10000,
+     "n_F_inf": 18.63406831839168,
+     "n_share": 77.80517013759332,
+     "share_over_F": 4.175425828014177,
+     "kappa_at_realized_shares": 4.174611110102146,
+     "largest_core_violation": 7.311484750971431e-12,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012153359764431737
+    },
+    {
+     "n": 100000,
+     "n_F_inf": 18.64839427248078,
+     "n_share": 77.85134293417798,
+     "share_over_F": 4.174694174557555,
+     "kappa_at_realized_shares": 4.174611110102146,
+     "largest_core_violation": 1.5835439626243897e-09,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.01226554300206628
+    },
+    {
+     "n": 1000000,
+     "n_F_inf": 18.649828080354762,
+     "n_share": 77.8559256634851,
+     "share_over_F": 4.174618947050589,
+     "kappa_at_realized_shares": 4.174611110102146,
+     "largest_core_violation": -3.907985046680551e-11,
+     "smallest_step_in_weight_order_over_largest_payment": 0.0,
+     "smallest_payment": 0.012276763060861787
+    }
+   ]
+  }
+ },
+ "N6_limit_game_uniform_weights": {
+  "MAD_Q": 0.16666666666666666,
+  "Th_Q": 0.01873113263842935,
+  "kappa_Q": 1.482973737572498,
+  "n_share_limit": 18.069528465477607,
+  "nF_limit": 12.184658438426489,
+  "sizes": [
+   {
+    "n": 1000,
+    "seed": [
+     20261204,
+     6,
+     1000
+    ],
+    "n_F_inf": 11.976372934358837,
+    "n_share": 16.574677299084758,
+    "share_over_F": 1.3839479940987738,
+    "kappa_with_smallest_drawn_weight": 1.4565511497662704,
+    "largest_core_violation": 4.440892098500626e-16,
+    "smallest_step_in_weight_order_over_largest_payment": 3.1780821425346425e-11
+   },
+   {
+    "n": 10000,
+    "seed": [
+     20261204,
+     6,
+     10000
+    ],
+    "n_F_inf": 12.200948224241168,
+    "n_share": 17.79323619867427,
+    "share_over_F": 1.4583486358316147,
+    "kappa_with_smallest_drawn_weight": 1.4859411027550167,
+    "largest_core_violation": 3.126388037344441e-13,
+    "smallest_step_in_weight_order_over_largest_payment": -4.532487775725179e-13
+   },
+   {
+    "n": 100000,
+    "seed": [
+     20261204,
+     6,
+     100000
+    ],
+    "n_F_inf": 12.17286642619761,
+    "n_share": 17.920491594012894,
+    "share_over_F": 1.4721669462704068,
+    "kappa_with_smallest_drawn_weight": 1.4807660783524939,
+    "largest_core_violation": 1.0293206287315115e-09,
+    "smallest_step_in_weight_order_over_largest_payment": -4.963271915026805e-12
+   },
+   {
+    "n": 1000000,
+    "seed": [
+     20261204,
+     6,
+     1000000
+    ],
+    "n_F_inf": 12.186232662326418,
+    "n_share": 18.031634134576304,
+    "share_over_F": 1.4796725644604563,
+    "kappa_with_smallest_drawn_weight": 1.4823814507445485,
+    "largest_core_violation": 2.1670757632819004e-08,
+    "smallest_step_in_weight_order_over_largest_payment": -8.752584426374909e-09
+   }
+  ]
+ },
+ "seconds": 35.9
+}

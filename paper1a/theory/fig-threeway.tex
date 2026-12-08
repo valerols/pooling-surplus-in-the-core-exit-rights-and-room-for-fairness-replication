@@ -1,0 +1,25 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\textwidth, height=5.4cm, xmin=0, xmax=1, ymin=0.6, ymax=2.0,
+  xtick={0,0.25,0.5,0.75,1}, xticklabels={0,0.25,0.5,0.75,1}, xlabel={position along the path}, ylabel={$T/n^{3/2}$},
+  legend to name=threewaylegend, legend columns=1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tgray, densely dotted, thin, forget plot] coordinates {(0,\thrcothree) (1,\thrcothree)};
+  \addplot[tblue, thick] coordinates {\twpath};
+  \addlegendentry{from independent to identical partitions}
+  \addplot[tred, densely dashed, thick] coordinates {\twface};
+  \addlegendentry{sharing one part, from the other two independent to identical}
+  \addlegendimage{tgray, densely dotted, thin}
+  \addlegendentry{first moment}
+  \addplot[only marks, mark=*, mark size=1.8pt, tblue, forget plot] coordinates {(1,\thrcothree)};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{threewaylegend} %
+\caption[The second moment of three-way partitions]{The second moment of the number of three-way partitions whose complements are all on the
+grand coalition's side (Proposition~\ref{prop:threeway}). The curves show the ratio $I_3(\mu)/(s_0J_3(\mu))$ of the
+text along two paths through the overlaps $\mu$ of two partitions. Its smallest value is at identical partitions (dot).
+Appendix~\ref{app:thresh:threeway} proves that the infimum is the value at the dot.}
+\label{fig:threeway}
+\end{figure}

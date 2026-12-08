@@ -1,0 +1,27 @@
+/home/user/wt-recheck/paper1a/results/recheck-four/check_plateau_steps.py:29: RuntimeWarning: divide by zero encountered in scalar divide
+  print(f'  n={n} tau={tau} a={a} b={b} c={c}: closed {cf:.6g} MC {m:.6g} se {se:.2g} z {(cf-m)/se:.2f}')
+Step 1: closed form vs Monte Carlo (z = difference / MC standard error)
+  n=6 tau=1.0 a=2 b=3 c=1: closed 0.0192306 MC 0.0193968 se 0.00013 z -1.25
+  n=8 tau=0.25 a=3 b=3 c=3: closed 0.0133644 MC 0.0132975 se 8.6e-05 z 0.78
+  n=5 tau=4.0 a=1 b=2 c=0: closed 0.023555 MC 0.0236959 se 0.00019 z -0.74
+  n=7 tau=0.0625 a=3 b=4 c=0: closed 1.33184e-35 MC 0 se 0 z inf
+Step 3: E f^2 bound and Cov(f(A), f(Q)) >= 0
+  n=6 tau=1.0 a=2: E f^2 0.074571 <= bound 0.075619: True; Cov(f(A),f(Q)) 0.0409 (se 0.00031)
+  n=10 tau=0.0625 a=3: E f^2 0.0014362 <= bound 0.001437: True; Cov(f(A),f(Q)) 0.000858 (se 1.4e-05)
+  n=9 tau=4.0 a=1: E f^2 0.14685 <= bound 0.14797: True; Cov(f(A),f(Q)) 0.0346 (se 0.00049)
+Step 6(ii)
+  N=40: N L/(1+L)^2 = 6.7114493890093705 >= 2 pi = 6.283185307179586
+  N=40: mu_max 2.1608 >= 0.8151: True
+  N=46: mu_max 2.2164 >= 0.8379: True
+  N=100: mu_max 2.5076 >= 0.9576: True
+  N=1000: mu_max 3.2414 >= 1.2624: True
+Step 7(i): Sudakov-Fernique, random covariances (E max X <= E max Y when increments dominate)
+  cases with E max Y - E max X below -3 se: 0 of 50
+Step 10: R(1)
+  R(1) = 1.7912418171913325 (paper 1.7912); E(g+)^3 = 0.7978845608028653 0.7978845608028654
+Step 11
+  c_R 5.4680 (5.468) bracket 11.5519 (11.552) mu 0.9824 (0.982) B(c_R,4.9,2) 5.3797 (5.3797)
+  decreasing in q: True
+  K_D (2/(3pi))^0.5 = 2.4830 < 2.49; K_D (4/3)^0.5 = 6.2238 <= 6.23
+  threshold at tau=1/16: 11.6*4*sqrt(1+1/(16*3)) = 46.881 (printed 47)
+  C_D(1/16) tau^-1/4 = 25.724 (macro plCDSixteen 25.8, not used in the text)

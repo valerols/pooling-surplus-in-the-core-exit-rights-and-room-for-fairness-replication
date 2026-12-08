@@ -1,0 +1,76 @@
+{
+ "checks": {
+  "h_closed_form_vs_mc": {
+   "evaluated": 6,
+   "failed": 0
+  },
+  "h_convex": {
+   "evaluated": 234,
+   "failed": 0
+  },
+  "phi_identity": {
+   "evaluated": 234,
+   "failed": 0
+  },
+  "h1": {
+   "evaluated": 4680,
+   "failed": 0
+  },
+  "L1_xB_in_core": {
+   "evaluated": 4680,
+   "failed": 0
+  },
+  "h2": {
+   "evaluated": 223,
+   "failed": 0
+  },
+  "L2_budget_LP_vs_closed": {
+   "evaluated": 323,
+   "failed": 0
+  },
+  "L3_member_bounds": {
+   "evaluated": 239,
+   "failed": 0
+  },
+  "FactS_limit_t1_pays_zero": {
+   "evaluated": 80,
+   "failed": 0
+  },
+  "xhat_certificate": {
+   "evaluated": 70,
+   "failed": 0
+  },
+  "L4_upper": {
+   "evaluated": 70,
+   "failed": 0
+  },
+  "L4_gap_is_theil": {
+   "evaluated": 70,
+   "failed": 0
+  },
+  "L4_lower": {
+   "evaluated": 350,
+   "failed": 0
+  },
+  "L5_xhat_closed_form": {
+   "evaluated": 26,
+   "failed": 0
+  },
+  "L5_share_closed_form": {
+   "evaluated": 26,
+   "failed": 0
+  },
+  "L5_limit": {
+   "evaluated": 6,
+   "failed": 0
+  }
+ },
+ "zero_iff": {
+  "t1_and_zero": 80,
+  "t1_not_zero": 0,
+  "not_t1_zero": 1,
+  "not_t1_pos": 158
+ },
+ "master_seed": 2026111638,
+ "runtime_s": 11.747697114944458
+}

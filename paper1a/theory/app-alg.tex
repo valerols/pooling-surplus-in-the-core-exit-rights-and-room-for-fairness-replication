@@ -1,0 +1,82 @@
+\section{Computing the budget: algorithms and numerical checks}\label{app:alg}
+
+This appendix gives the algorithms that compute the budgets of the simulations of Sections~\ref{sec:large} and~\ref{sec:large:threshold}, and the checks run on them.
+
+\subsection{Constraint generation for the claims budget}\label{app:alg:cg}
+
+Program~\ref{prog:budget} is solved as follows. The \emph{master problem} is Program~\ref{prog:budget} with the
+constraints of a working set of coalitions for each family, initially every single household and every complement of a
+single household. Each round:
+\begin{enumerate}[leftmargin=1.6em, itemsep=1pt]
+\item Solve the master LP (HiGHS through SciPy, feasibility tolerances $10^{-10}$, constraints scaled by $V$). Let
+$(\beta, y)$ be its solution.
+\item For each family, run a best-improvement local search on Program~\ref{prog:sep} (anchor family:
+$\gamma = \beta g$, $\xi = y$, mix family: $\gamma = g$, $\xi = y + (1 - \beta)p$). It starts from every single household,
+every complement of a single household, the coalitions found in recent rounds and six random coalitions, and moves by adding
+or removing one household, then by swapping one member for one non-member, while the shortfall grows. Every local
+optimum short-changed by more than $10^{-7}V$ is added to the working set (at most $\max\{4, n/2\}$ per family and
+round).
+\item If the local search adds nothing for a family, solve the MILP of Program~\ref{prog:sep} for that family with
+HiGHS, relative and absolute optimality gaps $0$ and $10^{-10}$, warm-started at the best local optimum. If the
+optimal coalition is short-changed by more than $10^{-7}V$, add it. If the MILP's bound shows that a coalition might be
+short-changed although the incumbent is not, the run stops with an error (this never happened).
+\item Stop when a round adds no coalition to either family. Then $F = 1 - \beta$.
+\end{enumerate}
+Only hours in which some coalition can trade (some household has spare power and some household has unmet use) enter the
+MILP. The others contribute nothing to any coalition's value. \emph{The certificate.} From the dual values $\mu^{\mathrm a}_S, \mu^{\mathrm m}_S$
+of the final master problem, $\lambda_S = (\mu^{\mathrm a}_S + \mu^{\mathrm m}_S)/\theta$ with $\theta$ the common coverage is a balanced
+collection. $E(\lambda)$ and $D(\lambda)$ are recomputed from exact coalition values, and $E/D$ must agree with $F$ to rounding. By
+Theorem~\ref{thm:duality}, $E(\lambda)/D(\lambda) \ge F$ for every balanced collection, while the final primal mix
+is stable up to the separation tolerance (no coalition is short-changed by more than $10^{-7}V$). Both numbers are
+upper-side quantities, so their agreement is a consistency check, not a bracket or an error bound on $F$
+(Appendix~\ref{app:comp:cert}). Shortfalls are recomputed from the coalition values for the rounded incumbent of each MILP.
+
+
+
+\subsection{Where the budget turns positive}\label{app:alg:locate}
+Figure~\ref{fig:locate} is drawn from the census of Appendix~\ref{app:threshold:census}. For each game the census
+lists all proper coalitions with zero slack at the market split, and a linear program decides whether a balanced
+collection of them exists. As the discussion after Proposition~\ref{prop:aff} explains, this is the event that some proper
+coalition is held.
+
+An older run decides the same event by another method and is kept as an independent check. It computes the fatness of
+the core, the largest $t$ such that some split $x$ with
+$x(N) = V$ has $x(S) \ge v(S) + t$ for every proper coalition $S$. By Proposition~\ref{prop:aff}, some proper coalition is held
+exactly when the fatness is zero. The linear program is solved by constraint generation. It is a master program over the
+coalitions found so far, local search to propose violated coalitions, and the exact separation program of
+Section~\ref{app:alg:cg} to check that none is left, with tolerance $10^{-9}V$. On 36 games with six to ten
+members it agrees with the program over all coalitions to $10^{-15}$. The run has \locreps{} games per cell for
+$n$ equal to \locns{} (script \fname{threshold\_locate.py}).
+Failed games, which would be left out: \locerrors. On the \cenagrcells{} cells that the two runs share, the two shares of
+games with no coalition held differ by less than two standard errors in \cenagrwithintwo{} cells, and by
+\cenagrmeandiff{} on average.
+
+\input{fig-locate}
+\input{fignotes-locate}
+
+
+\subsection{Testing stability is hard in two-sided games}\label{app:alg:hard}
+In two-sided games, deciding whether a split is stable is co-NP-complete already with one market with
+trade, when positions are written in binary. Once found, a coalition that blocks a split is checked in time polynomial in the number of members. Hardness
+comes from subset sum. Let sellers own whole-number positions $a_i$, let two buyers use $t$ and $\sum_i a_i - t$, with
+$t$ a whole number between one and $\sum_i a_i - 1$, let the gap be one, and pay each seller $a_i/2$ and the buyers
+$t/2 - 1/4$ and $(\sum_i a_i - t)/2 + 1/4$. This split adds up to the surplus, and a coalition blocks it exactly when it
+is the first buyer together with sellers whose positions add up to $t$. The
+hardness is weak, because with one market, a dynamic program over the totals that coalitions can reach settles the question in time
+polynomial in the number of members and the size of the positions.
+
+\subsection{Numerical checks of the proofs}\label{app:checks}
+
+The proofs do not depend on computation. The checks below guard against slips in the constructions and in the code.
+Three checks test results of \citet{suteu2026choosing}, and that paper reports them from its own copies of the scripts
+and the records \citep[Appendix~\ref{B-app:alg:checks}]{suteu2026choosing}. They concern the four axioms of its separable
+needs rules (Proposition~\ref{B-prop:family}), the formula for the derivative of the budget in a battery's capacity
+(Theorem~\ref{B-thm:storage}(b)), and the bound of its Shapley path (Theorem~\ref{B-thm:shapley}) in the search of
+small games of Appendix~\ref{app:small}. \emph{Engine.} Constraint generation agrees with brute force on random small communities (largest difference
+$3 \times 10^{-15}$). The same check on the observed energy communities, and a check of Theorem~\ref{thm:pivot}(b) on
+them, are reported in \citet{suteu2026energy}. \emph{Theorem~\ref{thm:G}.} The formula of Lemma~\ref{lem:vertex} agrees with direct
+computation of every $M_i$ by linear programming in 400 random production games with three resources, three products
+and six members (largest difference $1.1 \times 10^{-14}$). In 2{,}000 random games per size, $\sqrt n \Pr(\Pi > 0)$
+settles near 2 at degenerate averages and no game out of 18{,}000 has $\Pi > 0$ at nondegenerate ones. In the balanced
+glove market the computed budget averages the balance probability, and $FL \le 2\Pi$ holds in every random production
+game computed (script \fname{tools/verify\_rate.py}).

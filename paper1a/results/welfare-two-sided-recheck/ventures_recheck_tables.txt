@@ -1,0 +1,99 @@
+Realised ventures, all groups enumerated. Profiles inside the class: two-equal, two-skew, three, random, near-omega. 'one-needy' is reported apart.
+least = least payoff of any best anchor over T*vbar (minimum over members and over the set of best anchors);
+dev = largest |r_i - x*_i|/(T*vbar) over members and over the set of best anchors; conv = records in which some
+best anchor pays a member less than 1e-6 of T*vbar; F1 = records with F = 1 (no anchor set computed).
+
+  n  theta    tau | delta   eta |   F1 conv   least   least     dev |  nshare/c  nshare/c
+                  |   max   max |               min  median     max |       min       max
+  3    400      1 | 0.245 0.030 |   11    3   0.000   0.000   1.041 |     0.281     0.923
+  3   3000      1 | 0.063 0.030 |   11    4   0.000   0.000   1.044 |     0.281     0.963
+  4   3000   0.25 | 0.096 0.003 |    2   10   0.000   0.000   0.998 |     0.267     0.999
+  4    400      1 | 0.204 0.024 |    7    5   0.000   0.000   1.044 |     0.234     1.058
+  4   3000      1 | 0.056 0.007 |    4    8   0.000   0.000   1.006 |     0.234     0.929
+  6   3000   0.25 | 0.048 0.004 |    0    4   0.000   0.544   1.023 |     0.421     1.031
+  6  20000   0.25 | 0.038 0.002 |    0    6   0.000   0.537   1.000 |     0.423     1.028
+  6    400      1 | 0.150 0.021 |    0    6   0.000   0.436   1.043 |     0.371     0.962
+  6   3000      1 | 0.054 0.009 |    0    6   0.000   0.492   1.015 |     0.372     0.981
+  8   3000   0.25 | 0.067 0.004 |    0    1   0.000   0.555   0.982 |     0.327     1.014
+  8  20000   0.25 | 0.023 0.001 |    0    1   0.000   0.557   1.003 |     0.330     1.009
+  8    400      1 | 0.158 0.013 |    0    1   0.000   0.537   1.014 |     0.296     1.023
+  8   3000      1 | 0.053 0.014 |    0    1   0.000   0.532   0.990 |     0.293     0.969
+ 10   3000   0.25 | 0.071 0.003 |    0    0   0.526   0.716   0.469 |     0.574     1.012
+ 10  20000   0.25 | 0.032 0.001 |    0    0   0.513   0.720   0.479 |     0.571     1.021
+ 10    400      1 | 0.179 0.024 |    0    0   0.379   0.682   0.589 |     0.505     1.008
+ 10   3000      1 | 0.064 0.004 |    0    0   0.405   0.690   0.583 |     0.520     0.983
+ 12   3000   0.25 | 0.094 0.002 |    0    0   0.643   0.799   0.345 |     0.568     1.034
+ 12    400      1 | 0.176 0.016 |    0    0   0.599   0.753   0.394 |     0.531     0.999
+ 12   3000      1 | 0.055 0.006 |    0    0   0.623   0.774   0.380 |     0.532     0.981
+
+Starved members (some best anchor pays less than 1e-6 of T*vbar), by profile and n:
+  near-omega n= 3: 2 of 2 records, the starved member has the largest weight in 2
+  near-omega n= 6: 4 of 12 records, the starved member has the largest weight in 4
+  one-needy  n= 4: 9 of 9 records, the starved member has the largest weight in 9
+  one-needy  n= 6: 11 of 12 records, the starved member has the largest weight in 11
+  one-needy  n= 8: 12 of 12 records, the starved member has the largest weight in 12
+  one-needy  n=10: 12 of 12 records, the starved member has the largest weight in 12
+  one-needy  n=12: 8 of 9 records, the starved member has the largest weight in 8
+  random     n= 4: 2 of 2 records, the starved member has the largest weight in 2
+  random     n= 6: 7 of 12 records, the starved member has the largest weight in 7
+  random     n= 8: 4 of 12 records, the starved member has the largest weight in 4
+  three      n= 4: 8 of 8 records, the starved member has the largest weight in 8
+  two-equal  n= 4: 4 of 4 records, the starved member has the largest weight in 4
+  two-skew   n= 3: 5 of 6 records, the starved member has the largest weight in 5
+  two-skew   n= 4: 9 of 9 records, the starved member has the largest weight in 9
+  two-skew   n= 6: 11 of 12 records, the starved member has the largest weight in 11
+
+Two needs levels: n x share from the extreme best anchors over the constant of Result C (records with no anchor at the convention)
+  n= 3 theta=  400 tau=1     two-skew : 0.306 to 0.306 over 1 ventures
+  n= 6 theta= 3000 tau=0.25  two-equal: 0.451 to 0.453 over 3 ventures
+  n= 6 theta= 3000 tau=0.25  two-skew : 0.446 to 0.446 over 1 ventures
+  n= 6 theta=20000 tau=0.25  two-equal: 0.454 to 0.455 over 3 ventures
+  n= 6 theta=  400 tau=1     two-equal: 0.405 to 0.410 over 3 ventures
+  n= 6 theta= 3000 tau=1     two-equal: 0.403 to 0.407 over 3 ventures
+  n= 8 theta= 3000 tau=0.25  two-equal: 0.540 to 0.550 over 3 ventures
+  n= 8 theta= 3000 tau=0.25  two-skew : 0.589 to 0.597 over 3 ventures
+  n= 8 theta=20000 tau=0.25  two-equal: 0.542 to 0.548 over 3 ventures
+  n= 8 theta=20000 tau=0.25  two-skew : 0.594 to 0.596 over 3 ventures
+  n= 8 theta=  400 tau=1     two-equal: 0.486 to 0.498 over 3 ventures
+  n= 8 theta=  400 tau=1     two-skew : 0.534 to 0.539 over 3 ventures
+  n= 8 theta= 3000 tau=1     two-equal: 0.492 to 0.493 over 3 ventures
+  n= 8 theta= 3000 tau=1     two-skew : 0.530 to 0.539 over 3 ventures
+  n=10 theta= 3000 tau=0.25  two-equal: 0.602 to 0.611 over 3 ventures
+  n=10 theta= 3000 tau=0.25  two-skew : 0.603 to 0.610 over 3 ventures
+  n=10 theta=20000 tau=0.25  two-equal: 0.606 to 0.610 over 3 ventures
+  n=10 theta=20000 tau=0.25  two-skew : 0.610 to 0.614 over 3 ventures
+  n=10 theta=  400 tau=1     two-equal: 0.547 to 0.570 over 3 ventures
+  n=10 theta=  400 tau=1     two-skew : 0.552 to 0.565 over 3 ventures
+  n=10 theta= 3000 tau=1     two-equal: 0.557 to 0.560 over 3 ventures
+  n=10 theta= 3000 tau=1     two-skew : 0.554 to 0.556 over 3 ventures
+  n=12 theta= 3000 tau=0.25  two-equal: 0.642 to 0.662 over 3 ventures
+  n=12 theta= 3000 tau=0.25  two-skew : 0.678 to 0.696 over 3 ventures
+  n=12 theta=  400 tau=1     two-equal: 0.587 to 0.612 over 3 ventures
+  n=12 theta=  400 tau=1     two-skew : 0.619 to 0.649 over 3 ventures
+  n=12 theta= 3000 tau=1     two-equal: 0.607 to 0.613 over 3 ventures
+  n=12 theta= 3000 tau=1     two-skew : 0.640 to 0.644 over 3 ventures
+
+Constants. With omega and MAD_* set to each record's own values, c_B = (tau/(2 beta)) MAD/(8 ln omega) and
+C_B = (tau/beta) 8 omega (1 - 1/omega)/MAD^2; n x share from the market split against them (the thresholds n_B, theta_B
+of Result B(d) are not met at these sizes, so this is a report, not a test):
+  records below c_B: 0, above C_B: 0 of 360; least n x share / c_B = 24.66, largest n x share / C_B = 0.0383
+
+Constants of the upper bound: C of Proposition 8 (prop:welfare-cost) against C_B of Result B(d), and the largest eta each allows
+(eta_old = min{1, 2 a_2, 2 a_2 MAD_*}; eta_new = a_2 min{1, (1 - 1/omega)/(3 omega), MAD_*^2/(4 omega)}, which is what
+Step 4 of the note uses with vbar >= 2 a_2; theta thresholds scale like eta^-2):
+  tau=0.0625 omega=2   MAD_*=0.333: C=3.63e+13  C_B=146.2  c_B=0.06104  C_gamma=2339  eta_old=0.00205 eta_new=4.26e-05  theta ratio=2.3e+03
+  tau=0.0625 omega=3   MAD_*=0.5  : C=1.23e+14  C_B=130  c_B=0.05777  C_gamma=2339  eta_old=0.00307 eta_new=6.39e-05  theta ratio=2.3e+03
+  tau=0.0625 omega=5   MAD_*=0.2  : C=9.86e+15  C_B=1625  c_B=0.01577  C_gamma=4.062e+04  eta_old=0.00123 eta_new=6.14e-06  theta ratio=4e+04
+  tau=0.0625 omega=1.2 MAD_*=0.05 : C=1.26e+14  C_B=1300  c_B=0.03481  C_gamma=3.743e+04  eta_old=0.000307 eta_new=1.6e-06  theta ratio=3.69e+04
+  tau=0.25   omega=2   MAD_*=0.333: C=2.04e+11  C_B=152.5  c_B=0.06366  C_gamma=2440  eta_old=0.00785 eta_new=0.000164  theta ratio=2.3e+03
+  tau=0.25   omega=3   MAD_*=0.5  : C=6.87e+11  C_B=135.6  c_B=0.06025  C_gamma=2440  eta_old=0.0118 eta_new=0.000245  theta ratio=2.3e+03
+  tau=0.25   omega=5   MAD_*=0.2  : C=5.52e+13  C_B=1694  c_B=0.01645  C_gamma=4.236e+04  eta_old=0.00471 eta_new=2.35e-05  theta ratio=4e+04
+  tau=0.25   omega=1.2 MAD_*=0.05 : C=7.03e+11  C_B=1356  c_B=0.0363  C_gamma=3.904e+04  eta_old=0.00118 eta_new=6.13e-06  theta ratio=3.69e+04
+  tau=1      omega=2   MAD_*=0.333: C=2.45e+09  C_B=173.8  c_B=0.07256  C_gamma=2781  eta_old=0.0275 eta_new=0.000574  theta ratio=2.3e+03
+  tau=1      omega=3   MAD_*=0.5  : C=8.27e+09  C_B=154.5  c_B=0.06867  C_gamma=2781  eta_old=0.0413 eta_new=0.000861  theta ratio=2.3e+03
+  tau=1      omega=5   MAD_*=0.2  : C=6.64e+11  C_B=1931  c_B=0.01875  C_gamma=4.828e+04  eta_old=0.0165 eta_new=8.26e-05  theta ratio=4e+04
+  tau=1      omega=1.2 MAD_*=0.05 : C=8.46e+09  C_B=1545  c_B=0.04138  C_gamma=4.45e+04  eta_old=0.00413 eta_new=2.15e-05  theta ratio=3.69e+04
+  tau=4      omega=2   MAD_*=0.333: C=1.21e+08  C_B=233  c_B=0.09726  C_gamma=3728  eta_old=0.0822 eta_new=0.00171  theta ratio=2.3e+03
+  tau=4      omega=3   MAD_*=0.5  : C=4.09e+08  C_B=207.1  c_B=0.09205  C_gamma=3728  eta_old=0.123 eta_new=0.00257  theta ratio=2.3e+03
+  tau=4      omega=5   MAD_*=0.2  : C=3.29e+10  C_B=2589  c_B=0.02513  C_gamma=6.472e+04  eta_old=0.0493 eta_new=0.000247  theta ratio=4e+04
+  tau=4      omega=1.2 MAD_*=0.05 : C=4.19e+08  C_B=2071  c_B=0.05547  C_gamma=5.965e+04  eta_old=0.0123 eta_new=6.42e-05  theta ratio=3.69e+04

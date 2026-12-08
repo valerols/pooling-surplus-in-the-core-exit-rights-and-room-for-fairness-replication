@@ -1,0 +1,101 @@
+{
+ "script": "paper1a/results/size-restricted-budgets-recheck/recheck.py",
+ "master_seed": 20261203,
+ "constants": {
+  "tau_over_beta_1_16": 2.0307764064044145,
+  "one_plus_sqrt": 2.0307764064044154,
+  "factor_F_over_U1_times_n": 8.123105625617658,
+  "at_15": 0.5415403750411772,
+  "at_50": 0.16246211251235315,
+  "T_n12": [
+   125,
+   1247,
+   41569
+  ],
+  "T_n50": [
+   3536,
+   35355
+  ],
+  "tau_over_beta_MAD_tau1_rho05": 7.242640687119284,
+  "tau_over_beta_MAD_tau1_rho08": 13.579951288348655
+ },
+ "A3_exact": {
+  "example_d": {
+   "core": true,
+   "M": [
+    "2",
+    "1",
+    "1"
+   ],
+   "U1": "1",
+   "ratio": "1/2"
+  },
+  "example_g": {
+   "core": true,
+   "E_pairs": "0",
+   "F2_part": "0",
+   "F1_part": "1/2",
+   "R_sing": "1",
+   "R_minus1": "2/3",
+   "F1_coll": "1/2",
+   "Pi": "1"
+  }
+ },
+ "A1_small_games": {
+  "instances": 108,
+  "violations": {
+   "F <= coll": 0,
+   "coll <= part": 0,
+   "part_{n/2} = U": 0,
+   "coll_{n/2} = F (primal)": 0,
+   "1(d) formula": 0,
+   "1(e) closed form": 0,
+   "n=3: coll_1 = F": 0,
+   "1(f) denominator": 0,
+   "1(f) R_-1 <= 2Pi/L": 0,
+   "1(d) equality when p >= v": 0,
+   "coll monotone": 0,
+   "part monotone": 0
+  },
+  "games_with_p_below_v": 64,
+  "F1part_below_U1": 9,
+  "max_closed_form_gap": 2.864303068093744e-13
+ },
+ "B_limit_game": {
+  "enum_max_diff": 1.2212453270876722e-15,
+  "enum_cases": 168,
+  "prop3_cases": 50130,
+  "prop3_violations": 0,
+  "prop3_max_upper_ratio": 0.9994085350039352,
+  "prop3_max_s_times_gap": 7.449369188905486,
+  "prop3_min_lower_slack": 1.418627135930375e-05
+ },
+ "T1_transfer": {
+  "cases": 5280,
+  "thm1_violations": 0,
+  "prop4_cases": 1209,
+  "prop4_violations": 0,
+  "prop4_rbar1_cases": 33,
+  "max_lower_slack_used": 0.0
+ },
+ "C_simulated_n10": {
+  "games": 9,
+  "violations": 0,
+  "F1coll_equals_Rm1": 8,
+  "ratios_part_over_limit": {
+   "tau=1.0, theta=3.0": [
+    0.6482549394312603,
+    0.9311899499525415
+   ],
+   "tau=1.0, theta=30.0": [
+    0.8565028720695977,
+    1.1026570298340543
+   ],
+   "tau=0.0625, theta=30.0": [
+    0.8033404550186708,
+    1.1085213800587188
+   ]
+  }
+ },
+ "seconds": 6.6
+}

@@ -1,0 +1,24 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[thesis, width=\dimexpr\textwidth-28pt\relax, height=6.4cm, xmode=log, xmin=0.28, xmax=2.2, ymin=-0.03, ymax=1.03,
+  xtick={0.3,0.5,0.7,1,1.4,2}, xticklabels={0.3,0.5,0.7,1,1.4,2},
+  xlabel={$\theta = T/n^{3/2}$}, ylabel={share with no coalition held},
+  legend to name=locatelegend, legend columns=-1, legend style={font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=8pt}}]
+  \addplot[tgray!45, very thin, forget plot] coordinates {(0.28,0.5) (2.2,0.5)};
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrcothree,0) (\thrcothree,1)};
+  \addplot[tgray, densely dashed, thin, forget plot] coordinates {(\thrlin,0) (\thrlin,1)};
+  \addplot[tcyan, thin, mark=*, mark size=1.4pt, xshift=-0.9pt, error bars/.cd, y dir=both, y explicit] coordinates {\cenlocerrten};
+  \addplot[tblue, thin, mark=square*, mark size=1.4pt, error bars/.cd, y dir=both, y explicit] coordinates {\cenlocerrfourteen};
+  \addplot[tviolet, thin, mark=triangle*, mark size=1.8pt, xshift=0.9pt, error bars/.cd, y dir=both, y explicit] coordinates {\cenlocerrtwenty};
+  \legend{{$n = 10$},{$n = 14$},{$n = 20$}}
+  \node[lbl, anchor=east] at (axis cs:\thrcothree,0.9) {lower end, \thrcothree};
+  \node[lbl, anchor=west] at (axis cs:\thrlin,0.38) {upper end, \thrlin};
+\end{axis}
+\end{tikzpicture}
+
+\smallskip
+\pgfplotslegendfromname{locatelegend} %
+\caption[Where the budget turns positive]{Where the budget turns positive in games of small size solved over all coalitions, with standard normal shocks and noise, zero types and even membership. For three sizes and each of \cenlocthetas{} values of $\theta$, the share of \cenlocreps{} games (\cenlocrepstwenty{} at $n = 20$) with $T = \theta n^{3/2}$ markets in which no coalition is held, with 95\% intervals. A game with no coalition held has a positive budget for every target, and a game with a held coalition has a zero budget for every target outside a hyperplane (Proposition~\ref{prop:aff}). The vertical lines are the certified ends of the bracket, \thrcothree{} (Proposition~\ref{prop:threeway}) and \thrlin{} (Proposition~\ref{prop:linear}). They hold as membership grows, while the points are for small sizes. The points of the three sizes are offset slightly around each value of $\theta$ for legibility. The figure reports computations on simulated games. \emph{Source:} author's numerical computation, no data, script \fname{checks/threshold\_census.py}, master seed 20261106. \pkgsource{fig-locate}}
+\label{fig:locate}
+\end{figure}

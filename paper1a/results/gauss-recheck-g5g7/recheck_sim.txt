@@ -1,0 +1,51 @@
+Part 1: records 384; failed 0
+  D1 pass: 384 of 384
+  D2 pass: 384 of 384
+  D3 pass: 384 of 384
+  D4 pass: 384 of 384
+  informative: 56 (at theta = 400: 55); bound over F from 0.0121 to 0.5698
+  F = 0: 0; Pi = 0: 0
+  means of r at n = 8, theta = 400 (8 games each):
+    normal shock, normal noise [benchmark]     0.6666 (0.0100)
+    Laplace shock, normal noise                0.6674 (0.0095)
+    bimodal shock, normal noise                0.6302 (0.0230)
+    normal shock, uniform noise                0.6642 (0.0095)
+    normal shock, Rademacher noise             0.6714 (0.0108)
+    normal shock, centred exponential noise    0.6739 (0.0101)
+    Cauchy shock, Student t5 noise             0.6366 (0.0148)
+    skewed shock, Laplace noise                0.6501 (0.0162)
+  means of r at n = 12, theta = 400 (8 games each):
+    normal shock, normal noise [benchmark]     0.7255 (0.0104)
+    Laplace shock, normal noise                0.7457 (0.0056)
+    bimodal shock, normal noise                0.7134 (0.0079)
+    normal shock, uniform noise                0.7156 (0.0065)
+    normal shock, Rademacher noise             0.7445 (0.0131)
+    normal shock, centred exponential noise    0.7314 (0.0082)
+    Cauchy shock, Student t5 noise             0.7142 (0.0092)
+    skewed shock, Laplace noise                0.7322 (0.0062)
+Part 2: own recomputation of 24 games (n = 8, repetition 0, every law and theta)
+  normal shock, normal noise [benchmark]     theta= 25  F=0.500900 (record 0.500900)  r=0.498368 (record 0.498368)  V/T=0.08385 sum x*=V: True
+  normal shock, normal noise [benchmark]     theta=100  F=0.513115 (record 0.513115)  r=0.659437 (record 0.659437)  V/T=0.09123 sum x*=V: True
+  normal shock, normal noise [benchmark]     theta=400  F=0.565341 (record 0.565341)  r=0.698339 (record 0.698339)  V/T=0.08488 sum x*=V: True
+  Laplace shock, normal noise                theta= 25  F=0.399097 (record 0.399097)  r=0.464129 (record 0.464129)  V/T=0.09084 sum x*=V: True
+  Laplace shock, normal noise                theta=100  F=0.509206 (record 0.509206)  r=0.712467 (record 0.712467)  V/T=0.09441 sum x*=V: True
+  Laplace shock, normal noise                theta=400  F=0.551716 (record 0.551716)  r=0.692803 (record 0.692803)  V/T=0.09401 sum x*=V: True
+  bimodal shock, normal noise                theta= 25  F=0.117595 (record 0.117594)  r=0.263285 (record 0.263285)  V/T=0.02338 sum x*=V: True
+  bimodal shock, normal noise                theta=100  F=0.428695 (record 0.428695)  r=0.655204 (record 0.655204)  V/T=0.02967 sum x*=V: True
+  bimodal shock, normal noise                theta=400  F=0.519011 (record 0.519011)  r=0.628174 (record 0.628174)  V/T=0.02995 sum x*=V: True
+  normal shock, uniform noise                theta= 25  F=0.580613 (record 0.580613)  r=0.477682 (record 0.477682)  V/T=0.07847 sum x*=V: True
+  normal shock, uniform noise                theta=100  F=0.547741 (record 0.547741)  r=0.604431 (record 0.604431)  V/T=0.08413 sum x*=V: True
+  normal shock, uniform noise                theta=400  F=0.548346 (record 0.548346)  r=0.689480 (record 0.689480)  V/T=0.08748 sum x*=V: True
+  normal shock, Rademacher noise             theta= 25  F=0.560245 (record 0.560245)  r=0.551328 (record 0.551328)  V/T=0.07114 sum x*=V: True
+  normal shock, Rademacher noise             theta=100  F=0.557218 (record 0.557218)  r=0.569004 (record 0.569004)  V/T=0.07942 sum x*=V: True
+  normal shock, Rademacher noise             theta=400  F=0.571474 (record 0.571474)  r=0.643921 (record 0.643921)  V/T=0.08690 sum x*=V: True
+  normal shock, centred exponential noise    theta= 25  F=0.306701 (record 0.306701)  r=0.690558 (record 0.690558)  V/T=0.09148 sum x*=V: True
+  normal shock, centred exponential noise    theta=100  F=0.651443 (record 0.651443)  r=0.610693 (record 0.610693)  V/T=0.08290 sum x*=V: True
+  normal shock, centred exponential noise    theta=400  F=0.548670 (record 0.548670)  r=0.672923 (record 0.672923)  V/T=0.08377 sum x*=V: True
+  Cauchy shock, Student t5 noise             theta= 25  F=0.768099 (record 0.768099)  r=0.423575 (record 0.423575)  V/T=0.06813 sum x*=V: True
+  Cauchy shock, Student t5 noise             theta=100  F=0.684636 (record 0.684636)  r=0.615448 (record 0.615448)  V/T=0.06733 sum x*=V: True
+  Cauchy shock, Student t5 noise             theta=400  F=0.600413 (record 0.600413)  r=0.644507 (record 0.644507)  V/T=0.06515 sum x*=V: True
+  skewed shock, Laplace noise                theta= 25  F=0.488328 (record 0.488328)  r=0.569493 (record 0.569493)  V/T=0.04796 sum x*=V: True
+  skewed shock, Laplace noise                theta=100  F=0.570348 (record 0.570348)  r=0.468525 (record 0.468525)  V/T=0.05916 sum x*=V: True
+  skewed shock, Laplace noise                theta=400  F=0.564070 (record 0.564070)  r=0.645569 (record 0.645569)  V/T=0.05320 sum x*=V: True
+  largest deviation from the record (F, r absolute; Pi, L, V relative): 7.87e-08

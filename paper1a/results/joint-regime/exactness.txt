@@ -1,0 +1,144 @@
+jointregime_exactness.py, master seed 20261117, 2026-11-17T05:54:22Z
+
+A n=4 k=1 d_heavy/gamma=1.7: 41 minimal balanced collections, 6 binding, 6 in the family, disagreements 0, F0 = 0.8510638298, budget by linear program 0.8510638298
+A n=4 k=1 d_heavy/gamma=3.0: 41 minimal balanced collections, 6 binding, 6 in the family, disagreements 0, F0 = 0.6666666667, budget by linear program 0.6666666667
+A n=4 k=2 d_heavy/gamma=1.7: 41 minimal balanced collections, 4 binding, 4 in the family, disagreements 0, F0 = 0.7407407407, budget by linear program 0.7407407407
+A n=4 k=2 d_heavy/gamma=3.0: 41 minimal balanced collections, 4 binding, 4 in the family, disagreements 0, F0 = 0.5000000000, budget by linear program 0.5000000000
+A n=4 k=3 d_heavy/gamma=1.7: 41 minimal balanced collections, 6 binding, 6 in the family, disagreements 0, F0 = 0.6557377049, budget by linear program 0.6557377049
+A n=4 k=3 d_heavy/gamma=3.0: 41 minimal balanced collections, 6 binding, 6 in the family, disagreements 0, F0 = 0.4000000000, budget by linear program 0.4000000000
+A n=5 k=1 d_heavy/gamma=1.7: 1291 minimal balanced collections, 42 binding, 42 in the family, disagreements 0, F0 = 0.8771929825, budget by linear program 0.8771929825
+A n=5 k=1 d_heavy/gamma=3.0: 1291 minimal balanced collections, 42 binding, 42 in the family, disagreements 0, F0 = 0.7142857143, budget by linear program 0.7142857143
+A n=5 k=2 d_heavy/gamma=1.7: 1291 minimal balanced collections, 12 binding, 12 in the family, disagreements 0, F0 = 0.7812500000, budget by linear program 0.7812500000
+A n=5 k=2 d_heavy/gamma=3.0: 1291 minimal balanced collections, 12 binding, 12 in the family, disagreements 0, F0 = 0.5555555556, budget by linear program 0.5555555556
+A n=5 k=3 d_heavy/gamma=1.7: 1291 minimal balanced collections, 12 binding, 12 in the family, disagreements 0, F0 = 0.7042253521, budget by linear program 0.7042253521
+A n=5 k=3 d_heavy/gamma=3.0: 1291 minimal balanced collections, 12 binding, 12 in the family, disagreements 0, F0 = 0.4545454545, budget by linear program 0.4545454545
+A n=5 k=4 d_heavy/gamma=1.7: 1291 minimal balanced collections, 42 binding, 42 in the family, disagreements 0, F0 = 0.6410256410, budget by linear program 0.6410256410
+A n=5 k=4 d_heavy/gamma=3.0: 1291 minimal balanced collections, 42 binding, 42 in the family, disagreements 0, F0 = 0.3846153846, budget by linear program 0.3846153846
+
+B tau=0.0625 n=4 k=1: F_inf=0.835441 nearest gap by program 7.7266e-04, closed form 7.7266e-04 (pattern A), relative difference 8.0e-14; farthest member of the family 1.0338e-03
+B tau=0.0625 n=5 k=1: F_inf=0.751713 nearest gap by program 1.1202e-03, closed form 1.1202e-03 (pattern A), relative difference 1.1e-13; farthest member of the family 1.6893e-03
+B tau=0.0625 n=5 k=2: F_inf=0.781697 nearest gap by program 2.6049e-04, closed form 2.6049e-04 (pattern A), relative difference 1.5e-12; farthest member of the family 7.9206e-04
+B tau=0.0625 n=6 k=1: F_inf=0.701424 nearest gap by program 1.3105e-03, closed form 1.3105e-03 (pattern A), relative difference 3.8e-13; farthest member of the family 2.1104e-03
+B tau=0.0625 n=6 k=2: F_inf=0.670313 nearest gap by program 1.7280e-04, closed form 1.7280e-04 (pattern B), relative difference 5.5e-12; farthest member of the family 8.4949e-04
+B tau=0.0625 n=6 k=3: F_inf=0.754730 nearest gap by program 1.1861e-04, closed form 1.1861e-04 (pattern A), relative difference 1.5e-12; farthest member of the family 9.6468e-04
+B tau=0.0625 n=7 k=1: F_inf=0.667879 nearest gap by program 1.4287e-03, closed form 1.4287e-03 (pattern A), relative difference 7.0e-13; farthest member of the family 2.3984e-03
+B tau=0.0625 n=7 k=2: F_inf=0.603378 nearest gap by program 8.9142e-05, closed form 8.9142e-05 (pattern B), relative difference 1.4e-11; farthest member of the family 9.6281e-04
+B tau=0.0625 n=7 k=3: F_inf=0.629402 nearest gap by program 1.7077e-04, closed form 1.7077e-04 (pattern A), relative difference 1.1e-14; farthest member of the family 6.8949e-04
+B tau=0.0625 n=7 k=4: F_inf=0.738518 nearest gap by program 6.3897e-05, closed form 6.3897e-05 (pattern A), relative difference 2.0e-12; farthest member of the family 1.1908e-03
+B tau=0.0625 n=8 k=1: F_inf=0.643910 nearest gap by program 1.5083e-03, closed form 1.5083e-03 (pattern A), relative difference 3.0e-13; farthest member of the family 2.6060e-03
+B tau=0.0625 n=8 k=2: F_inf=0.558715 nearest gap by program 5.1697e-05, closed form 5.1697e-05 (pattern B), relative difference 5.3e-12; farthest member of the family 1.0654e-03
+B tau=0.0625 n=8 k=3: F_inf=0.554072 nearest gap by program 1.0725e-04, closed form 1.0725e-04 (pattern B), relative difference 5.4e-12; farthest member of the family 6.3731e-04
+B tau=0.0625 n=8 k=4: F_inf=0.604784 nearest gap by program 9.2229e-05, closed form 9.2229e-05 (pattern A), relative difference 9.4e-12; farthest member of the family 6.9874e-04
+B tau=0.0625 n=8 k=5: F_inf=0.727697 nearest gap by program 3.8352e-05, closed form 3.8352e-05 (pattern A), relative difference 2.1e-11; farthest member of the family 1.4025e-03
+B tau=0.0625 n=9 k=1: F_inf=0.625930 nearest gap by program 1.5654e-03, closed form 1.5654e-03 (pattern A), relative difference 3.4e-14; farthest member of the family 2.7620e-03
+B tau=0.0625 n=9 k=2: F_inf=0.526794 nearest gap by program 3.2547e-05, closed form 3.2547e-05 (pattern B), relative difference 1.0e-10; farthest member of the family 1.1495e-03
+B tau=0.0625 n=9 k=3: F_inf=0.503799 nearest gap by program 6.2036e-05, closed form 6.2036e-05 (pattern B), relative difference 3.5e-12; farthest member of the family 6.4415e-04
+B tau=0.0625 n=9 k=4: F_inf=0.524394 nearest gap by program 1.0692e-04, closed form 1.0692e-04 (pattern A), relative difference 6.9e-12; farthest member of the family 5.3853e-04
+B tau=0.0625 n=9 k=5: F_inf=0.588342 nearest gap by program 5.5521e-05, closed form 5.5521e-05 (pattern A), relative difference 8.6e-12; farthest member of the family 7.5701e-04
+B tau=0.0625 n=9 k=6: F_inf=0.719962 nearest gap by program 2.4824e-05, closed form 2.4824e-05 (pattern A), relative difference 4.5e-11; farthest member of the family 1.5876e-03
+B tau=0.0625 n=10 k=1: F_inf=0.611943 nearest gap by program 1.6080e-03, closed form 1.6080e-03 (pattern A), relative difference 3.0e-13; farthest member of the family 2.8833e-03
+B tau=0.0625 n=10 k=2: F_inf=0.502844 nearest gap by program 2.1774e-05, closed form 2.1774e-05 (pattern B), relative difference 1.8e-10; farthest member of the family 1.2173e-03
+B tau=0.0625 n=10 k=3: F_inf=0.467865 nearest gap by program 3.8944e-05, closed form 3.8944e-05 (pattern B), relative difference 7.4e-12; farthest member of the family 6.6699e-04
+B tau=0.0625 n=10 k=4: F_inf=0.470739 nearest gap by program 6.9505e-05, closed form 6.9505e-05 (pattern B), relative difference 5.8e-12; farthest member of the family 4.8341e-04
+B tau=0.0625 n=10 k=5: F_inf=0.504567 nearest gap by program 6.4453e-05, closed form 6.4453e-05 (pattern A), relative difference 8.0e-12; farthest member of the family 5.1957e-04
+B tau=0.0625 n=10 k=6: F_inf=0.576582 nearest gap by program 3.6044e-05, closed form 3.6044e-05 (pattern A), relative difference 3.4e-11; farthest member of the family 8.2775e-04
+B tau=0.0625 n=10 k=7: F_inf=0.714157 nearest gap by program 1.6991e-05, closed form 1.6991e-05 (pattern A), relative difference 1.3e-11; farthest member of the family 1.7467e-03
+B tau=0.0625 n=11 k=1: F_inf=0.600752 nearest gap by program 1.6410e-03, closed form 1.6410e-03 (pattern A), relative difference 1.5e-13; farthest member of the family 2.9800e-03
+B tau=0.0625 n=11 k=2: F_inf=0.484211 nearest gap by program 1.5264e-05, closed form 1.5264e-05 (pattern B), relative difference 9.6e-12; farthest member of the family 1.2724e-03
+B tau=0.0625 n=11 k=3: F_inf=0.440902 nearest gap by program 2.5978e-05, closed form 2.5978e-05 (pattern B), relative difference 2.5e-11; farthest member of the family 6.9272e-04
+B tau=0.0625 n=11 k=4: F_inf=0.432385 nearest gap by program 4.3587e-05, closed form 4.3587e-05 (pattern B), relative difference 9.8e-12; farthest member of the family 4.6716e-04
+B tau=0.0625 n=11 k=5: F_inf=0.448651 nearest gap by program 6.9570e-05, closed form 6.9570e-05 (pattern A), relative difference 2.2e-12; farthest member of the family 4.1999e-04
+B tau=0.0625 n=11 k=6: F_inf=0.490385 nearest gap by program 4.1912e-05, closed form 4.1912e-05 (pattern A), relative difference 1.1e-12; farthest member of the family 5.3206e-04
+B tau=0.0625 n=11 k=7: F_inf=0.567753 nearest gap by program 2.4737e-05, closed form 2.4737e-05 (pattern A), relative difference 3.5e-12; farthest member of the family 8.9849e-04
+B tau=0.0625 n=11 k=8: F_inf=0.709639 nearest gap by program 1.2140e-05, closed form 1.2140e-05 (pattern A), relative difference 1.8e-10; farthest member of the family 1.8836e-03
+B tau=0.0625 n=12 k=1: F_inf=0.591595 nearest gap by program 1.6672e-03, closed form 1.6672e-03 (pattern A), relative difference 2.4e-14; farthest member of the family 3.0589e-03
+B tau=0.0625 n=12 k=2: F_inf=0.469301 nearest gap by program 1.1104e-05, closed form 1.1104e-05 (pattern B), relative difference 4.1e-11; farthest member of the family 1.3175e-03
+B tau=0.0625 n=12 k=3: F_inf=0.419923 nearest gap by program 1.8161e-05, closed form 1.8161e-05 (pattern B), relative difference 3.9e-11; farthest member of the family 7.1720e-04
+B tau=0.0625 n=12 k=4: F_inf=0.403605 nearest gap by program 2.9038e-05, closed form 2.9038e-05 (pattern B), relative difference 3.8e-12; farthest member of the family 4.6647e-04
+B tau=0.0625 n=12 k=5: F_inf=0.408680 nearest gap by program 4.7186e-05, closed form 4.7186e-05 (pattern B), relative difference 8.1e-12; farthest member of the family 3.7573e-04
+B tau=0.0625 n=12 k=6: F_inf=0.432850 nearest gap by program 4.5282e-05, closed form 4.5282e-05 (pattern A), relative difference 3.6e-12; farthest member of the family 3.9869e-04
+B tau=0.0625 n=12 k=7: F_inf=0.479736 nearest gap by program 2.8816e-05, closed form 2.8816e-05 (pattern A), relative difference 4.7e-11; farthest member of the family 5.5723e-04
+B tau=0.0625 n=12 k=8: F_inf=0.560881 nearest gap by program 1.7719e-05, closed form 1.7719e-05 (pattern A), relative difference 1.3e-11; farthest member of the family 9.6491e-04
+B tau=0.0625 n=12 k=9: F_inf=0.706024 nearest gap by program 8.9760e-06, closed form 8.9760e-06 (pattern A), relative difference 8.7e-11; farthest member of the family 2.0017e-03
+B tau=1 n=4 k=1: F_inf=0.857122 nearest gap by program 6.8744e-03, closed form 6.8744e-03 (pattern A), relative difference 4.2e-14; farthest member of the family 9.5174e-03
+B tau=1 n=5 k=1: F_inf=0.770071 nearest gap by program 1.0740e-02, closed form 1.0740e-02 (pattern A), relative difference 4.3e-14; farthest member of the family 1.7088e-02
+B tau=1 n=5 k=2: F_inf=0.820499 nearest gap by program 2.6765e-03, closed form 2.6765e-03 (pattern A), relative difference 6.0e-14; farthest member of the family 9.5216e-03
+B tau=1 n=6 k=1: F_inf=0.717094 nearest gap by program 1.2945e-02, closed form 1.2945e-02 (pattern A), relative difference 2.1e-14; farthest member of the family 2.2276e-02
+B tau=1 n=6 k=2: F_inf=0.707303 nearest gap by program 2.5259e-03, closed form 2.5259e-03 (pattern B), relative difference 3.2e-13; farthest member of the family 1.0314e-02
+B tau=1 n=6 k=3: F_inf=0.802161 nearest gap by program 1.3148e-03, closed form 1.3148e-03 (pattern A), relative difference 3.7e-13; farthest member of the family 1.2944e-02
+B tau=1 n=7 k=1: F_inf=0.681472 nearest gap by program 1.4357e-02, closed form 1.4357e-02 (pattern A), relative difference 4.0e-15; farthest member of the family 2.5986e-02
+B tau=1 n=7 k=2: F_inf=0.638059 nearest gap by program 1.3542e-03, closed form 1.3542e-03 (pattern B), relative difference 7.2e-14; farthest member of the family 1.1909e-02
+B tau=1 n=7 k=3: F_inf=0.674827 nearest gap by program 2.0739e-03, closed form 2.0739e-03 (pattern A), relative difference 6.5e-14; farthest member of the family 9.3461e-03
+B tau=1 n=7 k=4: F_inf=0.791126 nearest gap by program 7.4345e-04, closed form 7.4345e-04 (pattern A), relative difference 1.5e-13; farthest member of the family 1.6735e-02
+B tau=1 n=8 k=1: F_inf=0.655881 nearest gap by program 1.5332e-02, closed form 1.5332e-02 (pattern A), relative difference 1.8e-14; farthest member of the family 2.8751e-02
+B tau=1 n=8 k=2: F_inf=0.591347 nearest gap by program 8.0735e-04, closed form 8.0735e-04 (pattern B), relative difference 5.9e-13; farthest member of the family 1.3410e-02
+B tau=1 n=8 k=3: F_inf=0.596732 nearest gap by program 1.6288e-03, closed form 1.6288e-03 (pattern B), relative difference 1.9e-13; farthest member of the family 8.6796e-03
+B tau=1 n=8 k=4: F_inf=0.654859 nearest gap by program 1.1799e-03, closed form 1.1799e-03 (pattern A), relative difference 5.6e-13; farthest member of the family 1.0056e-02
+B tau=1 n=8 k=5: F_inf=0.783758 nearest gap by program 4.6162e-04, closed form 4.6162e-04 (pattern A), relative difference 1.9e-12; farthest member of the family 2.0227e-02
+B tau=1 n=9 k=1: F_inf=0.636610 nearest gap by program 1.6044e-02, closed form 1.6044e-02 (pattern A), relative difference 5.4e-14; farthest member of the family 3.0883e-02
+B tau=1 n=9 k=2: F_inf=0.557715 nearest gap by program 5.1898e-04, closed form 5.1898e-04 (pattern B), relative difference 1.5e-12; farthest member of the family 1.4680e-02
+B tau=1 n=9 k=3: F_inf=0.543951 nearest gap by program 9.6789e-04, closed form 9.6789e-04 (pattern B), relative difference 5.6e-12; farthest member of the family 8.8359e-03
+B tau=1 n=9 k=4: F_inf=0.571165 nearest gap by program 1.4186e-03, closed form 1.4186e-03 (pattern A), relative difference 2.6e-13; farthest member of the family 7.8075e-03
+B tau=1 n=9 k=5: F_inf=0.641313 nearest gap by program 7.3671e-04, closed form 7.3671e-04 (pattern A), relative difference 7.8e-13; farthest member of the family 1.1259e-02
+B tau=1 n=9 k=6: F_inf=0.778490 nearest gap by program 3.0642e-04, closed form 3.0642e-04 (pattern A), relative difference 6.1e-13; farthest member of the family 2.3298e-02
+B tau=1 n=10 k=1: F_inf=0.621576 nearest gap by program 1.6585e-02, closed form 1.6585e-02 (pattern A), relative difference 2.3e-14; farthest member of the family 3.2575e-02
+B tau=1 n=10 k=2: F_inf=0.532349 nearest gap by program 3.5289e-04, closed form 3.5289e-04 (pattern B), relative difference 1.5e-12; farthest member of the family 1.5732e-02
+B tau=1 n=10 k=3: F_inf=0.505899 nearest gap by program 6.2013e-04, closed form 6.2013e-04 (pattern B), relative difference 1.6e-12; farthest member of the family 9.2258e-03
+B tau=1 n=10 k=4: F_inf=0.514540 nearest gap by program 1.0880e-03, closed form 1.0880e-03 (pattern B), relative difference 5.4e-13; farthest member of the family 7.0340e-03
+B tau=1 n=10 k=5: F_inf=0.553750 nearest gap by program 8.8745e-04, closed form 8.8745e-04 (pattern A), relative difference 8.1e-13; farthest member of the family 7.8316e-03
+B tau=1 n=10 k=6: F_inf=0.631510 nearest gap by program 4.9142e-04, closed form 4.9142e-04 (pattern A), relative difference 7.6e-13; farthest member of the family 1.2564e-02
+B tau=1 n=10 k=7: F_inf=0.774537 nearest gap by program 2.1386e-04, closed form 2.1386e-04 (pattern A), relative difference 1.1e-12; farthest member of the family 2.5967e-02
+B tau=1 n=11 k=1: F_inf=0.609522 nearest gap by program 1.7009e-02, closed form 1.7009e-02 (pattern A), relative difference 2.2e-14; farthest member of the family 3.3947e-02
+B tau=1 n=11 k=2: F_inf=0.512538 nearest gap by program 2.5064e-04, closed form 2.5064e-04 (pattern B), relative difference 7.2e-13; farthest member of the family 1.6604e-02
+B tau=1 n=11 k=3: F_inf=0.477170 nearest gap by program 4.2035e-04, closed form 4.2035e-04 (pattern B), relative difference 1.1e-12; farthest member of the family 9.6608e-03
+B tau=1 n=11 k=4: F_inf=0.473683 nearest gap by program 6.9611e-04, closed form 6.9611e-04 (pattern B), relative difference 1.4e-12; farthest member of the family 6.8248e-03
+B tau=1 n=11 k=5: F_inf=0.494468 nearest gap by program 9.7817e-04, closed form 9.7817e-04 (pattern A), relative difference 1.9e-12; farthest member of the family 6.3651e-03
+B tau=1 n=11 k=6: F_inf=0.541111 nearest gap by program 5.9318e-04, closed form 5.9318e-04 (pattern A), relative difference 8.0e-13; farthest member of the family 8.2190e-03
+B tau=1 n=11 k=7: F_inf=0.624084 nearest gap by program 3.4445e-04, closed form 3.4445e-04 (pattern A), relative difference 1.3e-13; farthest member of the family 1.3830e-02
+B tau=1 n=11 k=8: F_inf=0.771463 nearest gap by program 1.5521e-04, closed form 1.5521e-04 (pattern A), relative difference 6.9e-13; farthest member of the family 2.8287e-02
+B tau=1 n=12 k=1: F_inf=0.599640 nearest gap by program 1.7350e-02, closed form 1.7350e-02 (pattern A), relative difference 1.4e-14; farthest member of the family 3.5083e-02
+B tau=1 n=12 k=2: F_inf=0.496638 nearest gap by program 1.8431e-04, closed form 1.8431e-04 (pattern B), relative difference 4.4e-12; farthest member of the family 1.7334e-02
+B tau=1 n=12 k=3: F_inf=0.454715 nearest gap by program 2.9767e-04, closed form 2.9767e-04 (pattern B), relative difference 2.3e-12; farthest member of the family 1.0078e-02
+B tau=1 n=12 k=4: F_inf=0.442816 nearest gap by program 4.7109e-04, closed form 4.7109e-04 (pattern B), relative difference 2.6e-12; farthest member of the family 6.8470e-03
+B tau=1 n=12 k=5: F_inf=0.451671 nearest gap by program 7.5634e-04, closed form 7.5634e-04 (pattern B), relative difference 3.0e-13; farthest member of the family 5.7113e-03
+B tau=1 n=12 k=6: F_inf=0.479881 nearest gap by program 6.5446e-04, closed form 6.5446e-04 (pattern A), relative difference 9.2e-13; farthest member of the family 6.2113e-03
+B tau=1 n=12 k=7: F_inf=0.531514 nearest gap by program 4.1660e-04, closed form 4.1660e-04 (pattern A), relative difference 4.2e-13; farthest member of the family 8.7493e-03
+B tau=1 n=12 k=8: F_inf=0.618261 nearest gap by program 2.5092e-04, closed form 2.5092e-04 (pattern A), relative difference 1.5e-12; farthest member of the family 1.5008e-02
+B tau=1 n=12 k=9: F_inf=0.769004 nearest gap by program 1.1623e-04, closed form 1.1623e-04 (pattern A), relative difference 2.1e-11; farthest member of the family 3.0311e-02
+
+C tau=0.0625 n=4 T=1000: 18 ventures, bound violated in 0; heavy class exact in 12; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=0.0625 n=4 T=10000: 18 ventures, bound violated in 0; heavy class exact in 14; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=0.0625 n=4 T=100000: 18 ventures, bound violated in 0; heavy class exact in 16; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=0.0625 n=5 T=1000: 24 ventures, bound violated in 0; heavy class exact in 14; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=0.0625 n=5 T=10000: 24 ventures, bound violated in 0; heavy class exact in 19; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=0.0625 n=5 T=100000: 24 ventures, bound violated in 0; heavy class exact in 18; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=0.0625 n=6 T=1000: 30 ventures, bound violated in 0; heavy class exact in 16; with k <= n-3: 15 of 18; smallest bound over all groups exact in 29
+C tau=0.0625 n=6 T=10000: 30 ventures, bound violated in 0; heavy class exact in 25; with k <= n-3: 18 of 18; smallest bound over all groups exact in 30
+C tau=0.0625 n=6 T=100000: 30 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 18 of 18; smallest bound over all groups exact in 30
+C tau=0.0625 n=7 T=1000: 24 ventures, bound violated in 0; heavy class exact in 14; with k <= n-3: 14 of 16; smallest bound over all groups exact in 24
+C tau=0.0625 n=7 T=10000: 24 ventures, bound violated in 0; heavy class exact in 20; with k <= n-3: 16 of 16; smallest bound over all groups exact in 24
+C tau=0.0625 n=7 T=100000: 24 ventures, bound violated in 0; heavy class exact in 20; with k <= n-3: 16 of 16; smallest bound over all groups exact in 24
+C tau=0.0625 n=8 T=1000: 28 ventures, bound violated in 0; heavy class exact in 16; with k <= n-3: 15 of 20
+C tau=0.0625 n=8 T=10000: 28 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 20 of 20
+C tau=0.0625 n=8 T=100000: 28 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 20 of 20
+C tau=0.0625 n=10 T=1000: 27 ventures, bound violated in 0; heavy class exact in 12; with k <= n-3: 12 of 21
+C tau=0.0625 n=10 T=10000: 27 ventures, bound violated in 0; heavy class exact in 22; with k <= n-3: 20 of 21
+C tau=1 n=4 T=1000: 18 ventures, bound violated in 0; heavy class exact in 17; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=1 n=4 T=10000: 18 ventures, bound violated in 0; heavy class exact in 18; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=1 n=4 T=100000: 18 ventures, bound violated in 0; heavy class exact in 18; with k <= n-3: 6 of 6; smallest bound over all groups exact in 18
+C tau=1 n=5 T=1000: 24 ventures, bound violated in 0; heavy class exact in 19; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=1 n=5 T=10000: 24 ventures, bound violated in 0; heavy class exact in 23; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=1 n=5 T=100000: 24 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 12 of 12; smallest bound over all groups exact in 24
+C tau=1 n=6 T=1000: 30 ventures, bound violated in 0; heavy class exact in 23; with k <= n-3: 18 of 18; smallest bound over all groups exact in 30
+C tau=1 n=6 T=10000: 30 ventures, bound violated in 0; heavy class exact in 27; with k <= n-3: 18 of 18; smallest bound over all groups exact in 30
+C tau=1 n=6 T=100000: 30 ventures, bound violated in 0; heavy class exact in 30; with k <= n-3: 18 of 18; smallest bound over all groups exact in 30
+C tau=1 n=7 T=1000: 24 ventures, bound violated in 0; heavy class exact in 19; with k <= n-3: 15 of 16; smallest bound over all groups exact in 24
+C tau=1 n=7 T=10000: 24 ventures, bound violated in 0; heavy class exact in 21; with k <= n-3: 16 of 16; smallest bound over all groups exact in 24
+C tau=1 n=7 T=100000: 24 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 16 of 16; smallest bound over all groups exact in 24
+C tau=1 n=8 T=1000: 28 ventures, bound violated in 0; heavy class exact in 21; with k <= n-3: 18 of 20
+C tau=1 n=8 T=10000: 28 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 20 of 20
+C tau=1 n=8 T=100000: 28 ventures, bound violated in 0; heavy class exact in 28; with k <= n-3: 20 of 20
+C tau=1 n=10 T=1000: 27 ventures, bound violated in 0; heavy class exact in 17; with k <= n-3: 17 of 21
+C tau=1 n=10 T=10000: 27 ventures, bound violated in 0; heavy class exact in 24; with k <= n-3: 21 of 21
+
+Summary: Part A disagreements 0 in 14 cases; Part B largest relative difference 1.83e-10 in 90 profiles; Part C bound violations 0 in 852 ventures.

@@ -1,0 +1,14 @@
+1. Lemma 1 vs Monte Carlo (4 SE): s=1 ok, s=2 ok, s=5 ok, s=20 ok
+2. Proposition 1 vs exact LP, n = 3, 4, 6, 8, every k: max |diff| = 2.2e-16
+3-5. tau = 0.0625: n0 = 65, K = 156.9; factorization error 1.4e-52; Lemma B1 uses at most 0.14 of K; s <= 0.72 Abar/n; Theorem B bound holds at n = 65, 130, 1000
+3-5. tau = 0.25: n0 = 119, K = 619.5; factorization error 8.7e-53; Lemma B1 uses at most 0.04 of K; s <= 0.40 Abar/n; Theorem B bound holds at n = 119, 238, 1000
+3-5. tau = 1.0: n0 = 403, K = 7482; factorization error 7.5e-54; Lemma B1 uses at most 0.01 of K; s <= 0.15 Abar/n; Theorem B bound holds at n = 403, 806, 1000
+6. sigma = 0.25, n = 10: g = 0.2721, n g = 2.7208, E[nF | nonconstant] = 5.6035
+6. sigma = 0.25, n = 15: g = 0.1866, n g = 2.7984, E[nF | nonconstant] = 5.7674
+6. sigma = 0.25, n = 20: g = 0.1429, n g = 2.8583, E[nF | nonconstant] = 5.8279
+6. sigma = 0.25, n = 25: g = 0.1159, n g = 2.8971, E[nF | nonconstant] = 5.8697
+6. sigma = 0.25, n = 30: g = 0.0975, n g = 2.9235, E[nF | nonconstant] = 5.9008
+6. sigma = 0.25, n = 40: g = 0.0739, n g = 2.9572, E[nF | nonconstant] = 5.9433
+6. sigma = 0.25, n = 100: g = 0.0302, n g = 3.0193, E[nF | nonconstant] = 6.0290
+6. sigma = 0.25, n = 1000: g = 0.0031, n g = 3.0575, E[nF | nonconstant] = 6.0858
+   c = 3 tau/(2 beta) + tau/4 = 3.0618; C* = 3 tau/beta = 6.0923

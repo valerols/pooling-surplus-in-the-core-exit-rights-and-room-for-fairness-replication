@@ -1,0 +1,17 @@
+{
+ "n": 100,
+ "k": 50,
+ "theta": 4.0,
+ "tau": 1.0,
+ "q": 10,
+ "T": 4000,
+ "games": 2000,
+ "seed_rule": "default_rng([20261208, 5, game])",
+ "residual_mean": -0.73736410881009,
+ "residual_se": 0.6052483318750395,
+ "residual_mean_in_se": -1.218283587045602,
+ "corr_residual_formula": -0.021482071069236792,
+ "mean_formula": 30.225837222962475,
+ "decision": "consistent",
+ "seconds": 28.2
+}

@@ -1,0 +1,207 @@
+\documentclass[a4paper,10pt]{article}
+\PassOptionsToPackage{table}{xcolor}
+\usepackage{research-style}
+\usepackage[section]{placeins}
+\usepackage{longtable}
+\usepackage{etoolbox}
+\usepgfplotslibrary{groupplots}
+\input{checks-data}
+\input{../cited/energy-keyfig-data}
+\input{fig-regimes-data}
+\input{threshold-data}
+\input{bracket-data}
+\input{bracket-cert-data}
+\input{three-way-data}
+\input{statics-data}
+\input{glove-floor-data}
+\input{mirror-het-data}
+\input{mixture-data}
+\input{nongauss-data}
+\input{locate-data}
+\input{census-data}
+\input{small-data}
+\input{dependence-data}
+\input{phasemap-data}
+\input{tightsim-data}
+\input{gn-data}
+\input{comp-record-data}
+\input{exit-costs-data}
+\input{welfare-levels-data}
+\input{welfare-share-data}
+\input{welfare-frontier-data}
+\input{exactness-data}
+\input{exactness-ties-data}
+\input{variances-inexact-data}
+\input{headroom-data}
+\input{headroom-sorted-data}
+\input{size-binding-data}
+\input{cover-pairs-data}
+\input{approach-data}
+\input{scan-data}
+\input{pivotlimit-data}
+\input{certificates-data}
+\input{plateau-data}
+\input{fig-replica-data}
+\input{thresholdproof-data}
+\input{intro-example-data}
+\input{general-data}
+\input{general-thresholds-data}
+\input{anyshape-data}
+\input{variances-data}
+\input{variance-infimum-data}
+\input{rates-data}
+\input{package-data}
+\input{shared-macros}
+\expandafter\gdef\csname r@B-prog:cost-storage\endcsname{{3}{92}{}{}{}}
+\expandafter\gdef\csname r@H-thm:class-limit\endcsname{{7}{34}{}{}{}}
+\expandafter\gdef\csname r@H-thm:types\endcsname{{1}{14}{}{}{}}
+\expandafter\gdef\csname r@H-thm:types-limit\endcsname{{5}{23}{}{}{}}
+\expandafter\gdef\csname r@H-thm:types-random\endcsname{{2}{17}{}{}{}}
+\expandafter\gdef\csname r@J-fig:key\endcsname{{4}{14}{}{}{}}
+\expandafter\gdef\csname r@app:alg:cg\endcsname{{R1.1}{3}{}{}{}}
+\expandafter\gdef\csname r@app:approach\endcsname{{H.1}{612}{}{}{}}
+\expandafter\gdef\csname r@app:comp:theory\endcsname{{R2.6}{18}{}{}{}}
+\expandafter\gdef\csname r@app:large:complements\endcsname{{C.1}{137}{}{}{}}
+\expandafter\gdef\csname r@app:pivot-floor\endcsname{{H.2}{666}{}{}{}}
+\expandafter\gdef\csname r@app:small\endcsname{{R3.1}{54}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:bracket\endcsname{{D.3}{222}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:covers\endcsname{{D.6.1}{413}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:sharp-types\endcsname{{D.3.2}{245}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:sharp-variances\endcsname{{D.3.3}{269}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:threeway\endcsname{{D.4.1}{325}{}{}{}}
+\expandafter\gdef\csname r@app:thresh:upper\endcsname{{D.6}{408}{}{}{}}
+\expandafter\gdef\csname r@ass:benchmark\endcsname{{4}{56}{}{}{}}
+\expandafter\gdef\csname r@ass:gauss\endcsname{{3}{48}{}{}{}}
+\expandafter\gdef\csname r@ass:gen-one-type\endcsname{{8}{570}{}{}{}}
+\expandafter\gdef\csname r@ass:general\endcsname{{6}{560}{}{}{}}
+\expandafter\gdef\csname r@ass:markets\endcsname{{2}{44}{}{}{}}
+\expandafter\gdef\csname r@cond:B1\endcsname{{(B1)}{44}{}{}{}}
+\expandafter\gdef\csname r@cor:ec-floor-closed\endcsname{{15}{605}{}{}{}}
+\expandafter\gdef\csname r@cor:ec-floor-large\endcsname{{16}{608}{}{}{}}
+\expandafter\gdef\csname r@cor:ec-large\endcsname{{14}{597}{}{}{}}
+\expandafter\gdef\csname r@cor:gen-rate\endcsname{{12}{565}{}{}{}}
+\expandafter\gdef\csname r@cor:joint\endcsname{{11}{463}{}{}{}}
+\expandafter\gdef\csname r@cor:rate\endcsname{{2}{47}{}{}{}}
+\expandafter\gdef\csname r@cor:welfare-share\endcsname{{3}{61}{}{}{}}
+\expandafter\gdef\csname r@eq:U\endcsname{{3}{18}{}{}{}}
+\expandafter\gdef\csname r@lem:ec-core\endcsname{{159}{584}{}{}{}}
+\expandafter\gdef\csname r@lem:fixedn\endcsname{{133}{454}{}{}{}}
+\expandafter\gdef\csname r@lem:gn\endcsname{{134}{455}{}{}{}}
+\expandafter\gdef\csname r@lem:shock\endcsname{{29}{150}{}{}{}}
+\expandafter\gdef\csname r@lem:value\endcsname{{1}{20}{}{}{}}
+\expandafter\gdef\csname r@prog:budget\endcsname{{3}{85}{}{}{}}
+\expandafter\gdef\csname r@prog:cost\endcsname{{1}{80}{}{}{}}
+\expandafter\gdef\csname r@prog:sep\endcsname{{2}{80}{}{}{}}
+\expandafter\gdef\csname r@prop:aff\endcsname{{2}{26}{}{}{}}
+\expandafter\gdef\csname r@prop:anchor-slack\endcsname{{65}{470}{}{}{}}
+\expandafter\gdef\csname r@prop:approach-plateau-order\endcsname{{81}{655}{}{}{}}
+\expandafter\gdef\csname r@prop:approach-second\endcsname{{77}{631}{}{}{}}
+\expandafter\gdef\csname r@prop:blocks\endcsname{{22}{167}{}{}{}}
+\expandafter\gdef\csname r@prop:bracket\endcsname{{25}{177}{}{}{}}
+\expandafter\gdef\csname r@prop:c4-indep\endcsname{{50}{419}{}{}{}}
+\expandafter\gdef\csname r@prop:c4-relab\endcsname{{49}{419}{}{}{}}
+\expandafter\gdef\csname r@prop:cover-second-limit\endcsname{{54}{424}{}{}{}}
+\expandafter\gdef\csname r@prop:ec-cut\endcsname{{71}{586}{}{}{}}
+\expandafter\gdef\csname r@prop:ec-fee-floor\endcsname{{74}{603}{}{}{}}
+\expandafter\gdef\csname r@prop:ec-floor\endcsname{{72}{587}{}{}{}}
+\expandafter\gdef\csname r@prop:ec-spare\endcsname{{73}{588}{}{}{}}
+\expandafter\gdef\csname r@prop:gn-laws\endcsname{{59}{457}{}{}{}}
+\expandafter\gdef\csname r@prop:gnw\endcsname{{58}{455}{}{}{}}
+\expandafter\gdef\csname r@prop:headroom-lower\endcsname{{66}{470}{}{}{}}
+\expandafter\gdef\csname r@prop:isolation-exact\endcsname{{56}{445}{}{}{}}
+\expandafter\gdef\csname r@prop:linear\endcsname{{27}{179}{}{}{}}
+\expandafter\gdef\csname r@prop:linear-floor\endcsname{{28}{180}{}{}{}}
+\expandafter\gdef\csname r@prop:mirror\endcsname{{30}{187}{}{}{}}
+\expandafter\gdef\csname r@prop:mixing\endcsname{{23}{168}{}{}{}}
+\expandafter\gdef\csname r@prop:moved-anchor\endcsname{{5}{35}{}{}{}}
+\expandafter\gdef\csname r@prop:odd\endcsname{{26}{178}{}{}{}}
+\expandafter\gdef\csname r@prop:pi-limit\endcsname{{21}{166}{}{}{}}
+\expandafter\gdef\csname r@prop:rates\endcsname{{29}{181}{}{}{}}
+\expandafter\gdef\csname r@prop:room\endcsname{{63}{468}{}{}{}}
+\expandafter\gdef\csname r@prop:threeway\endcsname{{40}{313}{}{}{}}
+\expandafter\gdef\csname r@prop:tight\endcsname{{60}{461}{}{}{}}
+\expandafter\gdef\csname r@prop:tw-main\endcsname{{41}{325}{}{}{}}
+\expandafter\gdef\csname r@prop:two-level\endcsname{{51}{420}{}{}{}}
+\expandafter\gdef\csname r@prop:universal\endcsname{{44}{341}{}{}{}}
+\expandafter\gdef\csname r@prop:upper-anyshape\endcsname{{43}{335}{}{}{}}
+\expandafter\gdef\csname r@prop:variances-inexact\endcsname{{7}{58}{}{}{}}
+\expandafter\gdef\csname r@prop:variances-sharp\endcsname{{33}{222}{}{}{}}
+\expandafter\gdef\csname r@prop:welfare-cost\endcsname{{8}{60}{}{}{}}
+\expandafter\gdef\csname r@rem:approach-three-cuts\endcsname{{22}{628}{}{}{}}
+\expandafter\gdef\csname r@rem:welfare-frontier\endcsname{{3}{38}{}{}{}}
+\expandafter\gdef\csname r@sec:divide\endcsname{{6}{56}{}{}{}}
+\expandafter\gdef\csname r@sec:large\endcsname{{4}{39}{}{}{}}
+\expandafter\gdef\csname r@sec:large:threshold\endcsname{{5}{48}{}{}{}}
+\expandafter\gdef\csname r@thm:G\endcsname{{13}{138}{}{}{}}
+\expandafter\gdef\csname r@thm:approach\endcsname{{24}{617}{}{}{}}
+\expandafter\gdef\csname r@thm:approach-mean\endcsname{{26}{650}{}{}{}}
+\expandafter\gdef\csname r@thm:band\endcsname{{5}{34}{}{}{}}
+\expandafter\gdef\csname r@thm:beyond\endcsname{{12}{57}{}{}{}}
+\expandafter\gdef\csname r@thm:divide\endcsname{{11}{56}{}{}{}}
+\expandafter\gdef\csname r@thm:duality\endcsname{{1}{24}{}{}{}}
+\expandafter\gdef\csname r@thm:ec-closed\endcsname{{18}{592}{}{}{}}
+\expandafter\gdef\csname r@thm:ec-coincide\endcsname{{22}{604}{}{}{}}
+\expandafter\gdef\csname r@thm:ec-floor-gap\endcsname{{21}{602}{}{}{}}
+\expandafter\gdef\csname r@thm:ec-floor-limit\endcsname{{20}{600}{}{}{}}
+\expandafter\gdef\csname r@thm:ec-limit\endcsname{{17}{591}{}{}{}}
+\expandafter\gdef\csname r@thm:few-markets\endcsname{{8}{48}{}{}{}}
+\expandafter\gdef\csname r@thm:floor\endcsname{{7}{45}{}{}{}}
+\expandafter\gdef\csname r@thm:gen-exact\endcsname{{16}{574}{}{}{}}
+\expandafter\gdef\csname r@thm:gen-floor\endcsname{{15}{561}{}{}{}}
+\expandafter\gdef\csname r@thm:law\endcsname{{6}{41}{}{}{}}
+\expandafter\gdef\csname r@thm:pivot\endcsname{{4}{31}{}{}{}}
+\expandafter\gdef\csname r@thm:pivot-floor\endcsname{{27}{674}{}{}{}}
+\expandafter\gdef\csname r@thm:pivot-random\endcsname{{28}{678}{}{}{}}
+\expandafter\gdef\csname r@thm:shape\endcsname{{10}{52}{}{}{}}
+\expandafter\gdef\csname r@thm:trade\endcsname{{2}{27}{}{}{}}
+\expandafter\gdef\csname r@thm:turns-positive\endcsname{{9}{50}{}{}{}}
+\makeatletter
+\bibcite{suteu2026choosing}{{75}{2026b}{{Șuteu}}{{Șuteu}}}
+\bibcite{suteu2026energy}{{79}{2026f}{{Șuteu}}{{Șuteu}}}
+\bibcite{suteu2026types}{{76}{2026c}{{Șuteu}}{{Șuteu}}}
+\makeatother
+\emergencystretch=3em
+\setcounter{totalnumber}{1}\setcounter{topnumber}{1}\setcounter{bottomnumber}{1}
+\newcommand{\pkgnumber}[3]{\setcounter{#1}{\numexpr#3-1\relax}\expandafter\renewcommand\csname the#1\endcsname{#2\arabic{#1}}}
+\begin{document}
+\pkgnumber{figure}{}{1}\input{fig-intro-room}\clearpage
+\pkgnumber{figure}{}{2}\input{fig-intro-example}\clearpage
+\pkgnumber{figure}{}{3}\input{fig-competitors}\clearpage
+\pkgnumber{figure}{}{4}\input{fig-welfare-frontier}\clearpage
+\pkgnumber{figure}{}{5}\input{fig-triangle}\clearpage
+\pkgnumber{table}{}{1}\input{tab-coverage-threshold}\clearpage
+\pkgnumber{figure}{}{6}\input{fig-mirror}\clearpage
+\pkgnumber{figure}{}{7}\input{fig-coreshape}\clearpage
+\pkgnumber{figure}{}{8}\input{fig-threshold}\clearpage
+\pkgnumber{figure}{}{9}\input{fig-phase}\clearpage
+\pkgnumber{table}{}{2}\input{tab-computer-assisted}\clearpage
+\pkgnumber{table}{}{3}\input{tab-coverage-exact}\clearpage
+\pkgnumber{table}{}{4}\input{tab-words}\clearpage
+\pkgnumber{table}{}{5}\input{tab-models}\clearpage
+\pkgnumber{table}{}{6}\input{tab-programs}\clearpage
+\pkgnumber{figure}{}{10}\input{fig-scatter-indices}\clearpage
+\pkgnumber{figure}{}{11}\input{fig-band}\clearpage
+\pkgnumber{figure}{}{12}\input{fig-replica}\clearpage
+\pkgnumber{figure}{}{13}\input{fig-regimes}\clearpage
+\pkgnumber{figure}{}{14}\input{fig-floor}\clearpage
+\pkgnumber{figure}{}{15}\input{fig-threshold-glove}\clearpage
+\pkgnumber{figure}{}{16}\input{fig-threeway}\clearpage
+\pkgnumber{table}{}{7}\input{tab-covers}\clearpage
+\pkgnumber{table}{}{8}\input{tab-beyond}\clearpage
+\pkgnumber{table}{}{9}\input{tab-exit-costs}\clearpage
+\pkgnumber{table}{}{10}\input{tab-pivot-floor}\clearpage
+\pkgnumber{table}{}{11}\input{tab-pivot-random}\clearpage
+\pkgnumber{figure}{R}{1}\input{fig-locate}\clearpage
+\pkgnumber{figure}{R}{2}\input{fig-comp-pipeline}\clearpage
+\pkgnumber{figure}{R}{3}\input{fig-statics}\clearpage
+\pkgnumber{figure}{R}{4}\input{fig-dependence}\clearpage
+\pkgnumber{figure}{R}{5}\input{fig-phasemap}\clearpage
+\pkgnumber{figure}{R}{7}\input{fig-idecay}\clearpage
+\pkgnumber{figure}{R}{8}\input{fig-bracket}\clearpage
+\pkgnumber{figure}{R}{9}\input{fig-theta-theory}\clearpage
+\pkgnumber{figure}{R}{10}\input{fig-zero}\clearpage
+\pkgnumber{figure}{R}{11}\input{fig-pivot-floor}\clearpage
+\pkgnumber{figure}{R}{12}\input{fig-tightsim}\clearpage
+\pkgnumber{figure}{R}{15}\input{fig-moments}\clearpage
+\pkgnumber{table}{R}{9}\input{tab-census}\clearpage
+\end{document}

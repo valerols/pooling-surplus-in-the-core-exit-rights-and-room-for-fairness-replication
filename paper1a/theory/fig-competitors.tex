@@ -1,0 +1,98 @@
+\providecommand{\rthreept}[3]{barycentric cs:A=#1,B=#2,C=#3}
+\providecommand{\rthreeframe}{%
+  \useasboundingbox (-1.0,-1.9) rectangle (9.0,7.75);
+  \coordinate (A) at (4,6.928);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (8,0);
+  \fill[corefill] (\rthreept{1}{6}{2}) -- (\rthreept{2}{6}{1}) -- (\rthreept{8}{0}{1}) -- (\rthreept{7}{0}{2}) -- cycle;
+  \foreach \k in {3,6}{%
+    \pgfmathsetmacro{\m}{9-\k}
+    \draw[black!60, thin] (\rthreept{0}{\m}{\k}) -- ($(\rthreept{0}{\m}{\k})!0.07!(\rthreept{\m}{0}{\k})$);
+    \node[font=\scriptsize, inner sep=1.5pt, text=tgray, below] at (\rthreept{0}{\m}{\k}) {\k};
+    \draw[black!60, thin] (\rthreept{\k}{0}{\m}) -- ($(\rthreept{\k}{0}{\m})!0.07!(\rthreept{\k}{\m}{0})$);
+    \node[font=\scriptsize, inner sep=1.5pt, text=tgray, anchor=west, xshift=1pt] at (\rthreept{\k}{0}{\m}) {\k};
+    \draw[black!60, thin] (\rthreept{\m}{\k}{0}) -- ($(\rthreept{\m}{\k}{0})!0.07!(\rthreept{0}{\k}{\m})$);
+    \node[font=\scriptsize, inner sep=1.5pt, text=tgray, anchor=east, xshift=-1pt] at (\rthreept{\m}{\k}{0}) {\k};}
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[tblue, thick] (\rthreept{1}{6}{2}) -- (\rthreept{7}{0}{2});
+  \path (\rthreept{1.5}{6}{1.5}) -- (\rthreept{7.5}{0}{1.5}) node[font=\scriptsize, inner sep=1.5pt, text=tblue!70!black, sloped, pos=0.72] {core};
+  \node[lbl, above] at (A) {Member 1 $(9, 0, 0)$};
+  \node[lbl, anchor=north, align=center, yshift=-9pt] at (B) {Member 2\\$(0, 9, 0)$};
+  \node[lbl, anchor=north, align=center, yshift=-9pt] at (C) {Member 3\\$(0, 0, 9)$};
+  \coordinate (P) at (\rthreept{2}{3}{4});}
+\providecommand{\rthreeclaims}{\node[odot] at (P) {}; \node[lbl, anchor=west] at ($(P)+(0.15,0)$) {$p$};}
+\begingroup\captionsetup[subfigure]{justification=raggedright, singlelinecheck=false}
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.5]
+  \rthreeframe
+  \coordinate (Nu) at (\rthreept{4.5}{3}{1.5});
+  \coordinate (St) at (\rthreept{4}{3}{2});
+  \draw[tviolet, very thick] (Nu) -- (St);
+  \draw[tviolet, very thick, dashed, -{Stealth[length=2.5mm]}] (St) -- (P);
+  \node[dot, fill=tviolet] at (Nu) {};
+  \node[dot, fill=tviolet, inner sep=1.2pt] at (St) {};
+  \node[lbl, text=tviolet, anchor=east] at ($(Nu)+(-0.12,0.05)$) {$\nu$};
+  \rthreeclaims
+\end{tikzpicture}
+\caption{\textbf{A fixed anchor: $1/5$.} From the nucleolus $\nu = (4.5, 3, 1.5)$ the mix stays stable for one fifth
+of the way to $p = (2, 3, 4)$. It stops at $(4, 3, 2)$.}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.5]
+  \rthreeframe
+  \coordinate (R) at (\rthreept{2}{6}{1});
+  \coordinate (E) at (\rthreept{2}{5}{2});
+  \draw[tred, very thick] (R) -- (E);
+  \draw[tred, very thick, dashed, -{Stealth[length=2.5mm]}] (E) -- (P);
+  \node[dot] at (R) {};
+  \node[dot, fill=tred] at (E) {};
+  \node[lbl, anchor=south] at ($(R)+(0.1,0.18)$) {$r^*$};
+  \rthreeclaims
+\end{tikzpicture}
+\caption{\textbf{The budget: $F = 1/3$.} From a best anchor $r^* = (2, 6, 1)$ the mix stays stable for one third of
+the way to $p$. It stops at $(2, 5, 2)$, where member 3 reaches the 2~euros it adds.}
+\end{subfigure}
+
+\medskip
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.5]
+  \rthreeframe
+  \fill[tgreen, opacity=0.18] (\rthreept{5.5}{1.5}{2}) -- (\rthreept{1}{6}{2}) -- (\rthreept{1}{1.5}{6.5}) -- cycle;
+  \draw[tgreen, thick] (\rthreept{5.5}{1.5}{2}) -- (\rthreept{1}{6}{2}) -- (\rthreept{1}{1.5}{6.5}) -- cycle;
+  \draw[tgreen, line width=1.6pt] (\rthreept{1}{6}{2}) -- (\rthreept{5.5}{1.5}{2});
+  \coordinate (X) at (\rthreept{3}{4}{2});
+  \node[dot, fill=tgreen] at (X) {};
+  \node[lbl, text=tgreen!60!black, anchor=east] at ($(X)+(-0.12,0.05)$) {$x$};
+  \rthreeclaims
+\end{tikzpicture}
+\caption{\textbf{Uniform coverage: $1/2$.} The green triangle holds the splits that pay everyone at least half of
+their claim. It meets the core only along one edge, at stable splits such as $x = (3, 4, 2)$.}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.5]
+  \rthreeframe
+  \coordinate (Nr) at (\rthreept{3}{4}{2});
+  \coordinate (Fa) at (\rthreept{8}{0}{1});
+  \draw[tcyan!80!black, very thick] (P) -- (Nr);
+  \draw[tcyan!80!black, thick, dashed] (P) -- (Fa);
+  \node[dot, fill=tcyan!80!black] at (Nr) {};
+  \node[dot, fill=tcyan!80!black] at (Fa) {};
+  \node[lbl, text=tcyan!55!black, anchor=east] at ($(Nr)+(-0.12,0.05)$) {$y$};
+  \node[lbl, text=tcyan!55!black, anchor=west] at ($(Fa)+(0.22,0.1)$) {$x'$};
+  \rthreeclaims
+\end{tikzpicture}
+\caption{\textbf{The distance ratio: $2/3$.} A nearest stable split, $y = (3, 4, 2)$, is 4~euros from $p$ in total
+absolute difference. The farthest, $x' = (8, 0, 1)$, is 12~euros away. One minus their ratio is $2/3$.}
+\end{subfigure}
+\caption[Why the budget and not another measure of room for claims-based sharing]{Why the budget and not another measure of room for claims-based sharing. Four measures on one core (shaded). Each point
+splits 9~euros among three members, more to a member the closer it lies to its corner. Member 3 alone secures 1,
+members 1 and 2 together 7, members 1 and 3 together 3, other coalitions nothing, and the claims split is
+$p = (2, 3, 4)$.}
+\label{fig:competitors}
+\end{figure}\endgroup

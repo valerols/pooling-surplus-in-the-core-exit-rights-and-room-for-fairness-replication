@@ -1,0 +1,65 @@
+{
+ "rows": [
+  {
+   "n": 21,
+   "theta": 0.2,
+   "T": 19,
+   "games": 300,
+   "share_with_mirroring_cut": 0.9933333333333333,
+   "se": 0.004698305447081342,
+   "limit_bound": 0.21020929443511613,
+   "mean_D": 0.11208812438104852,
+   "se_D": 0.0042853813304656405,
+   "limit_bound_D": 0.7337867729388219
+  },
+  {
+   "n": 21,
+   "theta": 0.4,
+   "T": 38,
+   "games": 300,
+   "share_with_mirroring_cut": 0.8266666666666667,
+   "se": 0.02185473929447866,
+   "limit_bound": 0.043275180403623645,
+   "mean_D": 0.22306496244097815,
+   "se_D": 0.005867728940604895,
+   "limit_bound_D": 1.4675735458776438
+  },
+  {
+   "n": 23,
+   "theta": 0.2,
+   "T": 22,
+   "games": 200,
+   "share_with_mirroring_cut": 0.985,
+   "se": 0.008595056718835545,
+   "limit_bound": 0.21020929443511613,
+   "mean_D": 0.11774714600689626,
+   "se_D": 0.004751516534480166,
+   "limit_bound_D": 0.7337867729388219
+  },
+  {
+   "n": 23,
+   "theta": 0.4,
+   "T": 44,
+   "games": 200,
+   "share_with_mirroring_cut": 0.79,
+   "se": 0.028801041647829335,
+   "limit_bound": 0.043275180403623645,
+   "mean_D": 0.23268069632775532,
+   "se_D": 0.006676712683759318,
+   "limit_bound_D": 1.4675735458776438
+  }
+ ],
+ "J4": 9.196653362993443,
+ "conditioning_check": {
+  "n": 13,
+  "T": 9,
+  "reps": 4000,
+  "mean_count": 66.215,
+  "se": 0.30218727312216387,
+  "formula": 66.11360403285244
+ },
+ "seed": "numpy default_rng([20261123, 11, n, 10 theta]) and [20261123, 11, 13, 0]",
+ "status": "estimated (simulation), not a proof",
+ "seconds": 137.1207356452942,
+ "note_on_limit_bound": "limit_bound recomputed after the run with J_2 = 1.054 (the run used a wrong placeholder 1.0813 for this printed column only; the simulation is unaffected)"
+}

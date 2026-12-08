@@ -1,0 +1,39 @@
+# package.toml: the names and versions of the replication package of Paper 1A. One place, read by make_trace.py
+# (theory/package-data.tex, README.md) and by tools/export_package.py. The publication session edits this file
+# when the repository is renamed, when Zenodo assigns the DOI, and at each release.
+
+title = "Replication package for \"Pooling Surplus in the Core: Exit Rights and Room for Fairness\""
+paper_title = "Pooling Surplus in the Core: Exit Rights and Room for Fairness"
+author = "Valer Olimpiu Șuteu"
+orcid = "0009-0006-7855-0397"
+
+# The public home of the released package. A rename changes this line only.
+repository = "valerols/pooling-surplus-in-the-core-exit-rights-and-room-for-fairness-replication"
+url = "https://github.com/valerols/pooling-surplus-in-the-core-exit-rights-and-room-for-fairness-replication"
+
+# The Zenodo DOI that names all versions of the package (the concept DOI). Empty until Zenodo assigns it.
+concept_doi = ""
+
+# Release of the package. The first number changes only when a printed number of the paper changes (a record was
+# rerun, a result added). The second changes for documentation, the trace of a new paper version, or comments.
+release = "v1.0"
+
+# The posted version of the working paper that this release traces (a folder of trace-archive/).
+working_paper_version = "wp-draft-2026-12-08d"
+
+# The date the rules of Theoretical Economics and of the Econometric Society were read (rules.toml).
+rules_read_on = "1 December 2026"
+
+licence_code = "BSD-3-Clause"
+licence_records = "CC-BY-4.0"
+
+# The export refuses every .npz, .csv and other data file that is not allowed here by pattern (refusal check R5).
+# All of them are outputs of this paper's own simulations. None holds a datum of a household.
+allowed_data_files = [
+  "paper1a/replication/trace/*.csv",
+  "paper1a/replication/trace-archive/*/*.csv",
+  "paper1a/results/glove_scan_summary.csv",
+  "paper1a/results/fixed-n-approach-recheck/sim_n*_tau*_T*.npz",
+]
+# E-mail addresses that may appear in the package (none today).
+allowed_addresses = []

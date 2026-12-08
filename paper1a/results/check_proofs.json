@@ -1,0 +1,47 @@
+{
+ "subset_sum": {
+  "trials": 300,
+  "mismatches": 0.0
+ },
+ "x3c": {
+  "trials": 300,
+  "mismatches": 0.0,
+  "yes_instances": 128
+ },
+ "dp": {
+  "trials": 200,
+  "mismatches": 0.0
+ },
+ "run": {
+  "script": "paper1a/code/check_proofs.py",
+  "version": 3,
+  "script_commit": "fb8587aa",
+  "repo_commit": "fb8587aa",
+  "dirty": [],
+  "command": "check_proofs.py",
+  "master_seed": 20261006,
+  "seeds": "one stream numpy.random.default_rng(20261006), drawn in the order subset sum, exact cover, dynamic program",
+  "repetitions": {
+   "subset_sum": 300,
+   "x3c": 300,
+   "dp": 200
+  },
+  "settings": {},
+  "python": "3.13.18",
+  "libraries": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "pandas": "3.0.5",
+   "highspy": "1.16.0",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "python-flint": "0.9.0"
+  },
+  "platform": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39",
+  "cpus": 4,
+  "started": "2026-12-02T16:24:13Z",
+  "run_id": "2026-12-02T16:24:13Z",
+  "ended": "2026-12-02T16:24:14Z",
+  "seconds": 0.8
+ }
+}
